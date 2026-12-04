@@ -1,0 +1,185 @@
+{
+  "tool_id": "braintrust",
+  "name": "Braintrust",
+  "description": "AI evaluation and observability platform linking production traces, human review, datasets and automated scoring.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify detailed model credit rates, available regions and endpoint-specific MCP permissions.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.braintrust.dev",
+  "identity_sources": [
+    "knowledge-braintrust-docs",
+    "knowledge-braintrust-pipeline",
+    "knowledge-braintrust-pricing",
+    "knowledge-braintrust-security"
+  ],
+  "description_sources": [
+    "knowledge-braintrust-docs"
+  ],
+  "product_status_sources": [
+    "knowledge-braintrust-docs"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation",
+    "ai_observability"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Turn real failures into dataset tests and monitor new traces.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-braintrust-docs"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "MCP server connects coding agents to evaluation data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-braintrust-main"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Compare experiments using defined scorers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-braintrust-pipeline"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Experiment preserves dataset version, inputs, outputs and scores.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-braintrust-pipeline"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Loop can schedule recurring trace investigations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-braintrust-docs"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Enterprise automated trace export.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-braintrust-pricing"
+      ],
+      "name": "Amazon S3"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Eval Action v2.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-braintrust-pipeline"
+      ],
+      "name": "GitHub Actions"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-braintrust-main"
+      ],
+      "name": "MCP clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Starter permits one human-review score per project; Pro permits unlimited.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-braintrust-pricing"
+      ]
+    },
+    {
+      "description": "Reimplementing a prompt separately in tests can fail to test the production code path.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-braintrust-pipeline"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Human reviewers establish expected behavior and meaningful thresholds.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-braintrust-docs"
+      ]
+    },
+    {
+      "requirement": "Instrument the application and define task functions/scorers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-braintrust-pipeline"
+      ]
+    },
+    {
+      "requirement": "Provide representative versioned evaluation data and expected behavior.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-braintrust-pipeline"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "braintrust--logo-e6b95f53d8e0",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "e6b95f53d8e05e07198054f9892a453f4f15042a8fb90330b5b9b2559dc02d1b",
+    "width": 2048,
+    "height": 317,
+    "file": "braintrust.png",
+    "source_page_url": "https://www.braintrust.dev",
+    "source_url": "https://www.braintrust.dev/braintrust-logo.png"
+  }
+}

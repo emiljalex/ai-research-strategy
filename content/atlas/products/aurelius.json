@@ -1,0 +1,367 @@
+{
+  "tool_id": "aurelius",
+  "name": "Aurelius",
+  "description": "Research repository with notes, tagging, evidence-linked insights, reports and configurable AI summarization.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Confirm AI training/retention contract and exact currency.",
+    "Resolve pricing page coming-soon multi-dataset AI note against newer blog announcements.",
+    "Confirm export completeness and API availability."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.aureliuslab.com/",
+  "identity_sources": [
+    "core-aurelius-ai-custom",
+    "core-aurelius-pricing",
+    "core-aurelius-security",
+    "core-aurelius-subprocessors"
+  ],
+  "description_sources": [
+    "core-aurelius-pricing"
+  ],
+  "product_status_sources": [
+    "core-aurelius-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Clips, Highlight Reels. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "capability_id": "decision_support",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Recommendations. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Premium keyword/tag search across projects.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-aurelius-pricing"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Tags, Project Tags Page. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Automatic project report builder.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-aurelius-pricing"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Projects, notes, tags and searchable insights.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-aurelius-pricing"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Sentiment for Notes. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-analysis"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "AI themes include supporting quotes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-aurelius-ai-custom"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI summaries and key themes with supporting quotes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-aurelius-ai-custom"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "aurelius--ai-assist",
+      "name": "AI Assist",
+      "description": "Generates research summaries and candidate themes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-analysis",
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--analysis-board",
+      "name": "Analysis Board",
+      "description": "Organizes evidence as cards and affinity groups.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--clips",
+      "name": "Clips",
+      "description": "Extracts audio and video segments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--collections",
+      "name": "Collections",
+      "description": "Groups findings across projects.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--highlight-reels",
+      "name": "Highlight Reels",
+      "description": "Combines clips into shareable stories.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--key-insights",
+      "name": "Key Insights",
+      "description": "Links findings to supporting data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--keyword-analysis",
+      "name": "Automatic Keyword Analysis",
+      "description": "Generates keywords for sorting and filtering.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-analysis"
+      ]
+    },
+    {
+      "feature_id": "aurelius--project-tags",
+      "name": "Project Tags Page",
+      "description": "Filters tagged notes and sentiment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--recommendations",
+      "name": "Recommendations",
+      "description": "Connects proposed actions to research findings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--report-builder",
+      "name": "Report Builder",
+      "description": "Builds a report from project content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--search-projects",
+      "name": "Search Across Projects",
+      "description": "Finds evidence across studies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    },
+    {
+      "feature_id": "aurelius--sentiment-notes",
+      "name": "Sentiment for Notes",
+      "description": "Stores positive or negative sentiment on notes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-analysis"
+      ]
+    },
+    {
+      "feature_id": "aurelius--tags",
+      "name": "Tags",
+      "description": "Labels evidence for cross-session retrieval.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-aurelius-aurelius-features"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Enterprise pushes insights and recommendations.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-aurelius-pricing"
+      ],
+      "name": "Jira"
+    },
+    {
+      "delivery": "third_party_automation",
+      "direction": "export",
+      "scope_notes": "Premium sends insights/recommendations to other tools.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-aurelius-pricing"
+      ],
+      "name": "Zapier"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Policy lists Azure datacenter certifications; it does not establish an Aurelius SOC 2 audit.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-aurelius-security"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply project goals and method to focus analysis.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-aurelius-ai-custom"
+      ]
+    }
+  ],
+  "primary_category": "research_repository",
+  "mark": {
+    "asset_id": "aurelius--logo-2b7df27b8201",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "2b7df27b8201967e2a9b3a9960b8c6bea3df8fc601e6351443f2d080fd16f134",
+    "width": 160,
+    "height": 33,
+    "file": "aurelius.svg",
+    "source_page_url": "https://www.aureliuslab.com/",
+    "source_url": "https://www.aureliuslab.com/",
+    "dark_background": true
+  }
+}

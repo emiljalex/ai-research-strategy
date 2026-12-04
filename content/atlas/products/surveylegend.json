@@ -1,0 +1,299 @@
+{
+  "tool_id": "surveylegend",
+  "name": "SurveyLegend",
+  "description": "Survey builder with branching, live analytics and exports. Its announced AI generation and summaries are scheduled for Q1 2027.",
+  "scope": "core",
+  "ai_class": "unknown",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.surveylegend.com/",
+  "identity_sources": [
+    "r2-root-surveylegend-features",
+    "r2-root-surveylegend-home"
+  ],
+  "description_sources": [
+    "r2-root-surveylegend-features",
+    "r2-root-surveylegend-home"
+  ],
+  "product_status_sources": [
+    "r2-root-surveylegend-features",
+    "r2-root-surveylegend-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: RESTful API. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: CSV. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Descriptive response charts and filtering.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Word cloud. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Conventional form editing; AI creation is roadmap.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Collect survey responses with logic and analytics.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Webhooks. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "surveylegend--ai-insight-summaries",
+      "name": "AI insight summaries",
+      "description": "Summarize survey responses.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-home"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--ai-survey-creation",
+      "name": "AI survey creation",
+      "description": "Generate survey drafts from prompts.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-home"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--csv",
+      "name": "CSV",
+      "description": "Export response data as CSV.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--easy-drag-drop-creation",
+      "name": "Easy Drag & Drop creation",
+      "description": "Build surveys visually.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--live-analytics",
+      "name": "Live analytics",
+      "description": "View incoming response summaries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--logic-branching",
+      "name": "Logic & Branching",
+      "description": "Control conditional question paths.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--restful-api",
+      "name": "RESTful API",
+      "description": "Integrate survey functions programmatically.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--scored-question-logic",
+      "parent_feature_id": "surveylegend--logic-branching",
+      "name": "Scored question logic",
+      "description": "Branch using scores.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--skip-logic",
+      "parent_feature_id": "surveylegend--logic-branching",
+      "name": "Skip logic",
+      "description": "Skip questions conditionally.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--track-individual-respondents",
+      "name": "Track individual respondents",
+      "description": "Inspect individual response records.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--webhooks",
+      "name": "Webhooks",
+      "description": "Notify external systems of events.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    },
+    {
+      "feature_id": "surveylegend--word-cloud",
+      "name": "Word cloud",
+      "description": "Visualize frequently occurring response words.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-features"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "AI survey creation and insight summaries are not currently available.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-surveylegend-home"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "surveylegend--favicon-7e697e4271f5",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "7e697e4271f58849881f2a0f7b530cdce8c46e03a278e05ca27ded2ad9e4a426",
+    "width": 180,
+    "height": 180,
+    "file": "surveylegend.png",
+    "source_page_url": "https://www.surveylegend.com/",
+    "source_url": "https://www.surveylegend.com/apple-touch-icon.png"
+  }
+}

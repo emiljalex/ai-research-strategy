@@ -1,0 +1,434 @@
+{
+  "tool_id": "productboard",
+  "name": "Productboard",
+  "description": "Product-management platform whose Spark agent synthesizes feedback and competitive signals into opportunities and specifications.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "ownership_notes": "Spark succeeds Pulse and Productboard AI; legacy offerings unavailable for new purchase.",
+  "verification_gaps": [
+    "Audit evidence granularity across imported sources; MCP permissions; exact rollout by workspace."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.productboard.com/",
+  "identity_sources": [
+    "root-productboard-legacy",
+    "root-productboard-spark"
+  ],
+  "description_sources": [
+    "root-productboard-spark"
+  ],
+  "product_status_sources": [
+    "root-productboard-spark"
+  ],
+  "license_sources": [],
+  "categories": [
+    "competitive_intelligence",
+    "product_discovery"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "competitive_intelligence",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Public-source competitor research.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-productboard-legacy"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Conversational feedback analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-productboard-legacy"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Feedback synthesis across many items.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-productboard-legacy"
+      ]
+    },
+    {
+      "capability_id": "decision_support",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Productboard Spark, Post-launch evaluation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    },
+    {
+      "capability_id": "impact_measurement",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Post-release reviews are rolling out progressively.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-productboard-spark"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Connect external OAuth-compatible MCP tools.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-productboard-pricing"
+      ]
+    },
+    {
+      "capability_id": "opportunity_identification",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Evidence-ranked problem statements from connected signals.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-productboard-spark"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Release notes. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    },
+    {
+      "capability_id": "requirements_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Product specification. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Opportunity evidence links and customer counts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-productboard-spark"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Real-time document editing and comments.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-productboard-spark"
+      ]
+    },
+    {
+      "capability_id": "strategic_prioritization",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Supports human evaluation of surfaced opportunities.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-productboard-spark"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Feedback analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "productboard--feedback-analysis",
+      "parent_feature_id": "productboard--productboard-spark",
+      "name": "Feedback analysis",
+      "description": "Synthesize customer feedback with citations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    },
+    {
+      "feature_id": "productboard--opportunity-discovery",
+      "parent_feature_id": "productboard--productboard-spark",
+      "name": "Opportunity discovery",
+      "description": "Surface opportunities from connected customer and market evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    },
+    {
+      "feature_id": "productboard--post-launch-evaluation",
+      "parent_feature_id": "productboard--productboard-spark",
+      "name": "Post-launch evaluation",
+      "description": "Compare product signals with original success metrics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    },
+    {
+      "feature_id": "productboard--product-specification",
+      "parent_feature_id": "productboard--productboard-spark",
+      "name": "Product specification",
+      "description": "Draft specifications using product and customer context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    },
+    {
+      "feature_id": "productboard--productboard-spark",
+      "name": "Productboard Spark",
+      "description": "Analyze product context and draft product work.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    },
+    {
+      "feature_id": "productboard--real-time-collaboration-with-colleagues-agents",
+      "parent_feature_id": "productboard--productboard-spark",
+      "name": "Real-time collaboration with colleagues & agents",
+      "description": "Review and accept agent edits collaboratively.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    },
+    {
+      "feature_id": "productboard--release-notes",
+      "parent_feature_id": "productboard--productboard-spark",
+      "name": "Release notes",
+      "description": "Draft product-release communications.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "OAuth 2.1-compatible MCP context.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-pricing"
+      ],
+      "name": "Amplitude"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Pre-built context connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-pricing"
+      ],
+      "name": "Confluence"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Pre-built context connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-pricing"
+      ],
+      "name": "Google Drive"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "OAuth 2.1-compatible MCP context.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-pricing"
+      ],
+      "name": "Hex"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "OAuth 2.1-compatible MCP context.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-pricing"
+      ],
+      "name": "Linear"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Specifications can be accessed by connected coding assistants.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-productboard-spark"
+      ],
+      "name": "MCP"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Pre-built context connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-pricing"
+      ],
+      "name": "Notion"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "OAuth 2.1-compatible MCP context.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-pricing"
+      ],
+      "name": "Pendo"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Claims of statistically accurate analysis are vendor assertions without independent validation in this catalog.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    },
+    {
+      "description": "Spark does not yet replace legacy insight auto-linking.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-legacy"
+      ]
+    },
+    {
+      "description": "Post-release reviews are progressively rolling out; viewers cannot use Spark.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-spark"
+      ]
+    },
+    {
+      "description": "Documents default to workspace access; personal spaces provide privacy.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-spark"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Connect relevant feedback and strategy context; analytics needed for quantitative signal.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-productboard-spark"
+      ]
+    },
+    {
+      "requirement": "Connect feedback, strategy and product sources for context-grounded outputs.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-productboard-spark"
+      ]
+    }
+  ],
+  "primary_category": "product_discovery",
+  "mark": {
+    "asset_id": "productboard--logo-b126cffa4c9d",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "b126cffa4c9d085e3e269a8160752314107767565c448fbc1e26f9b8815aec5c",
+    "width": 115,
+    "height": 14,
+    "file": "productboard.svg",
+    "source_page_url": "https://www.productboard.com/",
+    "source_url": "https://cdn.builder.io/api/v1/image/assets%2F1d8ecee591ac4358befb8fe998100548%2Fd15e5983f575446fbeccd6674d523255"
+  }
+}

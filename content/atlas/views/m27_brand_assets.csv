@@ -1,0 +1,246 @@
+tool_id,name,product_status,wordmarks,logos,icons,favicons,preferred_branding_scope,asset_status,rights_status
+aaru,Aaru,active,0,0,0,1,product,reviewed files packaged,unverified
+affectiva,Affectiva,active,1,0,1,1,product,reviewed files packaged,unverified
+aha-discovery,Aha! Discovery,active,2,0,0,1,product,reviewed files packaged,unverified
+airops,AirOps,active,1,0,1,1,product,reviewed files packaged,unverified
+airparser,Airparser,active,1,0,1,1,product,reviewed files packaged,unverified
+alchemer,Alchemer,active,2,0,0,1,product,reviewed files packaged,unverified
+alphasense,AlphaSense,active,2,0,0,1,product,reviewed files packaged,unverified
+amplitude,Amplitude,active,1,0,0,1,product,reviewed files packaged,unverified
+answerthis,AnswerThis,active,2,0,0,1,product,reviewed files packaged,unverified
+anypicker,AnyPicker,unknown,1,0,0,1,product,reviewed files packaged,unverified
+applitools,Applitools,active,0,0,0,0,,not captured,unknown
+argilla,Argilla,active,0,0,1,1,product,reviewed files packaged,unverified
+arize-phoenix,Arize Phoenix,active,3,0,0,1,parent_brand,reviewed files packaged,unverified
+ask-rally,Ask Rally,active,0,0,1,1,product,reviewed files packaged,unverified
+askable,Askable,active,1,0,0,1,product,reviewed files packaged,unverified
+atlas-ti,ATLAS.ti,active,2,0,0,1,product,reviewed files packaged,unverified
+atlassian-rovo,Atlassian Rovo,active,1,0,1,1,product,reviewed files packaged,unverified
+attention-insight,Attention Insight,active,1,0,0,1,product,reviewed files packaged,unverified
+aurelius,Aurelius,active,1,0,0,1,product,reviewed files packaged,unverified
+axe-devtools,axe DevTools,active,2,0,0,1,parent_brand,reviewed files packaged,unverified
+baseplate,Baseplate (LLM backend),unknown,0,0,0,0,,not captured,unknown
+behavly,Behavly,active,0,0,0,1,product,reviewed files packaged,unverified
+blok,Blok,unknown,0,0,0,0,,not captured,unknown
+bolt-intelligence,Bolt Intelligence,active,0,0,0,1,product_family,reviewed files packaged,unverified
+boltchatai,BoltChatAI,discontinued,0,0,0,1,successor_brand,reviewed files packaged,unverified
+braintrust,Braintrust,active,1,0,1,1,product,reviewed files packaged,unverified
+browse-ai,Browse AI,active,2,0,0,1,product,reviewed files packaged,unverified
+canny,Canny,active,1,0,1,1,product,reviewed files packaged,unverified
+cbinsights,CB Insights,active,1,0,0,0,product,reviewed files packaged,unverified
+chatgpt,ChatGPT,active,1,0,0,1,product,reviewed files packaged,unverified
+chattermill,Chattermill,active,1,0,0,1,product,reviewed files packaged,unverified
+chattydocs,ChattyDocs,active,0,0,1,1,product,reviewed files packaged,unverified
+claude,Claude,active,1,0,1,1,product,reviewed files packaged,unverified
+clickup,ClickUp,active,1,0,1,1,product,reviewed files packaged,unverified
+coefficient,Coefficient,active,1,0,0,1,product,reviewed files packaged,unverified
+coframe,Coframe,active,1,0,1,1,product,reviewed files packaged,unverified
+coloop,CoLoop,active,1,0,0,1,product,reviewed files packaged,unverified
+condens,Condens,active,1,0,0,1,product,reviewed files packaged,unverified
+confident-ai,Confident AI,active,0,0,1,1,product,reviewed files packaged,unverified
+connected-papers,Connected Papers,active,0,0,0,1,product,reviewed files packaged,unverified
+consensus,Consensus,active,0,0,1,1,product,reviewed files packaged,unverified
+contentsquare,Contentsquare,active,0,0,1,1,product,reviewed files packaged,unverified
+conveo,Conveo,active,0,0,1,0,product,reviewed files packaged,unverified
+cookiy,Cookiy AI,active,0,0,1,1,product,reviewed files packaged,unverified
+crayon,Crayon,active,1,0,0,1,product,reviewed files packaged,unverified
+crazy-egg,Crazy Egg,active,2,0,0,1,product,reviewed files packaged,unverified
+deepeval,DeepEval,active,2,0,0,1,product,reviewed files packaged,unverified
+defog,Defog,active,1,0,0,1,product,reviewed files packaged,unverified
+delve,Delve,active,0,0,0,1,product,reviewed files packaged,unverified
+descript,Descript,active,2,0,0,1,product,reviewed files packaged,unverified
+dify,Dify,active,1,0,1,0,product,reviewed files packaged,unverified
+dig-one,Dig One,active,2,0,0,0,product,reviewed files packaged,unverified
+discuss,Discuss,active,2,0,0,1,product,reviewed files packaged,unverified
+dovetail,Dovetail,active,0,0,1,1,product,reviewed files packaged,unverified
+dscout,Dscout,active,0,0,2,1,product,reviewed files packaged,unverified
+dualo,Dualo,active,1,0,0,1,product,reviewed files packaged,unverified
+electric-twin,Electric Twin,active,1,0,1,1,product,reviewed files packaged,unverified
+elicit,Elicit,active,1,0,0,1,product,reviewed files packaged,unverified
+enjoyhq,EnjoyHQ,unknown,1,0,0,0,product,reviewed files packaged,unverified
+enterpret,Enterpret,active,2,0,0,1,product,reviewed files packaged,unverified
+essense,Essense.io,acquired,0,0,0,0,,not captured,unknown
+ethos,EthOS,active,1,0,0,1,product,reviewed files packaged,unverified
+evidenza,Evidenza,active,1,0,0,1,product,reviewed files packaged,unverified
+eyequant,EyeQuant,active,2,0,0,1,product,reviewed files packaged,unverified
+fastuna,Fastuna,active,1,0,0,1,product,reviewed files packaged,unverified
+fibery,Fibery,active,1,0,1,1,product,reviewed files packaged,unverified
+figjam,FigJam,active,0,0,0,1,parent_brand,reviewed files packaged,unverified
+fillout,Fillout,active,0,0,1,1,product,reviewed files packaged,unverified
+fireflies,Fireflies.ai,active,0,0,2,1,product,reviewed files packaged,unverified
+flowise,Flowise,discontinued,2,0,0,1,product,reviewed files packaged,unverified
+flowpoint,Flowpoint,active,2,0,0,1,product,reviewed files packaged,unverified
+forsta,Forsta Research HX,active,0,0,1,1,product,reviewed files packaged,unverified
+fuel-cycle,Fuel Cycle,active,2,0,0,1,product,reviewed files packaged,unverified
+fullstory,Fullstory,active,0,0,1,1,product,reviewed files packaged,unverified
+gemini,Gemini,active,1,0,1,1,product,reviewed files packaged,unverified
+notebooklm,Gemini Notebook (formerly NotebookLM),active,2,0,0,1,product,reviewed files packaged,unverified
+genagents,genagents,active,0,0,0,0,,not captured,unknown
+genei,Genei,active,1,0,0,1,product,reviewed files packaged,unverified
+getwhy,GetWhy,active,2,0,0,1,product,reviewed files packaged,unverified
+giskard,Giskard,active,1,0,0,1,product,reviewed files packaged,unverified
+glaut,Glaut,active,2,0,0,1,product,reviewed files packaged,unverified
+glean,Glean,active,1,0,0,1,product,reviewed files packaged,unverified
+glimpse-trends,Glimpse (trend discovery),active,0,0,0,1,product,reviewed files packaged,unverified
+google-analytics,Google Analytics,active,1,0,0,1,parent_brand,reviewed files packaged,unverified
+google-cloud-automl,Google Cloud AutoML,active,0,0,0,0,,not captured,unknown
+google-forms,Google Forms,active,2,0,0,1,product,reviewed files packaged,unverified
+grain,Grain,active,1,0,0,1,product,reviewed files packaged,unverified
+granola,Granola,active,0,0,1,1,product,reviewed files packaged,unverified
+great-question,Great Question,active,0,0,1,1,product,reviewed files packaged,unverified
+gummysearch,GummySearch,winding_down,0,0,0,1,product,reviewed files packaged,unverified
+guru,Guru,active,0,0,1,1,product,reviewed files packaged,unverified
+heap,Heap,acquired,1,0,0,1,product,reviewed files packaged,unverified
+hex,Hex,active,1,0,0,1,product,reviewed files packaged,unverified
+hotjar,Hotjar,renamed,0,0,0,1,successor_brand,reviewed files packaged,unverified
+humanish,humanish,active,0,0,0,1,product,reviewed files packaged,unverified
+humanloop,Humanloop,winding_down,0,0,0,1,product,reviewed files packaged,unverified
+inca,inca,active,1,0,0,1,product,reviewed files packaged,unverified
+incling,incling,active,2,0,0,0,product,reviewed files packaged,unverified
+indeemo,Indeemo,active,1,0,1,1,product,reviewed files packaged,unverified
+inquisight,InquiSight,active,1,0,0,1,product,reviewed files packaged,unverified
+insight7,Insight7,active,2,0,0,1,product,reviewed files packaged,unverified
+inspect-ai,Inspect AI,active,1,0,0,1,product,reviewed files packaged,unverified
+intellibase,Intellibase,unknown,0,0,0,0,,not captured,unknown
+involve-me,involve.me,active,1,0,0,1,product,reviewed files packaged,unverified
+iris-ai,Iris.ai RSpace,active,1,0,1,1,product,reviewed files packaged,unverified
+itracks,itracks,active,2,0,0,1,product,reviewed files packaged,unverified
+jira-product-discovery,Jira Product Discovery,active,1,0,1,1,product,reviewed files packaged,unverified
+jotform,Jotform,active,2,0,0,1,product,reviewed files packaged,unverified
+julius,Julius AI,active,0,0,0,1,product,reviewed files packaged,unverified
+kameleoon,Kameleoon,active,2,0,0,1,product,reviewed files packaged,unverified
+kapiche,Kapiche,active,1,0,0,1,product,reviewed files packaged,unverified
+kardsort,kardSort,active,1,0,0,1,product,reviewed files packaged,unverified
+keenious,Keenious,active,0,0,1,1,product,reviewed files packaged,unverified
+klue,Klue,active,2,0,0,1,product,reviewed files packaged,unverified
+knit,Knit,active,2,0,0,1,product,reviewed files packaged,unverified
+kraftful,Kraftful,acquired,0,0,0,0,,not captured,unknown
+label-studio,Label Studio,active,0,0,0,1,product,reviewed files packaged,unverified
+langfuse,Langfuse,active,2,0,0,1,product,reviewed files packaged,unverified
+langsmith,LangSmith,active,2,0,0,1,product_family,reviewed files packaged,unverified
+lateral,Lateral,discontinued,1,0,0,1,product,reviewed files packaged,unverified
+lexalytics,Lexalytics,active,2,0,0,1,product,reviewed files packaged,unverified
+lifedata,LifeData,active,1,0,0,1,product,reviewed files packaged,unverified
+listen-labs,Listen Labs,acquired,0,0,1,1,product,reviewed files packaged,unverified
+litmaps,Litmaps,active,2,0,0,1,product,reviewed files packaged,unverified
+livesession,LiveSession,active,1,0,0,1,product,reviewed files packaged,unverified
+lookback,Lookback,active,2,0,0,1,product,reviewed files packaged,unverified
+loom,Loom AI,active,1,0,0,1,product,reviewed files packaged,unverified
+loop11,Loop11,active,2,0,0,1,product,reviewed files packaged,unverified
+looppanel,Looppanel,active,2,0,0,1,product,reviewed files packaged,unverified
+lyssna,Lyssna,active,1,0,0,1,product,reviewed files packaged,unverified
+magai,Magai,active,0,0,1,1,product,reviewed files packaged,unverified
+marvin,Marvin,active,2,0,0,1,product,reviewed files packaged,unverified
+maxqda,MAXQDA,active,1,0,1,1,product,reviewed files packaged,unverified
+maze,Maze,active,0,0,1,1,product,reviewed files packaged,unverified
+mem,Mem,winding_down,0,0,1,1,product,reviewed files packaged,unverified
+microsoft-365-copilot,Microsoft 365 Copilot,active,1,0,0,1,parent_brand,reviewed files packaged,unverified
+miro,Miro,active,0,0,1,1,product,reviewed files packaged,unverified
+mixpanel,Mixpanel,active,0,0,1,1,product,reviewed files packaged,unverified
+monkeylearn,MonkeyLearn,acquired,0,0,1,0,historical_product,reviewed files packaged,unverified
+mouseflow,Mouseflow,active,1,0,0,1,product,reviewed files packaged,unverified
+n8n,n8n,active,1,0,1,1,product,reviewed files packaged,unverified
+narrative-bi,Narrative BI,acquired,0,0,0,0,,not captured,unknown
+neurons-ai,Neurons AI,active,0,0,0,1,product,reviewed files packaged,unverified
+notably,Notably,unknown,0,0,0,0,,not captured,unknown
+notion-ai,Notion AI,active,0,0,1,1,product_family,reviewed files packaged,unverified
+nvivo,NVivo,active,1,0,0,1,parent_brand,reviewed files packaged,unverified
+odaptos,Odaptos,active,0,0,0,0,,not captured,unknown
+omniconvert-commander,Omniconvert Commander,active,1,0,1,1,product_family,reviewed files packaged,unverified
+omniconvert-explore,Omniconvert Explore,active,1,0,0,1,product_family,reviewed files packaged,unverified
+onyx,Onyx,active,0,0,1,1,product,reviewed files packaged,unverified
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,1,0,0,1,product_family,reviewed files packaged,unverified
+openai-evals,OpenAI Evals open-source framework,active,0,0,0,0,,not captured,unknown
+opinly,Opinly,active,2,0,0,1,product,reviewed files packaged,unverified
+optimal-workshop,Optimal,active,2,0,0,1,product,reviewed files packaged,unverified
+otter,Otter.ai,active,0,0,1,1,product,reviewed files packaged,unverified
+outset,Outset,active,2,0,0,1,product,reviewed files packaged,unverified
+overheard,Overheard,active,0,0,1,1,product,reviewed files packaged,unverified
+panoplai,Panoplai,active,1,0,0,1,product,reviewed files packaged,unverified
+paperform,Paperform,active,1,0,1,1,product,reviewed files packaged,unverified
+papertalk,PaperTalk.io,unknown,0,0,0,0,,not captured,unknown
+parse,Parse.dev,unknown,0,0,0,0,,not captured,unknown
+pendo,Pendo,active,1,0,1,1,product,reviewed files packaged,unverified
+perplexity,Perplexity,active,0,0,0,1,product,reviewed files packaged,unverified
+personadeck,Personadeck,unknown,0,0,0,0,,not captured,unknown
+perspective-ai,Perspective AI,active,1,0,0,1,product,reviewed files packaged,unverified
+posthog,PostHog,active,2,0,0,1,product,reviewed files packaged,unverified
+poth-labs,Poth Labs,active,0,0,0,1,product,reviewed files packaged,unverified
+productboard,Productboard,active,1,0,1,1,product,reviewed files packaged,unverified
+prolific,Prolific,active,1,0,1,1,product,reviewed files packaged,unverified
+promptfoo,Promptfoo,active,0,0,1,1,product,reviewed files packaged,unverified
+qoqo,QoQo,active,1,0,0,1,product,reviewed files packaged,unverified
+quals-ai,Quals.ai,active,1,0,0,0,product,reviewed files packaged,unverified
+qualtrics,Qualtrics,active,1,0,0,1,product,reviewed files packaged,unverified
+quantilope,quantilope,active,2,0,0,1,product,reviewed files packaged,unverified
+questionpro,QuestionPro,active,1,0,0,1,product,reviewed files packaged,unverified
+quirkos,Quirkos,active,2,0,0,1,product,reviewed files packaged,unverified
+artificial-societies,Radiant by Artificial Societies,active,0,0,2,1,product,reviewed files packaged,unverified
+ragas,Ragas,active,0,0,1,1,product,reviewed files packaged,unverified
+read-ai,Read AI,active,1,0,0,1,product,reviewed files packaged,unverified
+recollective,Recollective,active,2,0,0,1,product,reviewed files packaged,unverified
+remesh,Remesh,active,2,0,0,1,product,reviewed files packaged,unverified
+researchrabbit,ResearchRabbit,active,2,0,0,1,product,reviewed files packaged,unverified
+respondent,Respondent,active,1,0,0,1,product,reviewed files packaged,unverified
+roast-my-web,Roast My Web,active,0,0,2,1,product,reviewed files packaged,unverified
+rows,Rows,acquired,0,0,0,1,product,reviewed files packaged,unverified
+sana-agents,Sana Agents,acquired,0,0,0,1,product,reviewed files packaged,unverified
+academicid,SapienAI (AcademicID),active,0,0,2,1,product,reviewed files packaged,unverified
+scholarcy,Scholarcy,active,1,0,0,1,product,reviewed files packaged,unverified
+scispace,SciSpace,active,0,0,0,1,product,reviewed files packaged,unverified
+scite,Scite,active,1,0,0,1,product,reviewed files packaged,unverified
+sensible,Sensible,active,1,0,1,1,product,reviewed files packaged,unverified
+sheetai,SheetAI,active,0,0,2,1,product,reviewed files packaged,unverified
+shrota-ai,Shrota AI,active,0,0,1,1,product,reviewed files packaged,unverified
+simile,Simile,active,1,0,0,1,product,reviewed files packaged,unverified
+smartlook,Smartlook,winding_down,1,0,0,0,product,reviewed files packaged,unverified
+speak-ai,Speak AI,active,1,0,0,1,product,reviewed files packaged,unverified
+sprig,Sprig,active,1,0,0,1,product,reviewed files packaged,unverified
+statista,Statista,active,0,0,0,0,,not captured,unknown
+strella,Strella,active,2,0,0,1,product,reviewed files packaged,unverified
+surveylegend,SurveyLegend,active,0,0,0,1,product,reviewed files packaged,unverified
+surveymonkey,SurveyMonkey,active,1,0,1,1,product,reviewed files packaged,unverified
+survicate,Survicate,active,0,0,1,1,product,reviewed files packaged,unverified
+synthetic-humans,Synthetic Humans,active,0,0,0,1,product,reviewed files packaged,unverified
+synthetic-users,Synthetic Users,active,2,0,0,1,product,reviewed files packaged,unverified
+syntheticusers-io,Synthetic Users (.io developer tool),active,0,0,0,1,product,reviewed files packaged,unverified
+tableau,Tableau,active,1,0,0,1,product,reviewed files packaged,unverified
+tavily,Tavily,acquired,1,0,1,1,product,reviewed files packaged,unverified
+tellet,Tellet,active,1,0,0,1,product,reviewed files packaged,unverified
+testbirds,Testbirds,active,2,0,0,1,product,reviewed files packaged,unverified
+tetra-insights,Tetra Insights,active,2,0,0,1,product,reviewed files packaged,unverified
+thematic,Thematic,active,2,0,0,1,product,reviewed files packaged,unverified
+tldr-this,TLDR This,active,2,0,0,1,product,reviewed files packaged,unverified
+tomat,Tomat,active,0,0,0,0,,not captured,unknown
+trymata,Trymata,active,0,0,0,1,product,reviewed files packaged,unverified
+typeform,Typeform,active,1,0,1,1,product,reviewed files packaged,unverified
+unbounce,Unbounce,active,2,0,0,1,product,reviewed files packaged,unverified
+undermind,Undermind,active,0,0,1,1,product,reviewed files packaged,unverified
+upsiide,Upsiide,unknown,0,0,0,1,successor_brand,reviewed files packaged,unverified
+useberry,Useberry,active,1,0,0,1,product,reviewed files packaged,unverified
+user-evaluation,User Evaluation,active,0,0,1,1,product,reviewed files packaged,unverified
+user-interviews,User Interviews,active,2,0,0,1,product,reviewed files packaged,unverified
+userbrain,Userbrain,active,1,0,0,1,product,reviewed files packaged,unverified
+userdoc,Userdoc,active,1,0,0,1,product,reviewed files packaged,unverified
+userlytics,Userlytics,active,2,0,0,1,product,reviewed files packaged,unverified
+userninjas,UserNinjas,active,0,0,2,1,product,reviewed files packaged,unverified
+userology,Userology,active,1,0,0,1,product,reviewed files packaged,unverified
+userpeek,UserPeek,unknown,0,0,0,0,,not captured,unknown
+usertest-pro,UserTest Pro,active,0,0,0,0,,not captured,unknown
+usertesting,UserTesting,active,2,0,0,1,product,reviewed files packaged,unverified
+userzoom,UserZoom,acquired,1,0,0,0,product,reviewed files packaged,unverified
+uxia,Uxia,active,1,0,1,1,product,reviewed files packaged,unverified
+uxsniff,UXsniff,active,1,0,1,1,product,reviewed files packaged,unverified
+uxtweak,UXtweak,active,0,0,1,0,product,reviewed files packaged,unverified
+versive,Versive,active,1,0,0,1,product,reviewed files packaged,unverified
+viable,Viable (Ask Viable),unknown,0,0,0,0,,not captured,unknown
+visualeyes,VisualEyes,discontinued,0,0,0,1,successor_brand,reviewed files packaged,unverified
+voicepanel,Voicepanel,active,2,0,0,1,product,reviewed files packaged,unverified
+wave,WAVE,active,1,0,0,1,product,reviewed files packaged,unverified
+webhound,Webhound,discontinued,0,0,0,0,,not captured,unknown
+ween-ai,Ween.ai,unknown,0,0,0,0,,not captured,unknown
+weave,Weights & Biases Weave,active,1,0,1,1,product_family,reviewed files packaged,unverified
+vwo,Wingify (formerly VWO),renamed,2,0,0,1,product,reviewed files packaged,unverified
+yasna,Yasna,active,1,0,0,1,product,reviewed files packaged,unverified
+yazi,Yazi,active,2,0,0,1,product,reviewed files packaged,unverified
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,1,0,0,1,product,reviewed files packaged,unverified

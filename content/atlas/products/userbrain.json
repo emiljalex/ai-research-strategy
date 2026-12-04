@@ -1,0 +1,148 @@
+{
+  "tool_id": "userbrain",
+  "name": "Userbrain",
+  "description": "Remote user testing platform with panel recruitment, AI test assistance, linked video insights and exports.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Older Ask Userbrain article lists Pro/Enterprise; current pricing lists new Starter/Plus/Flex tiers.",
+  "verification_gaps": [
+    "Verify security, data training and MCP permission scopes.",
+    "Confirm currency."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.userbrain.com/",
+  "identity_sources": [
+    "core-userbrain-ask-release",
+    "core-userbrain-pricing"
+  ],
+  "description_sources": [
+    "core-userbrain-pricing"
+  ],
+  "product_status_sources": [
+    "core-userbrain-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "recruitment",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Export videos, comments and test details.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userbrain-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "MCP connection to AI clients.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userbrain-pricing"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Panel or own testers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userbrain-pricing"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Ask Userbrain links clips, quotes and timestamps.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userbrain-pricing"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI insight summaries across sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userbrain-pricing"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Recorded screen/audio tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userbrain-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-userbrain-pricing"
+      ],
+      "name": "MCP-compatible clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Unused testers expire at the end of the relevant billing cycle.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-userbrain-pricing"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "userbrain--logo-b270d1114a1a",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "b270d1114a1a1b76383ef752ff6d38e7dfd0305faef4db06d5c42f9d7c4ac0cd",
+    "width": 118,
+    "height": 24,
+    "file": "userbrain.svg",
+    "source_page_url": "https://www.userbrain.com/en/",
+    "source_url": "https://www.userbrain.com/en/"
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "tool_id": "lexalytics",
+  "name": "Lexalytics",
+  "description": "Text-analytics software and APIs for classifying documents, extracting entities, themes and sentiment, and exploring text collections.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Retrieved website footer identifies Lexalytics as an InMoment company.",
+  "verification_gaps": [
+    "Verify current ultimate ownership beyond the website-reported InMoment relationship.",
+    "Check current language packs, API quotas, licensing and security terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.lexalytics.com/",
+  "identity_sources": [
+    "r2-knowledge-lexalytics-home",
+    "r2-knowledge-lexalytics-salience",
+    "r2-knowledge-lexalytics-semantria"
+  ],
+  "description_sources": [
+    "r2-knowledge-lexalytics-home"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-lexalytics-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "research_repository",
+    "voice_of_customer"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Semantria REST API and Salience language bindings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-lexalytics-salience",
+        "r2-knowledge-lexalytics-semantria"
+      ]
+    },
+    {
+      "capability_id": "feature_extraction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Entity Extraction. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-lexalytics-home"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Custom categories and entities.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-lexalytics-home"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Spotlight. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-lexalytics-semantria"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Spotlight. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-lexalytics-semantria"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Configurable sentiment analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-lexalytics-semantria"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Salience theme analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-lexalytics-salience"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "lexalytics--categorization",
+      "parent_feature_id": "lexalytics--salience",
+      "name": "Categorization",
+      "description": "Sorts documents into customizable groups.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-home"
+      ]
+    },
+    {
+      "feature_id": "lexalytics--entity-extraction",
+      "parent_feature_id": "lexalytics--salience",
+      "name": "Entity Extraction",
+      "description": "Identifies people, places, products and other entities.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-home"
+      ]
+    },
+    {
+      "feature_id": "lexalytics--intention-detection",
+      "parent_feature_id": "lexalytics--salience",
+      "name": "Intention Detection",
+      "description": "Detects expressed intent in customer text.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-home"
+      ]
+    },
+    {
+      "feature_id": "lexalytics--salience",
+      "name": "Salience 7",
+      "description": "Provides customizable NLP libraries for local deployment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-salience"
+      ]
+    },
+    {
+      "feature_id": "lexalytics--semantria",
+      "name": "Semantria API",
+      "description": "Exposes text-analytics functions through a configurable REST service.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-semantria"
+      ]
+    },
+    {
+      "feature_id": "lexalytics--sentiment-analysis",
+      "parent_feature_id": "lexalytics--salience",
+      "name": "Sentiment Analysis",
+      "description": "Classifies text sentiment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-home"
+      ]
+    },
+    {
+      "feature_id": "lexalytics--spotlight",
+      "name": "Spotlight",
+      "description": "Stores, analyzes and visualizes document collections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-semantria"
+      ]
+    },
+    {
+      "feature_id": "lexalytics--theme-analysis",
+      "parent_feature_id": "lexalytics--salience",
+      "name": "theme analysis",
+      "description": "Extracts themes through configurable NLP.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-salience"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Configurable NLP output requires domain validation before research conclusions.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-lexalytics-semantria"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Integrate Salience libraries or configure Semantria API access.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-salience"
+      ]
+    },
+    {
+      "requirement": "Provide text documents and tune domain-specific vocabulary where needed.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-lexalytics-semantria"
+      ]
+    }
+  ],
+  "primary_category": "voice_of_customer",
+  "mark": {
+    "asset_id": "lexalytics--logo-c21c36900f13",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "c21c36900f138d52790c94f75d20d0e3d48fa4827cb43bb32cc82ca2ebdb4e58",
+    "width": 600,
+    "height": 600,
+    "file": "lexalytics.png",
+    "source_page_url": "https://www.lexalytics.com/",
+    "source_url": "https://www.lexalytics.com/wp-content/uploads/2022/04/lexalytics-logo-stacked.png"
+  }
+}

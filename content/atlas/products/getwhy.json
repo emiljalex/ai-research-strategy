@@ -1,0 +1,627 @@
+{
+  "tool_id": "getwhy",
+  "name": "GetWhy",
+  "description": "AI-moderated consumer research platform combining real-person video interviews with embedded researcher review and synthesis.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Public integration/API details",
+    "Export formats beyond presentation outputs",
+    "AI training terms and model providers",
+    "Exact commercial entitlements and currency"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.getwhy.io",
+  "identity_sources": [
+    "ainative-getwhy-platform",
+    "ainative-getwhy-security"
+  ],
+  "description_sources": [
+    "ainative-getwhy-platform"
+  ],
+  "product_status_sources": [
+    "ainative-getwhy-platform"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "research_operations",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Senior researcher reviews design, monitors sessions and validates synthesis.",
+      "scope_notes": "Adaptive video interviews with human monitoring.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-getwhy-platform"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Showreel Agent. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-agent"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Stimuli-aware. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Research agent queries a growing study library.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-getwhy-platform"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: GetWhy empathyOS, Always-on programs, Research Agent 2. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-agent",
+        "r2-moderation-getwhy-empathy"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study collaboration and Word round-trip. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study collaboration and Word round-trip. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI drafts guides with senior-researcher sign-off.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-getwhy-pricing-method"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: GetWhy MCP. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-empathy"
+      ]
+    },
+    {
+      "capability_id": "participant_fraud_detection",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Multi-layer fraud detection. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-recruit"
+      ]
+    },
+    {
+      "capability_id": "participant_management",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Past Participation Control. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-recruit"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Recruits through a global participant network.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-getwhy-platform"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Recruitment Agent. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-recruit"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Documented researcher checkpoints and live interview scoring.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-getwhy-pricing-method"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Findings delivered as articles, presentations, video and audio stories.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-getwhy-platform"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: GetWhy empathyOS. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-empathy"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Findings linked to study evidence.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-getwhy-home"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study collaboration and Word round-trip. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "capability_id": "storytelling",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: GetWhy Stories. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-platform"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study Builder, Matrix segment builder, 1 to 50. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI synthesis reviewed by researchers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-getwhy-platform"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Always-on programs. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-getwhy-empathy"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "getwhy--ai-moderated-interviews",
+      "name": "AI-moderated Interviews",
+      "description": "Runs adaptive video interviews with real participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-platform"
+      ]
+    },
+    {
+      "feature_id": "getwhy--always-on-programs",
+      "parent_feature_id": "getwhy--empathyos",
+      "name": "Always-on programs",
+      "description": "Repeats research questions across scheduled waves.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-empathy"
+      ]
+    },
+    {
+      "feature_id": "getwhy--bring-your-own-panel",
+      "parent_feature_id": "getwhy--recruitment-agent",
+      "name": "Bring Your Own Panel (BYOP)",
+      "description": "Accepts client-supplied audiences.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-recruit"
+      ]
+    },
+    {
+      "feature_id": "getwhy--empathyos",
+      "name": "GetWhy empathyOS",
+      "description": "Connects interviews, evidence, research programs and organizational retrieval.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Underlying GetWhy system, not a separately purchased module.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-empathy"
+      ]
+    },
+    {
+      "feature_id": "getwhy--focus-one-study",
+      "parent_feature_id": "getwhy--research-agent-2",
+      "name": "Focus on one study",
+      "description": "Restricts answers using an explicitly named study.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-agent"
+      ]
+    },
+    {
+      "feature_id": "getwhy--fraud-detection",
+      "parent_feature_id": "getwhy--recruitment-agent",
+      "name": "Multi-layer fraud detection",
+      "description": "Checks participant identity, consistency and engagement.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-recruit"
+      ]
+    },
+    {
+      "feature_id": "getwhy--insight-synthesis",
+      "name": "Insight Synthesis",
+      "description": "Drafts research conclusions for expert review.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-platform"
+      ]
+    },
+    {
+      "feature_id": "getwhy--matrix-segment-builder",
+      "parent_feature_id": "getwhy--study-builder",
+      "name": "Matrix segment builder, 1 to 50",
+      "description": "Configures study audiences across markets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "feature_id": "getwhy--mcp",
+      "parent_feature_id": "getwhy--empathyos",
+      "name": "GetWhy MCP",
+      "description": "Exposes cited research to external AI assistants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-empathy"
+      ]
+    },
+    {
+      "feature_id": "getwhy--past-participation-control",
+      "parent_feature_id": "getwhy--recruitment-agent",
+      "name": "Past Participation Control",
+      "description": "Prevents repeat participant inclusion.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-recruit"
+      ]
+    },
+    {
+      "feature_id": "getwhy--quality-assurance",
+      "parent_feature_id": "getwhy--empathyos",
+      "name": "Quality assurance",
+      "description": "Combines interview scoring with coherence and evidence checks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-empathy"
+      ]
+    },
+    {
+      "feature_id": "getwhy--recruitment-agent",
+      "name": "Recruitment Agent",
+      "description": "Orchestrates audience sourcing, screening and recruitment checks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-recruit"
+      ]
+    },
+    {
+      "feature_id": "getwhy--recruitment-cockpit",
+      "parent_feature_id": "getwhy--recruitment-agent",
+      "name": "Recruitment Cockpit",
+      "description": "Selects connected panel vendors for study segments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-recruit"
+      ]
+    },
+    {
+      "feature_id": "getwhy--recruitment-feasibility",
+      "parent_feature_id": "getwhy--study-builder",
+      "name": "Proven to recruit before you commit",
+      "description": "Checks segment feasibility against panel data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "feature_id": "getwhy--research-agent-2",
+      "name": "Research Agent 2",
+      "description": "Queries reports and interview videos across studies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Available to GetWhy customers without separate charge.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-agent"
+      ]
+    },
+    {
+      "feature_id": "getwhy--showreel-agent",
+      "parent_feature_id": "getwhy--research-agent-2",
+      "name": "Showreel Agent",
+      "description": "Assembles research clips and refines reels through conversation.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-agent"
+      ]
+    },
+    {
+      "feature_id": "getwhy--stimuli-aware",
+      "parent_feature_id": "getwhy--study-builder",
+      "name": "Stimuli-aware",
+      "description": "Incorporates uploaded concept boards and PDFs into guides.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "feature_id": "getwhy--stories",
+      "name": "GetWhy Stories",
+      "description": "Packages research into articles, presentations, videos and podcasts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-platform"
+      ]
+    },
+    {
+      "feature_id": "getwhy--study-builder",
+      "name": "Study Builder",
+      "description": "Builds editable research briefs and interview guides.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "feature_id": "getwhy--study-collaboration",
+      "parent_feature_id": "getwhy--study-builder",
+      "name": "Study collaboration and Word round-trip",
+      "description": "Supports shared drafts and edited Word reimport.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-study"
+      ]
+    },
+    {
+      "feature_id": "getwhy--wall-of-evidence",
+      "parent_feature_id": "getwhy--research-agent-2",
+      "name": "A wall of evidence",
+      "description": "Collects source quotations and clips behind answers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-getwhy-agent"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Advertised 48-hour turnaround starts at first interview, excluding design and recruitment.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-getwhy-pricing-method"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Embedded senior researcher reviews design and validates study delivery.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-getwhy-pricing-method"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "getwhy--logo-74477a360b18",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "74477a360b18d251abe9538b56c578846529f32b61b9781fc76ca7c9b868c4f6",
+    "width": 88,
+    "height": 22,
+    "file": "getwhy.svg",
+    "source_page_url": "https://www.getwhy.io",
+    "source_url": "https://www.getwhy.io"
+  }
+}

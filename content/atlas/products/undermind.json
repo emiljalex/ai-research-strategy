@@ -1,0 +1,97 @@
+{
+  "tool_id": "undermind",
+  "name": "Undermind",
+  "description": "AI literature research assistant with adaptive search, full-text exploration, reports and shared workspaces.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify plan eligibility, monthly billing rates and full-text access restrictions.",
+    "Inspect model providers, certifications and export formats.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.undermind.ai",
+  "identity_sources": [
+    "knowledge-undermind-main"
+  ],
+  "description_sources": [
+    "knowledge-undermind-main"
+  ],
+  "product_status_sources": [
+    "knowledge-undermind-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Full-text exploration and reports assist a literature review.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-undermind-main"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Adaptive multi-step paper search.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-undermind-main"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Shared workspaces and libraries.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-undermind-main"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Adaptive search still requires verification of sources, inclusion criteria and coverage.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-undermind-main"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "undermind--logo-7bc0c1cafc0d",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "7bc0c1cafc0dfd89c9e8a68d463d4109f98d573df69d85b94a3b1b1e5b3fe368",
+    "width": 1418,
+    "height": 1418,
+    "file": "undermind.svg",
+    "source_page_url": "https://www.undermind.ai",
+    "source_url": "https://www.undermind.ai/_astro/logo.DfBVJw5j.svg"
+  }
+}

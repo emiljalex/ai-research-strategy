@@ -1,0 +1,183 @@
+{
+  "tool_id": "fuel-cycle",
+  "name": "Fuel Cycle",
+  "description": "Research community platform connecting participant profiles, qualitative and quantitative studies and AI-supported research workflows.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify pricing, current product naming and detailed AI/MCP/integration controls."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://fuelcycle.com/",
+  "identity_sources": [
+    "core-fuel-cycle-home"
+  ],
+  "description_sources": [
+    "core-fuel-cycle-home"
+  ],
+  "product_status_sources": [
+    "core-fuel-cycle-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "research_operations",
+    "research_repository",
+    "research_suite",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI interviews within research platform.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-fuel-cycle-home"
+      ]
+    },
+    {
+      "capability_id": "diary_studies",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Community diary activities.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-fuel-cycle-home"
+      ]
+    },
+    {
+      "capability_id": "focus_groups",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Live group research.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-fuel-cycle-home"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI-assisted discussion guides.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-fuel-cycle-home"
+      ]
+    },
+    {
+      "capability_id": "participant_management",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Persistent community profiles.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-fuel-cycle-home"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Editable AI summaries of discussion comments.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-fuel-cycle-reporting"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Research memory across community studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-fuel-cycle-home"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Surveys, polls and trackers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-fuel-cycle-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "scope_notes": "REST API sync preserves member identifiers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-fuel-cycle-home"
+      ],
+      "name": "Custom enterprise systems"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Older release confirms summaries only; broader current claims require method-level documentation.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-fuel-cycle-reporting"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Maintain an owned audience and participant profile data.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-fuel-cycle-home"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "fuel-cycle--logo-3c83f5699b25",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "3c83f5699b25da0d4632c306755424db93964925b2802c1485515a017a9286b4",
+    "width": 907,
+    "height": 150,
+    "file": "fuel-cycle.svg",
+    "source_page_url": "https://fuelcycle.com/",
+    "source_url": "https://fuelcycle.com/wp-content/uploads/2021/12/fuel-cycle-logo.svg"
+  }
+}

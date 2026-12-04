@@ -1,0 +1,143 @@
+{
+  "tool_id": "ragas",
+  "name": "Ragas",
+  "description": "Developer toolkit for evaluating retrieval and agent workflows and generating synthetic evaluation datasets.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Inspect commercial platform distinction, governance and hosted pricing.",
+    "Calibrate metrics against domain-expert judgments and observed user outcomes."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://docs.ragas.io",
+  "identity_sources": [
+    "knowledge-ragas-metrics",
+    "knowledge-ragas-repository"
+  ],
+  "description_sources": [
+    "knowledge-ragas-metrics"
+  ],
+  "product_status_sources": [
+    "knowledge-ragas-metrics"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "RAG faithfulness, context quality and agent tool metrics.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-ragas-metrics"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Programmatic test generation and configurable model/embedding inputs.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-ragas-generation"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Custom rubrics and deterministic or LLM-based measures.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-ragas-metrics"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Generates synthetic AI test datasets; not simulated consumer fieldwork.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-ragas-testdata"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "import",
+      "scope_notes": "Structured document objects passed to test generator.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-ragas-generation"
+      ],
+      "name": "LangChain documents"
+    }
+  ],
+  "limits": [
+    {
+      "description": "LLM metrics can require multiple paid model calls and do not inherently validate the research construct.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-ragas-metrics"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure language and embedding models for generation where required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-ragas-generation"
+      ]
+    },
+    {
+      "requirement": "Provide source documents or representative evaluation cases.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-ragas-generation"
+      ]
+    },
+    {
+      "requirement": "Maintain representative, adequately sized and updated test datasets.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-ragas-testdata"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "ragas--logo-b9eedd334a1d",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "b9eedd334a1d1a3933d02e4492c86941298c6a3e6531d77f81817c17b1dba6d4",
+    "width": 50,
+    "height": 50,
+    "file": "ragas.webp",
+    "source_page_url": "https://docs.ragas.io/en/stable/",
+    "source_url": "https://docs.ragas.io/en/stable/_static/imgs/ragas-logo.png"
+  }
+}

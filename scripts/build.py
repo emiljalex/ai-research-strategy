@@ -8,16 +8,18 @@ from pathlib import Path
 import re
 import shutil
 import tempfile
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlunsplit
 from xml.etree import ElementTree as ET
 
+import atlas
+import editorial
 from content import SECTIONS, articles
 from rollout import ROUTE, rehearsal
 from pages import SITE, about, article_page, collection, footer, header, home, lab
 
 ROOT = Path(__file__).resolve().parents[1]
 CANONICAL = "https://airesearchstrategy.com"
-ASSETS = ("site.css", "lab.js", "lab-model.js", "rollout-model.js", "rollout.js", "handoff.webp", "mark.png")
+ASSETS = ("site.css", "lab.js", "lab-model.js", "rollout-model.js", "rollout.js", "handoff.webp", "mark.png", "field.css", "atlas.js", "compare.js", "evidence.js")
 
 
 @dataclass
@@ -33,12 +35,20 @@ def make_pages(root, review_dir=None):
     if review_dir:
         entries += articles(review_dir, {"draft"})
     entries.sort(key=lambda item: (-item.order, item.slug))
+    products, taxonomy, sources, views = atlas.load_atlas(root)
     pages = [
-        Page("/", SITE, "Emil Alex’s independent practice investigating how organizations can redesign research, product work and decision-making around human and artificial intelligence.", home(entries, bool(review_dir))),
+        Page("/", SITE, "How AI changes research methods, intelligent products, and the decisions organizations make.", home(entries, bool(review_dir), atlas.samples(products))),
         Page("/lab/", "The Intervention Lab", "Change one label in a synthetic research workflow and trace its effect on a recommendation.", lab()),
         Page(ROUTE, "The rollout rehearsal", "Inspect how evidence coverage, scope and human authority change a pilot decision.", rehearsal()),
-        Page("/about/", "About", "The purpose, founder, and research direction of AI Research Strategy.", about()),
+        Page("/about/", "About", "About this independent field guide for UX and product researchers.", about()),
     ]
+    pages.extend([
+        Page("/sources/", "Sources and scope", "How to read the evidence and the catalogue.", editorial.source_notes()),
+        Page(editorial.CONNECTED, "What is holding up onboarding?", "Inspect a set of synthetic onboarding records and revise an interpretation.", editorial.workbook(root)),
+        Page("/tools/", "Research tools atlas", "Browse 245 products by research activity, task, evidence, and status.", atlas.index(products, taxonomy)),
+        Page(atlas.COMPARE, "Compare research tools", "Compare two products across thirty documented views.", atlas.comparison(products, views)),
+    ])
+    pages += [Page(f"/tools/{p['tool_id']}/", p['name'], p['description'], atlas.profile(p, taxonomy, sources)) for p in products]
     pages += [Page(f"/{key}/", title, desc, collection(key, entries)) for key, (title, desc) in SECTIONS.items()]
     pages += [Page(a.url, a.title, a.description, article_page(a, entries)) for a in entries]
     if len({p.path for p in pages}) != len(pages):
@@ -60,22 +70,26 @@ def document(page, review=False, production=False):
     scripts = ""
     if page.path == "/lab/":
         scripts = '<script defer src="/assets/lab-model.js"></script><script defer src="/assets/lab.js"></script>'
-    if page.path in ('/', ROUTE):
+    if page.path == ROUTE:
         scripts += '<script defer src="/assets/rollout-model.js"></script><script defer src="/assets/rollout.js"></script>'
+    interactive = {'/tools/': 'atlas.js', atlas.COMPARE: 'compare.js', editorial.CONNECTED: 'evidence.js'}
+    if page.path in interactive:
+        scripts += f'<script defer src="/assets/{interactive[page.path]}"></script>'
     noindex = '' if production and page.path != "/404.html" else '<meta name="robots" content="noindex, nofollow">'
     html = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(page.summary, quote=True)}">
 <meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(page.summary, quote=True)}"><meta property="og:type" content="website">
 <meta name="theme-color" content="#fafaf6">{noindex}{canonical}
-<link rel="icon" href="/assets/mark.png" type="image/png"><link rel="stylesheet" href="/assets/site.css">{scripts}
+<link rel="icon" href="/assets/mark.png" type="image/png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/field.css">{scripts}
 </head><body>{body}</body></html>'''
     if review:
         source_dir = os.path.dirname(filename(page.path)) or "."
         def portable(match):
             key, route, fragment = match.groups()
-            target = os.path.relpath(filename(route), source_dir)
-            return f'{key}="{target}{fragment or ""}"'
+            parts = urlsplit(route)
+            target = os.path.relpath(filename(parts.path), source_dir)
+            return f'{key}="{urlunsplit(("", "", target, parts.query, ""))}{fragment or ""}"'
         html = re.sub(r'(href|src)="(/[^"#]*)(#[^"]*)?"', portable, html)
     return html
 
@@ -137,6 +151,11 @@ def render(folder, root, review_dir=None, production=False):
     (folder / "assets").mkdir()
     for asset in ASSETS:
         shutil.copyfile(root / "assets" / asset, folder / "assets" / asset)
+    shutil.copytree(root / "assets" / "figures", folder / "assets" / "figures")
+    if (root / "assets" / "fonts").is_dir():
+        shutil.copytree(root / "assets" / "fonts", folder / "assets" / "fonts")
+    atlas.publish_data(folder, root)
+    shutil.copyfile(root / "content" / "examples" / "onboarding.json", folder / "data" / "onboarding.json")
     robots = "User-agent: *\nDisallow: /\n"
     headers = "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n"
     if production:

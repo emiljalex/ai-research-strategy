@@ -1,0 +1,137 @@
+{
+  "tool_id": "ask-rally",
+  "name": "Ask Rally",
+  "description": "Audience simulator with calibrated and custom AI personas for directional concept, pricing and messaging exploration.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Commercial license wording",
+    "Certification and residency",
+    "Export formats",
+    "Independent predictive validity versus LLM-judge realism"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://askrally.com",
+  "identity_sources": [
+    "ainative-ask-rally-home",
+    "ainative-ask-rally-terms"
+  ],
+  "description_sources": [
+    "ainative-ask-rally-home"
+  ],
+  "product_status_sources": [
+    "ainative-ask-rally-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "API access included in paid plans.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-ask-rally-terms"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Directional simulated concept and messaging reactions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-ask-rally-home"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Ask questions and poll options across AI personas.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-ask-rally-home"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Calibrated GenPop personas or custom cloned audiences.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-ask-rally-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-ask-rally-terms"
+      ],
+      "name": "Custom applications"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Vendor recommends complementary human research for consequential decisions and lived experience.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-ask-rally-home"
+      ]
+    },
+    {
+      "description": "Terms include personal/noncommercial license language despite business use cases; commercial usage scope needs written clarification.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-ask-rally-terms"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Use calibrated audience or supply customer transcripts/surveys for custom personas.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-ask-rally-home"
+      ]
+    }
+  ],
+  "primary_category": "synthetic_research",
+  "mark": {
+    "asset_id": "ask-rally--logo-95f230ef3abd",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "95f230ef3abd64f68c062d7235179837e0ef2f963fc38541691f4d721c55914b",
+    "width": 80,
+    "height": 80,
+    "file": "ask-rally.webp",
+    "source_page_url": "https://askrally.com",
+    "source_url": "https://askrally.com/static/logo.webp"
+  }
+}

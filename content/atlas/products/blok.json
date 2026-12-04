@@ -1,0 +1,35 @@
+{
+  "tool_id": "blok",
+  "name": "Blok",
+  "description": "Discovered behavioral-simulation product marketed for testing proposed product changes with modeled users.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Official site could not be retrieved",
+    "Current operational status",
+    "Primary-source functionality, pricing, integrations and governance"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://joinblok.co",
+  "identity_sources": [
+    "ainative-blok-directory"
+  ],
+  "description_sources": [
+    "ainative-blok-directory"
+  ],
+  "product_status_sources": [
+    "ainative-blok-directory"
+  ],
+  "license_sources": [],
+  "categories": [
+    "synthetic_research"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "synthetic_research"
+}

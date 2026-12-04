@@ -1,0 +1,324 @@
+{
+  "tool_id": "testbirds",
+  "name": "Testbirds",
+  "description": "Human crowdtesting platform and services spanning usability, quality assurance and AI-agent experience evaluation.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "UNGUESS acquired Testbirds in June 2026; integration of TRYBER and Nest was described as a future objective.",
+  "verification_gaps": [
+    "Founding year conflicts: homepage says 2012, acquisition announcement says 2011.",
+    "Verify service-specific recruitment availability, support scope and current credit-expiry terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.testbirds.com/en/",
+  "identity_sources": [
+    "r2-behavior-testbirds-acquisition",
+    "r2-behavior-testbirds-home"
+  ],
+  "description_sources": [
+    "r2-behavior-testbirds-home"
+  ],
+  "product_status_sources": [
+    "r2-behavior-testbirds-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Human task and information-quality evaluation of assistants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-testbirds-ai-readiness"
+      ]
+    },
+    {
+      "capability_id": "human_ai_interaction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Human evaluation of AI-assisted journeys and trust.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-testbirds-ai-readiness"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI-generated summaries. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-testbirds-self-service"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Transcripts. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-testbirds-self-service"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Self-service unmoderated participant studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-testbirds-self-service"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "testbirds--agent-behavior",
+      "parent_feature_id": "testbirds--ai-readiness",
+      "name": "AI Agent Behavior",
+      "description": "Tests whether agents accomplish intended tasks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-ai-readiness"
+      ]
+    },
+    {
+      "feature_id": "testbirds--ai-readiness",
+      "name": "AI & Agent Readiness Testing",
+      "description": "Uses human participants to evaluate AI-mediated customer experiences.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-ai-readiness"
+      ]
+    },
+    {
+      "feature_id": "testbirds--ai-summaries",
+      "parent_feature_id": "testbirds--unmoderated",
+      "name": "AI-generated summaries",
+      "description": "Summarizes collected tester feedback.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-self-service"
+      ]
+    },
+    {
+      "feature_id": "testbirds--competitive-perception",
+      "parent_feature_id": "testbirds--ai-readiness",
+      "name": "Competitive Perception",
+      "description": "Compares how AI assistants portray competing brands.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-ai-readiness"
+      ]
+    },
+    {
+      "feature_id": "testbirds--exploratory",
+      "name": "Exploratory Bug Testing",
+      "description": "Collects real-user bug reports on assigned products.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-home"
+      ]
+    },
+    {
+      "feature_id": "testbirds--information-quality",
+      "parent_feature_id": "testbirds--ai-readiness",
+      "name": "Information Quality",
+      "description": "Reviews AI-delivered information and links.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-ai-readiness"
+      ]
+    },
+    {
+      "feature_id": "testbirds--nest",
+      "name": "Nest",
+      "description": "Coordinates crowdtests, participants and results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-pricing"
+      ]
+    },
+    {
+      "feature_id": "testbirds--payment",
+      "name": "Payment Testing",
+      "description": "Tests real payment experiences with users and live accounts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-home"
+      ]
+    },
+    {
+      "feature_id": "testbirds--prompting",
+      "parent_feature_id": "testbirds--ai-readiness",
+      "name": "Prompting Diversity",
+      "description": "Tests varied naturally phrased user prompts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-ai-readiness"
+      ]
+    },
+    {
+      "feature_id": "testbirds--subtitles",
+      "parent_feature_id": "testbirds--unmoderated",
+      "name": "Subtitles",
+      "description": "Displays participant speech alongside recordings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-self-service"
+      ]
+    },
+    {
+      "feature_id": "testbirds--transcripts",
+      "parent_feature_id": "testbirds--unmoderated",
+      "name": "Transcripts",
+      "description": "Presents participant speech as text.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-self-service"
+      ]
+    },
+    {
+      "feature_id": "testbirds--trust",
+      "parent_feature_id": "testbirds--ai-readiness",
+      "name": "Trust & Credibility",
+      "description": "Collects human perceptions of AI-mediated experiences.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-ai-readiness"
+      ]
+    },
+    {
+      "feature_id": "testbirds--unmoderated",
+      "name": "Unmoderated Usability Test",
+      "description": "Collects participant screencasts and feedback in the Nest.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-self-service"
+      ]
+    },
+    {
+      "feature_id": "testbirds--visibility",
+      "parent_feature_id": "testbirds--ai-readiness",
+      "name": "AI Visibility",
+      "description": "Assesses discovery through AI assistants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-ai-readiness"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Advanced Nest functionality may incur separate license fees; customer-provided test access and data backups are required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-terms"
+      ]
+    },
+    {
+      "description": "Self-service unmoderated studies support up to five use cases.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-self-service"
+      ]
+    },
+    {
+      "description": "Pricing FAQ says one-off credits expire after two months; current terms specify termination or twelve months. The signed order takes precedence.",
+      "claim_status": "conflicting",
+      "sources": [
+        "r2-behavior-testbirds-pricing",
+        "r2-behavior-testbirds-terms"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Self-Service customers set up studies, manage participants and analyze results; managed services provide researcher support.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-testbirds-pricing"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "testbirds--logo-73c6ee771510",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "73c6ee771510c38b99bf49e8d0c9dd9fc23aded94d742eef30c621925e547375",
+    "width": 190,
+    "height": 78,
+    "file": "testbirds.svg",
+    "source_page_url": "https://www.testbirds.com/en/",
+    "source_url": "https://www.testbirds.com/wp-content/uploads/2026/07/Logo-TestbirdsUNGUESS_frei.svg"
+  }
+}

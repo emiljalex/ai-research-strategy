@@ -1,0 +1,329 @@
+{
+  "tool_id": "contentsquare",
+  "name": "Contentsquare",
+  "description": "Experience analytics platform combining behavioral capture, replay, journeys, feedback and Sense AI analysis.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current plan-specific capture quotas, processing regions and integration permissions.",
+    "Distinguish legacy Heap/Hotjar contracts from unified Contentsquare plans."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://contentsquare.com/",
+  "identity_sources": [
+    "r2-behavior-contentsquare-sense"
+  ],
+  "description_sources": [
+    "r2-behavior-contentsquare-sense"
+  ],
+  "product_status_sources": [
+    "r2-behavior-contentsquare-sense"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Event, adoption and retention analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-contentsquare-product"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Sense answers scoped behavioral-data questions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "capability_id": "observed_heatmaps",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Observed interaction aggregation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-contentsquare-product"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Sense Analyst, Session Replay Summaries, Zoning Summaries, Error Summaries. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Sentiment analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "capability_id": "session_replay",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Playback of captured sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-contentsquare-product"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Survey generator. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "contentsquare--error-summaries",
+      "parent_feature_id": "contentsquare--sense",
+      "name": "Error Summaries",
+      "description": "Summarizes errors for troubleshooting review.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Experience Monitoring",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--heatmaps",
+      "name": "Heatmaps",
+      "description": "Aggregates observed clicks and scroll behavior.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-product"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--mapping-assistant",
+      "parent_feature_id": "contentsquare--sense",
+      "name": "Mapping Assistant",
+      "description": "Groups pages from natural-language prompts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Growth, Pro, Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--product-analytics",
+      "name": "Product Analytics",
+      "description": "Analyzes adoption, retention and cross-session journeys.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-product"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--sense",
+      "name": "Sense",
+      "description": "Generative analysis capabilities across experience data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--sense-analyst",
+      "parent_feature_id": "contentsquare--sense",
+      "name": "Sense Analyst",
+      "description": "Investigates data with persistent conversations and scheduled reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Pro/Enterprise add-on; eligible Growth beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--sense-chat",
+      "parent_feature_id": "contentsquare--sense",
+      "name": "Sense Chat",
+      "description": "Answers questions about the current analytics view.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Growth, Pro, Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--sentiment-analysis",
+      "parent_feature_id": "contentsquare--sense",
+      "name": "Sentiment analysis",
+      "description": "Categorizes open-text survey responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "VoC",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--session-replay",
+      "name": "Session Replay",
+      "description": "Reconstructs captured user sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-product"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--session-replay-summaries",
+      "parent_feature_id": "contentsquare--sense",
+      "name": "Session Replay Summaries",
+      "description": "Summarizes individual sessions or batches up to 100.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Growth, Pro, Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--smart-capture",
+      "name": "Smart Capture",
+      "description": "Collects interactions for later event analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-product"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--survey-generator",
+      "parent_feature_id": "contentsquare--sense",
+      "name": "Survey generator",
+      "description": "Drafts survey questions from research topics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "VoC",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    },
+    {
+      "feature_id": "contentsquare--zoning-summaries",
+      "parent_feature_id": "contentsquare--sense",
+      "name": "Zoning Summaries",
+      "description": "Summarizes heatmap and zoning findings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Growth, Pro, Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Sense Analyst Growth beta applies to customers joining from July 7, 2026.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Pro/Enterprise administrators must accept the AI schedule.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-contentsquare-sense"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "contentsquare--logo-3c5133102eb6",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "3c5133102eb66828cb54c335f7aaaab89474e123348a1930970c0d1f2595aaf4",
+    "width": 70,
+    "height": 32,
+    "file": "contentsquare.svg",
+    "source_page_url": "https://contentsquare.com/",
+    "source_url": "https://contentsquare.com/"
+  }
+}

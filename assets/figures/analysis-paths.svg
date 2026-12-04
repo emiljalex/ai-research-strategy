@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="Two parallel workflows. In a traditional flow, material moves through a single analysis path. In an AI-assisted flow, several analyses are generated in parallel and converge on a shared interpretation and decision review." class="work-flow" role="img" viewbox="0 0 1360 630">
+<defs><marker id="workarrow" markerheight="5" markerwidth="5" orient="auto" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0 0L10 5L0 10Z" fill="#bebfbf"></path></marker><lineargradient id="workline" x1="0" x2="1"><stop stop-color="#e7aa90"></stop><stop offset="1" stop-color="#8fa8df"></stop></lineargradient></defs>
+<g fill="#dcdedc" font-family="Arial,Helvetica,sans-serif"><text font-size="12" letter-spacing="2" x="40" y="60">A SINGLE ANALYSIS PATH</text><text font-size="12" letter-spacing="2" x="40" y="344">PARALLEL AI-ASSISTED PASSES</text></g>
+<path d="M40 142H1320M40 428H1320" fill="none" stroke="#5b666b" stroke-width="1"></path>
+<g fill="none" stroke="#bbafa5" stroke-width="2"><path d="M83 182h93v77H83zM96 202h58M96 219h68M96 237h50"></path><path d="M287 190h123v63H287zM306 209h82M306 228h62"></path><path d="M551 177h128v88H551zM568 201h92M568 221h75M568 241h84"></path><path d="M865 190h136v63H865zM885 209h90M885 229h65"></path><path d="M1138 183h132v78H1138zM1154 204h95M1154 225h81M1154 244h60"></path></g>
+<g marker-end="url(#workarrow)" stroke="#899297" stroke-width="2"><path d="M180 221H280M414 221H543M680 221H854M1003 221H1131"></path></g>
+<g fill="#d9d4c9" font-family="Arial" font-size="16"><text x="81" y="294">Field material</text><text x="298" y="294">Synthesis</text><text x="569" y="294">Interpret</text><text x="880" y="294">Review</text><text x="1143" y="294">Decision</text></g>
+<!-- lower rail -->
+<g fill="none" stroke="#e1a18a" stroke-width="2"><path d="M80 462h112v87H80zM95 483h77M95 503h83M95 525h63"></path></g>
+<g fill="none" stroke="#9ab1e1" stroke-width="2"><path d="M309 463h102v28H309zM309 502h102v28H309zM309 541h102v28H309z"></path></g>
+<g stroke="#9ab1e1" stroke-width="2.3"><path d="M199 505H282M290 505L309 476M290 505L309 517M290 505L309 554" fill="none"></path></g>
+<path d="M421 477C492 477 483 511 548 511M421 517H548M421 557C492 557 488 523 548 523" fill="none" stroke="#9ab1e1" stroke-width="2"></path>
+<g fill="none" stroke="#eee0d6" stroke-width="2"><path d="M548 465h145v102H548zM565 485h113M565 504h93M565 524h111M565 545h78"></path><path d="M879 475h151v83H879zM899 498h107M899 518h80M899 538h96"></path><path d="M1150 479h120v77H1150zM1169 499h82M1169 521h63"></path></g>
+<g fill="none" stroke="#d1b8a6" stroke-width="3"><path d="M693 516h181M1030 516h112"></path></g>
+<g fill="#ddd8d0" font-family="Arial" font-size="16"><text x="82" y="603">Field material</text><text x="309" y="603">Parallel passes</text><text x="565" y="603">Reconcile</text><text x="913" y="603">Review</text><text x="1160" y="603">Decision</text></g>
+<g fill="#e58b72"><circle cx="755" cy="516" r="9"></circle></g>
+</svg>

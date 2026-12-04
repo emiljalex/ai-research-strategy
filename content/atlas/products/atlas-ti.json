@@ -1,0 +1,113 @@
+{
+  "tool_id": "atlas-ti",
+  "name": "ATLAS.ti",
+  "description": "Qualitative analysis software with AI coding, summaries, conversational document analysis and transcription.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Acquired by Lumivero in September 2024.",
+  "verification_gaps": [
+    "Verify current base license costs and AI credit bundle prices.",
+    "Inspect import/export and team collaboration models."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://atlasti.com/",
+  "identity_sources": [
+    "core-atlas-ti-eula",
+    "core-atlas-ti-ownership"
+  ],
+  "description_sources": [
+    "core-atlas-ti-eula"
+  ],
+  "product_status_sources": [
+    "core-atlas-ti-eula"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Conversational document analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-atlas-ti-eula"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI coding and code suggestions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-atlas-ti-eula"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI audio/video transcription.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-atlas-ti-eula"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "AI outputs require human review; certain high-risk automated uses restricted by contract.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-atlas-ti-eula"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Trained user reviews scientific and contextual adequacy.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-atlas-ti-eula"
+      ]
+    },
+    {
+      "requirement": "Explicitly consent to upload document content for AI coding.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-atlas-ti-coding"
+      ]
+    }
+  ],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "atlas-ti--logo-acfceafa35d0",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "acfceafa35d0fe73574d3ce35d3008a2d0f5f17b6eb9ecc830de5d799ad2cd16",
+    "width": 284,
+    "height": 68,
+    "file": "atlas-ti.svg",
+    "source_page_url": "https://atlasti.com/",
+    "source_url": "https://atlasti.com/atlasti_auth0.svg"
+  }
+}

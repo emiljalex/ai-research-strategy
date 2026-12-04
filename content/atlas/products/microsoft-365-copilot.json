@@ -1,0 +1,189 @@
+{
+  "tool_id": "microsoft-365-copilot",
+  "name": "Microsoft 365 Copilot",
+  "description": "Workplace AI assistance and research/analysis agents grounded in Microsoft 365 content and connected sources.",
+  "scope": "general_purpose",
+  "ai_class": "general_purpose",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current enterprise plans, tenant eligibility, data boundaries and actual source citations.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.microsoft.com/en-us/microsoft-365/copilot",
+  "identity_sources": [
+    "knowledge-microsoft-365-copilot-pricing"
+  ],
+  "description_sources": [
+    "knowledge-microsoft-365-copilot-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-microsoft-365-copilot-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "general_ai"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Work IQ REST and A2A interfaces.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-microsoft-365-copilot-work-iq"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Work-grounded chat over authorized workplace sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-microsoft-365-copilot-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Remote MCP access is available through the separately metered Work IQ API.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-microsoft-365-copilot-work-iq"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Analyst and Excel assistance support analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-microsoft-365-copilot-pricing"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Researcher and Office app assistance support reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-microsoft-365-copilot-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Microsoft 365 app integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-microsoft-365-copilot-pricing"
+      ],
+      "name": "Microsoft Excel"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Microsoft 365 app integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-microsoft-365-copilot-pricing"
+      ],
+      "name": "Microsoft PowerPoint"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Microsoft 365 app integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-microsoft-365-copilot-pricing"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Microsoft 365 app integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-microsoft-365-copilot-pricing"
+      ],
+      "name": "Microsoft Word"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "import",
+      "scope_notes": "Developer integration; distinct from included Researcher usage.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-microsoft-365-copilot-work-iq"
+      ],
+      "name": "Work IQ"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Native Researcher/Analyst use and external Work IQ API calls have different billing rules.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-microsoft-365-copilot-credits"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Enable tenant billing and credits before custom Work IQ API use.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-microsoft-365-copilot-credits"
+      ]
+    },
+    {
+      "requirement": "Purchase an eligible Microsoft 365 base subscription for the add-on.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-microsoft-365-copilot-pricing"
+      ]
+    }
+  ],
+  "primary_category": "general_ai",
+  "mark": {
+    "asset_id": "microsoft-365-copilot--logo-112fec798b78",
+    "asset_type": "wordmark",
+    "branding_scope": "parent_brand",
+    "identity_notes": "Microsoft corporate branding; no Copilot-specific mark recovered.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "112fec798b78aa02e102a724b5cb1990c0f909bc1d8b7b1fa256eab41bbc0960",
+    "width": 216,
+    "height": 46,
+    "file": "microsoft-365-copilot.png",
+    "source_page_url": "https://www.microsoft.com/en-us/copilot",
+    "source_url": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png"
+  }
+}

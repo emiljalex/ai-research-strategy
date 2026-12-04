@@ -1,0 +1,330 @@
+{
+  "tool_id": "jotform",
+  "name": "Jotform",
+  "description": "Form and survey platform with AI-assisted creation, editing, logic and administrative workflows.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.jotform.com/",
+  "identity_sources": [
+    "r2-root-jotform-ai",
+    "r2-root-jotform-create"
+  ],
+  "description_sources": [
+    "r2-root-jotform-ai",
+    "r2-root-jotform-create"
+  ],
+  "product_status_sources": [
+    "r2-root-jotform-ai",
+    "r2-root-jotform-create"
+  ],
+  "license_sources": [],
+  "categories": [
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Generate test submissions before distribution.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Share Forms. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Generate, revise and configure survey forms.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Publish forms and collect actual submissions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Workspace Assistant, Generate Emails. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "jotform--build-conditions",
+      "name": "Build Conditions",
+      "description": "Generate conditional form logic.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "feature_id": "jotform--convert-any-image-to-form-with-ai",
+      "parent_feature_id": "jotform--create-forms",
+      "name": "Convert Any Image to Form with AI",
+      "description": "Convert an uploaded image into fields.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-create"
+      ]
+    },
+    {
+      "feature_id": "jotform--create-forms",
+      "name": "Create Forms",
+      "description": "Draft forms from several input types.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "feature_id": "jotform--create-forms-by-speaking",
+      "parent_feature_id": "jotform--create-forms",
+      "name": "Create Forms By Speaking",
+      "description": "Use spoken instructions to draft forms.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-create"
+      ]
+    },
+    {
+      "feature_id": "jotform--create-forms-from-documents",
+      "parent_feature_id": "jotform--create-forms",
+      "name": "Create Forms From Documents",
+      "description": "Turn uploaded documents into forms.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-create"
+      ]
+    },
+    {
+      "feature_id": "jotform--create-forms-from-spreadsheets",
+      "parent_feature_id": "jotform--create-forms",
+      "name": "Create Forms From Spreadsheets",
+      "description": "Convert CSV or Excel data into fields.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-create"
+      ]
+    },
+    {
+      "feature_id": "jotform--create-forms-from-websites",
+      "parent_feature_id": "jotform--create-forms",
+      "name": "Create Forms From Websites",
+      "description": "Build fields from webpage content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-create"
+      ]
+    },
+    {
+      "feature_id": "jotform--describe-your-form",
+      "parent_feature_id": "jotform--create-forms",
+      "name": "Describe Your Form",
+      "description": "Draft a form from a prompt.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-create"
+      ]
+    },
+    {
+      "feature_id": "jotform--design-forms",
+      "name": "Design Forms",
+      "description": "Generate and apply form themes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "feature_id": "jotform--edit-form-settings",
+      "name": "Edit Form Settings",
+      "description": "Adjust form access and availability.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "feature_id": "jotform--edit-forms",
+      "name": "Edit Forms",
+      "description": "Change form content through instructions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "feature_id": "jotform--generate-emails",
+      "name": "Generate Emails",
+      "description": "Draft notifications and autoresponders.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "feature_id": "jotform--preview-forms",
+      "name": "Preview Forms",
+      "description": "Preview forms and generate test submissions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "feature_id": "jotform--share-forms",
+      "name": "Share Forms",
+      "description": "Manage visibility and collaborator access.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    },
+    {
+      "feature_id": "jotform--start-with-pre-built-prompts",
+      "parent_feature_id": "jotform--create-forms",
+      "name": "Start With Pre Built Prompts",
+      "description": "Start from supplied prompt examples.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-create"
+      ]
+    },
+    {
+      "feature_id": "jotform--workspace-assistant",
+      "name": "Workspace Assistant",
+      "description": "Operate Jotform through conversational requests.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-jotform-ai"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "AI test submissions are simulated form checks, not research evidence from participants.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Review question wording, response options and logic before publishing.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "jotform--logo-2a1f1699610f",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "2a1f1699610f7c0057709e796537f2e9c50be41e3849c36b104e7999a26de809",
+    "width": 367,
+    "height": 66,
+    "file": "jotform.svg",
+    "source_page_url": "https://www.jotform.com/",
+    "source_url": "https://cdn.jotfor.ms/assets/img/logo2021/jotform-logo.svg"
+  }
+}

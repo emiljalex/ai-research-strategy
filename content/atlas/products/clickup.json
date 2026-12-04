@@ -1,0 +1,238 @@
+{
+  "tool_id": "clickup",
+  "name": "ClickUp",
+  "description": "Work management platform with contextual AI search, agents, notes and planning workflows.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://clickup.com/",
+  "identity_sources": [
+    "r2-root-clickup-ai"
+  ],
+  "description_sources": [
+    "r2-root-clickup-ai"
+  ],
+  "product_status_sources": [
+    "r2-root-clickup-ai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "knowledge_management",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Question workspace and connected context.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Enterprise Search. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Artifacts². Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Projects. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Notetaker. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Run configured AI work tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "clickup--agent-workflows",
+      "name": "Agent Workflows",
+      "description": "Coordinate multi-step agent tasks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "feature_id": "clickup--ai-fields",
+      "name": "AI Fields",
+      "description": "Populate structured fields with AI.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "feature_id": "clickup--ai-projects",
+      "name": "AI Projects",
+      "description": "Organize contextual AI work.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "feature_id": "clickup--artifacts",
+      "name": "Artifacts²",
+      "description": "Generate reusable work outputs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "feature_id": "clickup--brain",
+      "name": "Brain²",
+      "description": "Work with contextual AI across a workspace.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "feature_id": "clickup--enterprise-search",
+      "name": "Enterprise Search",
+      "description": "Retrieve connected workplace information.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "feature_id": "clickup--notetaker",
+      "name": "Notetaker",
+      "description": "Capture and summarize meeting content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    },
+    {
+      "feature_id": "clickup--super-agents",
+      "name": "Super Agents",
+      "description": "Execute configured workspace tasks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-clickup-ai"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "A general work-management context is not a dedicated research evidence model.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure permissions and source connections before enabling shared AI workflows.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "knowledge_management",
+  "mark": {
+    "asset_id": "clickup--logo-58242923eae3",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "58242923eae3a5cc9ebc32dbadd72b7fba977ff805e1d7eac03c0f50b19cc606",
+    "width": 5906,
+    "height": 2271,
+    "file": "clickup.png",
+    "source_page_url": "https://clickup.com/",
+    "source_url": "https://clickup.com/assets/brand/clickup-logo-text.png"
+  }
+}

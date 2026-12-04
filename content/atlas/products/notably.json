@@ -1,0 +1,60 @@
+{
+  "tool_id": "notably",
+  "name": "Notably",
+  "description": "Historically documented qualitative research platform with AI summaries and theme-based insights; current service availability unverified.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "The official homepage returned HTTP 503 and web retrieval timed out. These retrieval failures do not establish closure.",
+    "No current first-party pricing, service status, governance or named-module documentation was retrieved.",
+    "Independent directories disagree about availability; no official shutdown announcement was located."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.notably.ai/",
+  "identity_sources": [
+    "r2-knowledge-notably-founder-demo"
+  ],
+  "description_sources": [
+    "r2-knowledge-notably-founder-demo"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-notably-founder-demo"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis"
+  ],
+  "capabilities": [],
+  "features": [
+    {
+      "feature_id": "notably--ai-insights",
+      "name": "AI-generated insights from themes and tags",
+      "description": "Drafted insights from previously organized research evidence.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-notably-founder-demo"
+      ]
+    },
+    {
+      "feature_id": "notably--video-summaries",
+      "name": "AI-generated summaries of video transcripts",
+      "description": "Summarized research video transcripts.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-notably-founder-demo"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "qualitative_analysis"
+}

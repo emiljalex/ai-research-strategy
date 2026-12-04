@@ -1,0 +1,418 @@
+{
+  "tool_id": "great-question",
+  "name": "Great Question",
+  "description": "Research operations and study platform with participant CRM, recruitment, scheduling, incentives, repositories and AI research assistance.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify exact currencies and Enterprise AI-moderation consumption fees.",
+    "Resolve older CMS transcript-context-limit claims.",
+    "Inspect gated AI Usage Policy and retention agreement."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.greatquestion.com/",
+  "identity_sources": [
+    "core-great-question-live-pricing",
+    "core-great-question-pricing-md",
+    "r2-root-greatquestion-moderator"
+  ],
+  "description_sources": [
+    "core-great-question-pricing-md"
+  ],
+  "product_status_sources": [
+    "core-great-question-pricing-md"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "qualitative_analysis",
+    "research_operations",
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Current agentic moderator supports interview, survey and prototype workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Tagging and clipping. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Ask AI. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "capability_id": "incentives",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Payments through Tremendous.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-great-question-pricing-md"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "MCP access requires Enterprise.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-great-question-live-pricing",
+        "core-great-question-mcp"
+      ]
+    },
+    {
+      "capability_id": "participant_management",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "CRM with segmentation and CSV imports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-great-question-pricing-md"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI assists screener creation and recruiting.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-great-question-ai"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Tagging and clipping. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "capability_id": "scheduling",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Interview scheduling.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-great-question-pricing-md"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Quotes link to matching transcript passages.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-great-question-ai-feature"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Native survey method.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-great-question-pricing-md"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Project synthesis and AI tagging.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-great-question-current-cms-pricing"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Unmoderated prototype testing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-great-question-pricing-md"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "great-question--agentic-ai-moderator",
+      "name": "Agentic AI Moderator",
+      "description": "Run adaptive interviews, surveys and prototype studies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Enterprise add-on",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "feature_id": "great-question--ask-ai",
+      "parent_feature_id": "great-question--agentic-ai-moderator",
+      "name": "Ask AI",
+      "description": "Query resulting research evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "feature_id": "great-question--interviews",
+      "parent_feature_id": "great-question--agentic-ai-moderator",
+      "name": "Interviews",
+      "description": "Conduct adaptive participant conversations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "feature_id": "great-question--prototype-tests",
+      "parent_feature_id": "great-question--agentic-ai-moderator",
+      "name": "Prototype tests",
+      "description": "Probe participant behavior on supplied URLs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "feature_id": "great-question--script-or-freestyle",
+      "parent_feature_id": "great-question--agentic-ai-moderator",
+      "name": "Script or freestyle",
+      "description": "Configure scripted or goal-directed moderation.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "feature_id": "great-question--surveys",
+      "parent_feature_id": "great-question--agentic-ai-moderator",
+      "name": "Surveys",
+      "description": "Combine structured questions with adaptive follow-ups.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "feature_id": "great-question--tagging-and-clipping",
+      "parent_feature_id": "great-question--agentic-ai-moderator",
+      "name": "Tagging and clipping",
+      "description": "Organize and excerpt resulting sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "feature_id": "great-question--talk-type-or-dictate",
+      "parent_feature_id": "great-question--agentic-ai-moderator",
+      "name": "Talk, type, or dictate",
+      "description": "Let participants switch response mode.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Enterprise only.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-great-question-live-pricing",
+        "core-great-question-mcp"
+      ],
+      "name": "MCP-compatible clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "External recruitment on paid plans; incentives separate.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-great-question-live-pricing"
+      ],
+      "name": "Respondent"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Incentive delivery in supported countries.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-great-question-pricing-md"
+      ],
+      "name": "Tremendous"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Enterprise panel add-on; incentives separate.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-great-question-live-pricing"
+      ],
+      "name": "User Interviews"
+    }
+  ],
+  "limits": [
+    {
+      "description": "AI usage subject to fair use; responses require review and spoken-PII removal is not guaranteed.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-great-question-ai-feature"
+      ]
+    },
+    {
+      "description": "AI moderation is an Enterprise add-on, unavailable on Self-serve; currently English.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-greatquestion-moderator"
+      ]
+    },
+    {
+      "description": "AI moderation supports English at launch; other languages are roadmap despite multilingual comparison copy.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-great-question-ai-moderation"
+      ]
+    },
+    {
+      "description": "CMS AI page says 50 hours of transcripts; moderator page says thousands of hours. No single supported context limit established.",
+      "claim_status": "conflicting",
+      "sources": [
+        "core-great-question-ai-feature",
+        "core-great-question-ai-moderation"
+      ]
+    },
+    {
+      "description": "Earlier CMS pricing endpoints were stale; current main-domain pricing confirms plan gates.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-great-question-live-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Review candidate qualification and contact rules.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-great-question-ai"
+      ]
+    }
+  ],
+  "primary_category": "research_operations",
+  "mark": {
+    "asset_id": "great-question--logo-50c355faf8ab",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "50c355faf8abef28179664a107b07f563277f068a4420e670b6aa85b9ad45c96",
+    "width": 24,
+    "height": 24,
+    "file": "great-question.svg",
+    "source_page_url": "https://www.greatquestion.com/",
+    "source_url": "https://www.greatquestion.com/logos/gq-logomark-white.svg"
+  }
+}

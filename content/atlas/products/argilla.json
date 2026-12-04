@@ -1,0 +1,121 @@
+{
+  "tool_id": "argilla",
+  "name": "Argilla",
+  "description": "Collaborative data collection and human-feedback tool for AI engineers and domain experts.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current ownership, license and deployment governance."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://argilla.io",
+  "identity_sources": [
+    "knowledge-argilla-docs"
+  ],
+  "description_sources": [
+    "knowledge-argilla-docs"
+  ],
+  "product_status_sources": [
+    "knowledge-argilla-docs"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Python SDK for programmatic workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-argilla-docs"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Collect human feedback for RAG, preference tuning and NLP.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-argilla-docs"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Shared users, workspaces, datasets and records.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-argilla-docs"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Deployment on Spaces.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-argilla-setup"
+      ],
+      "name": "Hugging Face Hub"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Annotation tooling does not supply representative end users or validate a rubric automatically.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-argilla-docs"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define annotation questions and human reviewer criteria.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-argilla-docs"
+      ]
+    },
+    {
+      "requirement": "Deploy the UI using Docker or Hugging Face Spaces.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-argilla-setup"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "argilla--wordmark-5ad5e8d7e8cc",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5ad5e8d7e8ccd9cb50e961f593029e62c39573939fe8960cfd9e69a013ec23ef",
+    "width": 481,
+    "height": 252,
+    "file": "argilla.svg",
+    "source_page_url": "https://docs.argilla.io/latest/",
+    "source_url": "https://docs.argilla.io/latest/assets/logo.svg"
+  }
+}

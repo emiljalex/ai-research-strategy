@@ -1,0 +1,35 @@
+{
+  "tool_id": "essense",
+  "name": "Essense.io",
+  "description": "Historically documented AI feedback analysis platform acquired by OPTIC; current standalone availability unverified.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "acquired",
+  "research_level": "discovered",
+  "ownership_notes": "Founder announced acquisition by OPTIC; exact announcement date was not exposed in retrieved text.",
+  "verification_gaps": [
+    "Official homepage returned HTTP 503.",
+    "Multi-source reports, feedback querying, automatic trends and new integrations were described as future plans in the acquisition post. Current delivery was not verified, so they are not positive capabilities."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://essense.io/",
+  "identity_sources": [
+    "r2-knowledge-essense-founder-acquisition"
+  ],
+  "description_sources": [
+    "r2-knowledge-essense-founder-acquisition"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-essense-founder-acquisition"
+  ],
+  "license_sources": [],
+  "categories": [
+    "voice_of_customer"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "voice_of_customer"
+}

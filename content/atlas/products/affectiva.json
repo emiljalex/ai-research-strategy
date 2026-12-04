@@ -1,0 +1,137 @@
+{
+  "tool_id": "affectiva",
+  "name": "Affectiva",
+  "description": "Facial-expression and attention analysis technology used in media and behavioral research.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.affectiva.com/",
+  "identity_sources": [
+    "r2-root-affectiva-home",
+    "r2-root-affectiva-science"
+  ],
+  "description_sources": [
+    "r2-root-affectiva-home",
+    "r2-root-affectiva-science"
+  ],
+  "product_status_sources": [
+    "r2-root-affectiva-home",
+    "r2-root-affectiva-science"
+  ],
+  "license_sources": [],
+  "categories": [
+    "market_intelligence"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "facial_expression_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Computer-vision interpretation of facial signals; meanings depend on context.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-affectiva-science"
+      ]
+    },
+    {
+      "capability_id": "observed_eye_tracking",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Camera-based attention measurement advertised for research.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-affectiva-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "affectiva--calibration-free-eye-tracking",
+      "name": "Calibration-Free Eye Tracking",
+      "description": "Estimate gaze without a calibration task.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-affectiva-home"
+      ]
+    },
+    {
+      "feature_id": "affectiva--emotion-ai",
+      "name": "Emotion AI",
+      "description": "Classify facial expression signals.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-affectiva-home"
+      ]
+    },
+    {
+      "feature_id": "affectiva--media-analytics",
+      "name": "Media Analytics",
+      "description": "Analyze viewer responses to media.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-affectiva-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "The vendor acknowledges expressions are non-deterministic and their meaning varies with context.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-affectiva-science"
+      ]
+    },
+    {
+      "description": "An inferred expression label is not a direct measurement of a person’s internal emotional state.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Obtain participant opt-in and suitable camera recordings.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-affectiva-science"
+      ]
+    }
+  ],
+  "primary_category": "market_intelligence",
+  "mark": {
+    "asset_id": "affectiva--logo-0d6012f24200",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "0d6012f2420096a8d51df5196ef8cfaa671a84cc182aa8755842057722a5f273",
+    "width": 1080,
+    "height": 1080,
+    "file": "affectiva.svg",
+    "source_page_url": "https://www.affectiva.com/",
+    "source_url": "https://www.affectiva.com/"
+  }
+}

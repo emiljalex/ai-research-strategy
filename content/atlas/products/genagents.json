@@ -1,0 +1,109 @@
+{
+  "tool_id": "genagents",
+  "name": "genagents",
+  "description": "Open-source Python framework for interview-grounded generative agents and experimental social-science simulation.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "license": "MIT",
+  "verification_gaps": [
+    "Current compatibility with model APIs",
+    "Restricted agent-bank access",
+    "Operational privacy and governance need local implementation"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://github.com/StanfordHCI/genagents",
+  "identity_sources": [
+    "ainative-genagents-repository"
+  ],
+  "description_sources": [
+    "ainative-genagents-repository"
+  ],
+  "product_status_sources": [
+    "ainative-genagents-repository"
+  ],
+  "license_sources": [
+    "ainative-genagents-repository"
+  ],
+  "categories": [
+    "open_source_research",
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "agent_simulation",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Experimental response generation and memory/reflection.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-genagents-repository"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Python classes can be customized and embedded.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-genagents-repository"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Construct agents from attributes and qualitative memories.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-genagents-repository"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "No runtime tests or production security assessment performed.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-genagents-repository"
+      ]
+    },
+    {
+      "description": "Access to the full real-person agent bank is described as planned/restricted; public availability is not established.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-genagents-repository"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Model-provider usage billing is separate from MIT-licensed code.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-genagents-repository"
+      ]
+    },
+    {
+      "requirement": "Python 3.7+, dependency installation and API-key configuration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-genagents-repository"
+      ]
+    }
+  ],
+  "primary_category": "open_source_research"
+}

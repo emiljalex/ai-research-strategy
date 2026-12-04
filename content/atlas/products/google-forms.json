@@ -1,0 +1,138 @@
+{
+  "tool_id": "google-forms",
+  "name": "Google Forms",
+  "description": "Online survey and form builder with Gemini-assisted draft and question generation on eligible plans.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://workspace.google.com/products/forms/",
+  "identity_sources": [
+    "r2-root-google-forms-create",
+    "r2-root-google-forms-home",
+    "r2-root-google-forms-questions"
+  ],
+  "description_sources": [
+    "r2-root-google-forms-create",
+    "r2-root-google-forms-home",
+    "r2-root-google-forms-questions"
+  ],
+  "product_status_sources": [
+    "r2-root-google-forms-create",
+    "r2-root-google-forms-home",
+    "r2-root-google-forms-questions"
+  ],
+  "license_sources": [],
+  "categories": [
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "survey_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Generate draft questions for researcher review.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-google-forms-questions"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Collect online form responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-google-forms-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "google-forms--help-me-create",
+      "name": "Help me create",
+      "description": "Draft forms or quizzes from prompts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Eligible Google Workspace or Google AI plan; additional source context and mobile creation depend on experimental access.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-google-forms-create"
+      ]
+    },
+    {
+      "feature_id": "google-forms--help-me-write-a-question",
+      "name": "Help me write a question",
+      "description": "Draft a question from instructions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Eligible Google Workspace or Google AI plan; some features also in Workspace Experiments.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-google-forms-questions"
+      ]
+    },
+    {
+      "feature_id": "google-forms--suggest-questions",
+      "name": "Suggest questions",
+      "description": "Propose questions using existing form content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Eligible Google Workspace or Google AI plan; some features also in Workspace Experiments.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-google-forms-questions"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Question-generation help specifies English forms and quizzes with a single section.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-google-forms-questions"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Suggest questions requires a title and at least two existing questions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-google-forms-questions"
+      ]
+    }
+  ],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "google-forms--logo-5163b5c46780",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5163b5c46780b2cc366a720606a10d36db963e59b444f5ece6225395626be6cf",
+    "width": 721,
+    "height": 192,
+    "file": "google-forms.svg",
+    "source_page_url": "https://workspace.google.com/products/forms/",
+    "source_url": "https://storage.googleapis.com/gweb-workspace-assets/uploads/7uffzv9dk4sn-15wksM1TBjd0rqUb6Fptif-f5f39c9fbad963cfde2e1a2c0c196d69-Forms.optimized.svg"
+  }
+}

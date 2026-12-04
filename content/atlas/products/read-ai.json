@@ -1,0 +1,280 @@
+{
+  "tool_id": "read-ai",
+  "name": "Read AI",
+  "description": "Meeting transcription, summaries and communication search with workflow and meeting-coaching features.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify training policy, exact consent behavior and regional deployment terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.read.ai/",
+  "identity_sources": [
+    "r2-knowledge-read-ai-home"
+  ],
+  "description_sources": [
+    "r2-knowledge-read-ai-home"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-read-ai-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "transcription"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "access_control",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Workspace. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Ask Read with citations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-read-ai-home"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Meeting Assistant. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Meeting Reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-read-ai-home"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Cited Ask Read answers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-read-ai-home"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Meeting dialogue transcription.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "read-ai--ask-read",
+      "name": "Ask Read",
+      "description": "Queries connected meetings, emails and messages.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-home"
+      ]
+    },
+    {
+      "feature_id": "read-ai--audio-video-playback",
+      "name": "Audio / Video Playback",
+      "description": "Replays captured meeting recordings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Enterprise or Enterprise+",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    },
+    {
+      "feature_id": "read-ai--live-notes-and-metrics",
+      "parent_feature_id": "read-ai--meeting-assistant",
+      "name": "Live Notes and Metrics",
+      "description": "Displays transcription and summaries during meetings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    },
+    {
+      "feature_id": "read-ai--meeting-assistant",
+      "name": "Meeting Assistant",
+      "description": "Captures meetings on supported conferencing platforms.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    },
+    {
+      "feature_id": "read-ai--meeting-coach",
+      "name": "Meeting Coach",
+      "description": "Reports speaking and meeting-behavior metrics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    },
+    {
+      "feature_id": "read-ai--meeting-reports",
+      "name": "Meeting Reports",
+      "description": "Produces summaries, topics, questions and action items.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    },
+    {
+      "feature_id": "read-ai--transcription",
+      "parent_feature_id": "read-ai--meeting-reports",
+      "name": "Transcription",
+      "description": "Creates speaker-separated dialogue text.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    },
+    {
+      "feature_id": "read-ai--workspace",
+      "name": "Workspace",
+      "description": "Controls meeting capture, distribution and member licenses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Meeting Assistant capture.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-home"
+      ],
+      "name": "Google Meet"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Meeting Assistant capture.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-home"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Meeting Assistant capture.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-home"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Coaching metrics are not evidence of participant emotion or research validity.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-read-ai-pricing"
+      ]
+    },
+    {
+      "description": "Playback requires Enterprise or Enterprise+; Enterprise+ requires at least five licenses.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-plan-details"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Grant access to meetings and any connected email or messaging sources.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-read-ai-home"
+      ]
+    }
+  ],
+  "primary_category": "transcription",
+  "mark": {
+    "asset_id": "read-ai--logo-85bd41f5ca59",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "85bd41f5ca599f8a3e017394ce3b582b578331b8002008eb4ef3c95f422e8928",
+    "width": 1917,
+    "height": 580,
+    "file": "read-ai.svg",
+    "source_page_url": "https://www.read.ai/",
+    "source_url": "https://readai-assets-production.s3.us-east-1.amazonaws.com/readai_images/ReadAILogo_HorizontalLockup_Color_BlackText.svg"
+  }
+}

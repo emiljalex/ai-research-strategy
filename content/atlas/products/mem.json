@@ -1,0 +1,160 @@
+{
+  "tool_id": "mem",
+  "name": "Mem",
+  "description": "AI notes and personal knowledge workspace being wound down, with export and migration guidance.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "winding_down",
+  "research_level": "profiled",
+  "ownership_notes": "Read-only from 2026-12-18; service closes 2027-01-15.",
+  "verification_gaps": [
+    "Confirm export completion and portability requirements for any existing workspace."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://get.mem.ai/",
+  "identity_sources": [
+    "r2-knowledge-mem-shutdown"
+  ],
+  "description_sources": [
+    "r2-knowledge-mem-shutdown"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-mem-shutdown"
+  ],
+  "license_sources": [],
+  "categories": [
+    "knowledge_management"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Legacy Chat across existing notes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-mem-chat"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Migration/export guidance remains available until closure.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-mem-shutdown"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "mem--chat",
+      "name": "Chat",
+      "description": "Queries and edits information across notes.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-mem-chat"
+      ]
+    },
+    {
+      "feature_id": "mem--choose-your-model",
+      "parent_feature_id": "mem--chat",
+      "name": "Choose your model",
+      "description": "Selects the model used by Chat.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "plan_scope": "Pro",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-mem-chat"
+      ]
+    },
+    {
+      "feature_id": "mem--collections",
+      "parent_feature_id": "mem--workspace",
+      "name": "Collections",
+      "description": "Organizes notes into groups.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-mem-chat"
+      ]
+    },
+    {
+      "feature_id": "mem--export-notes",
+      "name": "Move your notes",
+      "description": "Exports existing notes for migration.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-mem-shutdown"
+      ]
+    },
+    {
+      "feature_id": "mem--version-history",
+      "parent_feature_id": "mem--workspace",
+      "name": "Version history",
+      "description": "Tracks edits to notes.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-mem-chat"
+      ]
+    },
+    {
+      "feature_id": "mem--workspace",
+      "name": "Workspace",
+      "description": "Stores notes, meetings and ideas.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-mem-workspace"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Notes become read-only on 2026-12-18; access ends 2027-01-15.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-mem-shutdown"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "knowledge_management",
+  "mark": {
+    "asset_id": "mem--logo-9ce35b2eb83a",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "9ce35b2eb83a79678e58ec6132b54d6d26aabf8ce32212df0879b3ebb50c409e",
+    "width": 1921,
+    "height": 1921,
+    "file": "mem.png",
+    "source_page_url": "https://get.mem.ai/",
+    "source_url": "https://get.mem.ai/assets/brand/apple-touch-icon.png"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "tool_id": "useberry",
+  "name": "Useberry",
+  "description": "Research platform for live interviews, prototype and website testing, with documented AI study and analysis tools.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Reference image misspelling Userberry resolves to Useberry.",
+    "Legal wording about possible MCP/API availability does not establish a currently available native endpoint.",
+    "Verify plan-specific AI limits and the effects of scheduled prototype-integration retirement."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.useberry.com/",
+  "identity_sources": [
+    "r2-behavior-useberry-overview"
+  ],
+  "description_sources": [
+    "r2-behavior-useberry-overview"
+  ],
+  "product_status_sources": [
+    "r2-behavior-useberry-overview"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "research_suite",
+    "synthetic_research",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Tailored follow-up questions, not an independently verified full interview mode.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Interviews. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "capability_id": "journey_mapping",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: User Flows. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "capability_id": "observed_heatmaps",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Click Tracking. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Participant Pool. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Screener. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Report Generation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "capability_id": "scheduling",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Interviews. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Study Assistant. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Synthetic Users. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Analysis & Summarization. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Speech-to-Text Transcription. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Prototype and website task testing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "useberry--analysis",
+      "name": "AI Analysis & Summarization",
+      "description": "Summarizes transcripts, feedback and session data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "feature_id": "useberry--assistant",
+      "name": "AI Study Assistant",
+      "description": "Drafts study questions, flows and screeners.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "feature_id": "useberry--click-tracking",
+      "name": "Click Tracking",
+      "description": "Maps observed study interactions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "feature_id": "useberry--followup",
+      "name": "AI Follow-up Questions",
+      "description": "Asks participant follow-ups within configured topics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "feature_id": "useberry--interviews",
+      "name": "Interviews",
+      "description": "Runs live moderated sessions with scheduling.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "feature_id": "useberry--participant-pool",
+      "name": "Participant Pool",
+      "description": "Recruits study participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "feature_id": "useberry--prototype-testing",
+      "name": "Prototype Testing",
+      "description": "Tests imported interactive prototypes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "feature_id": "useberry--reports",
+      "name": "AI Report Generation",
+      "description": "Drafts reports from study results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "feature_id": "useberry--screener",
+      "name": "AI Screener",
+      "description": "Generates participant screening questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "feature_id": "useberry--synthetic-users",
+      "name": "Synthetic Users",
+      "description": "Produces simulated responses and personas for preliminary testing.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "feature_id": "useberry--transcription",
+      "name": "Speech-to-Text Transcription",
+      "description": "Transcribes recorded speech.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "feature_id": "useberry--user-flows",
+      "name": "User Flows",
+      "description": "Displays recorded navigation paths.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    },
+    {
+      "feature_id": "useberry--website-testing",
+      "name": "Website Usability Testing",
+      "description": "Measures live or staging website task performance.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Prototype import.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ],
+      "name": "Figma"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Prototype import.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-overview"
+      ],
+      "name": "ProtoPie"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Users must review AI study drafts; simulated responses require subsequent research with real participants.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-ai-addendum"
+      ]
+    },
+    {
+      "description": "Adobe XD and Sketch removal is scheduled for 2026-11-30; existing prototype playback and heatmap access will cease, while collected study data remains.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-useberry-integration-removal"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "useberry--logo-ce9989aa82e8",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "ce9989aa82e8a5643920a25e2c00d8eaa8eb9a660ba52d930bcbe452999c710b",
+    "width": 141,
+    "height": 32,
+    "file": "useberry.svg",
+    "source_page_url": "https://www.useberry.com/",
+    "source_url": "https://www.useberry.com/"
+  }
+}

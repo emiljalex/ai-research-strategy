@@ -1,0 +1,169 @@
+{
+  "tool_id": "itracks",
+  "name": "itracks",
+  "description": "Qualitative platform for live focus groups, asynchronous communities and mobile diaries with AI-assisted preparation and analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify AI provider/training policies and citation fidelity.",
+    "Obtain full suite prices and geographic hosting options.",
+    "Inspect security reports and recruitment economics."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.itracks.com/",
+  "identity_sources": [
+    "core-itracks-platform",
+    "core-itracks-pricing"
+  ],
+  "description_sources": [
+    "core-itracks-platform"
+  ],
+  "product_status_sources": [
+    "core-itracks-platform"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_suite"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "diary_studies",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Asynchronous participant entries over days or months.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-itracks-board"
+      ]
+    },
+    {
+      "capability_id": "ethnography",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Mobile capture with offline posting and later upload.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-itracks-board"
+      ]
+    },
+    {
+      "capability_id": "focus_groups",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Browser-based video focus groups with observer backroom and stimuli.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-itracks-realtime"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Live video interviews and screen sharing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-itracks-realtime"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI-assisted session summaries and highlight reels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-itracks-platform"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI sentiment analysis of sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-itracks-platform"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI-assisted topic and theme analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-itracks-platform"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "import",
+      "scope_notes": "Custom API setup transitions survey respondents into discussion boards.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-itracks-board"
+      ],
+      "name": "Survey platforms"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Listed self-service management-tool prices do not establish full collection or AI suite cost.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-itracks-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Participants need browser audio/video access; no plugin or app required for Realtime.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-itracks-realtime"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "itracks--logo-6792a2c213b5",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "6792a2c213b5c930be3c66ae32f22f464da352b7cc87acbe732f382bb197e16a",
+    "width": 500,
+    "height": 242,
+    "file": "itracks.webp",
+    "source_page_url": "https://www.itracks.com/",
+    "source_url": "https://www.itracks.com/hs-fs/hubfs/itracks-logo-with-wordmark-500x242-3.png?width=500&height=242&name=itracks-logo-with-wordmark-500x242-3.png"
+  }
+}

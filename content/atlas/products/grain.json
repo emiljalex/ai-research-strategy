@@ -1,0 +1,402 @@
+{
+  "tool_id": "grain",
+  "name": "Grain",
+  "description": "Meeting recording and AI note platform with clips, shared meeting collections and connected AI access.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current plan prices and security controls.",
+    "Confirm download and API permissions for each plan."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://grain.com/",
+  "identity_sources": [
+    "r2-knowledge-grain-ai"
+  ],
+  "description_sources": [
+    "r2-knowledge-grain-ai"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-grain-ai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "research_repository",
+    "transcription"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Download transcript for AI. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-export"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Grain API.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-export"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Ask creates clips and stories.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Ask Grain AI over accessible meetings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "MP4 and transcript downloads.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-export"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Trackers. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Grain MCP.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-export"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Tags. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Notes Templates. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-ai"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Playlists. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Ask Grain AI. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "grain--ask-grain-ai",
+      "parent_feature_id": "grain--grain-ai",
+      "name": "Ask Grain AI",
+      "description": "Answers meeting questions and performs workspace actions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "feature_id": "grain--clips-and-stories",
+      "parent_feature_id": "grain--ask-grain-ai",
+      "name": "Clips and stories",
+      "description": "Creates excerpt clips and assembles stories.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "feature_id": "grain--download-transcript-for-ai",
+      "name": "Download transcript for AI",
+      "description": "Exports transcript text with meeting metadata.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-export"
+      ]
+    },
+    {
+      "feature_id": "grain--grain-ai",
+      "name": "Grain AI",
+      "description": "Structures and queries meeting content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ai"
+      ]
+    },
+    {
+      "feature_id": "grain--grain-api",
+      "name": "Grain API",
+      "description": "Exports workspace meeting data programmatically.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-export"
+      ]
+    },
+    {
+      "feature_id": "grain--grain-mcp",
+      "name": "Grain MCP",
+      "description": "Connects external AI tools to meeting data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-export"
+      ]
+    },
+    {
+      "feature_id": "grain--notes-templates",
+      "parent_feature_id": "grain--grain-ai",
+      "name": "Notes Templates",
+      "description": "Defines the structure of AI-generated notes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ai"
+      ]
+    },
+    {
+      "feature_id": "grain--playlists",
+      "name": "Playlists",
+      "description": "Organizes meetings into shareable collections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "feature_id": "grain--tags",
+      "parent_feature_id": "grain--ask-grain-ai",
+      "name": "Tags",
+      "description": "Adds or removes tags through natural-language requests.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "feature_id": "grain--trackers",
+      "parent_feature_id": "grain--ask-grain-ai",
+      "name": "Trackers",
+      "description": "Creates workspace trackers through Ask.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Business or Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "export",
+      "scope_notes": "Meeting-context access.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ai"
+      ],
+      "name": "ChatGPT"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "export",
+      "scope_notes": "Meeting-context access.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ai"
+      ],
+      "name": "Claude"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Meeting-data delivery.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ai"
+      ],
+      "name": "HubSpot"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Meeting-data delivery.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ai"
+      ],
+      "name": "Salesforce"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Meeting-data delivery.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ai"
+      ],
+      "name": "Slack"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Ask applies requested changes immediately without a confirmation step.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "description": "Trackers require Business or Enterprise; deals also require HubSpot.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    },
+    {
+      "description": "Meeting capture and querying do not establish autonomous research interviewing.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-grain-ai"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Provide recorded meetings accessible to the workspace.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-grain-ask"
+      ]
+    }
+  ],
+  "primary_category": "transcription",
+  "mark": {
+    "asset_id": "grain--favicon-4fa5d4d5e7f3",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "4fa5d4d5e7f3135b6e4418865585c5cdcc986bb7e995850af2788aa24e6aace3",
+    "width": 256,
+    "height": 256,
+    "file": "grain.png",
+    "source_page_url": "https://grain.com/",
+    "source_url": "https://cdn.prod.website-files.com/5f5e90c17e7c9eb95c7acb17/5f7c00be1be3c48c24ce7977_Grain-Web-Clip.png"
+  }
+}

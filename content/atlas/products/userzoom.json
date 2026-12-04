@@ -1,0 +1,76 @@
+{
+  "tool_id": "userzoom",
+  "name": "UserZoom",
+  "description": "Research platform within UserTesting, with task-based UX measurement, statistical result views and data exports.",
+  "scope": "core",
+  "ai_class": "unknown",
+  "product_status": "acquired",
+  "research_level": "discovered",
+  "ownership_notes": "Merged under UserTesting name; website migration did not remove application access.",
+  "verification_gaps": [
+    "Verify current product sale/maintenance status and native AI separately from UserTesting."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.usertesting.com/",
+  "identity_sources": [
+    "core-userzoom-migration"
+  ],
+  "description_sources": [
+    "core-userzoom-migration"
+  ],
+  "product_status_sources": [
+    "core-userzoom-migration"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Exports available by plan.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userzoom-results"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Descriptive statistics and effectiveness confidence intervals.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userzoom-results"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "userzoom--wordmark-f65115ab1106",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "identity_notes": "Official named-product wordmark includes 'by auros' co-branding. The image does not independently establish legal ownership or current standalone availability.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "f65115ab1106be5be25bbc64e1927d3fd915771c8d187ebeae21b206a2326874",
+    "width": 124,
+    "height": 40,
+    "file": "userzoom.webp",
+    "source_page_url": "https://www.usertesting.com/platform/userzoom",
+    "source_url": "https://www.usertesting.com/sites/default/files/usertestingv3/styles/logo_slide/public/2026-10/UZ%20by%20auros.png.webp?itok=hoGLIhME"
+  }
+}

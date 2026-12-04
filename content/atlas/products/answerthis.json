@@ -1,0 +1,155 @@
+{
+  "tool_id": "answerthis",
+  "name": "AnswerThis",
+  "description": "Literature workspace for cited search, source libraries, evidence extraction and assisted review workflows.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Resolve pricing conflict, evidence-grading plan eligibility and governance."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://answerthis.io",
+  "identity_sources": [
+    "knowledge-answerthis-pricing"
+  ],
+  "description_sources": [
+    "knowledge-answerthis-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-answerthis-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Exports references as CSV or BibTeX.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-answerthis-guide"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Drafts summaries and review sections with cited sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-answerthis-guide"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Search papers, web sources or a supplied library with filters.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-answerthis-guide"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Open citations to inspect supporting paper details.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-answerthis-guide"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Two-way synchronization claimed; eligibility subject to pricing-page conflict.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-answerthis-pricing"
+      ],
+      "name": "EndNote"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Two-way synchronization claimed; eligibility subject to pricing-page conflict.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-answerthis-pricing"
+      ],
+      "name": "Mendeley"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Two-way synchronization claimed; eligibility subject to pricing-page conflict.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-answerthis-pricing"
+      ],
+      "name": "Zotero"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Model-only answers use no retrieved sources and should not be treated as cited evidence.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-answerthis-guide"
+      ]
+    },
+    {
+      "description": "Official pricing contains conflicting tiers and amounts; written confirmation required for procurement.",
+      "claim_status": "conflicting",
+      "sources": [
+        "knowledge-answerthis-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Review generated text and verify claims against original sources.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-answerthis-guide"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "answerthis--logo-3ad385959dbe",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "3ad385959dbedf004631a4ad8a67a157c91e14a03885fb5e051425200e8d3aa0",
+    "width": 1024,
+    "height": 237,
+    "file": "answerthis.avif",
+    "source_page_url": "https://answerthis.io",
+    "source_url": "https://framerusercontent.com/images/AYzineHpmJLG1sZE4J70hdycXAY.png?scale-down-to=1024&width=2768&height=640",
+    "dark_background": true
+  }
+}

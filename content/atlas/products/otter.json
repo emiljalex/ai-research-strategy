@@ -1,0 +1,456 @@
+{
+  "tool_id": "otter",
+  "name": "Otter.ai",
+  "description": "Meeting recording, transcription and AI querying for interview and meeting material.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify language accuracy, current annual prices, training policy and exports for research reuse."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://otter.ai/",
+  "identity_sources": [
+    "root-otter-pricing"
+  ],
+  "description_sources": [
+    "root-otter-pricing"
+  ],
+  "product_status_sources": [
+    "root-otter-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "transcription"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Add context, Custom Meeting Type Templates. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current",
+        "r2-baseline-knowledge-otter-meeting-templates-current"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Chat connectors. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "AI chat within and across meetings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-otter-pricing"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Chat. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Fetch. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-otter-mcp-current"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Chat connectors. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Search. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-otter-mcp-current"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Otter MCP server listed.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-otter-pricing"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Otter AI Chat, Work, Outline, Custom Prompt. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current",
+        "r2-baseline-knowledge-otter-meeting-templates-current"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Outline. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-otter-meeting-templates-current"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Live meeting and imported recording transcription.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-otter-pricing"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Work, Action Items, Automations, AI classification. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current",
+        "r2-baseline-knowledge-otter-automations-current",
+        "r2-baseline-knowledge-otter-meeting-templates-current"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "otter--action-items",
+      "parent_feature_id": "otter--meeting-templates",
+      "name": "Action Items",
+      "description": "Extracts tasks and assigns suggested responsibilities.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-meeting-templates-current"
+      ]
+    },
+    {
+      "feature_id": "otter--add-context",
+      "parent_feature_id": "otter--ai-chat",
+      "name": "Add context",
+      "description": "Selects conversations, channels or folders for a prompt.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current"
+      ]
+    },
+    {
+      "feature_id": "otter--ai-chat",
+      "name": "Otter AI Chat",
+      "description": "Queries meeting content and creates follow-up material.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current"
+      ]
+    },
+    {
+      "feature_id": "otter--ai-classification",
+      "parent_feature_id": "otter--automations",
+      "name": "AI classification",
+      "description": "Identifies meeting types for automation conditions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-automations-current"
+      ]
+    },
+    {
+      "feature_id": "otter--automations",
+      "name": "Automations",
+      "description": "Applies templates and sharing rules to matching meetings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-automations-current"
+      ]
+    },
+    {
+      "feature_id": "otter--chat-connectors",
+      "parent_feature_id": "otter--ai-chat",
+      "name": "AI Chat connectors",
+      "description": "Connects external content and supported actions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current"
+      ]
+    },
+    {
+      "feature_id": "otter--chat-mode",
+      "parent_feature_id": "otter--ai-chat",
+      "name": "Chat",
+      "description": "Answers questions across selected meetings and supported sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current"
+      ]
+    },
+    {
+      "feature_id": "otter--custom-prompt",
+      "parent_feature_id": "otter--meeting-templates",
+      "name": "Custom Prompt",
+      "description": "Generates a custom formatted output from a meeting.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-meeting-templates-current"
+      ]
+    },
+    {
+      "feature_id": "otter--mcp-fetch",
+      "parent_feature_id": "otter--mcp-server",
+      "name": "Fetch",
+      "description": "Retrieves a full authorized conversation transcript.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-mcp-current"
+      ]
+    },
+    {
+      "feature_id": "otter--mcp-search",
+      "parent_feature_id": "otter--mcp-server",
+      "name": "Search",
+      "description": "Finds meetings accessible to the authenticated user.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-mcp-current"
+      ]
+    },
+    {
+      "feature_id": "otter--mcp-server",
+      "name": "Otter MCP Server",
+      "description": "Exposes authorized meeting search and transcript retrieval to AI clients.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-mcp-current"
+      ]
+    },
+    {
+      "feature_id": "otter--meeting-templates",
+      "name": "Custom Meeting Type Templates",
+      "description": "Configures the structure and prompts used for meeting summaries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "All plans, with varying limits.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-meeting-templates-current"
+      ]
+    },
+    {
+      "feature_id": "otter--outline",
+      "parent_feature_id": "otter--meeting-templates",
+      "name": "Outline",
+      "description": "Generates a topic outline linked to transcript passages.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-meeting-templates-current"
+      ]
+    },
+    {
+      "feature_id": "otter--work-mode",
+      "parent_feature_id": "otter--ai-chat",
+      "name": "Work",
+      "description": "Creates deliverables and takes actions through connected apps.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Meeting capture.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-otter-pricing"
+      ],
+      "name": "Google Meet"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Meeting capture.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-otter-pricing"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Meeting capture.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-otter-pricing"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Changing a template requires reapplication to regenerate notes. Regeneration replaces previous generated content; save important versions first.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-meeting-templates-current"
+      ]
+    },
+    {
+      "description": "Transcription plan caps do not establish a research-coding workflow.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "root-otter-pricing"
+      ]
+    },
+    {
+      "description": "Automations evaluate at recording start and after processing; later meeting-detail edits do not trigger reevaluation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-automations-current"
+      ]
+    },
+    {
+      "description": "AI Chat responses may be inaccurate or outdated; users need to review answers and source links.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-otter-ai-chat-current"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Arrange interview access and participant recording consent.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "root-otter-pricing"
+      ]
+    }
+  ],
+  "primary_category": "transcription",
+  "mark": {
+    "asset_id": "otter--logo-68d04aa07fc8",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "68d04aa07fc8740fb92e1851c441fc5915831d9ad790b10852a88edd4bfae29d",
+    "width": 113,
+    "height": 44,
+    "file": "otter.avif",
+    "source_page_url": "https://otter.ai/",
+    "source_url": "https://cdn.prod.website-files.com/618e9316785b3582a5178502/67d05cb02024219f508f42aa_otter-footer-hover%402x.avif"
+  }
+}

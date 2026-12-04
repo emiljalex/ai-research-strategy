@@ -1,0 +1,150 @@
+{
+  "tool_id": "sheetai",
+  "name": "SheetAI",
+  "description": "Google Sheets add-on applying AI prompts across spreadsheet rows, with provider keys or hosted usage.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.sheetai.app/",
+  "identity_sources": [
+    "r2-root-sheetai-home"
+  ],
+  "description_sources": [
+    "r2-root-sheetai-home"
+  ],
+  "product_status_sources": [
+    "r2-root-sheetai-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "research_automation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Prompt-based row labeling requires a researcher-defined code scheme.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-sheetai-home"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Apply repeated AI transformations to spreadsheet rows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-sheetai-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "sheetai--bring-your-own-keys",
+      "name": "Bring your own keys",
+      "description": "Connect supported model-provider API keys.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sheetai-home"
+      ]
+    },
+    {
+      "feature_id": "sheetai--google-sheets-add-on",
+      "name": "Google Sheets add-on",
+      "description": "Run AI formulas in Google Sheets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sheetai-home"
+      ]
+    },
+    {
+      "feature_id": "sheetai--hosted-plan",
+      "name": "Hosted plan",
+      "description": "Use managed models without personal API keys.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sheetai-home"
+      ]
+    },
+    {
+      "feature_id": "sheetai--sheetai",
+      "name": "SHEETAI",
+      "description": "Apply an AI prompt in a cell.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sheetai-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sheetai-home"
+      ],
+      "name": "Google Sheets"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Prompt-driven labeling needs evaluation against a manually coded sample.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Install the Google Sheets add-on and provide a supported key or hosted plan.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sheetai-home"
+      ]
+    }
+  ],
+  "primary_category": "research_automation",
+  "mark": {
+    "asset_id": "sheetai--logo-74540352f613",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "74540352f613e7af2982da108e9b12c73836342f665d8acd6695a4a579b5bfa8",
+    "width": 512,
+    "height": 512,
+    "file": "sheetai.svg",
+    "source_page_url": "https://www.sheetai.app/",
+    "source_url": "https://www.sheetai.app/assets/logo.svg"
+  }
+}

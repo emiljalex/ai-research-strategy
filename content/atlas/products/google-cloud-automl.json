@@ -1,0 +1,206 @@
+{
+  "tool_id": "google-cloud-automl",
+  "name": "Google Cloud AutoML",
+  "description": "Managed machine-learning service family for tabular classification and regression, with model evaluation. The older AutoML Text sentiment workflow is discontinued.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/tabular-data/overview",
+  "identity_sources": [
+    "r2-root-automl-eval",
+    "r2-root-automl-tabular",
+    "r2-root-automl-text-deprecation"
+  ],
+  "description_sources": [
+    "r2-root-automl-eval",
+    "r2-root-automl-tabular",
+    "r2-root-automl-text-deprecation"
+  ],
+  "product_status_sources": [
+    "r2-root-automl-eval",
+    "r2-root-automl-tabular",
+    "r2-root-automl-text-deprecation"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation",
+    "ai_infrastructure"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Test-set classification and regression metrics through console or API.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-automl-eval"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Managed classification and regression pipelines, requiring configured training data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-automl-tabular"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "google-cloud-automl--architecture-search",
+      "name": "Architecture search",
+      "description": "Compare model architectures.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-tabular"
+      ]
+    },
+    {
+      "feature_id": "google-cloud-automl--automl-text",
+      "name": "AutoML Text",
+      "description": "Train text classifiers and sentiment models.",
+      "name_origin": "vendor_label",
+      "availability": "discontinued",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-text-deprecation"
+      ]
+    },
+    {
+      "feature_id": "google-cloud-automl--data-splitting",
+      "name": "Data splitting",
+      "description": "Define training, validation and test partitions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-tabular"
+      ]
+    },
+    {
+      "feature_id": "google-cloud-automl--feature-engineering",
+      "name": "Feature engineering",
+      "description": "Transform predictors for model training.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-tabular"
+      ]
+    },
+    {
+      "feature_id": "google-cloud-automl--model-distillation",
+      "name": "Model distillation",
+      "description": "Reduce model size for deployment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-tabular"
+      ]
+    },
+    {
+      "feature_id": "google-cloud-automl--model-ensembling",
+      "name": "Model ensembling",
+      "description": "Combine trained model predictions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-tabular"
+      ]
+    },
+    {
+      "feature_id": "google-cloud-automl--model-evaluation-metrics",
+      "name": "Model evaluation metrics",
+      "description": "Inspect model performance against held-out data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-eval"
+      ]
+    },
+    {
+      "feature_id": "google-cloud-automl--model-training",
+      "name": "Model training",
+      "description": "Fit models to supplied datasets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-tabular"
+      ]
+    },
+    {
+      "feature_id": "google-cloud-automl--tabular-workflow-for-end-to-end-automl",
+      "name": "Tabular Workflow for End-to-End AutoML",
+      "description": "Configure automated classification and regression pipelines.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-tabular"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "The former AutoML Text sentiment workflow is discontinued; Google directs customization toward Gemini prompts and tuning.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-text-deprecation"
+      ]
+    },
+    {
+      "description": "This is custom modeling infrastructure, not a ready-made diary-study service.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Prepare suitable data, labels, splits and an objective before training.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-tabular"
+      ]
+    },
+    {
+      "requirement": "Configure a cloud project and interpret model metrics in the research context.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-automl-eval"
+      ]
+    }
+  ],
+  "primary_category": "ai_infrastructure"
+}

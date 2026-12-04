@@ -1,0 +1,184 @@
+{
+  "tool_id": "guru",
+  "name": "Guru",
+  "description": "Organizational knowledge search and answers with permission-aware retrieval and human or AI verification workflows.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Inspect report scope, retention, MCP implementation, data residency and contract terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.getguru.com",
+  "identity_sources": [
+    "knowledge-guru-pricing"
+  ],
+  "description_sources": [
+    "knowledge-guru-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-guru-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "enterprise_search"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Cited answers and deep research.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-guru-pricing"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Retrieves authorized connected company knowledge.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-guru-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "MCP interface advertised.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-guru-pricing"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Card verification can be assigned to humans or configured agents.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-guru-verification"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Answers cite connected knowledge.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-guru-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-guru-pricing"
+      ],
+      "name": "Confluence"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-guru-pricing"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-guru-pricing"
+      ],
+      "name": "Salesforce"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-guru-pricing"
+      ],
+      "name": "SharePoint"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-guru-pricing"
+      ],
+      "name": "Slack"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-guru-pricing"
+      ],
+      "name": "Zendesk"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Guru cards default to Verified/Does Not Expire; a verified badge is a workflow status and not independent empirical validation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-guru-verification"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure verifiers, owners and review rules to make verification meaningful.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-guru-verification"
+      ]
+    }
+  ],
+  "primary_category": "enterprise_search",
+  "mark": {
+    "asset_id": "guru--logo-3166beef69d4",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "3166beef69d426bedb69748450a0f32a116794bc38b70a3125358afc15ffeb91",
+    "width": 162,
+    "height": 162,
+    "file": "guru.svg",
+    "source_page_url": "https://www.getguru.com",
+    "source_url": "https://cdn.prod.website-files.com/5d8d029013ffd80bbb91320d/5ef1f340d1a59cdf49926d8e_Guru%20logo.svg"
+  }
+}

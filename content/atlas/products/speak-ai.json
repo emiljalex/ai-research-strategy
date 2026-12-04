@@ -1,0 +1,409 @@
+{
+  "tool_id": "speak-ai",
+  "name": "Speak AI",
+  "description": "Platform for recording, transcribing and querying conversations, with structured extraction and cross-file analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current prices, retention, model-training terms and enterprise controls.",
+    "Inspect separate Voice Agents documentation before assessing adaptive moderation."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://speakai.co/",
+  "identity_sources": [
+    "r2-knowledge-speak-ai-start"
+  ],
+  "description_sources": [
+    "r2-knowledge-speak-ai-start"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-speak-ai-start"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "AI Chat over recordings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-chat"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Explore and folder-wide AI Chat.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-chat"
+      ]
+    },
+    {
+      "capability_id": "feature_extraction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI fields. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-insights"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Meeting Assistant. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Audio analysis, Video analysis, Insights. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-chat",
+        "r2-knowledge-speak-ai-insights"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Document and sentence sentiment.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-insights"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Timestamped transcript links to original recording.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Embeddable recorder. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Insights Themes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-insights"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Transcription with speaker labels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Prompts on new uploads.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "speak-ai--ai-chat",
+      "name": "AI Chat",
+      "description": "Queries recordings, folders or the full library.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-chat"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--ai-fields",
+      "parent_feature_id": "speak-ai--insights",
+      "name": "AI fields",
+      "description": "Defines structured extraction fields.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-insights"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--audio-analysis",
+      "parent_feature_id": "speak-ai--ai-chat",
+      "name": "Audio analysis",
+      "description": "Analyzes recording audio beyond transcript text.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-chat"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--automations",
+      "name": "Automations",
+      "description": "Runs prompts automatically on new uploads.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--batch-analysis",
+      "parent_feature_id": "speak-ai--ai-chat",
+      "name": "Batch analysis",
+      "description": "Runs the same prompt across folder files.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-chat"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--embeddable-recorder",
+      "name": "Embeddable recorder",
+      "description": "Collects participant audio or video responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--explore",
+      "parent_feature_id": "speak-ai--insights",
+      "name": "Explore",
+      "description": "Compares insights across the recording library.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-insights"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--insights",
+      "name": "Insights",
+      "description": "Extracts entities, keywords, sentiment and topics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-insights"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--meeting-assistant",
+      "name": "Meeting Assistant",
+      "description": "Records supported online meetings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--themes",
+      "parent_feature_id": "speak-ai--insights",
+      "name": "Themes",
+      "description": "Surfaces recurring and changing themes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-insights"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--transcription",
+      "name": "Transcription",
+      "description": "Transcribes recordings and distinguishes speakers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    },
+    {
+      "feature_id": "speak-ai--video-analysis",
+      "parent_feature_id": "speak-ai--ai-chat",
+      "name": "Video analysis",
+      "description": "Analyzes video beyond transcript text.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-chat"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Meeting Assistant recording.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ],
+      "name": "Google Meet"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Meeting Assistant recording.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Meeting Assistant recording.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ],
+      "name": "Webex"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Meeting Assistant recording.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Topics extraction is documented for audio and video only.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-insights"
+      ]
+    },
+    {
+      "description": "This profile verifies recording and analysis; adaptive interviewing is not inferred from Meeting Assistant.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply recordings, text or meeting access.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-speak-ai-start"
+      ]
+    }
+  ],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "speak-ai--logo-c136a65b817a",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "c136a65b817adb0a5b298ae04d02de4d0a3497dd6c047195f060170686b957e8",
+    "width": 2400,
+    "height": 700,
+    "file": "speak-ai.webp",
+    "source_page_url": "https://speakai.co/",
+    "source_url": "https://speakai.co/wp-content/uploads/2026/09/speak-ai-wordmark-black.png"
+  }
+}

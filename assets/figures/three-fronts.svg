@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 16 575 545" role="img" aria-labelledby="hero-map-title hero-map-desc"><title id="hero-map-title">Research under three changes</title><desc id="hero-map-desc">Three paths enter a central research practice: methods, products, and organizations. Their labels are separate, showing overlapping changes rather than a linear progression.</desc><style>
+.orbit{fill:none;stroke:#8d9c94;stroke-width:1.25}.trace{fill:none;stroke:#b04b36;stroke-width:3.2}.trace.blue{stroke:#417877}.trace.gold{stroke:#9b702c}.node{fill:#f8f8f3;stroke:#3b514c;stroke-width:1.4}.strong{stroke:#223c35;stroke-width:2}.node-center{fill:#143d32}.node-text{fill:#eef3e8;font:24px Georgia,serif}.label-head{font:28px Georgia,serif;fill:#193d33}.label-sub{font:13px Arial,sans-serif;fill:#3a5047}.diagram-small{font:11px Arial,sans-serif;letter-spacing:1.4px;fill:#53665c}
+</style>
+    <g opacity=".42"><circle class="orbit" cx="295" cy="280" r="176"/><circle class="orbit" cx="295" cy="280" r="118"/><path class="orbit" d="M295 12V548M27 280H563" stroke-dasharray="2 10"/><path class="orbit" d="M93 78L497 482M497 78L93 482" stroke-dasharray="2 13"/></g>
+    <path class="trace draw" pathLength="1" d="M141 130C164 141 182 166 207 188S252 225 295 280"/>
+    <path class="trace blue draw" pathLength="1" d="M472 148C444 148 419 161 390 187S334 257 295 280" style="animation-delay:.35s"/>
+    <path class="trace gold draw" pathLength="1" d="M307 468C306 438 286 401 281 365S294 305 295 280" style="animation-delay:.75s"/>
+    <circle class="node" cx="141" cy="130" r="31"/><path class="strong" d="M125 128l9-10 10 16 9-15 10 10" fill="none"/>
+    <circle class="node" cx="472" cy="148" r="31"/><path class="strong" d="M459 148h25m-12-12v24" fill="none"/><circle cx="472" cy="148" r="4" fill="#b04b36"/>
+    <circle class="node" cx="307" cy="468" r="31"/><path class="strong" d="M295 474l12-16 13 16m-26-3h25" fill="none"/>
+    <circle cx="295" cy="280" r="75" class="node-center"/><circle cx="295" cy="280" r="87" fill="none" stroke="#749387" stroke-width="1" stroke-dasharray="4 7" class="pulse"/>
+    <text x="295" y="275" text-anchor="middle" class="node-text">UX</text><text x="295" y="298" text-anchor="middle" class="node-text">research</text>
+    <g class="float-label"><text x="40" y="48" class="diagram-small">THE WORK</text><text x="40" y="73" class="label-head">Methods</text><text x="40" y="91" class="label-sub">How we investigate</text></g>
+    <g class="float-label" style="animation-delay:-2s"><text x="440" y="45" class="diagram-small">THE SUBJECT</text><text x="440" y="69" class="label-head">Products</text><text x="440" y="87" class="label-sub">What we investigate</text></g>
+    <g class="float-label" style="animation-delay:-4s"><text x="355" y="488" class="diagram-small">THE ROLE</text><text x="355" y="513" class="label-head">Organizations</text><text x="355" y="531" class="label-sub">What evidence changes</text></g>
+   </svg>

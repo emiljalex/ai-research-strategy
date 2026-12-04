@@ -1,0 +1,498 @@
+{
+  "tool_id": "voicepanel",
+  "name": "Voicepanel",
+  "description": "Multimodal AI research platform for human interviews, surveys, product testing and structured human evaluation of AI outputs.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "ISO currency confirmation",
+    "Published price scope for non-US regions",
+    "SOC/HIPAA contract eligibility",
+    "Independent assessment of autograder calibration"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.voicepanel.com",
+  "identity_sources": [
+    "ainative-voicepanel-eval",
+    "ainative-voicepanel-home"
+  ],
+  "description_sources": [
+    "ainative-voicepanel-home"
+  ],
+  "product_status_sources": [
+    "ainative-voicepanel-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Voice/video/text study interactions with adaptive follow-ups.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-home"
+      ]
+    },
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Collect human ratings, preferences and rationales against AI outputs.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-eval"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Enterprise includes REST API access.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-pricing"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Connected insights. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-voicepanel"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Group (rotation), Side by side. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Query research responses through assistant workflow.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-home"
+      ]
+    },
+    {
+      "capability_id": "human_ai_interaction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "User-grounded AI product evaluations; scope depends on chosen tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-eval"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "MCP tools design studies and retrieve evidence with role checks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-mcp"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Integrated panels, owned audiences and third-party panel redirects.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-home"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI-evaluated open answer. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Analysis references quotes and source audio/video responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-home"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Group (rotation), Section randomization. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Structured question formats combined with conversations and tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-home"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Thematic summaries and quantified themes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-home"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Pretranslation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Prototype, site and app tasks with recording.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-voicepanel-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "voicepanel--ai-conversation",
+      "parent_feature_id": "voicepanel--feedback-engine",
+      "name": "AI conversation",
+      "description": "Embeds timed, guided or free-form interviews.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--ai-evaluated-open-answer",
+      "name": "AI-evaluated open answer",
+      "description": "Screens free answers against defined qualifying signals.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--connected-insights",
+      "name": "Connected insights",
+      "description": "Connects response evidence with analysis and downstream workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--feedback-engine",
+      "name": "Feedback engine",
+      "description": "Combines interviews, surveys, recordings and tasks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--grade",
+      "name": "Grade",
+      "description": "Scores experiences using user-calibrated evaluation rubrics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-grade"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--group-rotation",
+      "parent_feature_id": "voicepanel--feedback-engine",
+      "name": "Group (rotation)",
+      "description": "Randomly rotates stimuli for monadic concept designs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--intercept",
+      "name": "Intercept",
+      "description": "Invites eligible website visitors into studies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--mobile-screen",
+      "parent_feature_id": "voicepanel--feedback-engine",
+      "name": "Mobile screen",
+      "description": "Records participant phone activity through the iPhone app.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--open-ended-question",
+      "parent_feature_id": "voicepanel--feedback-engine",
+      "name": "Open-ended question",
+      "description": "Collects free responses with optional adaptive probes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--panel-recruitment",
+      "name": "Panel recruitment",
+      "description": "Recruits and screens consumer or professional participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--pretranslation",
+      "name": "Pretranslation",
+      "description": "Prepares study translations for review before launch.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--section-randomization",
+      "parent_feature_id": "voicepanel--feedback-engine",
+      "name": "Section randomization",
+      "description": "Shuffles selected study sections per respondent.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--side-by-side",
+      "parent_feature_id": "voicepanel--feedback-engine",
+      "name": "Side by side",
+      "description": "Displays stimuli together for direct comparison.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    },
+    {
+      "feature_id": "voicepanel--task",
+      "parent_feature_id": "voicepanel--feedback-engine",
+      "name": "Task",
+      "description": "Records self-reported completion of assigned activities.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-voicepanel-study"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-voicepanel-pricing"
+      ],
+      "name": "Custom applications"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-voicepanel-mcp"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Listed as integration; detailed behavior and plan entitlement not verified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-voicepanel-pricing"
+      ],
+      "name": "Slack"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Panel recruitment can be drafted through MCP, but must be published in the app.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-voicepanel-mcp"
+      ]
+    },
+    {
+      "description": "Managed projects use built-in recruitment and provide 12-month data access.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-voicepanel-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Select a panel or supply own participants for licensed studies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-voicepanel-home"
+      ]
+    },
+    {
+      "requirement": "Provide AI outputs and a quality rubric for human evaluation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-voicepanel-eval"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "voicepanel--logo-20e000336a1d",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "20e000336a1d324b7dbed3a7429f20c298685f23a40f1712dcb1d232471cd47a",
+    "width": 1024,
+    "height": 215,
+    "file": "voicepanel.png",
+    "source_page_url": "https://www.voicepanel.com",
+    "source_url": "https://www.voicepanel.com/images/voicepanel-logo-black.png"
+  }
+}

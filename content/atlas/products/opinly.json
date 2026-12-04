@@ -1,0 +1,225 @@
+{
+  "tool_id": "opinly",
+  "name": "Opinly",
+  "description": "SEO and AI-search visibility platform with competitor keyword, backlink and citation-gap analysis alongside content automation.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current prices, data providers, market coverage and governance.",
+    "Image label Op inly interpreted as Opinly; no separate product inferred."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://opinly.ai/",
+  "identity_sources": [
+    "r2-knowledge-opinly-press"
+  ],
+  "description_sources": [
+    "r2-knowledge-opinly-press"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-opinly-press"
+  ],
+  "license_sources": [],
+  "categories": [
+    "competitive_intelligence"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "competitive_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Keyword, backlink and AI-citation gaps.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-opinly-gap-analysis"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Opinly MCP.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-opinly-gap-analysis"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Content Generation & Scheduler. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-opinly-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "opinly--backlink-gap",
+      "parent_feature_id": "opinly--competitor-analytics",
+      "name": "backlink gap",
+      "description": "Identifies domains linking to competitors only.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-gap-analysis"
+      ]
+    },
+    {
+      "feature_id": "opinly--competitor-analytics",
+      "name": "Competitor Analytics",
+      "description": "Benchmarks competitor SEO performance.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-home"
+      ]
+    },
+    {
+      "feature_id": "opinly--content-generation-scheduler",
+      "name": "Content Generation & Scheduler",
+      "description": "Drafts and schedules content informed by search opportunities.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-home"
+      ]
+    },
+    {
+      "feature_id": "opinly--keyword-gap",
+      "parent_feature_id": "opinly--competitor-analytics",
+      "name": "keyword gap",
+      "description": "Compares missing rankings with tracked competitors.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-gap-analysis"
+      ]
+    },
+    {
+      "feature_id": "opinly--keywords-tracking",
+      "name": "Keywords Tracking",
+      "description": "Tracks search keyword positions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-home"
+      ]
+    },
+    {
+      "feature_id": "opinly--llm-visibility",
+      "parent_feature_id": "opinly--competitor-analytics",
+      "name": "LLM visibility comparison",
+      "description": "Compares cited sources across AI-search answers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-gap-analysis"
+      ]
+    },
+    {
+      "feature_id": "opinly--opinly-mcp",
+      "name": "Opinly MCP",
+      "description": "Makes analysis workflows available to AI clients.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-gap-analysis"
+      ]
+    },
+    {
+      "feature_id": "opinly--site-audit",
+      "name": "Site Audit",
+      "description": "Identifies technical SEO issues.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Content publishing.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-press"
+      ],
+      "name": "Webflow"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Content publishing.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-press"
+      ],
+      "name": "WordPress"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Search competitors may differ from commercial competitors; SEO gaps do not measure overall market share.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-opinly-gap-analysis"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Select relevant tracked competitors before gap analysis.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-opinly-gap-analysis"
+      ]
+    }
+  ],
+  "primary_category": "competitive_intelligence",
+  "mark": {
+    "asset_id": "opinly--logo-19fcff1a812a",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "19fcff1a812aaed4014e5cd17187d67bd843a99429bcba8e475771b1e289d877",
+    "width": 256,
+    "height": 59,
+    "file": "opinly.webp",
+    "source_page_url": "https://opinly.ai/",
+    "source_url": "https://opinly.ai/_next/image?url=%2Ffiles%2Flogos%2Flogo.webp&w=256&q=75"
+  }
+}

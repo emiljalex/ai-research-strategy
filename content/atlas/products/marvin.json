@@ -1,0 +1,456 @@
+{
+  "tool_id": "marvin",
+  "name": "Marvin",
+  "description": "Research knowledge platform with AI analysis, participant records, video evidence, AI interviews and read/write access from connected assistants.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Resolve mixed-method study rollout: pricing says coming soon while MCP write documentation lists creation.",
+    "Verify model providers, residency and training policies in current contracts."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://heymarvin.com/",
+  "identity_sources": [
+    "core-marvin-mcp-write",
+    "core-marvin-pricing"
+  ],
+  "description_sources": [
+    "core-marvin-pricing"
+  ],
+  "product_status_sources": [
+    "core-marvin-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Voice AI interviewing with configurable probing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-marvin-ai-interviewer"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Present messages, concepts and public-URL stimuli.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-marvin-ai-interviewer"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Marvin Ask AI. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-marvin-marvin-ask"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Draft discussion guides through connected assistants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-marvin-mcp-write"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Read/write MCP for projects, guides and reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-marvin-mcp-write"
+      ]
+    },
+    {
+      "capability_id": "mixed_methods",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Deep Research. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Survey analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Notetaker, Deep Research. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis",
+        "r2-core-features-marvin-marvin-methods"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Collected interviews flow into Knowledge Hub.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-marvin-ai-interviewer"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Emotional analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Themes and sentiment across interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-marvin-ai-interviewer"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Interviews and translation across 40+ languages.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-marvin-ai-interviewer"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "marvin--affinity-mapping",
+      "parent_feature_id": "marvin--analysis-studio",
+      "name": "Affinity mapping",
+      "description": "Organizes findings on collaborative visual boards.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis"
+      ]
+    },
+    {
+      "feature_id": "marvin--agentic-ask",
+      "parent_feature_id": "marvin--ask-ai",
+      "name": "Agentic Ask AI",
+      "description": "Performs multi-step analysis across permitted sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-ask"
+      ]
+    },
+    {
+      "feature_id": "marvin--ai-interviewer",
+      "parent_feature_id": "marvin--research-methods",
+      "name": "AI Moderated Interviewer",
+      "description": "Conducts adaptive interviews without a live moderator.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-methods"
+      ]
+    },
+    {
+      "feature_id": "marvin--ai-notetaker",
+      "parent_feature_id": "marvin--research-methods",
+      "name": "AI Notetaker",
+      "description": "Captures key quotes and session takeaways.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-methods"
+      ]
+    },
+    {
+      "feature_id": "marvin--analysis-studio",
+      "name": "Analysis Studio",
+      "description": "Combines qualitative, quantitative and mixed-methods analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis"
+      ]
+    },
+    {
+      "feature_id": "marvin--ask-ai",
+      "name": "Marvin Ask AI",
+      "description": "Answers questions from permitted customer research sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-ask"
+      ]
+    },
+    {
+      "feature_id": "marvin--deep-research",
+      "parent_feature_id": "marvin--analysis-studio",
+      "name": "Deep Research",
+      "description": "Synthesizes raw project sources into cited research reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis"
+      ]
+    },
+    {
+      "feature_id": "marvin--discussion-guides",
+      "parent_feature_id": "marvin--research-methods",
+      "name": "Discussion guides",
+      "description": "Configures interview questions and follow-up priorities.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-methods"
+      ]
+    },
+    {
+      "feature_id": "marvin--emotional-analysis",
+      "parent_feature_id": "marvin--analysis-studio",
+      "name": "Emotional analysis",
+      "description": "Classifies note sentiment as positive, neutral or negative.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis"
+      ]
+    },
+    {
+      "feature_id": "marvin--live-intercept",
+      "parent_feature_id": "marvin--research-methods",
+      "name": "Live Intercept",
+      "description": "Collects interview feedback inside products or websites.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-methods"
+      ]
+    },
+    {
+      "feature_id": "marvin--mcp",
+      "name": "Marvin MCP",
+      "description": "Makes repository context available to compatible AI clients.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-ask"
+      ]
+    },
+    {
+      "feature_id": "marvin--research-methods",
+      "name": "Research Methods",
+      "description": "Collects researcher-led and AI-moderated interview evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-methods"
+      ]
+    },
+    {
+      "feature_id": "marvin--survey-analysis",
+      "parent_feature_id": "marvin--analysis-studio",
+      "name": "Survey analysis",
+      "description": "Charts structured answers and organizes open responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis"
+      ]
+    },
+    {
+      "feature_id": "marvin--testing-stimuli",
+      "parent_feature_id": "marvin--research-methods",
+      "name": "Testing stimuli",
+      "description": "Presents concepts, prototypes or public URLs to participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-methods"
+      ]
+    },
+    {
+      "feature_id": "marvin--thematic-analysis",
+      "parent_feature_id": "marvin--analysis-studio",
+      "name": "Thematic analysis",
+      "description": "Groups notes into themes with frequency counts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-marvin-marvin-analysis"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "import",
+      "scope_notes": "Custom data import may require a developer.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-marvin-integrations"
+      ],
+      "name": "Import API"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-marvin-mcp-write"
+      ],
+      "name": "MCP-compatible clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Collecting consent mid-interview can leave incomplete sessions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-marvin-interview-practice"
+      ]
+    },
+    {
+      "description": "MCP can create studies but cannot record meetings.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-marvin-mcp-write"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Developer support may be needed for custom API imports.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-marvin-integrations"
+      ]
+    },
+    {
+      "requirement": "Prepare objectives, discussion guide and realistic session duration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-marvin-interview-practice"
+      ]
+    },
+    {
+      "requirement": "Explicitly grant write permissions; existing connectors may need reconnection.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-marvin-mcp-write"
+      ]
+    }
+  ],
+  "primary_category": "research_repository",
+  "mark": {
+    "asset_id": "marvin--logo-057589ebe08e",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "057589ebe08e7caf5b8602a656e3d5554b800d7d96d5e705da210f9d55c5ecad",
+    "width": 1001,
+    "height": 280,
+    "file": "marvin.webp",
+    "source_page_url": "https://heymarvin.com/",
+    "source_url": "https://cdn.prod.website-files.com/69413b330f3775fbe4358495/69413b330f3775fbe435859f_Marvin%20Logo%20in%20color_SVG.webp"
+  }
+}

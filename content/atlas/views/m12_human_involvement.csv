@@ -1,0 +1,246 @@
+tool_id,name,product_status,documented_automation_levels,human_work,ai_task_count,conventional_task_count
+aaru,Aaru,active,human_supervised,Define study; review outputs.,4,0
+affectiva,Affectiva,active,unknown,"Define the research question, check inputs and review the output.",2,0
+aha-discovery,Aha! Discovery,active,human_supervised,Review source evidence and interpretation.,2,3
+airops,AirOps,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,3
+airparser,Airparser,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",0,5
+alchemer,Alchemer,active,human_supervised,Review source evidence and interpretation.,3,1
+alphasense,AlphaSense,active,human_supervised,Review source evidence and interpretation.,2,1
+amplitude,Amplitude,active,human_supervised,Review source evidence and interpretation.,0,3
+answerthis,AnswerThis,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,2,2
+anypicker,AnyPicker,unknown,unknown,"Define the research question, check inputs and review the output.",0,1
+applitools,Applitools,active,human_supervised,Review scope and evidence.,1,0
+argilla,Argilla,active,manual; human_supervised; assistive,Researcher defines scope and reviews outputs.,0,3
+arize-phoenix,Arize Phoenix,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,2,2
+ask-rally,Ask Rally,active,human_supervised; manual,Define study; review outputs.,3,1
+askable,Askable,active,human_supervised; manual; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",9,12
+atlas-ti,ATLAS.ti,active,human_supervised,"Researcher defines scope, reviews evidence and interprets results.",3,0
+atlassian-rovo,Atlassian Rovo,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,3,1
+attention-insight,Attention Insight,active,human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,1
+aurelius,Aurelius,active,assistive; manual; human_supervised; unknown,"Configure access, preserve source context and inspect linked evidence.; Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,8
+axe-devtools,axe DevTools,active,human_supervised,Review scope and evidence.,1,0
+baseplate,Baseplate (LLM backend),unknown,unknown,"Define the research question, check inputs and review the output.",1,0
+behavly,Behavly,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,1
+blok,Blok,unknown,unknown,unknown,0,0
+bolt-intelligence,Bolt Intelligence,active,human_supervised; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",14,1
+boltchatai,BoltChatAI,discontinued,unknown,unknown,0,0
+braintrust,Braintrust,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,3,2
+browse-ai,Browse AI,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,2
+canny,Canny,active,human_supervised,Review source evidence and interpretation.,3,1
+cbinsights,CB Insights,active,human_supervised,Review source evidence and interpretation.,3,0
+chatgpt,ChatGPT,active,human_supervised; assistive; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",6,6
+chattermill,Chattermill,active,human_supervised,Review source evidence and interpretation.,4,2
+chattydocs,ChattyDocs,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,6
+claude,Claude,active,human_supervised; assistive; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,4
+clickup,ClickUp,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,1
+coefficient,Coefficient,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,2
+coframe,Coframe,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,0
+coloop,CoLoop,active,human_supervised; unknown,"Review linked evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,6
+condens,Condens,active,human_supervised; assistive; unknown,"Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",6,5
+confident-ai,Confident AI,active,human_supervised,Researcher defines scope and reviews outputs.,2,1
+connected-papers,Connected Papers,active,human_supervised,Researcher defines scope and reviews outputs.,0,0
+consensus,Consensus,active,human_supervised; assistive; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",6,4
+contentsquare,Contentsquare,active,human_supervised; assistive; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,3
+conveo,Conveo,active,human_supervised; manual; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",13,7
+cookiy,Cookiy AI,active,human_supervised; manual,Define study; review outputs.,2,3
+crayon,Crayon,active,human_supervised,Review source evidence and interpretation.,2,0
+crazy-egg,Crazy Egg,active,assistive; human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,3
+deepeval,DeepEval,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,2,1
+defog,Defog,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,2
+delve,Delve,active,human_supervised; manual,"Researcher defines scope, reviews evidence and interprets results.; Researcher configures and conducts the research activity.",3,2
+descript,Descript,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,2
+dify,Dify,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,2,2
+dig-one,Dig One,active,manual; human_supervised,Define study; review outputs.,5,3
+discuss,Discuss,active,manual; human_supervised; assistive,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.",5,3
+dovetail,Dovetail,active,assistive; human_supervised; unknown,"Configure access, preserve source context and inspect linked evidence.; Researcher defines scope, reviews evidence and interprets results.; Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",14,6
+dscout,Dscout,active,human_supervised; assistive; manual; unknown,"Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.; Researcher configures and conducts the research activity.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",10,6
+dualo,Dualo,active,human_supervised,"Researcher defines scope, reviews evidence and interprets results.",2,0
+electric-twin,Electric Twin,active,human_supervised; manual,Define study; review outputs.,2,1
+elicit,Elicit,active,human_supervised; assistive; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,9
+enjoyhq,EnjoyHQ,unknown,assistive; manual,"Configure access, preserve source context and inspect linked evidence.; Researcher configures and conducts the research activity.",0,2
+enterpret,Enterpret,active,human_supervised,Review source evidence and interpretation.,5,3
+essense,Essense.io,acquired,unknown,unknown,0,0
+ethos,EthOS,active,human_supervised; assistive,"Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.",3,1
+evidenza,Evidenza,active,human_supervised,Define study; review outputs.,3,0
+eyequant,EyeQuant,active,human_supervised,Review scope and evidence.,1,0
+fastuna,Fastuna,active,manual; human_supervised,Define study; review outputs.,1,2
+fibery,Fibery,active,human_supervised,Review source evidence and interpretation.,3,2
+figjam,FigJam,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,0
+fillout,Fillout,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,4
+fireflies,Fireflies.ai,active,human_supervised; unknown,"Review source evidence and interpretation.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",8,4
+flowise,Flowise,discontinued,unknown,unknown,0,0
+flowpoint,Flowpoint,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,3
+forsta,Forsta Research HX,active,human_supervised,"Researcher defines scope, reviews evidence and interprets results.",4,0
+fuel-cycle,Fuel Cycle,active,manual; human_supervised; assistive,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.",3,5
+fullstory,Fullstory,active,human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,0
+gemini,Gemini,active,human_supervised; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,4
+notebooklm,Gemini Notebook (formerly NotebookLM),active,human_supervised; assistive; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",8,4
+genagents,genagents,active,human_supervised; manual,Define study; review outputs.,2,1
+genei,Genei,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,4
+getwhy,GetWhy,active,human_supervised; manual; unknown,"Senior researcher reviews design, monitors sessions and validates synthesis.; Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",14,8
+giskard,Giskard,active,human_supervised,Researcher defines scope and reviews outputs.,2,1
+glaut,Glaut,active,human_supervised; manual,Define study; review outputs.,3,2
+glean,Glean,active,human_supervised; assistive; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,2
+glimpse-trends,Glimpse (trend discovery),active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,0
+google-analytics,Google Analytics,active,human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,0
+google-cloud-automl,Google Cloud AutoML,active,unknown,"Define the research question, check inputs and review the output.",1,1
+google-forms,Google Forms,active,unknown,"Define the research question, check inputs and review the output.",1,1
+grain,Grain,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",6,5
+granola,Granola,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,4
+great-question,Great Question,active,manual; assistive; human_supervised; unknown,"Researcher configures and conducts the research activity.; Configure access, preserve source context and inspect linked evidence.; Researcher defines scope, reviews evidence and interprets results.; Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,9
+gummysearch,GummySearch,winding_down,unknown,unknown,0,0
+guru,Guru,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,3,2
+heap,Heap,acquired,assistive; human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,3
+hex,Hex,active,human_supervised,Review source evidence and interpretation.,2,2
+hotjar,Hotjar,renamed,assistive,Review scope and evidence.,0,2
+humanish,humanish,active,human_supervised; manual,Define study; review outputs.,1,1
+humanloop,Humanloop,winding_down,unknown,unknown,0,0
+inca,inca,active,manual; human_supervised,Define study; review outputs.,4,2
+incling,incling,active,human_supervised; manual,"Researcher defines scope, reviews evidence and interprets results.; Researcher configures and conducts the research activity.",3,4
+indeemo,Indeemo,active,manual; human_supervised; assistive,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.",4,3
+inquisight,InquiSight,active,human_supervised,Define study; review outputs.,1,0
+insight7,Insight7,active,human_supervised,"Researcher defines scope, reviews evidence and interprets results.",2,0
+inspect-ai,Inspect AI,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,2,2
+intellibase,Intellibase,unknown,unknown,unknown,0,0
+involve-me,involve.me,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,3
+iris-ai,Iris.ai RSpace,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,2,2
+itracks,itracks,active,human_supervised; manual,"Researcher defines scope, reviews evidence and interprets results.; Researcher configures and conducts the research activity.",3,4
+jira-product-discovery,Jira Product Discovery,active,human_supervised,Review source evidence and interpretation.,1,1
+jotform,Jotform,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,2
+julius,Julius AI,active,human_supervised,Review source evidence and interpretation.,2,0
+kameleoon,Kameleoon,active,human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",6,3
+kapiche,Kapiche,active,human_supervised,Review source evidence and interpretation.,2,0
+kardsort,kardSort,active,assistive; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,5
+keenious,Keenious,active,human_supervised,Researcher defines scope and reviews outputs.,3,0
+klue,Klue,active,human_supervised,Review source evidence and interpretation.,2,0
+knit,Knit,active,human_supervised; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",9,3
+kraftful,Kraftful,acquired,unknown,unknown,0,0
+label-studio,Label Studio,active,human_supervised; manual,Researcher defines scope and reviews outputs.,1,3
+langfuse,Langfuse,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,3,2
+langsmith,LangSmith,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,3,2
+lateral,Lateral,discontinued,unknown,unknown,0,0
+lexalytics,Lexalytics,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,3
+lifedata,LifeData,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",0,6
+listen-labs,Listen Labs,acquired,human_supervised; manual; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",17,8
+litmaps,Litmaps,active,human_supervised,Researcher defines scope and reviews outputs.,0,1
+livesession,LiveSession,active,assistive; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",0,5
+lookback,Lookback,active,manual; human_supervised; assistive; unknown,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",6,6
+loom,Loom AI,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,1
+loop11,Loop11,active,assistive; human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,7
+looppanel,Looppanel,active,human_supervised; manual; assistive; unknown,"Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,4
+lyssna,Lyssna,active,manual; assistive; human_supervised; unknown,"Researcher configures and conducts the research activity.; Configure access, preserve source context and inspect linked evidence.; Researcher defines scope, reviews evidence and interprets results.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,11
+magai,Magai,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,4
+marvin,Marvin,active,assistive; human_supervised; unknown,"Configure access, preserve source context and inspect linked evidence.; Researcher defines scope, reviews evidence and interprets results.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",9,2
+maxqda,MAXQDA,active,human_supervised; assistive,"Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.",4,1
+maze,Maze,active,manual; human_supervised; assistive; unknown,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,8
+mem,Mem,winding_down,human_supervised,Researcher supplies source material and checks the output.,1,1
+microsoft-365-copilot,Microsoft 365 Copilot,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,3,2
+miro,Miro,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,6
+mixpanel,Mixpanel,active,human_supervised,Review source evidence and interpretation.,0,3
+monkeylearn,MonkeyLearn,acquired,unknown,unknown,0,0
+mouseflow,Mouseflow,active,human_supervised; assistive; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,3
+n8n,n8n,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,1,1
+narrative-bi,Narrative BI,acquired,unknown,unknown,0,0
+neurons-ai,Neurons AI,active,human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,3
+notably,Notably,unknown,unknown,unknown,0,0
+notion-ai,Notion AI,active,human_supervised; unknown,"Select sources; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,1
+nvivo,NVivo,active,human_supervised,"Researcher defines scope, reviews evidence and interprets results.",2,0
+odaptos,Odaptos,active,assistive; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,4
+omniconvert-commander,Omniconvert Commander,active,assistive; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,4
+omniconvert-explore,Omniconvert Explore,active,assistive; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,4
+onyx,Onyx,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,3,3
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,unknown,unknown,0,0
+openai-evals,OpenAI Evals open-source framework,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,2,1
+opinly,Opinly,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,2
+optimal-workshop,Optimal,active,manual; human_supervised; assistive,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.",2,5
+otter,Otter.ai,active,human_supervised; unknown,"Review source evidence and interpretation.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,7
+outset,Outset,active,human_supervised; manual; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",12,8
+overheard,Overheard,active,human_supervised; manual,Define study; review outputs.,1,1
+panoplai,Panoplai,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,2
+paperform,Paperform,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,4
+papertalk,PaperTalk.io,unknown,unknown,unknown,0,0
+parse,Parse.dev,unknown,unknown,unknown,0,0
+pendo,Pendo,active,human_supervised,Review source evidence and interpretation.,1,2
+perplexity,Perplexity,active,human_supervised; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,6
+personadeck,Personadeck,unknown,unknown,unknown,0,0
+perspective-ai,Perspective AI,active,human_supervised; manual,Define study; review outputs.,4,3
+posthog,PostHog,active,human_supervised,Review source evidence and interpretation.,1,2
+poth-labs,Poth Labs,active,human_supervised; manual,Define study; review outputs.,5,1
+productboard,Productboard,active,human_supervised; unknown,"Review source evidence and interpretation.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",10,3
+prolific,Prolific,active,manual; human_supervised; assistive,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.",1,6
+promptfoo,Promptfoo,active,human_supervised,Researcher defines scope and reviews outputs.,4,0
+qoqo,QoQo,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,1
+quals-ai,Quals.ai,active,human_supervised; manual,Define study; review outputs.,1,5
+qualtrics,Qualtrics,active,human_supervised; unknown,"Review source evidence and interpretation.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,13
+quantilope,quantilope,active,human_supervised; manual,Define study; review outputs.,5,3
+questionpro,QuestionPro,active,human_supervised,Review source evidence and interpretation.,2,1
+quirkos,Quirkos,active,manual; human_supervised,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.",1,1
+artificial-societies,Radiant by Artificial Societies,active,human_supervised; manual,Define study; review outputs.,3,1
+ragas,Ragas,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,3,1
+read-ai,Read AI,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,3
+recollective,Recollective,active,manual; human_supervised,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.",4,2
+remesh,Remesh,active,manual; human_supervised; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,9
+researchrabbit,ResearchRabbit,active,human_supervised; assistive; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,6
+respondent,Respondent,active,manual; human_supervised; unknown,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",6,7
+roast-my-web,Roast My Web,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,2
+rows,Rows,acquired,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,5
+sana-agents,Sana Agents,acquired,human_supervised,Researcher defines scope and reviews outputs.,2,0
+academicid,SapienAI (AcademicID),active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,3
+scholarcy,Scholarcy,active,human_supervised; assistive,Researcher defines scope and reviews outputs.,1,2
+scispace,SciSpace,active,human_supervised; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,4
+scite,Scite,active,human_supervised; assistive; unknown,"Researcher defines scope and reviews outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,4
+sensible,Sensible,active,unknown,"Define the research question, check inputs and review the output.",0,2
+sheetai,SheetAI,active,unknown,"Define the research question, check inputs and review the output.",2,0
+shrota-ai,Shrota AI,active,human_supervised,Define study; review outputs.,1,0
+simile,Simile,active,human_supervised,Define study; review outputs.,4,0
+smartlook,Smartlook,winding_down,assistive,Review scope and evidence.,0,2
+speak-ai,Speak AI,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",8,3
+sprig,Sprig,active,human_supervised; manual,Define study; review outputs.,4,1
+statista,Statista,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,1
+strella,Strella,active,human_supervised; manual; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",10,8
+surveylegend,SurveyLegend,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",0,7
+surveymonkey,SurveyMonkey,active,human_supervised; unknown,"Review source evidence and interpretation.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,6
+survicate,Survicate,active,human_supervised,Review source evidence and interpretation.,1,1
+synthetic-humans,Synthetic Humans,active,human_supervised,Define study; review outputs.,2,0
+synthetic-users,Synthetic Users,active,human_supervised; manual,Define study; review outputs.,4,2
+syntheticusers-io,Synthetic Users (.io developer tool),active,human_supervised; manual,Define study; review outputs.,2,1
+tableau,Tableau,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,0
+tavily,Tavily,acquired,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,4
+tellet,Tellet,active,human_supervised; manual; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,5
+testbirds,Testbirds,active,assistive; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,3
+tetra-insights,Tetra Insights,active,human_supervised,"Researcher defines scope, reviews evidence and interprets results.",2,0
+thematic,Thematic,active,human_supervised,Review source evidence and interpretation.,4,3
+tldr-this,TLDR This,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,1
+tomat,Tomat,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,1
+trymata,Trymata,active,manual; human_supervised,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.",1,2
+typeform,Typeform,active,human_supervised,Review source evidence and interpretation.,3,2
+unbounce,Unbounce,active,human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",1,1
+undermind,Undermind,active,human_supervised,Researcher defines scope and reviews outputs.,2,1
+upsiide,Upsiide,unknown,unknown,unknown,0,0
+useberry,Useberry,active,assistive; human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,6
+user-evaluation,User Evaluation,active,human_supervised; unknown,"Researcher supplies source material and checks the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",7,7
+user-interviews,User Interviews,active,human_supervised; manual; assistive; unknown,"Researcher configures and conducts the research activity.; Configure access, preserve source context and inspect linked evidence.; Researcher defines scope, reviews evidence and interprets results.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",3,9
+userbrain,Userbrain,active,manual; human_supervised; assistive,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.",1,5
+userdoc,Userdoc,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",5,0
+userlytics,Userlytics,active,manual; human_supervised,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.",2,5
+userninjas,UserNinjas,active,human_supervised; manual,Define study; review outputs.,3,2
+userology,Userology,active,human_supervised,Define study; review outputs.,4,0
+userpeek,UserPeek,unknown,unknown,unknown,0,0
+usertest-pro,UserTest Pro,active,human_supervised,Define study; review outputs.,1,0
+usertesting,UserTesting,active,manual; human_supervised; assistive; unknown,"Researcher configures and conducts the research activity.; Researcher defines scope, reviews evidence and interprets results.; Configure access, preserve source context and inspect linked evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",8,9
+userzoom,UserZoom,acquired,manual,Researcher configures and conducts the research activity.,0,2
+uxia,Uxia,active,human_supervised; manual,Define study; review outputs.,5,3
+uxsniff,UXsniff,active,unknown,"Define the research question, check inputs and review the output.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",2,3
+uxtweak,UXtweak,active,unknown,unknown,0,0
+versive,Versive,active,human_supervised; manual,Define study; review outputs.,5,7
+viable,Viable (Ask Viable),unknown,unknown,unknown,0,0
+visualeyes,VisualEyes,discontinued,unknown,unknown,0,0
+voicepanel,Voicepanel,active,human_supervised; manual; unknown,"Define study; review outputs.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",9,7
+wave,WAVE,active,assistive,Review scope and evidence.,0,1
+webhound,Webhound,discontinued,human_supervised; assistive,Researcher defines scope and reviews outputs.,2,3
+ween-ai,Ween.ai,unknown,unknown,unknown,0,0
+weave,Weights & Biases Weave,active,human_supervised,Researcher defines scope and reviews outputs.,2,1
+vwo,Wingify (formerly VWO),renamed,assistive; human_supervised; unknown,"Review scope and evidence.; Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",4,5
+yasna,Yasna,active,human_supervised; manual,Define study; review outputs.,4,2
+yazi,Yazi,active,human_supervised; manual,Define study; review outputs.,4,4
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,human_supervised; manual; autonomous,Define study; review outputs.,3,3

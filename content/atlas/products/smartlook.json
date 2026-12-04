@@ -1,0 +1,173 @@
+{
+  "tool_id": "smartlook",
+  "name": "Smartlook",
+  "description": "Website and mobile behavior analytics entering an announced shutdown schedule.",
+  "scope": "adjacent",
+  "ai_class": "unknown",
+  "product_status": "winding_down",
+  "research_level": "profiled",
+  "ownership_notes": "Cisco subsidiary; selected functionality continues in Splunk Digital Experience Analytics.",
+  "verification_gaps": [
+    "AI functions of the Splunk successor are not attributed to Smartlook.",
+    "Legacy contract limits require customer-specific review."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.smartlook.com/",
+  "identity_sources": [
+    "r2-behavior-smartlook-terms",
+    "r2-behavior-smartlook-wind-down"
+  ],
+  "description_sources": [
+    "r2-behavior-smartlook-wind-down"
+  ],
+  "product_status_sources": [
+    "r2-behavior-smartlook-wind-down"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "observed_heatmaps",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Legacy click and scroll aggregation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    },
+    {
+      "capability_id": "session_replay",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Legacy captured-session playback.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "smartlook--crashes",
+      "name": "Crash reports",
+      "description": "Connects crashes to preceding session behavior.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    },
+    {
+      "feature_id": "smartlook--events",
+      "name": "Events",
+      "description": "Counts actions and filters recordings.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    },
+    {
+      "feature_id": "smartlook--flows",
+      "name": "Behavior Flows",
+      "description": "Shows paths through websites and apps.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    },
+    {
+      "feature_id": "smartlook--funnels",
+      "name": "Funnels",
+      "description": "Connects funnel drop-offs to recordings.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    },
+    {
+      "feature_id": "smartlook--heatmaps",
+      "name": "Heatmaps",
+      "description": "Aggregates observed clicks and scrolling.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    },
+    {
+      "feature_id": "smartlook--recordings",
+      "name": "Session recordings",
+      "description": "Replays captured web and mobile sessions.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Subscriptions and historical data do not automatically migrate to the Splunk successor.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    },
+    {
+      "description": "Sales ended 2026-05-31; renewals ended 2026-08-31. Paid support ends 2027-08-31; platform and data deletion 2027-09-30.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Export retained data before subscription expiry or shutdown.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-smartlook-wind-down"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "smartlook--logo-810e3e5d6fc0",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "810e3e5d6fc01c3852654fd0b9f391ace742bb887e8d53432a08bea8c9803691",
+    "width": 1920,
+    "height": 324,
+    "file": "smartlook.svg",
+    "source_page_url": "https://www.smartlook.com/",
+    "source_url": "https://www.smartlook.com/wp-content/uploads/2022/03/logo.svg"
+  }
+}

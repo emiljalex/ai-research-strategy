@@ -1,0 +1,120 @@
+{
+  "tool_id": "simile",
+  "name": "Simile",
+  "description": "Human-behavior simulation platform for exploring customer, employee and population responses to proposed decisions.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Public pricing and commercial minimums",
+    "Exports, API, MCP and named integrations",
+    "Enterprise certifications and training terms for customer data",
+    "Independent current-product performance"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.simile.com",
+  "identity_sources": [
+    "ainative-simile-home",
+    "ainative-simile-privacy"
+  ],
+  "description_sources": [
+    "ainative-simile-home"
+  ],
+  "product_status_sources": [
+    "ainative-simile-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "agent_simulation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Simulate responses to changed prices, offers or communications.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-simile-home"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Compare product or proposition scenarios with simulated audiences.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-simile-home"
+      ]
+    },
+    {
+      "capability_id": "decision_support",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Explore modeled consequences of candidate decisions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-simile-home"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Construct populations grounded in proprietary human data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-simile-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Vendor reports validation and confidence estimates, but their transfer to a new decision domain is not independently established here.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-simile-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Specify audience and scenario; custom models can use customer data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-simile-home"
+      ]
+    }
+  ],
+  "primary_category": "synthetic_research",
+  "mark": {
+    "asset_id": "simile--logo-4d54e6c14e5f",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "4d54e6c14e5f6b1d414d4242d01faaf6de2f903d2876fc289959827420e300a8",
+    "width": 1992,
+    "height": 562,
+    "file": "simile.webp",
+    "source_page_url": "https://www.simile.com",
+    "source_url": "https://www.simile.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsimile-primary-wordmark.2f06bljb98t5o.png&w=3840&q=75"
+  }
+}

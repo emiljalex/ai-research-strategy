@@ -1,0 +1,369 @@
+{
+  "tool_id": "knit",
+  "name": "Knit",
+  "description": "Research service and platform combining dedicated researchers with AI-assisted survey creation, qualitative video, quantitative analysis and reporting.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Current pricing structure",
+    "SOC 2/ISO scope",
+    "API and native integrations",
+    "Raw data export and AI-model processing terms"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://goknit.com",
+  "identity_sources": [
+    "ainative-knit-capabilities",
+    "ainative-knit-privacy"
+  ],
+  "description_sources": [
+    "ainative-knit-capabilities"
+  ],
+  "product_status_sources": [
+    "ainative-knit-capabilities"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "research_suite"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI-moderated video questions integrated with research studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-knit-moderation"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Share. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "capability_id": "hypothesis_development",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Scoping. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "capability_id": "mixed_methods",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Qualitative and quantitative research can share a study; joint analytical integration not established.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-knit-moderation"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Bring an audience or use supplied global respondent network.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-knit-capabilities"
+      ]
+    },
+    {
+      "capability_id": "problem_framing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Researcher-led scoping produces objectives and hypotheses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-knit-capabilities"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Analysis Plan, Analysis, Data Explorer. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Branded reports and editable presentation exports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-knit-capabilities"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Share. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Research Brief, Analysis Plan. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI questionnaire draft based on researcher-led research brief.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-knit-capabilities"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "knit--ai-moderated-video-questions",
+      "name": "AI-Moderated Video Questions",
+      "description": "Embeds adaptive video questioning within quantitative studies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-video"
+      ]
+    },
+    {
+      "feature_id": "knit--analysis",
+      "name": "Analysis",
+      "description": "Analyzes quantitative responses alongside qualitative themes and videos.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "feature_id": "knit--analysis-plan",
+      "name": "Analysis Plan",
+      "description": "Defines planned cohorts, cuts and analytical questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "feature_id": "knit--data-explorer",
+      "parent_feature_id": "knit--analysis",
+      "name": "Data Explorer",
+      "description": "Supports further exploration of analyzed study data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "feature_id": "knit--fielding",
+      "name": "Fielding",
+      "description": "Manages supplied audiences or panel recruitment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "feature_id": "knit--questionnaire",
+      "name": "Questionnaire",
+      "description": "Drafts survey questions using briefs and past research.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "feature_id": "knit--report",
+      "name": "Report",
+      "description": "Generates branded reports with charts and research takeaways.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "feature_id": "knit--research-brief",
+      "parent_feature_id": "knit--scoping",
+      "name": "Research Brief",
+      "description": "Documents objectives, hypotheses and expected deliverables.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "feature_id": "knit--scoping",
+      "name": "Scoping",
+      "description": "Combines researcher briefing with AI-generated research context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    },
+    {
+      "feature_id": "knit--share",
+      "name": "Share",
+      "description": "Exports research reports or summarized stakeholder memos.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-knit-capabilities"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "scope_notes": "Export destination documented; direct account integration unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-knit-capabilities"
+      ],
+      "name": "Google Slides"
+    },
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-knit-capabilities"
+      ],
+      "name": "Microsoft PowerPoint"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Current offering is researcher-led service plus platform; unassisted self-serve entitlements not established.",
+      "claim_status": "unknown",
+      "sources": [
+        "ainative-knit-capabilities"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Dedicated researcher and client collaborate on scoping and final questionnaire.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-knit-capabilities"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "knit--logo-2eed907c95cd",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "2eed907c95cd6f0b7fef9f11829a175da2e8612eaab34e36339c8325d4f88b54",
+    "width": 800,
+    "height": 346,
+    "file": "knit.svg",
+    "source_page_url": "https://goknit.com",
+    "source_url": "https://goknit.com"
+  }
+}

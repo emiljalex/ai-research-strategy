@@ -1,0 +1,191 @@
+{
+  "tool_id": "quantilope",
+  "name": "quantilope",
+  "description": "Consumer research platform with automated quantitative methods, the quinn AI assistant and inColor video analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Currency and contract minimums",
+    "Recruitment/incentive rates",
+    "Current certificate and AI subprocessor/training terms",
+    "AI-generated facial-emotion validity, not endorsed here"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.quantilope.com",
+  "identity_sources": [
+    "ainative-quantilope-pricing",
+    "ainative-quantilope-privacy"
+  ],
+  "description_sources": [
+    "ainative-quantilope-pricing"
+  ],
+  "product_status_sources": [
+    "ainative-quantilope-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_suite"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Enterprise API integrations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quantilope-pricing"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Video showreel deliverables.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quantilope-incolor"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Quantitative concepts and pricing research.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quantilope-pricing"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Automated significance testing and advanced methods.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quantilope-pricing"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "quinn-generated chart headlines and summaries.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quantilope-indexed-pricing"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "inColor analyzes response sentiment.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quantilope-incolor"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "quinn suggests survey inputs.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quantilope-indexed-pricing"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "inColor transcribes video responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quantilope-incolor"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-quantilope-pricing"
+      ],
+      "name": "Custom applications"
+    },
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-quantilope-pricing"
+      ],
+      "name": "Microsoft PowerPoint"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Method availability differs by plan; conjoint and segmentation are Enterprise-listed.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-quantilope-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Select research methods and a suitable sample before fielding.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-quantilope-pricing"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "quantilope--logo-1f142ab94652",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "1f142ab94652a2c9d6af7ab9ab36d302ba11fdf4e4e10c71dcfae8d21e78974b",
+    "width": 142,
+    "height": 25,
+    "file": "quantilope.webp",
+    "source_page_url": "https://www.quantilope.com",
+    "source_url": "https://www.quantilope.com/hs-fs/hubfs/hb-theme-update-2023/logos/quantilope%20logo.png?width=142&height=26&name=quantilope%20logo.png"
+  }
+}

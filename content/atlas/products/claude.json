@@ -1,0 +1,417 @@
+{
+  "tool_id": "claude",
+  "name": "Claude",
+  "description": "General AI assistant with multi-source research, document work, coding and connected tools.",
+  "scope": "general_purpose",
+  "ai_class": "general_purpose",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify consumer data training settings and file export details.",
+    "Obtain certification reports and exact residency conditions.",
+    "Claude Science is a separate beta desktop experience captured here under the Claude family; consider a separate product record if deeper coverage warrants it."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://claude.com",
+  "identity_sources": [
+    "knowledge-claude-pricing",
+    "knowledge-claude-research"
+  ],
+  "description_sources": [
+    "knowledge-claude-research"
+  ],
+  "product_status_sources": [
+    "knowledge-claude-research"
+  ],
+  "license_sources": [],
+  "categories": [
+    "general_ai",
+    "literature_research",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Project knowledge. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-claude-projects"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Research can search enabled connected tools.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-claude-research"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Iterative web searches; scholarly completeness not established.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-claude-research"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Remote MCP connectors extend accessible tools.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-claude-mcp"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Data. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-claude-artifacts"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Research results synthesized into responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-claude-research"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Projects. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-claude-projects"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Collaboration and sharing, Docs. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-claude-artifacts",
+        "r2-baseline-knowledge-claude-projects"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Connected tools can read and act with granted permissions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-claude-mcp"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "claude--artifact-data",
+      "parent_feature_id": "claude--artifacts",
+      "name": "Data",
+      "description": "Builds data stories and dashboards with inspectable chart queries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid plans",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-artifacts"
+      ]
+    },
+    {
+      "feature_id": "claude--artifact-docs",
+      "parent_feature_id": "claude--artifacts",
+      "name": "Docs",
+      "description": "Creates collaborative documents from conversation context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-artifacts"
+      ]
+    },
+    {
+      "feature_id": "claude--artifact-sheets",
+      "parent_feature_id": "claude--artifacts",
+      "name": "Sheets",
+      "description": "Builds and edits spreadsheets with formulas across tabs.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "plan_scope": "Paid plans",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-artifacts"
+      ]
+    },
+    {
+      "feature_id": "claude--artifact-slides",
+      "parent_feature_id": "claude--artifacts",
+      "name": "Slides",
+      "description": "Creates and edits presentations from notes or reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-artifacts"
+      ]
+    },
+    {
+      "feature_id": "claude--artifact-whiteboards",
+      "parent_feature_id": "claude--artifacts",
+      "name": "Whiteboards",
+      "description": "Supports shared visual exploration with Claude and collaborators.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "plan_scope": "Paid plans",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-artifacts"
+      ]
+    },
+    {
+      "feature_id": "claude--artifacts",
+      "name": "Artifacts",
+      "description": "Creates editable documents, presentations, dashboards and small tools.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-artifacts"
+      ]
+    },
+    {
+      "feature_id": "claude--new-projects-beta",
+      "parent_feature_id": "claude--projects",
+      "name": "The new version of projects (beta)",
+      "description": "Runs parallel cloud threads with shared project context.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "plan_scope": "Selected Pro, Max and Ultra users",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-projects"
+      ]
+    },
+    {
+      "feature_id": "claude--project-knowledge",
+      "parent_feature_id": "claude--projects",
+      "name": "Project knowledge",
+      "description": "Stores uploaded context for project conversations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-projects"
+      ]
+    },
+    {
+      "feature_id": "claude--project-rag",
+      "parent_feature_id": "claude--projects",
+      "name": "Enhanced project knowledge with RAG",
+      "description": "Retrieves relevant portions of larger project knowledge collections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid plans",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-projects"
+      ]
+    },
+    {
+      "feature_id": "claude--project-sharing",
+      "parent_feature_id": "claude--projects",
+      "name": "Collaboration and sharing",
+      "description": "Shares project knowledge with defined view or edit permissions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Team and Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-projects"
+      ]
+    },
+    {
+      "feature_id": "claude--projects",
+      "name": "Projects",
+      "description": "Organizes conversations with a shared knowledge base.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-projects"
+      ]
+    },
+    {
+      "feature_id": "claude--research",
+      "name": "Research",
+      "description": "Performs iterative research across web and enabled connectors.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid plans",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-research"
+      ]
+    },
+    {
+      "feature_id": "claude--science",
+      "name": "Claude Science",
+      "description": "Runs research code and preserves versioned analysis outputs.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "plan_scope": "Paid plans",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-science"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Gmail, Google Calendar and Google Docs sources.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-claude-research"
+      ],
+      "name": "Google Workspace"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "scope_notes": "Custom remote servers; not equivalent to vendor-built connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-claude-mcp"
+      ],
+      "name": "Remote MCP servers"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Research launched on mobile uses the web but silently skips connectors.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-claude-research"
+      ]
+    },
+    {
+      "description": "Research cannot use local MCP tools configured in Claude Desktop.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-claude-research"
+      ]
+    },
+    {
+      "description": "Custom remote connectors do not support the beta file-transfer feature.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-claude-mcp"
+      ]
+    },
+    {
+      "description": "Research can invoke enabled connector tools without approval for each invocation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-claude-research"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Team/Enterprise owners configure custom connectors before individual authentication.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-claude-mcp"
+      ]
+    },
+    {
+      "requirement": "Research requires a paid plan and web search enabled.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-claude-research"
+      ]
+    },
+    {
+      "requirement": "Remote custom servers must be reachable from Anthropic infrastructure on HTTPS port 443.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-claude-mcp"
+      ]
+    }
+  ],
+  "primary_category": "general_ai",
+  "mark": {
+    "asset_id": "claude--logo-19d1a4eedb2c",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "19d1a4eedb2cc6f70077b0a3434bf010bd502205fe3f8f990fedf7c619be3e23",
+    "width": 573,
+    "height": 125,
+    "file": "claude.svg",
+    "source_page_url": "https://claude.com",
+    "source_url": "https://claude.com"
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "tool_id": "lyssna",
+  "name": "Lyssna",
+  "description": "Research platform for usability and information architecture tests, surveys, interviews, participant recruitment and AI synthesis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Confirm Growth annual versus monthly contract price.",
+    "Verify current panel geographic coverage and full export schema."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.lyssna.com/",
+  "identity_sources": [
+    "core-lyssna-ai-policy",
+    "core-lyssna-pricing",
+    "core-lyssna-summaries"
+  ],
+  "description_sources": [
+    "core-lyssna-pricing"
+  ],
+  "product_status_sources": [
+    "core-lyssna-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "qualitative_analysis",
+    "recruitment",
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI follow-up questions. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-ai"
+      ]
+    },
+    {
+      "capability_id": "card_sorting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Open and closed card sorting.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lyssna-pricing"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Connected assistants query across studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lyssna-mcp"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: CSV exports. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Paid-plan read-only MCP. Current help documentation identifies MCP as Beta.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lyssna-mcp",
+        "r2-core-features-lyssna-lyssna-ai"
+      ]
+    },
+    {
+      "capability_id": "observed_heatmaps",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Click map, Heatmap. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Paid panel or self recruitment.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lyssna-pricing"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Tags bar chart, Tag responses for clearer insights. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Response filters, Agreement matrix, Steps funnel chart, Word cloud. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Collaborate with comments, Sharelinks. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Questionnaire studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lyssna-pricing"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI or researcher-written response summaries.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lyssna-summaries"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI transcription of uploaded or recorded sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lyssna-ai-policy"
+      ]
+    },
+    {
+      "capability_id": "tree_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Information architecture evaluation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lyssna-pricing"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Prototype, live website, mobile and first-click tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lyssna-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "lyssna--agreement-matrix",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Agreement matrix",
+      "description": "Visualizes consistency among participant selections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--ai-followups",
+      "parent_feature_id": "lyssna--research-ai",
+      "name": "AI follow-up questions",
+      "description": "Requests elaboration on insufficient participant answers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-ai"
+      ]
+    },
+    {
+      "feature_id": "lyssna--ai-recruit",
+      "parent_feature_id": "lyssna--research-ai",
+      "name": "AI recruit",
+      "description": "Recommends demographic filters for participant recruitment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-ai"
+      ]
+    },
+    {
+      "feature_id": "lyssna--analysis",
+      "name": "Analysis",
+      "description": "Organizes response summaries, filters and visual reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--click-map",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Click map",
+      "description": "Displays recorded clicks on test stimuli.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--comments",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Collaborate with comments",
+      "description": "Adds comments and teammate mentions during review.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--csv-export",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "CSV exports",
+      "description": "Downloads response data for external analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--filters",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Response filters",
+      "description": "Combines demographic, response and recruitment-source filters.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--heatmap",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Heatmap",
+      "description": "Visualizes concentrations in recorded test interactions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--mcp",
+      "name": "Lyssna MCP Server",
+      "description": "Exposes unmoderated study results to connected AI clients.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-ai"
+      ]
+    },
+    {
+      "feature_id": "lyssna--research-ai",
+      "name": "Research AI",
+      "description": "Groups AI support for recruitment, collection and analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-ai"
+      ]
+    },
+    {
+      "feature_id": "lyssna--response-tags",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Tag responses for clearer insights",
+      "description": "Applies researcher-created tags individually or in bulk.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--sharelinks",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Sharelinks",
+      "description": "Shares read-only results without recipient login.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--steps-funnel",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Steps funnel chart",
+      "description": "Shows task progression, completion and drop-off.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--synthesize",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Synthesize",
+      "description": "Generates editable summaries of open-text responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-ai",
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--tags-chart",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Tags bar chart",
+      "description": "Displays frequencies of tagged response themes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--transcriptions",
+      "parent_feature_id": "lyssna--research-ai",
+      "name": "Transcriptions",
+      "description": "Transcribes research recordings for review.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-ai"
+      ]
+    },
+    {
+      "feature_id": "lyssna--visual-exports",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Visual exports",
+      "description": "Planned export of report charts for external presentations.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    },
+    {
+      "feature_id": "lyssna--word-cloud",
+      "parent_feature_id": "lyssna--analysis",
+      "name": "Word cloud",
+      "description": "Visualizes word frequency in participant responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lyssna-lyssna-analysis"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lyssna-mcp"
+      ],
+      "name": "MCP-compatible clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Automatic interview recording uploads.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lyssna-ai-policy"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [
+    {
+      "description": "MCP does not create or edit studies; Slack/Linear examples depend on separate connectors.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lyssna-mcp"
+      ]
+    },
+    {
+      "description": "AI question summaries use at most the first 1,000 responses.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lyssna-ai-policy"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Connect a paid Lyssna account to a compatible AI assistant.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lyssna-mcp"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "lyssna--logo-381a956055f3",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "381a956055f3ec3fc8f8d3ead7453f2b8491931155ea778881f260ec0f40f721",
+    "width": 163,
+    "height": 44,
+    "file": "lyssna.svg",
+    "source_page_url": "https://www.lyssna.com/",
+    "source_url": "https://www.lyssna.com/_astro/structured-data-logotype.V7C8WXRT.svg"
+  }
+}

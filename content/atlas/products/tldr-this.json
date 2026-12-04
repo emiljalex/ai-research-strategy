@@ -1,0 +1,196 @@
+{
+  "tool_id": "tldr-this",
+  "name": "TLDR This",
+  "description": "Article and document summarizer for first-pass reading, with metadata extraction and browser extensions.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Current paid-plan billing toggle and currency are not established; amounts deliberately omitted.",
+    "Resolve current versus v1 feature availability and legal ownership."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.tldrthis.com/",
+  "identity_sources": [
+    "r2-knowledge-tldr-this-home"
+  ],
+  "description_sources": [
+    "r2-knowledge-tldr-this-home"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-tldr-this-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Article Metadata Extraction, Upload file. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-tldr-this-home"
+      ]
+    },
+    {
+      "capability_id": "feature_extraction",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Important Keywords Detection. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-tldr-this-pricing-v1"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Article and document summarization.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-tldr-this-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "tldr-this--advanced-summaries",
+      "name": "Advanced AI Summaries",
+      "description": "Generates condensed summaries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tldr-this-pricing-v1"
+      ]
+    },
+    {
+      "feature_id": "tldr-this--basic-summaries",
+      "name": "Basic Summaries (Key Sentences)",
+      "description": "Produces extractive key-sentence summaries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tldr-this-pricing-v1"
+      ]
+    },
+    {
+      "feature_id": "tldr-this--browser-extensions",
+      "name": "Browser Extensions",
+      "description": "Summarizes the currently viewed webpage.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tldr-this-home"
+      ]
+    },
+    {
+      "feature_id": "tldr-this--distraction-free-reading",
+      "name": "Distraction and ad-free reading",
+      "description": "Removes visual clutter from article reading.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tldr-this-home"
+      ]
+    },
+    {
+      "feature_id": "tldr-this--keywords-detection",
+      "name": "Important Keywords Detection",
+      "description": "Identifies salient keywords.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tldr-this-pricing-v1"
+      ]
+    },
+    {
+      "feature_id": "tldr-this--metadata-extraction",
+      "name": "Article Metadata Extraction",
+      "description": "Collects author, date, title and related images.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tldr-this-home"
+      ]
+    },
+    {
+      "feature_id": "tldr-this--upload-file",
+      "name": "Upload file",
+      "description": "Accepts PDF and Word documents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tldr-this-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Summarization is not systematic evidence appraisal or an exhaustive literature search.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-tldr-this-home"
+      ]
+    },
+    {
+      "description": "Supported uploads are PDF, DOC and DOCX up to 25 MB.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tldr-this-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply an article URL, pasted text or supported document.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tldr-this-home"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "tldr-this--logo-061e808bae05",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "061e808bae051eeb8f4af9fc81c271d88f9c8a4915758b979af6ea9b05cb2456",
+    "width": 895,
+    "height": 345,
+    "file": "tldr-this.png",
+    "source_page_url": "https://www.tldrthis.com/",
+    "source_url": "https://www.tldrthis.com/logos/tldrthis.png",
+    "dark_background": true
+  }
+}

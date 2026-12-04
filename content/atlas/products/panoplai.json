@@ -1,0 +1,307 @@
+{
+  "tool_id": "panoplai",
+  "name": "Panoplai",
+  "description": "Research platform combining surveys, audience data exploration, digital twins and synthetic enrichment; formerly Glimpse.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Glimpse rebranded as Panoplai on 2025-03-04; distinct from meetglimpse.com.",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.panoplai.com/",
+  "identity_sources": [
+    "r2-root-panoplai-home",
+    "r2-root-panoplai-rebrand"
+  ],
+  "description_sources": [
+    "r2-root-panoplai-home",
+    "r2-root-panoplai-rebrand"
+  ],
+  "product_status_sources": [
+    "r2-root-panoplai-home",
+    "r2-root-panoplai-rebrand"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "surveys",
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Surveys & AI Moderation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Explore uploaded audience data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Discovery Data Upload. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "capability_id": "market_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Brand Trackers. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Simulation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Generative QuestionFlow. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Collect new survey evidence.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Create modeled segments from first-party evidence.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Plai, the research agent. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "panoplai--audience-segment-chat",
+      "name": "Audience Segment Chat",
+      "description": "Question modeled audience segments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "feature_id": "panoplai--brand-trackers",
+      "name": "Brand Trackers",
+      "description": "Monitor brand measures over time.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "feature_id": "panoplai--data-explorer",
+      "name": "Data Explorer",
+      "description": "Query and visualize research datasets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "feature_id": "panoplai--digital-twins",
+      "name": "Digital Twins",
+      "description": "Simulate audience segments from supplied data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "feature_id": "panoplai--discovery-data-upload",
+      "name": "Discovery Data Upload",
+      "description": "Ingest existing audience datasets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "feature_id": "panoplai--generative-questionflow",
+      "name": "Generative QuestionFlow",
+      "description": "Draft survey questions from objectives.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "feature_id": "panoplai--plai-the-research-agent",
+      "name": "Plai, the research agent",
+      "description": "Run research tasks conversationally.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "feature_id": "panoplai--simulation",
+      "name": "Simulation",
+      "description": "Explore modeled audience scenarios.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "feature_id": "panoplai--surveys-ai-moderation",
+      "name": "Surveys & AI Moderation",
+      "description": "Collect responses with AI-led questioning.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    },
+    {
+      "feature_id": "panoplai--synthetic-data",
+      "name": "Synthetic Data",
+      "description": "Generate modeled research data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-panoplai-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Homepage claims of hallucination-free output were not independently evaluated.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Validate modeled audience responses against held-out human evidence.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "synthetic_research",
+  "mark": {
+    "asset_id": "panoplai--logo-f0d21dbc5cd2",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "f0d21dbc5cd24b2a5d430e1a0fe0445613fc62becc439ce57f51577aa908a54d",
+    "width": 166,
+    "height": 46,
+    "file": "panoplai.svg",
+    "source_page_url": "https://www.panoplai.com/",
+    "source_url": "https://cdn.prod.website-files.com/67c0e7db9d992c68c72ef2ec/67c0e7db9d992c68c72ef55f_panoplai-navbar-logo.svg",
+    "dark_background": true
+  }
+}

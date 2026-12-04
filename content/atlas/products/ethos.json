@@ -1,0 +1,118 @@
+{
+  "tool_id": "ethos",
+  "name": "EthOS",
+  "description": "Qualitative field and mobile research platform with AI probing and task-level or project-level reporting.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify pricing amounts, security, integrations and participant app requirements."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://ethosapp.com/",
+  "identity_sources": [
+    "core-ethos-report"
+  ],
+  "description_sources": [
+    "core-ethos-report"
+  ],
+  "product_status_sources": [
+    "core-ethos-report"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "research_suite"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI follow-up questions after participant responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-ethos-pricing"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI reports with quotes and findings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-ethos-report"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Report links open underlying entries.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-ethos-report"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Task and project-level AI analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-ethos-report"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Large projects can exceed model input limits; Version 2 is limited to selected customers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-ethos-report"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Select tasks/segments and provide project entries.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-ethos-report"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "ethos--logo-fd23daa54554",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "fd23daa545545a96d7cc00c123ff04293487b73fdfaf315d822d68bef76b0deb",
+    "width": 112,
+    "height": 41,
+    "file": "ethos.svg",
+    "source_page_url": "https://ethosapp.com/",
+    "source_url": "https://static.ethosapp.com/v3/img/logo.svg",
+    "dark_background": true
+  }
+}

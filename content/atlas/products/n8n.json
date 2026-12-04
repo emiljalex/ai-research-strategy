@@ -1,0 +1,105 @@
+{
+  "tool_id": "n8n",
+  "name": "n8n",
+  "description": "Workflow automation platform with AI nodes and cloud or self-hosted deployment for configured research data pipelines.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify individual native integrations, exact self-hosted edition controls and model-related charges."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://n8n.io",
+  "identity_sources": [
+    "knowledge-n8n-hosting",
+    "knowledge-n8n-pricing"
+  ],
+  "description_sources": [
+    "knowledge-n8n-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-n8n-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_automation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "MCP nodes connect workflow tools.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-n8n-pricing"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Configured nodes coordinate data and AI calls across systems.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-n8n-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Execution-based charges and model calls can scale separately; an execution is not a single workflow step.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-n8n-pricing"
+      ]
+    },
+    {
+      "description": "Sustainable Use License limits permitted use; verify commercial embedding or resale separately.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-n8n-license"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Self-hosting requires server operations and credential management.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-n8n-hosting"
+      ]
+    },
+    {
+      "requirement": "Design the research workflow and validate its outputs.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-n8n-pricing"
+      ]
+    }
+  ],
+  "primary_category": "research_automation",
+  "mark": {
+    "asset_id": "n8n--logo-5e7b8c41c324",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5e7b8c41c32441f177b66b791f82feef6d6e255932bc7cd9398f654efa10e4eb",
+    "width": 32,
+    "height": 14,
+    "file": "n8n.svg",
+    "source_page_url": "https://n8n.io",
+    "source_url": "https://n8n.io"
+  }
+}

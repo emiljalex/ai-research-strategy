@@ -1,0 +1,264 @@
+{
+  "tool_id": "crazy-egg",
+  "name": "Crazy Egg",
+  "description": "Website behavior analytics, surveys and experimentation with AI interpretation of captured data.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify MCP capabilities separately from file export; current package prices and AI limits require review."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.crazyegg.com/",
+  "identity_sources": [
+    "r2-behavior-crazy-egg-heatmaps"
+  ],
+  "description_sources": [
+    "r2-behavior-crazy-egg-heatmaps"
+  ],
+  "product_status_sources": [
+    "r2-behavior-crazy-egg-heatmaps"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Element clicks export to CSV.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "capability_id": "observed_heatmaps",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Click and scroll reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Three-category text-response analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-crazy-egg-survey-ai"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Surveys. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-crazy-egg-survey-ai"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-crazy-egg-survey-ai"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "crazy-egg--click-maps",
+      "parent_feature_id": "crazy-egg--heatmap-reports",
+      "name": "Click Maps",
+      "description": "Aggregates click locations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--confetti-maps",
+      "parent_feature_id": "crazy-egg--heatmap-reports",
+      "name": "Confetti Maps",
+      "description": "Segments individual clicks by visitor attributes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--heatmap-ai",
+      "parent_feature_id": "crazy-egg--heatmap-reports",
+      "name": "AI Analysis",
+      "description": "Suggests interpretations of observed heatmap patterns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--heatmap-export",
+      "name": "Export Heatmaps",
+      "description": "Exports interaction data for external reuse.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--heatmap-reports",
+      "name": "Heatmap Reports",
+      "description": "Reports observed webpage interactions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--list-maps",
+      "parent_feature_id": "crazy-egg--heatmap-reports",
+      "name": "List Maps",
+      "description": "Lists element click counts for export.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--overlay-maps",
+      "parent_feature_id": "crazy-egg--heatmap-reports",
+      "name": "Overlay Maps",
+      "description": "Overlays element-level click metrics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--scroll-maps",
+      "parent_feature_id": "crazy-egg--heatmap-reports",
+      "name": "Scroll Maps",
+      "description": "Shows observed scroll depth.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--sentiment",
+      "parent_feature_id": "crazy-egg--surveys",
+      "name": "Sentiment analysis",
+      "description": "Labels responses positive, neutral or negative.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-survey-ai"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--survey-ai",
+      "parent_feature_id": "crazy-egg--surveys",
+      "name": "AI Analysis",
+      "description": "Summarizes feedback themes and suggested fixes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "All plans, including Free",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-survey-ai"
+      ]
+    },
+    {
+      "feature_id": "crazy-egg--surveys",
+      "name": "Surveys",
+      "description": "Collects qualitative and quantitative visitor feedback.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-survey-ai"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [],
+  "requirements": [
+    {
+      "requirement": "Install tracking; Page Camera extension supports authenticated or dynamic pages.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-crazy-egg-heatmaps"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "crazy-egg--logo-cabfb13c856b",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "cabfb13c856b1dcc096e4bc00459e906b1c580fc69f3bb3b373e3f7b7da67307",
+    "width": 90,
+    "height": 47,
+    "file": "crazy-egg.svg",
+    "source_page_url": "https://www.crazyegg.com/",
+    "source_url": "https://w3-assets.crazyeggcdn.com/images/svg/logo-ce-main-cda94b31713ece13f9ecfce734de2520.svg?vsn=d"
+  }
+}

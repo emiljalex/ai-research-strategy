@@ -1,0 +1,679 @@
+{
+  "tool_id": "listen-labs",
+  "name": "Listen Labs",
+  "description": "AI interviewing and analysis platform with participant recruitment, study reports, cross-study research querying, API and MCP access.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "acquired",
+  "research_level": "in_depth",
+  "ownership_notes": "Salesforce says its acquisition of Listen Labs completed on 2026-11-02. The founder says the product team continues within Salesforce AI Labs.",
+  "verification_gaps": [
+    "Public numeric usage rates and credit expiry contract",
+    "Full model/subprocessor routing",
+    "Region selection and contractual retention",
+    "Independent moderation and emotion-detection validation"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://listenlabs.ai",
+  "identity_sources": [
+    "ainative-listen-labs-library",
+    "ainative-listen-labs-start",
+    "ainative-listen-labs-trust",
+    "r2-root-listen-acquisition",
+    "r2-root-listen-founder-update"
+  ],
+  "description_sources": [
+    "ainative-listen-labs-start"
+  ],
+  "product_status_sources": [
+    "r2-root-listen-acquisition"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "qualitative_analysis",
+    "recruitment",
+    "research_repository",
+    "surveys",
+    "synthetic_research",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Video, audio and text interviewing with adaptive follow-ups.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-start"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Public API can create, launch and retrieve study data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-api"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Reels. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-agent"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Ask questions of research library.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-library"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Cross-study chat summarizes recurring themes and trends with citations; harmonized meta-analysis is unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-library"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Download transcripts, CSV/Excel responses and applicable videos.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-faq"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Quotes. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-agent"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI drafts goals, screeners and guide; existing guides can be uploaded.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-design"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "MCP tools create/edit/launch studies and query transcripts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-mcp"
+      ]
+    },
+    {
+      "capability_id": "participant_fraud_detection",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Fraud Prevention & Response Quality. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-docs"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Built-in panel recruitment and self-recruit links.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-billing"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-agent"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Response ratings expose reasons and quotes; researchers can hide responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-quality"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Research Agent, Analysis, Max diff. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-agent",
+        "r2-moderation-listen-maxdiff"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Research assistant generates decks, memos, charts and reels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-start"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Workspace research library retains collected study evidence.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-library"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Emotional Intelligence. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-docs"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Listen Twins. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-twins"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Research Library answers cite studies, questions and participant quotes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-library"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI-powered study design. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-docs"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Max diff. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-maxdiff"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Listen Twins. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-twins"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "120+ interview languages; voice support is a smaller set of 42.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-listen-labs-faq"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Desktop Screen Sharing, Mobile Screen Recording (iOS and Android). Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-screen"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Listen Pulse. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-listen-docs"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "listen-labs--agent-analysis",
+      "parent_feature_id": "listen-labs--research-agent",
+      "name": "Analysis",
+      "description": "Runs scripts to compare groups or classify responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-agent"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--agent-decks",
+      "parent_feature_id": "listen-labs--research-agent",
+      "name": "Decks",
+      "description": "Creates PowerPoint presentations using optional workspace templates.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-agent"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--agent-memos",
+      "parent_feature_id": "listen-labs--research-agent",
+      "name": "Memos",
+      "description": "Drafts and revises written research memos.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-agent"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--agent-quotes",
+      "parent_feature_id": "listen-labs--research-agent",
+      "name": "Quotes",
+      "description": "Retrieves quotations with citations to participant responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-agent"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--agent-reels",
+      "parent_feature_id": "listen-labs--research-agent",
+      "name": "Reels",
+      "description": "Builds thematic quotation reels from prompts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-agent"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--cross-study-queries",
+      "parent_feature_id": "listen-labs--research-library",
+      "name": "Cross-Study Queries",
+      "description": "Answers across studies with source-linked evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-library"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--desktop-screen-sharing",
+      "name": "Desktop Screen Sharing",
+      "description": "Records browser-based screen activity alongside interviews.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-screen"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--emotional-intelligence",
+      "name": "Emotional Intelligence",
+      "description": "Classifies multimodal signals into timestamped emotion labels.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-docs"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--fraud-response-quality",
+      "name": "Fraud Prevention & Response Quality",
+      "description": "Combines device checks and response-quality assessment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-docs"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--listen-pulse",
+      "name": "Listen Pulse",
+      "description": "Schedules recurring study waves and summarizes changes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-docs"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--listen-twins",
+      "name": "Listen Twins",
+      "description": "Generates person-specific simulations from foundation interviews.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-twins"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--max-diff",
+      "name": "Max diff",
+      "description": "Collects repeated best-worst item choices.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-maxdiff"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--mobile-screen-recording",
+      "name": "Mobile Screen Recording (iOS and Android)",
+      "description": "Records native mobile journeys and interview narration.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-screen"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--research-agent",
+      "name": "Research Agent",
+      "description": "Analyzes study data and creates requested deliverables.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-agent"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--research-library",
+      "name": "Research Library",
+      "description": "Provides permission-aware access to accumulated study findings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-library"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--study-design",
+      "name": "AI-powered study design",
+      "description": "Drafts objectives, questions and probing context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-docs"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--tracking-trends",
+      "parent_feature_id": "listen-labs--research-library",
+      "name": "Tracking Trends Over Time",
+      "description": "Compares reported patterns across successive studies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-library"
+      ]
+    },
+    {
+      "feature_id": "listen-labs--twins-source-tracing",
+      "parent_feature_id": "listen-labs--listen-twins",
+      "name": "Trace any answer down to a real person",
+      "description": "Links simulated responses to underlying participant quotations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-listen-twins"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-listen-labs-api"
+      ],
+      "name": "Custom applications"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-listen-labs-mcp"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "unknown",
+      "direction": "import",
+      "scope_notes": "Documented URL redirect and ResponseID matching; not a direct data-sync API connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-listen-labs-qualtrics"
+      ],
+      "name": "Qualtrics"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Voice support covers fewer languages than text interviews.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-listen-labs-faq"
+      ]
+    },
+    {
+      "description": "Fraud-rating decisions for self-recruited respondents require researcher exclusion decisions; panel replacement depends on panel and setup.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-listen-labs-quality"
+      ]
+    },
+    {
+      "description": "API key acts as workspace admin, including access to restricted studies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-listen-labs-api"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Use panel recruitment or distribute a self-recruit link.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-listen-labs-billing"
+      ]
+    },
+    {
+      "requirement": "Create a guide, recruitment criteria and review launch costs.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-listen-labs-design"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "listen-labs--logo-b6b35e88a715",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "b6b35e88a715aa5830bc337d8f343f26a46a500f6c2cd20715d223b0f7d6ee0c",
+    "width": 344,
+    "height": 344,
+    "file": "listen-labs.png",
+    "source_page_url": "https://listenlabs.ai",
+    "source_url": "https://listenlabs.ai/logo.png"
+  }
+}

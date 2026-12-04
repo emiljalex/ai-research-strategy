@@ -1,0 +1,754 @@
+{
+  "tool_id": "dovetail",
+  "name": "Dovetail",
+  "description": "Customer research and feedback platform combining repositories, AI analysis, evidence retrieval, workflow agents and data-grounded simulations.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "ownership_notes": "Dovetail One is a platform evolution, not a separate vendor. | Search cache still showed Free/Enterprise; current opened page showed Bronze/Silver/Gold after Dovetail One launch.",
+  "verification_gaps": [
+    "Validate credit consumption by feature and Silver/Gold commitments.",
+    "Verify independent certification reports and current residency options.",
+    "Test evidence retrieval and Digital Twins against controlled research data."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://dovetail.com/",
+  "identity_sources": [
+    "core-dovetail-launch",
+    "core-dovetail-old-pricing-cache",
+    "core-dovetail-pricing",
+    "core-dovetail-vendor-identity"
+  ],
+  "description_sources": [
+    "core-dovetail-launch"
+  ],
+  "product_status_sources": [
+    "core-dovetail-launch"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "research_repository",
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "access_control",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Human-in-the-loop. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Multimodal data processing. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Answers scoped to permitted workspace data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dovetail-chat"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Synthesis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: OCR. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Indexation, Embedding. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Hosted or local MCP server for workspace tools.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dovetail-mcp"
+      ]
+    },
+    {
+      "capability_id": "pii_redaction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Redaction, Workspace governance. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-feature-home",
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Channels 2.0, Classification. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Workspace management. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-agents"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Chat can execute Python calculations and charts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dovetail-chat"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Docs. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "capability_id": "research_governance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Scope to what matters. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Stores studies and ongoing customer interactions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dovetail-launch"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Citations link to quotes, moments and artifacts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dovetail-chat"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Digital Twins simulate customer segments from connected first-party evidence.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Channels analyzes feedback into themes and ideas.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dovetail-launch"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Transcription, Diarization. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Translation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Agents monitor signals and route actions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dovetail-launch"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "dovetail--agents",
+      "name": "Agents",
+      "description": "Automate actions from customer signals.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--agents-skills-for-complex-tasks",
+      "parent_feature_id": "dovetail--agents",
+      "name": "Skills for complex tasks",
+      "description": "Reuse instructions across workspace agents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-agents"
+      ]
+    },
+    {
+      "feature_id": "dovetail--channels-2-0",
+      "name": "Channels 2.0",
+      "description": "Classify continuous feedback and emerging issues.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--chat",
+      "name": "Chat",
+      "description": "Ask questions across customer data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--classification",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "Classification",
+      "description": "Assign themes, topics and sentiment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--dashboards",
+      "name": "Dashboards",
+      "description": "Show customer trends with business metrics.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--diarization",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "Diarization",
+      "description": "Separate speakers in recordings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--digital-twins",
+      "name": "Digital Twins",
+      "description": "Query simulated segments grounded in customer data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--docs",
+      "name": "Docs",
+      "description": "Create shareable synthesized outputs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--dovetail-tools-and-triggers",
+      "parent_feature_id": "dovetail--agents",
+      "name": "Dovetail tools and triggers",
+      "description": "Run agents from configured workspace events.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-agents"
+      ]
+    },
+    {
+      "feature_id": "dovetail--embedding",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "Embedding",
+      "description": "Represent meaning for similarity retrieval.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--enrichment",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "Enrichment",
+      "description": "Attach customer and account context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--external-triggers-and-mcp-connectors",
+      "parent_feature_id": "dovetail--agents",
+      "name": "External triggers and MCP connectors",
+      "description": "Connect external events and agent actions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-agents"
+      ]
+    },
+    {
+      "feature_id": "dovetail--human-in-the-loop",
+      "parent_feature_id": "dovetail--digital-twins",
+      "name": "Human-in-the-loop",
+      "description": "Control twin creation, access and source selection.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "feature_id": "dovetail--indexation",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "Indexation",
+      "description": "Index feedback for search.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--multimodal-data-processing",
+      "name": "Multimodal data processing",
+      "description": "Prepare diverse feedback for retrieval.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--ocr",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "OCR",
+      "description": "Extract text from images and scans.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--on-demand-agents",
+      "parent_feature_id": "dovetail--agents",
+      "name": "On-demand agents",
+      "description": "Answer questions using workspace evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-agents"
+      ]
+    },
+    {
+      "feature_id": "dovetail--projects",
+      "name": "Projects",
+      "description": "Organize and analyze study material.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--redaction",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "Redaction",
+      "description": "Mask or remove sensitive content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--scope-to-what-matters",
+      "parent_feature_id": "dovetail--digital-twins",
+      "name": "Scope to what matters",
+      "description": "Restrict a twin to selected evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "feature_id": "dovetail--skills-for-complex-tasks",
+      "parent_feature_id": "dovetail--digital-twins",
+      "name": "Skills for complex tasks",
+      "description": "Configure reusable instructions and response style.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "feature_id": "dovetail--synthesis",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "Synthesis",
+      "description": "Summarize patterns across conversations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--transcription",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "Transcription",
+      "description": "Convert recordings into linked transcripts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--translation",
+      "parent_feature_id": "dovetail--multimodal-data-processing",
+      "name": "Translation",
+      "description": "Translate transcripts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-feature-home"
+      ]
+    },
+    {
+      "feature_id": "dovetail--voice-mode",
+      "parent_feature_id": "dovetail--digital-twins",
+      "name": "Voice mode",
+      "description": "Discuss a customer segment by voice.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "feature_id": "dovetail--workspace-governance",
+      "parent_feature_id": "dovetail--digital-twins",
+      "name": "Workspace governance",
+      "description": "Apply redaction, retention and citations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "feature_id": "dovetail--workspace-management",
+      "parent_feature_id": "dovetail--agents",
+      "name": "Workspace management",
+      "description": "Audit tags, duplicates and stale projects.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-agents"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Hosted HTTP or local STDIO connector; not self-hosting of Dovetail data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dovetail-mcp"
+      ],
+      "name": "MCP-compatible clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "AI research querying.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dovetail-chat"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Ask questions about research data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dovetail-chat"
+      ],
+      "name": "Slack"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Digital Twins model existing customer evidence; new answers still require empirical validation.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    },
+    {
+      "description": "Hosted MCP does not support automatic OAuth DCR/CIMD client registration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dovetail-mcp"
+      ]
+    },
+    {
+      "description": "AI-output accuracy is not warranted; user review is required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dovetail-ai-terms"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Review AI output for accuracy and disclose AI involvement in external publication.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dovetail-ai-terms"
+      ]
+    },
+    {
+      "requirement": "Digital Twins require existing customer evidence in the workspace.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-twins"
+      ]
+    },
+    {
+      "requirement": "Custom HTTP clients require supported authentication; DCR/CIMD auto-registration is unavailable.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dovetail-mcp"
+      ]
+    },
+    {
+      "requirement": "Agents require customer evidence already connected to Dovetail.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-dovetail-agents"
+      ]
+    }
+  ],
+  "primary_category": "research_repository",
+  "mark": {
+    "asset_id": "dovetail--logo-e3719720fced",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "e3719720fced1ca46ef0133d53e3d0b13cef72cef05181ea8baea2db5df72e19",
+    "width": 800,
+    "height": 800,
+    "file": "dovetail.png",
+    "source_page_url": "https://dovetail.com/",
+    "source_url": "https://dovetail.com/logo.png"
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "tool_id": "descript",
+  "name": "Descript",
+  "description": "Audio and video editor included for transcription, evidence clipping and research communication workflows.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.descript.com/",
+  "identity_sources": [
+    "r2-root-descript-home"
+  ],
+  "description_sources": [
+    "r2-root-descript-home"
+  ],
+  "product_status_sources": [
+    "r2-root-descript-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "transcription"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Create evidence excerpts from recordings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Get a transcript. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Remote recording. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "capability_id": "storytelling",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Underlord. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Transcribe imported or recorded media.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Translate video output.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "descript--create-video-clips",
+      "name": "Create video clips",
+      "description": "Extract shorter clips from recordings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "feature_id": "descript--get-a-transcript",
+      "name": "Get a transcript",
+      "description": "Export transcript text.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "feature_id": "descript--highlights",
+      "name": "Highlights",
+      "description": "Identify material for short excerpts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "feature_id": "descript--remote-recording",
+      "name": "Remote recording",
+      "description": "Capture remote conversations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "feature_id": "descript--studio-sound",
+      "name": "Studio Sound",
+      "description": "Reduce noise and enhance speech.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "feature_id": "descript--text-based-video-editing",
+      "name": "Text-based video editing",
+      "description": "Edit recordings through transcript text.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "feature_id": "descript--translate-video",
+      "name": "Translate video",
+      "description": "Create translated media versions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "feature_id": "descript--underlord",
+      "name": "Underlord",
+      "description": "Edit media through an AI assistant.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    },
+    {
+      "feature_id": "descript--video-transcription",
+      "name": "Video transcription",
+      "description": "Turn recordings into editable transcripts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-descript-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Preserve original recordings and clearly distinguish edited or generated media from participant evidence.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [],
+  "primary_category": "transcription",
+  "mark": {
+    "asset_id": "descript--logo-d204b2c294e4",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "d204b2c294e4e63561ffe78585e1624ae7dc8c4e9fd49039d570500ed2fd5ce8",
+    "width": 99,
+    "height": 24,
+    "file": "descript.svg",
+    "source_page_url": "https://www.descript.com/",
+    "source_url": "https://static-cdn.descript.com/descript-website/images/descript-nav-logo-dark.svg",
+    "dark_background": true
+  }
+}

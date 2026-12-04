@@ -1,0 +1,203 @@
+{
+  "tool_id": "figjam",
+  "name": "FigJam",
+  "description": "Collaborative whiteboard with AI board generation, sticky-note organization and contextual agent assistance.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Figma agent became the primary FigJam AI entry point on 2026-11-19.",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.figma.com/figjam/",
+  "identity_sources": [
+    "r2-root-figjam-ai",
+    "r2-root-figjam-help",
+    "r2-root-figjam-stickies",
+    "r2-root-figma-credits"
+  ],
+  "description_sources": [
+    "r2-root-figjam-ai",
+    "r2-root-figjam-help",
+    "r2-root-figjam-stickies",
+    "r2-root-figma-credits"
+  ],
+  "product_status_sources": [
+    "r2-root-figjam-ai",
+    "r2-root-figjam-help",
+    "r2-root-figjam-stickies",
+    "r2-root-figma-credits"
+  ],
+  "license_sources": [],
+  "categories": [
+    "knowledge_management"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "problem_framing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Jambot. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-figjam-help"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Summarize selected board material.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-figjam-stickies"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Generate boards and diagrams. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-figjam-help"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Group sticky notes by themes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-figjam-stickies"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Figma agent. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-figjam-help"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "figjam--figma-agent",
+      "name": "Figma agent",
+      "description": "Create and revise board content conversationally.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-figjam-help"
+      ]
+    },
+    {
+      "feature_id": "figjam--generate-boards-and-diagrams",
+      "name": "Generate boards and diagrams",
+      "description": "Prepare visual workshop structures.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-figjam-help"
+      ]
+    },
+    {
+      "feature_id": "figjam--jambot",
+      "name": "Jambot",
+      "description": "Use an AI assistant in sticky-note workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-figjam-help"
+      ]
+    },
+    {
+      "feature_id": "figjam--sort-stickies",
+      "name": "Sort stickies",
+      "description": "Group selected notes by topic or properties.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-figjam-stickies"
+      ]
+    },
+    {
+      "feature_id": "figjam--summarize",
+      "name": "Summarize",
+      "description": "Summarize selected sticky notes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-figjam-stickies"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Generated summary objects cannot be edited directly; copy text into a new object.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-figjam-stickies"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Eligible plan and file edit access are required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-figjam-stickies"
+      ]
+    }
+  ],
+  "primary_category": "knowledge_management",
+  "mark": {
+    "asset_id": "figjam--favicon-a70db90a2a7c",
+    "asset_type": "favicon",
+    "branding_scope": "parent_brand",
+    "identity_notes": "Figma favicon only; no FigJam-specific mark recovered.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "a70db90a2a7c18f811cac60e65e26155403dc4ba23fc137da1564ef010125d69",
+    "width": 76,
+    "height": 76,
+    "file": "figjam.png",
+    "source_page_url": "https://www.figma.com/figjam/",
+    "source_url": "https://static.figma.com/app/icon/2/touch-76.png"
+  }
+}

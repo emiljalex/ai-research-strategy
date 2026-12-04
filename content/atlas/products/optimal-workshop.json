@@ -1,0 +1,186 @@
+{
+  "tool_id": "optimal-workshop",
+  "name": "Optimal",
+  "description": "User research suite spanning information architecture, usability, interviews and AI-assisted analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Read exact MCP and AI Interviewer scopes.",
+    "Verify currency and current study/recruitment bundles."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.optimalworkshop.com/",
+  "identity_sources": [
+    "core-optimal-workshop-pricing"
+  ],
+  "description_sources": [
+    "core-optimal-workshop-pricing"
+  ],
+  "product_status_sources": [
+    "core-optimal-workshop-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_suite",
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "card_sorting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Card sorting studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-optimal-workshop-pricing"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI-generated highlights and quotes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-optimal-workshop-interviews"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI Chat over interview transcripts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-optimal-workshop-interviews"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Timestamped video evidence.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-optimal-workshop-interviews"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Surveys with logic.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-optimal-workshop-pricing"
+      ]
+    },
+    {
+      "capability_id": "tree_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Tree testing studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-optimal-workshop-pricing"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Prototype and live-site evaluations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-optimal-workshop-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-optimal-workshop-interviews"
+      ],
+      "name": "Google Meet"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-optimal-workshop-interviews"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-optimal-workshop-interviews"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Unlimited participant terms remain subject to fair-use volumes and potential revised pricing.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-optimal-workshop-legal"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Connect conferencing account for automated recordings.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-optimal-workshop-interviews"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "optimal-workshop--logo-bdc8c510340d",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "bdc8c510340d375c3d026b916ae349892e799148bcce70ace88758b451071d63",
+    "width": 516,
+    "height": 108,
+    "file": "optimal-workshop.png",
+    "source_page_url": "https://www.optimalworkshop.com/",
+    "source_url": "https://cdn.prod.website-files.com/67db22dd1e51de2e91403859/6a8685a744100178a9bc1b42_OW-logo-2025_black_%402X.png"
+  }
+}

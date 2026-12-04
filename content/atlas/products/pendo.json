@@ -1,0 +1,96 @@
+{
+  "tool_id": "pendo",
+  "name": "Pendo",
+  "description": "Product experience platform combining behavior, surveys, feedback and natural-language analysis.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Deep-check Listen, Agent Analytics, exact MCP permissions and plan-specific privacy."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.pendo.io/",
+  "identity_sources": [
+    "root-pendo-pricing"
+  ],
+  "description_sources": [
+    "root-pendo-pricing"
+  ],
+  "product_status_sources": [
+    "root-pendo-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Product analytics across plans.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-pendo-pricing"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Leo natural-language questions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-pendo-pricing"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "NPS, PMF and CSAT in Ultimate.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-pendo-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [
+    {
+      "requirement": "Install product instrumentation for behavioral history.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-pendo-pricing"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "pendo--logo-8c68df26a632",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "8c68df26a63207757537da3e6cc879d22fae1ca1e0b40c2e2d2c87d0e3a888e5",
+    "width": 216,
+    "height": 50,
+    "file": "pendo.svg",
+    "source_page_url": "https://www.pendo.io/",
+    "source_url": "https://www.pendo.io/_next/image/?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%252F6a96e08774184353b3aa88032e406411%252Fbd51e370ecda496498d96c17e3a31034&w=384&q=75"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "tool_id": "hotjar",
+  "name": "Hotjar",
+  "description": "Legacy behavioral feedback and replay offering now redirected to Contentsquare.",
+  "scope": "adjacent",
+  "ai_class": "unknown",
+  "product_status": "renamed",
+  "research_level": "profiled",
+  "ownership_notes": "Official homepage states Hotjar is now Contentsquare; existing logins remain available.",
+  "verification_gaps": [
+    "Current Contentsquare AI features are not assigned to legacy Hotjar.",
+    "Historical Hotjar AI, contract limits and migration specifics need archival verification."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.hotjar.com/",
+  "identity_sources": [
+    "r2-behavior-hotjar-transition"
+  ],
+  "description_sources": [
+    "r2-behavior-hotjar-transition"
+  ],
+  "product_status_sources": [
+    "r2-behavior-hotjar-transition"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "observed_heatmaps",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Legacy behavior aggregation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-hotjar-transition"
+      ]
+    },
+    {
+      "capability_id": "session_replay",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Legacy session recordings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-hotjar-transition"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "hotjar--heatmaps",
+      "name": "Heatmaps",
+      "description": "Shows observed webpage interactions.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-hotjar-transition"
+      ]
+    },
+    {
+      "feature_id": "hotjar--recordings",
+      "name": "Recordings",
+      "description": "Replays captured user sessions.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-hotjar-transition"
+      ]
+    },
+    {
+      "feature_id": "hotjar--surveys",
+      "name": "Surveys",
+      "description": "Collects website visitor responses.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-hotjar-transition"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "New Hotjar accounts are no longer available; new users are directed to Contentsquare.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-hotjar-transition"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "hotjar--favicon-0feaca95c001",
+    "asset_type": "favicon",
+    "branding_scope": "successor_brand",
+    "identity_notes": "Contentsquare favicon on the current official destination; no historical Hotjar mark recovered.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "0feaca95c00193dd1a2a760222b0d1b5fc0f6c03ff9bc4cfae9cf28d4711af7f",
+    "width": 180,
+    "height": 180,
+    "file": "hotjar.png",
+    "source_page_url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection",
+    "source_url": "https://contentsquare.com/favicons/apple-touch-icon.png"
+  }
+}

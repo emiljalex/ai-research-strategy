@@ -1,0 +1,88 @@
+{
+  "tool_id": "connected-papers",
+  "name": "Connected Papers",
+  "description": "Visual discovery service for related academic papers, earlier works and derivative work.",
+  "scope": "adjacent",
+  "ai_class": "unknown",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Retrieve current paid prices, algorithm details, data export and privacy terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.connectedpapers.com",
+  "identity_sources": [
+    "knowledge-connected-papers-pricing"
+  ],
+  "description_sources": [
+    "knowledge-connected-papers-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-connected-papers-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "knowledge_graph",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Paper relationship visualization; no enterprise ontology capability asserted.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-connected-papers-pricing"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Similarity graphs and prior/derivative works help discover related papers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-connected-papers-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Related-paper graphs support discovery but do not establish a reproducible exhaustive review.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-connected-papers-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Commercial organizations require the Business plan.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-connected-papers-pricing"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "connected-papers--favicon-d60d9f71a195",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "d60d9f71a195f73676b8be1a8ae7fff08bd17f1e1a1edfc50cc6e77077aaaeb6",
+    "width": 128,
+    "height": 128,
+    "file": "connected-papers.ico",
+    "source_page_url": "https://www.connectedpapers.com",
+    "source_url": "https://www.connectedpapers.com/favicon.ico"
+  }
+}

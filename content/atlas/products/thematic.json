@@ -1,0 +1,307 @@
+{
+  "tool_id": "thematic",
+  "name": "Thematic",
+  "description": "Feedback analysis platform with editable themes, cross-source analysis, traceable querying and enterprise integrations.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify API export schema, model subprocessors, exact MCP access, Smart Surveys beta scope."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://getthematic.com/",
+  "identity_sources": [
+    "root-thematic-pricing"
+  ],
+  "description_sources": [
+    "root-thematic-pricing"
+  ],
+  "product_status_sources": [
+    "root-thematic-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "voice_of_customer"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Connector, SFTP and file ingestion.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-thematic-integrations"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Connect compatible assistants through MCP.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-thematic-pricing"
+      ]
+    },
+    {
+      "capability_id": "mixed_methods",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Combine feedback themes with quantitative metadata.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-thematic-analysis"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Editable bottom-up theme model.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-thematic-security"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Feedback sentiment analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-thematic-pricing"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Themes linked to original comments.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-thematic-security"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Themes across comments and datasets.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-thematic-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Alchemer"
+    },
+    {
+      "delivery": "file_import",
+      "direction": "import",
+      "scope_notes": "File upload.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "CSV"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Google Sheets"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Intercom"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Medallia"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Qualtrics"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "QuestionPro"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Salesforce"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Slack"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Snowflake"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "SurveyMonkey"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Survicate"
+    },
+    {
+      "delivery": "api",
+      "direction": "unknown",
+      "scope_notes": "API access available.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Thematic API"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Typeform"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Listed connector; verify direction and entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-integrations"
+      ],
+      "name": "Zendesk"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Research team must inspect themes and revise interpretations.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "root-thematic-security"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Provide customer feedback; omit unnecessary PII or configure redaction.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-thematic-security"
+      ]
+    }
+  ],
+  "primary_category": "voice_of_customer",
+  "mark": {
+    "asset_id": "thematic--logo-e037d0da43b1",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "e037d0da43b1423302ea3ec349152cdd9fa03524ce81cffc5d3ab0009acda28f",
+    "width": 1107,
+    "height": 247,
+    "file": "thematic.svg",
+    "source_page_url": "https://getthematic.com/",
+    "source_url": "https://getthematic.com/images/thematic-logo.svg"
+  }
+}

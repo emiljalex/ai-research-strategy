@@ -1,0 +1,163 @@
+{
+  "tool_id": "deepeval",
+  "name": "DeepEval",
+  "description": "Open-source local LLM test framework with predefined and custom metrics, separate from the Confident AI cloud platform.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify model-dependent costs and per-metric inputs.",
+    "Audit telemetry and cloud synchronization defaults."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://deepeval.com",
+  "identity_sources": [
+    "knowledge-deepeval-product",
+    "knowledge-deepeval-repo"
+  ],
+  "description_sources": [
+    "knowledge-deepeval-repo"
+  ],
+  "product_status_sources": [
+    "knowledge-deepeval-repo"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Tests agents, multi-turn chatbots, RAG and voice workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-deepeval-repo"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Python/TypeScript and custom metric interfaces.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-deepeval-product"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "LLM-as-judge and NLP metrics for output quality.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-deepeval-repo"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Framework-specific callbacks or wrappers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-deepeval-repo"
+      ],
+      "name": "Anthropic API"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Framework-specific callbacks or wrappers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-deepeval-repo"
+      ],
+      "name": "CrewAI"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Framework-specific callbacks or wrappers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-deepeval-repo"
+      ],
+      "name": "Google ADK"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Framework-specific callbacks or wrappers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-deepeval-repo"
+      ],
+      "name": "LangChain"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Framework-specific callbacks or wrappers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-deepeval-repo"
+      ],
+      "name": "LangGraph"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Predefined metric scores need validation against domain-specific human judgments.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-deepeval-product"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Install SDK and write evaluation tests.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-deepeval-product"
+      ]
+    },
+    {
+      "requirement": "Choose metrics matching actual product outcomes.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-deepeval-product"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "deepeval--logo-09a118955b71",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "09a118955b71fd875fd0088c2b4cd27b43814595cd5147a40c8256ae5842b648",
+    "width": 322,
+    "height": 70,
+    "file": "deepeval.svg",
+    "source_page_url": "https://deepeval.com",
+    "source_url": "https://deepeval.com"
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "tool_id": "maze",
+  "name": "Maze",
+  "description": "Research platform for prototype and live-product tests, surveys, interview studies, AI moderation and research querying.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify native integration details beyond Exchange.",
+    "Confirm AI Moderator languages, eligibility and per-session costs.",
+    "Resolve conflicting legacy AI disclosure text."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://maze.co/",
+  "identity_sources": [
+    "core-maze-ai-faq",
+    "core-maze-ai-privacy",
+    "core-maze-pricing"
+  ],
+  "description_sources": [
+    "core-maze-pricing"
+  ],
+  "product_status_sources": [
+    "core-maze-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "qualitative_analysis",
+    "recruitment",
+    "research_suite",
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Moderator. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "capability_id": "card_sorting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Open/closed card sorting with plan limits.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-pricing"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Video Clips. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Moderated interview studies on Enterprise.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "MCP client actions inherit user permissions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-mcp-privacy"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Panel, In-Product Prompts. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Suggested transcript highlights.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-ai-faq"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Automated Reports. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI drafts unmoderated studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-ai-faq"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Basic surveys free; advanced logic enterprise.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-pricing"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Groups response themes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-ai-faq"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Automatic interview speech transcription.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-ai-faq"
+      ]
+    },
+    {
+      "capability_id": "tree_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Enterprise information architecture tests.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-pricing"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Prototype, website and mobile tests, depending on tier.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maze-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "maze--ai-moderator",
+      "name": "AI Moderator",
+      "description": "Conduct adaptive interviews with participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--ai-study-builder",
+      "name": "AI Study Builder",
+      "description": "Draft a study from objectives.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--automated-reports",
+      "name": "Automated Reports",
+      "description": "Assemble research findings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--card-sorting",
+      "name": "Card sorting",
+      "description": "Collect participant groupings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--chat-with-ai",
+      "parent_feature_id": "maze--ai-study-builder",
+      "name": "Chat with AI",
+      "description": "Refine a study through conversation.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-builder"
+      ]
+    },
+    {
+      "feature_id": "maze--in-product-prompts",
+      "name": "In-Product Prompts",
+      "description": "Recruit users inside a product.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--live-website-testing",
+      "name": "Live Website Testing",
+      "description": "Evaluate tasks on live websites.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--maze-mcp",
+      "name": "Maze MCP",
+      "description": "Retrieve research through connected AI tools.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--mobile-testing",
+      "name": "Mobile Testing",
+      "description": "Evaluate mobile experiences.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--moderated-interviews",
+      "name": "Moderated Interviews",
+      "description": "Support human-led interviews.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--panel",
+      "name": "Panel",
+      "description": "Recruit study participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--prototype-testing",
+      "name": "Prototype Testing",
+      "description": "Collect task performance on prototypes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--study-type-recommendations",
+      "parent_feature_id": "maze--ai-study-builder",
+      "name": "Study type recommendations",
+      "description": "Suggest research methods from study goals.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-builder"
+      ]
+    },
+    {
+      "feature_id": "maze--surveys",
+      "name": "Surveys",
+      "description": "Collect questionnaire responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--tree-testing",
+      "name": "Tree testing",
+      "description": "Evaluate an information hierarchy.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    },
+    {
+      "feature_id": "maze--upload-your-brief",
+      "parent_feature_id": "maze--ai-study-builder",
+      "name": "Upload your brief",
+      "description": "Create a draft from research documents.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-builder"
+      ]
+    },
+    {
+      "feature_id": "maze--video-clips",
+      "name": "Video Clips",
+      "description": "Share excerpts from sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-feature-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "OAuth 2.1 authorization.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-maze-mcp-privacy"
+      ],
+      "name": "MCP-compatible clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Interview scheduling calendar connection.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-maze-integrations"
+      ],
+      "name": "Microsoft Exchange"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Not every AI feature is labeled in product; older AI FAQ says all outputs are marked.",
+      "claim_status": "conflicting",
+      "sources": [
+        "core-maze-ai-privacy"
+      ]
+    },
+    {
+      "description": "AI Study Builder currently focuses on unmoderated studies; method recommendations are announced.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-builder"
+      ]
+    },
+    {
+      "description": "AI analysis processes text and speech, not image or video content.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-maze-ai-faq"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Review generated questions, study logic and settings before launch.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-maze-builder"
+      ]
+    },
+    {
+      "requirement": "Treat generated analysis as suggestions requiring researcher review.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-maze-ai-faq"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "maze--logo-942e384a488a",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "942e384a488abd9c4e56f2f033db2934c6913e1cdde8e5730775f097b066664b",
+    "width": 212,
+    "height": 194,
+    "file": "maze.svg",
+    "source_page_url": "https://maze.co/",
+    "source_url": "https://www.datocms-assets.com/38511/1762798858-maze-icon.svg"
+  }
+}

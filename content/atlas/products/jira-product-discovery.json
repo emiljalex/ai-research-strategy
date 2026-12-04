@@ -1,0 +1,85 @@
+{
+  "tool_id": "jira-product-discovery",
+  "name": "Jira Product Discovery",
+  "description": "Product opportunity and prioritization workspace connected to Jira delivery and Rovo assistance.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify AI plan entitlements, insight source links, pricing and Data Lake prerequisites."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.atlassian.com/software/jira/product-discovery",
+  "identity_sources": [
+    "root-jira-product-discovery-ai"
+  ],
+  "description_sources": [
+    "root-jira-product-discovery-ai"
+  ],
+  "product_status_sources": [
+    "root-jira-product-discovery-ai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_discovery"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "opportunity_identification",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Rovo-assisted insight surfacing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-jira-product-discovery-collection"
+      ]
+    },
+    {
+      "capability_id": "roadmap_linking",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Links research inputs and product strategy to delivery.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-jira-product-discovery-collection"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Connect product strategy to delivery.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-jira-product-discovery-collection"
+      ],
+      "name": "Jira"
+    }
+  ],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "product_discovery",
+  "mark": {
+    "asset_id": "jira-product-discovery--logo-704348a2bf5b",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "704348a2bf5b29925028f4e87f9eee4ba9b9e766abdc44183a3c048cae9c036b",
+    "width": 490,
+    "height": 48,
+    "file": "jira-product-discovery.svg",
+    "source_page_url": "https://www.atlassian.com/software/jira/product-discovery",
+    "source_url": "https://www.atlassian.com/software/jira/product-discovery"
+  }
+}

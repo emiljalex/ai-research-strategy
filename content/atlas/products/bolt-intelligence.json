@@ -1,0 +1,525 @@
+{
+  "tool_id": "bolt-intelligence",
+  "name": "Bolt Intelligence",
+  "description": "Consumer research platform connecting AI interviews, quantitative analysis, reusable personas and cross-study synthesis.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Bolt Intelligence launched May 2026 as successor to BoltChatAI, introduced in 2022.",
+  "verification_gaps": [
+    "Numeric or quote-based pricing terms",
+    "Integration and export mechanisms",
+    "Data training policy and retention",
+    "Independent persona validation"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.boltinsight.com",
+  "identity_sources": [
+    "ainative-bolt-intelligence-identity"
+  ],
+  "description_sources": [
+    "ainative-bolt-intelligence-identity"
+  ],
+  "product_status_sources": [
+    "ainative-bolt-intelligence-identity"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "qualitative_analysis",
+    "synthetic_research",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Text, voice, photo and video response interviewing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-bolt-intelligence-identity"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: IQ, Sidebar Co-Pilot, Live querying. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-iq",
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Meta-analysis links studies, markets and periods.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-bolt-intelligence-identity"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: External File Analysis, Ongoing enrichment, Existing research integration. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-iq",
+        "r2-moderation-bolt-meta",
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Conversational Workspace. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    },
+    {
+      "capability_id": "participant_fraud_detection",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Referee. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-faq"
+      ]
+    },
+    {
+      "capability_id": "persona_development",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Dynamic Personas, Persona generation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: In-context clustering. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Referee. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-faq"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "QuantAI analytics and dashboards.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-bolt-intelligence-identity"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Conversational Workspace, Report Generation, Data Visualization. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Dynamic Personas, Live querying. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Dynamic personas grounded in collected research.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-bolt-intelligence-identity"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Transcript Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI-observed tasks on live websites or prototypes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-bolt-intelligence-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "bolt-intelligence--ai-moderator",
+      "name": "AI Moderator",
+      "description": "Conducts research interviews with real human participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-llms"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--ai-referee",
+      "name": "AI Referee",
+      "description": "Assesses responses for suspected low-quality or automated content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-faq"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--conversational-workspace",
+      "parent_feature_id": "bolt-intelligence--iq",
+      "name": "Conversational Workspace",
+      "description": "Discusses research questions and briefs requested outputs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--data-visualization",
+      "parent_feature_id": "bolt-intelligence--iq",
+      "name": "Data Visualization",
+      "description": "Creates shareable visual outputs from research findings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--dynamic-personas",
+      "name": "Dynamic Personas",
+      "description": "Builds queryable audience models from research evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--existing-research-integration",
+      "parent_feature_id": "bolt-intelligence--meta-analysis",
+      "name": "Existing research integration",
+      "description": "Incorporates historical research files into analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-meta"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--external-file-analysis",
+      "parent_feature_id": "bolt-intelligence--iq",
+      "name": "External File Analysis",
+      "description": "Analyzes uploaded documents alongside existing research.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--in-context-clustering",
+      "parent_feature_id": "bolt-intelligence--dynamic-personas",
+      "name": "In-context clustering",
+      "description": "Groups responses by cognitive and linguistic similarity.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--iq",
+      "name": "IQ",
+      "description": "Provides conversational analysis throughout the research platform.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--live-querying",
+      "parent_feature_id": "bolt-intelligence--dynamic-personas",
+      "name": "Live querying",
+      "description": "Generates segment-specific answers to research questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--longitudinal-tracking",
+      "parent_feature_id": "bolt-intelligence--meta-analysis",
+      "name": "Longitudinal tracking",
+      "description": "Compares repeated studies across time.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-meta"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--meta-analysis",
+      "name": "Meta-Analysis",
+      "description": "Synthesizes findings, contradictions and trends across studies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-meta"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--multi-market-comparison",
+      "parent_feature_id": "bolt-intelligence--meta-analysis",
+      "name": "Multi-market comparison",
+      "description": "Compares themes across geographical research markets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-meta"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--ongoing-enrichment",
+      "parent_feature_id": "bolt-intelligence--dynamic-personas",
+      "name": "Ongoing enrichment",
+      "description": "Adds external research to persona context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--persona-generation",
+      "parent_feature_id": "bolt-intelligence--dynamic-personas",
+      "name": "Persona generation",
+      "description": "Creates persona cards grounded in response clusters.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-personas"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--quantai",
+      "name": "QuantAI",
+      "description": "Provides quantitative analytics and research dashboards.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-llms"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--report-generation",
+      "parent_feature_id": "bolt-intelligence--iq",
+      "name": "Report Generation",
+      "description": "Drafts reports for document or presentation download.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--sidebar-co-pilot",
+      "parent_feature_id": "bolt-intelligence--iq",
+      "name": "Sidebar Co-Pilot",
+      "description": "Makes the research assistant accessible across platform pages.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--smart-probing",
+      "parent_feature_id": "bolt-intelligence--ai-moderator",
+      "name": "Smart Probing",
+      "description": "Prioritizes deeper follow-ups on selected questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-faq"
+      ]
+    },
+    {
+      "feature_id": "bolt-intelligence--transcript-analysis",
+      "parent_feature_id": "bolt-intelligence--iq",
+      "name": "Transcript Analysis",
+      "description": "Surfaces patterns and themes across transcripts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-iq"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Vendor claims that AI removes social-desirability bias were not independently established.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-bolt-intelligence-identity"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Personas require underlying research data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-bolt-intelligence-identity"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "bolt-intelligence--favicon-dcd6f0deff76",
+    "asset_type": "favicon",
+    "branding_scope": "product_family",
+    "identity_notes": "Bolt Insight vendor favicon; no separate Bolt Intelligence wordmark recovered.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "dcd6f0deff76e945e2e25b5e5ae39769a5dfe37f5518ff7378bf794bd3d4250f",
+    "width": 32,
+    "height": 32,
+    "file": "bolt-intelligence.png",
+    "source_page_url": "https://www.boltinsight.com",
+    "source_url": "https://www.boltinsight.com/favicon.ico"
+  }
+}

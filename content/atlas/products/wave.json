@@ -1,0 +1,158 @@
+{
+  "tool_id": "wave",
+  "name": "WAVE",
+  "description": "Accessibility evaluation suite exposing detectable problems and information for human review.",
+  "scope": "adjacent",
+  "ai_class": "unknown",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "No AI-powered feature was verified; included as an adjacent evaluation comparator.",
+    "Confirm license pricing, data handling and current API limits before deployment."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://wave.webaim.org/",
+  "identity_sources": [
+    "r2-behavior-wave-help"
+  ],
+  "description_sources": [
+    "r2-behavior-wave-help"
+  ],
+  "product_status_sources": [
+    "r2-behavior-wave-help"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "accessibility_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Automated flags and human-inspection support.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-wave-help"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "wave--browser-extensions",
+      "name": "Browser Extensions",
+      "description": "Evaluates rendered pages locally, including authenticated content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-wave-help"
+      ]
+    },
+    {
+      "feature_id": "wave--code",
+      "name": "Code",
+      "description": "Locates reported elements in the page DOM.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-wave-help"
+      ]
+    },
+    {
+      "feature_id": "wave--reference",
+      "name": "Reference",
+      "description": "Explains flagged accessibility rules and checks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-wave-help"
+      ]
+    },
+    {
+      "feature_id": "wave--standalone-api",
+      "name": "Stand-alone API/Testing Engine",
+      "description": "Provides a separately licensed locally installable evaluation engine.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-wave-api"
+      ]
+    },
+    {
+      "feature_id": "wave--styles",
+      "name": "Styles",
+      "description": "Disables styling to support reading-order inspection.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-wave-help"
+      ]
+    },
+    {
+      "feature_id": "wave--subscription-api",
+      "name": "Subscription API",
+      "description": "Returns remote accessibility results as JSON or XML.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-wave-api"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "No detected errors does not establish accessibility or compliance; alternative-text equivalence requires human judgment.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-wave-help"
+      ]
+    },
+    {
+      "description": "Public website evaluation may not fully apply JavaScript; browser extensions evaluate locally rendered pages.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-wave-help"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Subscription API requires an API key and page URL.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-wave-api"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "wave--logo-4aebdfbb990d",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "4aebdfbb990d1a37381d1b9da3121d2a1371cfe0fb126f20257699054a4dc91d",
+    "width": 182,
+    "height": 69,
+    "file": "wave.svg",
+    "source_page_url": "https://wave.webaim.org/",
+    "source_url": "https://wave.webaim.org/img/wavelogo.svg"
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "tool_id": "axe-devtools",
+  "name": "axe DevTools",
+  "description": "Accessibility testing toolkit combining automated checks, AI-assisted guided tests and manual review workflows.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current subscriptions, AI-credit charges, security controls and API entitlements."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.deque.com/axe/devtools/",
+  "identity_sources": [
+    "r2-behavior-axe-devtools-automated-igt"
+  ],
+  "description_sources": [
+    "r2-behavior-axe-devtools-automated-igt"
+  ],
+  "product_status_sources": [
+    "r2-behavior-axe-devtools-automated-igt"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "accessibility_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Assisted accessibility checks with required human verification.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "axe-devtools--auto-replay",
+      "parent_feature_id": "axe-devtools--igt",
+      "name": "Auto Replay",
+      "description": "Reuses prior answers for applicable guided tests.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-guided-tests"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--automated-igt",
+      "name": "Automated Intelligent Guided Testing",
+      "description": "Uses AI to answer guided accessibility checks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--igt",
+      "name": "Intelligent Guided Tests",
+      "description": "Guides testers through questions after a saved page scan.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-guided-tests"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--images",
+      "parent_feature_id": "axe-devtools--automated-igt",
+      "name": "Images IGT",
+      "description": "Assesses decorative classification and accessible names.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--interactive-elements",
+      "parent_feature_id": "axe-devtools--automated-igt",
+      "name": "Interactive Elements IGT",
+      "description": "Checks names, roles and states.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--keyboard",
+      "parent_feature_id": "axe-devtools--automated-igt",
+      "name": "Keyboard IGT",
+      "description": "Reviews focus, tab stops and keyboard traps.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--modal-dialog",
+      "parent_feature_id": "axe-devtools--automated-igt",
+      "name": "Modal Dialog IGT",
+      "description": "Checks dismissal and focus restoration.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--page-state-tests",
+      "parent_feature_id": "axe-devtools--remaining-testing",
+      "name": "Page State Tests",
+      "description": "Reviews interactive page states.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-remaining"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--page-tests",
+      "parent_feature_id": "axe-devtools--remaining-testing",
+      "name": "Page Tests",
+      "description": "Reviews page-level accessibility.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-remaining"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--remaining-testing",
+      "name": "Remaining Testing",
+      "description": "Lists manual checks beyond automated and guided results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-remaining"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--saving-progress",
+      "parent_feature_id": "axe-devtools--igt",
+      "name": "Saving Progress",
+      "description": "Preserves unfinished guided-test work.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-guided-tests"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--site-tests",
+      "parent_feature_id": "axe-devtools--remaining-testing",
+      "name": "Site Tests",
+      "description": "Reviews accessibility across the site.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-remaining"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--structure",
+      "parent_feature_id": "axe-devtools--automated-igt",
+      "name": "Structure IGT",
+      "description": "Checks headings, lists, language and page structure.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    },
+    {
+      "feature_id": "axe-devtools--table",
+      "parent_feature_id": "axe-devtools--automated-igt",
+      "name": "Table IGT",
+      "description": "Assesses table type and headers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Researchers must review AI reasoning and corrections; automated Structure IGT excludes media checks.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Remaining Testing requires WCAG knowledge and assistive-technology testing skills.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-remaining"
+      ]
+    },
+    {
+      "requirement": "Requires an eligible paid subscription, enabled AI and available AI credits.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-axe-devtools-automated-igt"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "axe-devtools--logo-e0ed0046bfb2",
+    "asset_type": "wordmark",
+    "branding_scope": "parent_brand",
+    "identity_notes": "Deque corporate branding; no separate axe DevTools mark asserted.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "e0ed0046bfb2f47917f1ff338691cb8f400325f36cd0e6151e96d208a580b290",
+    "width": 950,
+    "height": 340,
+    "file": "axe-devtools.svg",
+    "source_page_url": "https://www.deque.com/axe/devtools/",
+    "source_url": "https://www.deque.com/wp-content/uploads/2025/12/NEW-Deque-logos_Horizontal_Color_Dark_Logo.svg"
+  }
+}

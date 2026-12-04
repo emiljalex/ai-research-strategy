@@ -1,0 +1,200 @@
+{
+  "tool_id": "unbounce",
+  "name": "Unbounce",
+  "description": "Landing-page platform included for controlled variant testing and adaptive AI traffic routing.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Scope excludes design-production features. Verify current pricing, MCP permissions and test stopping rules."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://unbounce.com/",
+  "identity_sources": [
+    "r2-behavior-unbounce-features"
+  ],
+  "description_sources": [
+    "r2-behavior-unbounce-features"
+  ],
+  "product_status_sources": [
+    "r2-behavior-unbounce-features"
+  ],
+  "license_sources": [],
+  "categories": [
+    "experimentation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "experimentation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Adaptive variant routing; distinct from fixed-allocation A/B testing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-unbounce-smart-traffic"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: MCP server. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-unbounce-features"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "unbounce--ab-testing",
+      "name": "A/B testing",
+      "description": "Runs and compares landing-page variants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-features"
+      ]
+    },
+    {
+      "feature_id": "unbounce--conversion-mapping",
+      "parent_feature_id": "unbounce--smart-traffic",
+      "name": "Conversion mapping",
+      "description": "Identifies variant-specific conversion patterns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-features"
+      ]
+    },
+    {
+      "feature_id": "unbounce--dynamic-routing",
+      "parent_feature_id": "unbounce--smart-traffic",
+      "name": "Dynamic traffic routing",
+      "description": "Routes by visitor context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-features"
+      ]
+    },
+    {
+      "feature_id": "unbounce--mcp",
+      "name": "MCP server",
+      "description": "Provides testing and optimization workflows to AI assistants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-features"
+      ]
+    },
+    {
+      "feature_id": "unbounce--one-click-test",
+      "parent_feature_id": "unbounce--ab-testing",
+      "name": "One-click A/B testing",
+      "description": "Configures a landing-page test.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-features"
+      ]
+    },
+    {
+      "feature_id": "unbounce--reporting-dashboard",
+      "parent_feature_id": "unbounce--ab-testing",
+      "name": "Reporting dashboard",
+      "description": "Displays results with confidence intervals.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-features"
+      ]
+    },
+    {
+      "feature_id": "unbounce--smart-traffic",
+      "name": "Smart Traffic",
+      "description": "Routes visitors among variants using contextual bandit learning.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-smart-traffic"
+      ]
+    },
+    {
+      "feature_id": "unbounce--traffic-allocation",
+      "parent_feature_id": "unbounce--ab-testing",
+      "name": "Manual traffic allocation",
+      "description": "Sets variant traffic proportions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-features"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Smart Traffic excludes popups and sticky bars; edits or republishing restart learning.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-smart-traffic"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Use a custom-domain landing page and conversion goal for every variant.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-smart-traffic"
+      ]
+    },
+    {
+      "requirement": "Learning begins optimizing after 30 visitors; each added variant requires 30 additional visitors.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-unbounce-smart-traffic"
+      ]
+    }
+  ],
+  "primary_category": "experimentation",
+  "mark": {
+    "asset_id": "unbounce--logo-97232ec3489e",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "97232ec3489e7ba1e0b6e38ecb8d6fc45908b4620008bdfa0363a096c72e1425",
+    "width": 160,
+    "height": 39,
+    "file": "unbounce.svg",
+    "source_page_url": "https://unbounce.com/",
+    "source_url": "https://unbounce.com/wp-content/themes/unbounce2019/assets/img/unbounce-icon-new.svg?v=1",
+    "dark_background": true
+  }
+}

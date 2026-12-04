@@ -1,0 +1,265 @@
+{
+  "tool_id": "tavily",
+  "name": "Tavily",
+  "description": "Web-access APIs for search, extraction, site mapping, crawling and cited research reports.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "acquired",
+  "research_level": "profiled",
+  "ownership_notes": "Acquired by Nebius; contracting entity and customer access continue.",
+  "verification_gaps": [
+    "Verify Research endpoint credit consumption and regional deployment conditions.",
+    "Check license of SDK separately from hosted API commercial terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.tavily.com/",
+  "identity_sources": [
+    "r2-knowledge-tavily-ownership",
+    "r2-knowledge-tavily-product"
+  ],
+  "description_sources": [
+    "r2-knowledge-tavily-product"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-tavily-product"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_infrastructure"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Documented endpoints and JavaScript SDK.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-tavily-sdk"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: output_schema. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-tavily-research-api"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Extract, Crawl, Map. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-tavily-product",
+        "r2-knowledge-tavily-sdk"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Reranked live-web retrieval.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-tavily-product"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Research endpoint reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-tavily-research-api"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Research citation formatting and source controls.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-tavily-research-api"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "tavily--citation-format",
+      "parent_feature_id": "tavily--research",
+      "name": "citation_format",
+      "description": "Selects the research-report citation format.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-research-api"
+      ]
+    },
+    {
+      "feature_id": "tavily--crawl",
+      "name": "Crawl",
+      "description": "Discovers pages and extracts website content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-sdk"
+      ]
+    },
+    {
+      "feature_id": "tavily--domain-controls",
+      "parent_feature_id": "tavily--research",
+      "name": "include_domains / exclude_domains",
+      "description": "Restricts or excludes research source domains.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-research-api"
+      ]
+    },
+    {
+      "feature_id": "tavily--extract",
+      "name": "Extract",
+      "description": "Extracts content from supplied URLs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-product"
+      ]
+    },
+    {
+      "feature_id": "tavily--javascript-sdk",
+      "name": "Tavily JavaScript SDK",
+      "description": "Wraps Tavily endpoints in JavaScript and TypeScript.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-sdk"
+      ]
+    },
+    {
+      "feature_id": "tavily--map",
+      "name": "Map",
+      "description": "Discovers website URLs without extracting page content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-sdk"
+      ]
+    },
+    {
+      "feature_id": "tavily--output-schema",
+      "parent_feature_id": "tavily--research",
+      "name": "output_schema",
+      "description": "Constrains research output to a supplied schema.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-research-api"
+      ]
+    },
+    {
+      "feature_id": "tavily--research",
+      "name": "Research",
+      "description": "Generates asynchronous web-research reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-research-api"
+      ]
+    },
+    {
+      "feature_id": "tavily--search",
+      "name": "Search",
+      "description": "Retrieves reranked web results and snippets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-product"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "A cited report still requires checking source quality, coverage and claims.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-tavily-research-api"
+      ]
+    },
+    {
+      "description": "Search and extraction credit costs differ by depth; crawling combines mapping and extraction.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-credits"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Integrate an API or SDK; Research, Crawl and Map need an API key.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-tavily-sdk"
+      ]
+    }
+  ],
+  "primary_category": "ai_infrastructure",
+  "mark": {
+    "asset_id": "tavily--logo-a482ea651b40",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "a482ea651b406945d488570ae195410aa70a41745e6b99b5fe4734ea394c296c",
+    "width": 362,
+    "height": 109,
+    "file": "tavily.svg",
+    "source_page_url": "https://www.tavily.com/",
+    "source_url": "https://www.tavily.com/logos/tavily-full.svg"
+  }
+}

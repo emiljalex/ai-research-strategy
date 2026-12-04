@@ -1,0 +1,179 @@
+{
+  "tool_id": "incling",
+  "name": "incling",
+  "description": "Research community platform with incAI transcription, translation, moderation assistance, AI interviews and thematic summaries.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Inspect participant notice, AI model providers/training and client agreement.",
+    "Verify exports, APIs, SSO and certification scope."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://incling.com/",
+  "identity_sources": [
+    "core-incling-incai",
+    "core-incling-privacy"
+  ],
+  "description_sources": [
+    "core-incling-incai"
+  ],
+  "product_status_sources": [
+    "core-incling-incai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "research_suite"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI interviews and task follow-ups.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-incling-incai"
+      ]
+    },
+    {
+      "capability_id": "diary_studies",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Daily, open and scheduled multimedia diaries with reminders.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-incling-diary"
+      ]
+    },
+    {
+      "capability_id": "ethnography",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Participant-captured contextual media and optional location markers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-incling-diary"
+      ]
+    },
+    {
+      "capability_id": "focus_groups",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Native recorded video groups with observer backroom.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-incling-groups"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Live video interviews with guides and stimuli.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-incling-groups"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Thematic summaries with participant quotes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-incling-incai"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Translation alongside originals in 30+ languages.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-incling-incai"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Live video groups support up to 10 participants. Simultaneous live translation uses a human translator.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-incling-groups"
+      ]
+    },
+    {
+      "description": "Website privacy notice explicitly excludes research participation, which has a separate notice; platform AI policy remains unverified.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-incling-privacy"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Engage participants to submit repeated entries on mobile, tablet or desktop.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-incling-diary"
+      ]
+    },
+    {
+      "requirement": "Participants complete camera and microphone checks; no app download required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-incling-groups"
+      ]
+    },
+    {
+      "requirement": "Review suggested probes and retain researcher interpretation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-incling-incai"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "incling--logo-b5be604c2f2c",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "b5be604c2f2c79321848867cfba7bfceaaddc51a04d00f768eb61a5ad43ca3ad",
+    "width": 57,
+    "height": 30,
+    "file": "incling.svg",
+    "source_page_url": "https://incling.com/",
+    "source_url": "https://incling.com/logo-ink.svg"
+  }
+}

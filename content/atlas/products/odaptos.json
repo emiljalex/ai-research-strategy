@@ -1,0 +1,254 @@
+{
+  "tool_id": "odaptos",
+  "name": "Odaptos",
+  "description": "User-testing platform with interview capture, transcription, summaries and vendor-described emotion classification.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Main website returned an empty visible page; landing page direct fetch failed, so landing claims rely on indexed extracts.",
+    "Verify facial-expression processing method, participant consent, model validity, data retention and current pricing.",
+    "External directories list conflicting prices; no enterprise amounts adopted."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.odaptos.com/",
+  "identity_sources": [
+    "r2-behavior-odaptos-landing"
+  ],
+  "description_sources": [
+    "r2-behavior-odaptos-landing"
+  ],
+  "product_status_sources": [
+    "r2-behavior-odaptos-landing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "recruitment",
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "facial_expression_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Emotion Recognition. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Mobile Interviews. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-odaptos-ios"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: 3.5 Millions User Panel. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Sentiment Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: System usability score (SUS). Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Automatic transcription. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Mobile moderated and unmoderated user-testing interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-odaptos-ios"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "odaptos--emotion-recognition",
+      "name": "Emotion Recognition",
+      "description": "Assigns vendor-defined emotion labels to participant signals.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "feature_id": "odaptos--emotion-video",
+      "name": "Emotion-Based Video Player",
+      "description": "Presents interview video alongside emotion analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "feature_id": "odaptos--markup",
+      "name": "Markup Tool",
+      "description": "Marks interview content for review.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "feature_id": "odaptos--mobile-interviews",
+      "name": "Mobile Interviews",
+      "description": "Captures moderated or unmoderated interviews through the mobile app.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-ios"
+      ]
+    },
+    {
+      "feature_id": "odaptos--oda",
+      "name": "Oda Our Intelligent Chatbot",
+      "description": "Provides an AI research assistant.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "feature_id": "odaptos--panel",
+      "name": "3.5 Millions User Panel",
+      "description": "Offers access to a participant panel.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "feature_id": "odaptos--sentiment",
+      "name": "Sentiment Analysis",
+      "description": "Classifies participant sentiment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "feature_id": "odaptos--sus",
+      "name": "System usability score (SUS)",
+      "description": "Collects a structured usability questionnaire score.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    },
+    {
+      "feature_id": "odaptos--transcription",
+      "name": "Automatic transcription",
+      "description": "Converts participant speech into text.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-landing"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "App-store data-safety declarations are vendor-supplied and do not establish platform-wide retention or privacy controls.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-behavior-odaptos-android"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "The iPhone app requires iOS 16.6 or later.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-odaptos-ios"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing"
+}

@@ -1,0 +1,264 @@
+{
+  "tool_id": "miro",
+  "name": "Miro",
+  "description": "Collaborative canvas included for research synthesis, journey mapping, workshops and AI-connected planning.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://miro.com/",
+  "identity_sources": [
+    "r2-root-miro-home"
+  ],
+  "description_sources": [
+    "r2-root-miro-home"
+  ],
+  "product_status_sources": [
+    "r2-root-miro-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "knowledge_management",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "journey_mapping",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Visual journey mapping workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "MCP Server is explicitly listed.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Docs. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Tables. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Intelligent Canvas. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "capability_id": "storytelling",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: TalkTrack, Slides. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Organize research material on a collaborative canvas.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Flows. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "miro--docs",
+      "name": "Docs",
+      "description": "Create documents alongside evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "feature_id": "miro--flows",
+      "name": "Flows",
+      "description": "Coordinate AI-assisted canvas workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "feature_id": "miro--intelligent-canvas",
+      "name": "Intelligent Canvas",
+      "description": "Combine evidence and collaborative planning.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "feature_id": "miro--mcp-server",
+      "name": "MCP Server",
+      "description": "Connect canvas context to AI tools.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "feature_id": "miro--slides",
+      "name": "Slides",
+      "description": "Present findings from canvas material.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "feature_id": "miro--tables",
+      "name": "Tables",
+      "description": "Organize structured board content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "feature_id": "miro--talktrack",
+      "name": "TalkTrack",
+      "description": "Record explanations of board material.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    },
+    {
+      "feature_id": "miro--whiteboard",
+      "name": "Whiteboard",
+      "description": "Organize evidence visually with collaborators.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-miro-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Canvas organization alone does not verify claims or maintain a rigorous codebook.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Bring research evidence and preserve source links during synthesis.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "knowledge_management",
+  "mark": {
+    "asset_id": "miro--logo-4e1134eec6c4",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "4e1134eec6c4b8369e5a00fff9b083c021698f43cdac48089ff262e3d7377efc",
+    "width": 53,
+    "height": 46,
+    "file": "miro.svg",
+    "source_page_url": "https://miro.com/",
+    "source_url": "https://miro.com/"
+  }
+}

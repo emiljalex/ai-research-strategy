@@ -1,0 +1,103 @@
+{
+  "tool_id": "trymata",
+  "name": "Trymata",
+  "description": "Usability testing platform with participant credits, behavioral task metrics and optional AI video analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify tier differences, currency, privacy and source-traceability behavior."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://trymata.com/",
+  "identity_sources": [
+    "core-trymata-plans"
+  ],
+  "description_sources": [
+    "core-trymata-plans"
+  ],
+  "product_status_sources": [
+    "core-trymata-plans"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Task metrics and UX scores.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-trymata-plans"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI video summaries and annotations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-trymata-plans"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Remote recorded tasks and written surveys.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-trymata-plans"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "PayGO retains results for six months; AI analysis costs extra.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-trymata-plans"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Purchase panel credits or own-participant invitations.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-trymata-plans"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "trymata--favicon-af6ad224da51",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "af6ad224da510f215ac652cead27dfbd44274cc8ed01adbd6c41d740f87dcc65",
+    "width": 90,
+    "height": 90,
+    "file": "trymata.png",
+    "source_page_url": "https://ux.questionpro.com/",
+    "source_url": "https://www.questionpro.com/images/qphome/questionpro-thumbnail.png"
+  }
+}

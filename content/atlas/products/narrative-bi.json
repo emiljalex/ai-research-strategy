@@ -1,0 +1,42 @@
+{
+  "tool_id": "narrative-bi",
+  "name": "Narrative BI",
+  "description": "Historical conversational analytics platform whose team joined Cube in September 2025. Standalone service availability is unverified.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "acquired",
+  "research_level": "discovered",
+  "ownership_notes": "Cube announced the Narrative BI team joining on 2025-09-09; no standalone migration or shutdown terms were established.",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.narrative.bi/",
+  "identity_sources": [
+    "r2-root-narrative-cube"
+  ],
+  "description_sources": [
+    "r2-root-narrative-cube"
+  ],
+  "product_status_sources": [
+    "r2-root-narrative-cube"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "The acquisition announcement does not establish the current status of standalone Narrative BI subscriptions.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [],
+  "primary_category": "product_analytics"
+}

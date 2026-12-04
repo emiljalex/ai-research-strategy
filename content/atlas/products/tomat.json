@@ -1,0 +1,133 @@
+{
+  "tool_id": "tomat",
+  "name": "Tomat",
+  "description": "Desktop visual data preparation tool with row-wise AI transformation and optional web research.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.tomat.ai/",
+  "identity_sources": [
+    "r2-root-tomat-search-home",
+    "r2-root-tomat-use-ai"
+  ],
+  "description_sources": [
+    "r2-root-tomat-search-home",
+    "r2-root-tomat-use-ai"
+  ],
+  "product_status_sources": [
+    "r2-root-tomat-search-home",
+    "r2-root-tomat-use-ai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Work with Excel, CSV and selected database connectors.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-tomat-search-home"
+      ]
+    },
+    {
+      "capability_id": "market_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Web Search. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-tomat-use-ai"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Apply repeated AI tasks across rows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-tomat-use-ai"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "tomat--search-depth",
+      "parent_feature_id": "tomat--web-search",
+      "name": "Search depth",
+      "description": "Choose low, medium or high search depth.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tomat-use-ai"
+      ]
+    },
+    {
+      "feature_id": "tomat--use-ai",
+      "name": "Use AI",
+      "description": "Run a selected model on each row.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tomat-use-ai"
+      ]
+    },
+    {
+      "feature_id": "tomat--web-search",
+      "parent_feature_id": "tomat--use-ai",
+      "name": "Web Search",
+      "description": "Add web information to row-wise prompts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tomat-use-ai"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Row-wise Use AI only sees referenced columns and does not perform multi-row reasoning.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tomat-search-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Specify input columns in each prompt and select a suitable model.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tomat-use-ai"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics"
+}

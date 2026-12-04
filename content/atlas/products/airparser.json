@@ -1,0 +1,243 @@
+{
+  "tool_id": "airparser",
+  "name": "Airparser",
+  "description": "Document parsing service converting emails, files and scans into schema-based structured data.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://airparser.com/",
+  "identity_sources": [
+    "r2-root-airparser-api",
+    "r2-root-airparser-home"
+  ],
+  "description_sources": [
+    "r2-root-airparser-api",
+    "r2-root-airparser-home"
+  ],
+  "product_status_sources": [
+    "r2-root-airparser-api",
+    "r2-root-airparser-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_automation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Document parser API documented.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airparser-api"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Extract structured fields from source documents.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    },
+    {
+      "capability_id": "evidence_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Human approval before export.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Official MCP interface advertised.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Post-processing. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "airparser--ai-document-parsing",
+      "name": "AI document parsing",
+      "description": "Extract schema-defined fields from documents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    },
+    {
+      "feature_id": "airparser--airparser-mcp",
+      "name": "Airparser MCP",
+      "description": "Expose parsing workflows to AI assistants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    },
+    {
+      "feature_id": "airparser--email-parser",
+      "name": "Email parser",
+      "description": "Process incoming emails and attachments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    },
+    {
+      "feature_id": "airparser--human-in-the-loop-review",
+      "name": "Human-in-the-loop review",
+      "description": "Review extracted values before export.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    },
+    {
+      "feature_id": "airparser--pdf-parser",
+      "name": "PDF parser",
+      "description": "Convert PDFs into structured JSON.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    },
+    {
+      "feature_id": "airparser--post-processing",
+      "name": "Post-processing",
+      "description": "Clean extracted data using Python.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    },
+    {
+      "feature_id": "airparser--webhooks-api",
+      "name": "Webhooks & API",
+      "description": "Push extraction results to other systems.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "third_party_automation",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ],
+      "name": "Make"
+    },
+    {
+      "delivery": "third_party_automation",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ],
+      "name": "n8n"
+    },
+    {
+      "delivery": "third_party_automation",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airparser-home"
+      ],
+      "name": "Zapier"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Structured extraction does not by itself perform methodological qualitative synthesis.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define an extraction schema and review errors against source documents.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "research_automation",
+  "mark": {
+    "asset_id": "airparser--logo-a2635de7e89f",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "a2635de7e89f42d0026bd6da61c8fcab6c96e12cd08297587c12226f44348f74",
+    "width": 719,
+    "height": 147,
+    "file": "airparser.png",
+    "source_page_url": "https://airparser.com/",
+    "source_url": "https://airparser.com/logo_full.png"
+  }
+}

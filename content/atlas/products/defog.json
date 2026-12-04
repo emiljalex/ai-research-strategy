@@ -1,0 +1,318 @@
+{
+  "tool_id": "defog",
+  "name": "Defog",
+  "description": "AI data analysis tools for natural-language database queries, statistical analysis and custom workflows.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://defog.ai/",
+  "identity_sources": [
+    "r2-root-defog-github",
+    "r2-root-defog-product"
+  ],
+  "description_sources": [
+    "r2-root-defog-github",
+    "r2-root-defog-product"
+  ],
+  "product_status_sources": [
+    "r2-root-defog-github",
+    "r2-root-defog-product"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Python toolkit for data and agent operations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-defog-github"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Ask questions of configured sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Data extraction. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-defog-github"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Database readiness. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Generated database queries and statistical analyses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Autovisualization and save. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Agent orchestration. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-defog-github"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "defog--agent-orchestration",
+      "name": "Agent orchestration",
+      "description": "Coordinate hierarchical agent workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-github"
+      ]
+    },
+    {
+      "feature_id": "defog--autovisualization-and-save",
+      "name": "Autovisualization and save",
+      "description": "Generate and retain visual results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "feature_id": "defog--data-extraction",
+      "name": "Data extraction",
+      "description": "Extract structured document and image data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-github"
+      ]
+    },
+    {
+      "feature_id": "defog--database-readiness",
+      "name": "Database readiness",
+      "description": "Suggest metadata improvements.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "feature_id": "defog--docker-deployment",
+      "name": "Docker deployment",
+      "description": "Deploy the service in containers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "feature_id": "defog--guided-teaching",
+      "name": "Guided teaching",
+      "description": "Provide corrective feedback to the analyst.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "feature_id": "defog--multi-step-reasoning",
+      "name": "Multi-step reasoning",
+      "description": "Break analysis into multiple steps.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "feature_id": "defog--no-code-alignment",
+      "name": "No-code alignment",
+      "description": "Specify business logic without coding.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "feature_id": "defog--query-your-databases",
+      "name": "Query your databases",
+      "description": "Ask questions of connected databases.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "feature_id": "defog--run-statistical-analyses",
+      "name": "Run statistical analyses",
+      "description": "Investigate trends and correlations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ]
+    },
+    {
+      "feature_id": "defog--sql-agent",
+      "name": "SQL Agent",
+      "description": "Generate SQL with table filtering.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-github"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ],
+      "name": "PostgreSQL"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Native Slack bot advertised.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ],
+      "name": "Slack"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-defog-product"
+      ],
+      "name": "Snowflake"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Review generated queries and analysis assumptions before relying on results.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure source credentials, metadata and appropriate database permissions.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "defog--logo-b300d6d21da2",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "b300d6d21da226d4a7bb9b331d95cad3f7f3ed28a741e76d5bfd8f1894123293",
+    "width": 152,
+    "height": 46,
+    "file": "defog.svg",
+    "source_page_url": "https://defog.ai/",
+    "source_url": "https://defog.ai/logo.svg"
+  }
+}

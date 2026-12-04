@@ -1,0 +1,246 @@
+tool_id,name,product_status,native,file_import,file_export,third_party_automation,api,sdk,webhook,mcp
+aaru,Aaru,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+affectiva,Affectiva,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+aha-discovery,Aha! Discovery,active,Microsoft Teams; Zoom,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+airops,AirOps,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+airparser,Airparser,active,unknown,unknown,unknown,Make; n8n; Zapier,unknown,unknown,unknown,unknown
+alchemer,Alchemer,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+alphasense,AlphaSense,active,unknown,unknown,unknown,unknown,AlphaSense GraphQL API,unknown,unknown,unknown
+amplitude,Amplitude,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+answerthis,AnswerThis,active,EndNote; Mendeley; Zotero,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+anypicker,AnyPicker,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+applitools,Applitools,active,Cypress; Playwright,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+argilla,Argilla,active,Hugging Face Hub,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+arize-phoenix,Arize Phoenix,active,Docker / Kubernetes; OpenTelemetry / OpenInference,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ask-rally,Ask Rally,active,unknown,unknown,unknown,unknown,Custom applications,unknown,unknown,unknown
+askable,Askable,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP clients
+atlas-ti,ATLAS.ti,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+atlassian-rovo,Atlassian Rovo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+attention-insight,Attention Insight,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+aurelius,Aurelius,active,Jira,unknown,unknown,Zapier,unknown,unknown,unknown,unknown
+axe-devtools,axe DevTools,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+baseplate,Baseplate (LLM backend),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+behavly,Behavly,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+blok,Blok,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+bolt-intelligence,Bolt Intelligence,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+boltchatai,BoltChatAI,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+braintrust,Braintrust,active,Amazon S3; GitHub Actions,unknown,unknown,unknown,unknown,unknown,unknown,MCP clients
+browse-ai,Browse AI,active,unknown,unknown,unknown,unknown,unknown,unknown,Webhooks,unknown
+canny,Canny,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP clients
+cbinsights,CB Insights,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+chatgpt,ChatGPT,active,Box; Dropbox; GitHub; Gmail; Google Drive; Microsoft Teams; SharePoint,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+chattermill,Chattermill,active,App Store,unknown,unknown,unknown,unknown,unknown,unknown,MCP clients
+chattydocs,ChattyDocs,active,Telegram,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+claude,Claude,active,Google Workspace,unknown,unknown,unknown,unknown,unknown,unknown,Remote MCP servers
+clickup,ClickUp,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+coefficient,Coefficient,active,Google Sheets; Microsoft Excel; Snowflake,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+coframe,Coframe,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+coloop,CoLoop,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+condens,Condens,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+confident-ai,Confident AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+connected-papers,Connected Papers,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+consensus,Consensus,active,unknown,unknown,unknown,unknown,Consensus API; Custom applications,unknown,unknown,MCP clients
+contentsquare,Contentsquare,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+conveo,Conveo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP clients
+cookiy,Cookiy AI,active,unknown,unknown,unknown,unknown,Developer terminal,unknown,unknown,unknown
+crayon,Crayon,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+crazy-egg,Crazy Egg,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+deepeval,DeepEval,active,Anthropic API; CrewAI; Google ADK; LangChain; LangGraph,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+defog,Defog,active,PostgreSQL; Slack; Snowflake,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+delve,Delve,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+descript,Descript,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+dify,Dify,active,Model and tool marketplace,unknown,unknown,unknown,Custom application API,unknown,unknown,MCP servers
+dig-one,Dig One,active,unknown,unknown,Microsoft Excel; Microsoft PowerPoint,unknown,unknown,unknown,unknown,unknown
+discuss,Discuss,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+dovetail,Dovetail,active,Microsoft Teams; Slack,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+dscout,Dscout,active,Miro; Respondent; Slack,unknown,Marvin,unknown,unknown,unknown,unknown,unknown
+dualo,Dualo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+electric-twin,Electric Twin,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+elicit,Elicit,active,Zotero,unknown,RIS / CSV / BIB / PDF / DOCX,unknown,Custom applications,unknown,unknown,MCP clients
+enjoyhq,EnjoyHQ,unknown,Zoom,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+enterpret,Enterpret,active,Instagram; Zoom,unknown,unknown,unknown,unknown,unknown,unknown,MCP clients
+essense,Essense.io,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ethos,EthOS,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+evidenza,Evidenza,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+eyequant,EyeQuant,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+fastuna,Fastuna,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fibery,Fibery,active,GitHub; GitLab,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+figjam,FigJam,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fillout,Fillout,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fireflies,Fireflies.ai,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP services
+flowise,Flowise,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+flowpoint,Flowpoint,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+forsta,Forsta Research HX,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fuel-cycle,Fuel Cycle,active,unknown,unknown,unknown,unknown,Custom enterprise systems,unknown,unknown,unknown
+fullstory,Fullstory,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+gemini,Gemini,active,Gmail; Google Docs; Google Drive; NotebookLM / Gemini Notebook,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+notebooklm,Gemini Notebook (formerly NotebookLM),active,Google Docs; Google Sheets; Google Slides,PDF / DOCX / CSV / PPTX; YouTube,unknown,unknown,unknown,unknown,unknown,unknown
+genagents,genagents,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+genei,Genei,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+getwhy,GetWhy,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+giskard,Giskard,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+glaut,Glaut,active,unknown,unknown,IBM SPSS,unknown,unknown,unknown,unknown,unknown
+glean,Glean,active,Google Drive; Salesforce; Slack,unknown,unknown,unknown,Custom connectors,unknown,unknown,MCP servers
+glimpse-trends,Glimpse (trend discovery),active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+google-analytics,Google Analytics,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+google-cloud-automl,Google Cloud AutoML,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+google-forms,Google Forms,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+grain,Grain,active,HubSpot; Salesforce; Slack,unknown,unknown,unknown,unknown,unknown,unknown,ChatGPT; Claude
+granola,Granola,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,ChatGPT; Claude; Cursor
+great-question,Great Question,active,Respondent; Tremendous; User Interviews,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+gummysearch,GummySearch,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+guru,Guru,active,Confluence; Microsoft Teams; Salesforce; SharePoint; Slack; Zendesk,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+heap,Heap,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+hex,Hex,active,Slack,CSV,unknown,unknown,unknown,unknown,unknown,MCP clients
+hotjar,Hotjar,renamed,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+humanish,humanish,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+humanloop,Humanloop,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+inca,inca,active,unknown,unknown,unknown,unknown,Custom coding workflows; Custom survey platforms,unknown,unknown,unknown
+incling,incling,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+indeemo,Indeemo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+inquisight,InquiSight,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+insight7,Insight7,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+inspect-ai,Inspect AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+intellibase,Intellibase,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+involve-me,involve.me,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+iris-ai,Iris.ai RSpace,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+itracks,itracks,active,unknown,unknown,unknown,unknown,Survey platforms,unknown,unknown,unknown
+jira-product-discovery,Jira Product Discovery,active,Jira,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+jotform,Jotform,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+julius,Julius AI,active,BigQuery; Google Drive; PostgreSQL; Snowflake,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+kameleoon,Kameleoon,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+kapiche,Kapiche,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+kardsort,kardSort,active,Prolific,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+keenious,Keenious,active,Google Docs; Microsoft Word,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+klue,Klue,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+knit,Knit,active,unknown,unknown,Google Slides; Microsoft PowerPoint,unknown,unknown,unknown,unknown,unknown
+kraftful,Kraftful,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+label-studio,Label Studio,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+langfuse,Langfuse,active,GitHub Actions; OpenTelemetry,unknown,unknown,unknown,Custom applications,unknown,unknown,unknown
+langsmith,LangSmith,active,GitHub Actions; pytest; Vitest,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+lateral,Lateral,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+lexalytics,Lexalytics,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+lifedata,LifeData,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+listen-labs,Listen Labs,acquired,unknown,unknown,unknown,unknown,Custom applications,unknown,unknown,MCP clients
+litmaps,Litmaps,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+livesession,LiveSession,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+lookback,Lookback,active,User Interviews,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+loom,Loom AI,active,Jira; Linear,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+loop11,Loop11,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+looppanel,Looppanel,active,Google Calendar; Google Meet; Zoom,Recording files,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+lyssna,Lyssna,active,Zoom,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+magai,Magai,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+marvin,Marvin,active,unknown,unknown,unknown,unknown,Import API,unknown,unknown,MCP-compatible clients
+maxqda,MAXQDA,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+maze,Maze,active,Microsoft Exchange,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+mem,Mem,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+microsoft-365-copilot,Microsoft 365 Copilot,active,Microsoft Excel; Microsoft PowerPoint; Microsoft Teams; Microsoft Word,unknown,unknown,unknown,unknown,unknown,unknown,Work IQ
+miro,Miro,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+mixpanel,Mixpanel,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+monkeylearn,MonkeyLearn,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+mouseflow,Mouseflow,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+n8n,n8n,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+narrative-bi,Narrative BI,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+neurons-ai,Neurons AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+notably,Notably,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+notion-ai,Notion AI,active,Asana; Box; GitHub; Jira; Microsoft Teams; OneDrive; Salesforce; Slack,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+nvivo,NVivo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+odaptos,Odaptos,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+omniconvert-commander,Omniconvert Commander,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+omniconvert-explore,Omniconvert Explore,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+onyx,Onyx,active,Confluence; GitHub; Google Drive; Jira; Microsoft Teams; Notion; Salesforce; SharePoint; Slack; Zendesk,unknown,unknown,unknown,Custom sources,unknown,unknown,MCP clients
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+openai-evals,OpenAI Evals open-source framework,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+opinly,Opinly,active,Webflow; WordPress,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+optimal-workshop,Optimal,active,Google Meet; Microsoft Teams; Zoom,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+otter,Otter.ai,active,Google Meet; Microsoft Teams; Zoom,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+outset,Outset,active,Prolific; User Interviews,unknown,unknown,unknown,unknown,unknown,unknown,MCP clients
+overheard,Overheard,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+panoplai,Panoplai,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+paperform,Paperform,active,unknown,unknown,unknown,Make; Zapier,unknown,unknown,unknown,MCP
+papertalk,PaperTalk.io,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+parse,Parse.dev,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+pendo,Pendo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+perplexity,Perplexity,active,Databricks; GitHub; Google Drive; Linear; Notion; Slack; Snowflake,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+personadeck,Personadeck,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+perspective-ai,Perspective AI,active,Gmail; HubSpot; Slack,unknown,unknown,unknown,unknown,Websites,unknown,MCP clients
+posthog,PostHog,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Claude; Codex; Cursor; VS Code
+poth-labs,Poth Labs,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+productboard,Productboard,active,Confluence; Google Drive; Notion,unknown,unknown,unknown,unknown,unknown,unknown,Amplitude; Hex; Linear; MCP; Pendo
+prolific,Prolific,active,unknown,unknown,unknown,unknown,Custom research applications,unknown,Study events,unknown
+promptfoo,Promptfoo,active,Amazon Bedrock; Anthropic API; Azure OpenAI; Google Gemini API; Hugging Face; OpenAI API,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+qoqo,QoQo,active,Figma,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+quals-ai,Quals.ai,active,unknown,unknown,unknown,unknown,Custom applications,unknown,unknown,MCP clients
+qualtrics,Qualtrics,active,Adobe Analytics; ArcGIS; Freshdesk; Google Calendar; Google Sheets; HubSpot; Jira; Microsoft Teams,unknown,unknown,unknown,Qualtrics API,unknown,unknown,unknown
+quantilope,quantilope,active,unknown,unknown,Microsoft PowerPoint,unknown,Custom applications,unknown,unknown,unknown
+questionpro,QuestionPro,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+quirkos,Quirkos,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+artificial-societies,Radiant by Artificial Societies,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ragas,Ragas,active,unknown,unknown,unknown,unknown,LangChain documents,unknown,unknown,unknown
+read-ai,Read AI,active,Google Meet; Microsoft Teams; Zoom,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+recollective,Recollective,active,Okta,Audio/video files,unknown,unknown,SSO API,unknown,unknown,unknown
+remesh,Remesh,active,unknown,External survey datasets,Microsoft PowerPoint,unknown,unknown,unknown,unknown,unknown
+researchrabbit,ResearchRabbit,active,LibKey; Zotero,Reference managers,unknown,unknown,unknown,unknown,unknown,unknown
+respondent,Respondent,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+roast-my-web,Roast My Web,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+rows,Rows,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sana-agents,Sana Agents,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+academicid,SapienAI (AcademicID),active,Ollama; Zotero,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+scholarcy,Scholarcy,active,unknown,Zotero,Microsoft Excel,unknown,unknown,unknown,unknown,unknown
+scispace,SciSpace,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+scite,Scite,active,Zotero,unknown,unknown,unknown,API,unknown,unknown,MCP clients
+sensible,Sensible,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sheetai,SheetAI,active,Google Sheets,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+shrota-ai,Shrota AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+simile,Simile,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+smartlook,Smartlook,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+speak-ai,Speak AI,active,Google Meet; Microsoft Teams; Webex; Zoom,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sprig,Sprig,active,unknown,unknown,unknown,unknown,Android applications; iOS applications; Web applications,unknown,unknown,unknown
+statista,Statista,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+strella,Strella,active,unknown,unknown,unknown,unknown,Custom applications,unknown,unknown,MCP clients
+surveylegend,SurveyLegend,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+surveymonkey,SurveyMonkey,active,ChatGPT; Claude; Microsoft Teams; Salesforce,unknown,unknown,unknown,SurveyMonkey API,unknown,unknown,unknown
+survicate,Survicate,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+synthetic-humans,Synthetic Humans,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+synthetic-users,Synthetic Users,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,ChatGPT; Claude
+syntheticusers-io,Synthetic Users (.io developer tool),active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tableau,Tableau,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tavily,Tavily,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tellet,Tellet,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP clients
+testbirds,Testbirds,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tetra-insights,Tetra Insights,active,Google Meet; Zoom,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+thematic,Thematic,active,Alchemer; Google Sheets; Intercom; Medallia; Qualtrics; QuestionPro; Salesforce; Slack; Snowflake; SurveyMonkey; Survicate; Typeform; Zendesk,CSV,unknown,unknown,Thematic API,unknown,unknown,unknown
+tldr-this,TLDR This,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tomat,Tomat,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+trymata,Trymata,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+typeform,Typeform,active,unknown,unknown,unknown,unknown,unknown,unknown,Webhooks,unknown
+unbounce,Unbounce,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+undermind,Undermind,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+upsiide,Upsiide,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+useberry,Useberry,active,Figma; ProtoPie,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+user-evaluation,User Evaluation,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+user-interviews,User Interviews,active,Loop11; Sprig; UserTesting,unknown,unknown,unknown,Recruitment API,unknown,unknown,unknown
+userbrain,Userbrain,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+userdoc,Userdoc,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+userlytics,Userlytics,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+userninjas,UserNinjas,active,Slack,unknown,unknown,unknown,Custom applications,unknown,unknown,unknown
+userology,Userology,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+userpeek,UserPeek,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+usertest-pro,UserTest Pro,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+usertesting,UserTesting,active,Figma; Jira; Microsoft Teams; Miro; Slack,unknown,unknown,unknown,unknown,unknown,unknown,MCP-compatible clients
+userzoom,UserZoom,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+uxia,Uxia,active,Figma; Jira,unknown,unknown,unknown,unknown,unknown,unknown,MCP clients
+uxsniff,UXsniff,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+uxtweak,UXtweak,active,Figma; Google Drive,unknown,Condens; Dovetail,unknown,unknown,unknown,unknown,unknown
+versive,Versive,active,Figma; Respondent; Slack,unknown,unknown,unknown,unknown,unknown,unknown,Jira; MCP clients
+viable,Viable (Ask Viable),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+visualeyes,VisualEyes,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+voicepanel,Voicepanel,active,Slack,unknown,unknown,unknown,Custom applications,unknown,unknown,MCP clients
+wave,WAVE,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+webhound,Webhound,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ween-ai,Ween.ai,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+weave,Weights & Biases Weave,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+vwo,Wingify (formerly VWO),renamed,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+yasna,Yasna,active,unknown,unknown,Custom analysis systems; Excel,unknown,unknown,unknown,unknown,unknown
+yazi,Yazi,active,Google Sheets; WhatsApp,unknown,unknown,unknown,Custom applications,unknown,Webhook endpoints,unknown
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown

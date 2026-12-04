@@ -1,0 +1,138 @@
+{
+  "tool_id": "inspect-ai",
+  "name": "Inspect AI",
+  "description": "Open-source framework for repeatable frontier-model and agent evaluations with datasets, tools, scorers and logs.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Inspect deployment governance and current provider support.",
+    "Validate benchmark representativeness for the intended user experience."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://inspect.aisi.org.uk",
+  "identity_sources": [
+    "knowledge-inspect-ai-docs"
+  ],
+  "description_sources": [
+    "knowledge-inspect-ai-docs"
+  ],
+  "product_status_sources": [
+    "knowledge-inspect-ai-docs"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Evaluates agents and multi-step tool trajectories.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-inspect-ai-docs"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Supports custom MCP tools in evaluation tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-inspect-ai-docs"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Measures model knowledge, reasoning, behavior and multimodal tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-inspect-ai-docs"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Logs trajectories and inference limits alongside results.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-inspect-ai-method"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Sandbox realism and containment must be balanced; no sandbox gives complete security assurance.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-inspect-ai-sandbox"
+      ]
+    },
+    {
+      "description": "Scores depend on inference budgets and evaluation conditions, which must accompany comparisons.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-inspect-ai-method"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Agentic tasks may require isolated sandbox environments.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-inspect-ai-method"
+      ]
+    },
+    {
+      "requirement": "Define samples, solvers and scorers, with appropriate statistical interpretation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-inspect-ai-method"
+      ]
+    },
+    {
+      "requirement": "Develop evaluation tasks and configure models and tools.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-inspect-ai-docs"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "inspect-ai--favicon-6fd00761968e",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "6fd00761968edb307378a1fa1b83f05d9306196fd4c58d2898a1da9be73d300b",
+    "width": 16,
+    "height": 16,
+    "file": "inspect-ai.svg",
+    "source_page_url": "https://inspect.aisi.org.uk",
+    "source_url": "https://inspect.aisi.org.uk/favicon.svg"
+  }
+}

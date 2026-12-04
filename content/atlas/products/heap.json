@@ -1,0 +1,253 @@
+{
+  "tool_id": "heap",
+  "name": "Heap",
+  "description": "Product analytics with automatic behavioral capture, Illuminate analysis and Sense AI assistance.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "acquired",
+  "research_level": "profiled",
+  "ownership_notes": "Heap joined Contentsquare; separate Heap trial and login remain marketed.",
+  "verification_gaps": [
+    "Parent also markets Product Analytics as formerly Heap; migration and contract mapping require review.",
+    "Illuminate automation is not automatically classified as generative AI."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.heap.io/",
+  "identity_sources": [
+    "r2-behavior-heap-home"
+  ],
+  "description_sources": [
+    "r2-behavior-heap-home"
+  ],
+  "product_status_sources": [
+    "r2-behavior-heap-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Event, funnel, effort and segment analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-heap-illuminate"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Session Replay Summaries. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-heap-replay-summaries"
+      ]
+    },
+    {
+      "capability_id": "session_replay",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Session Replay. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-heap-home"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Replay summaries include time-coded evidence links.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-heap-replay-summaries"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "heap--effort-analysis",
+      "parent_feature_id": "heap--illuminate",
+      "name": "Effort Analysis",
+      "description": "Measures interactions, elapsed time and returns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-illuminate"
+      ]
+    },
+    {
+      "feature_id": "heap--group-suggestions",
+      "parent_feature_id": "heap--illuminate",
+      "name": "Group Suggestions",
+      "description": "Surfaces segments affecting conversion or engagement.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-illuminate"
+      ]
+    },
+    {
+      "feature_id": "heap--illuminate",
+      "name": "Heap Illuminate",
+      "description": "Data-science layer surfaces behavioral patterns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-illuminate"
+      ]
+    },
+    {
+      "feature_id": "heap--journey-comparison",
+      "parent_feature_id": "heap--illuminate",
+      "name": "Journey comparison",
+      "description": "Compares paths and downstream conversion.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-illuminate"
+      ]
+    },
+    {
+      "feature_id": "heap--pageview-suggestions",
+      "parent_feature_id": "heap--illuminate",
+      "name": "Pageview Suggestions",
+      "description": "Suggests frequently viewed page groups.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-illuminate"
+      ]
+    },
+    {
+      "feature_id": "heap--rage-clicks",
+      "parent_feature_id": "heap--illuminate",
+      "name": "Rage Clicks",
+      "description": "Flags rapid repeated clicking.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-illuminate"
+      ]
+    },
+    {
+      "feature_id": "heap--replay-summaries",
+      "name": "Session Replay Summaries",
+      "description": "Summarizes single sessions or groups up to 100.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid Experience Analytics extension",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-replay-summaries"
+      ]
+    },
+    {
+      "feature_id": "heap--sense-chat",
+      "name": "Sense Chat",
+      "description": "Conversational analytics in Overview and Analyze.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-sense-beta"
+      ]
+    },
+    {
+      "feature_id": "heap--session-replay",
+      "name": "Session Replay",
+      "description": "Replays captured product sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-home"
+      ]
+    },
+    {
+      "feature_id": "heap--top-events",
+      "parent_feature_id": "heap--illuminate",
+      "name": "Top Events",
+      "description": "Lists events between funnel steps.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-illuminate"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Sense Chat beta has no announced end date; later commercial access requires separate terms.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-sense-beta"
+      ]
+    },
+    {
+      "description": "Group summaries omit detailed journeys; potential issues shown only for groups of 25 or fewer.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-replay-summaries"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Accept the AI Service Schedule before Sense Chat use.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-heap-sense-beta"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "heap--logo-1f1667150b45",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "1f1667150b455ef03c0ce0a0d7951ae02cc7b9fd54cf1d23c0f19d180f621e61",
+    "width": 158,
+    "height": 51,
+    "file": "heap.svg",
+    "source_page_url": "https://www.heap.io/",
+    "source_url": "https://www.heap.io/"
+  }
+}

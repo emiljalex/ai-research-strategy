@@ -1,0 +1,425 @@
+{
+  "tool_id": "condens",
+  "name": "Condens",
+  "description": "Qualitative analysis and repository platform with AI retrieval, tagging assistance, source-linked evidence and stakeholder access.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Validate available AI-redaction scope: pricing marks some automation coming soon while security page describes availability.",
+    "Obtain exact API and feature entitlements for chosen plan."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://condens.io/",
+  "identity_sources": [
+    "core-condens-analysis",
+    "core-condens-mcp",
+    "core-condens-mcp-cached",
+    "core-condens-pricing"
+  ],
+  "description_sources": [
+    "core-condens-pricing"
+  ],
+  "product_status_sources": [
+    "core-condens-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Auto-Bookmarks, AI-suggested Highlights, Highlight reels. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Connected assistants query across workspaces.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-condens-mcp"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Integrations. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Global search. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Permission-scoped read/write access via MCP.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-condens-mcp"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI suggests highlights and tags.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-condens-analysis"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Research Repository. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Responses link to supporting source passages.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-condens-analysis"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Stakeholder Experience. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Question-led discovery in session data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-condens-analysis"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Transcription. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "condens--ai-suggested-highlights",
+      "parent_feature_id": "condens--condens-ai",
+      "name": "AI-suggested Highlights",
+      "description": "Suggest excerpts for researcher review.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "feature_id": "condens--ai-suggested-tags",
+      "parent_feature_id": "condens--condens-ai",
+      "name": "AI-suggested Tags",
+      "description": "Suggest labels for selected evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "feature_id": "condens--ai-summaries",
+      "parent_feature_id": "condens--condens-ai",
+      "name": "AI summaries",
+      "description": "Summarize sessions and organized research evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "feature_id": "condens--analysis",
+      "name": "Analysis",
+      "description": "Organize and interpret qualitative evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    },
+    {
+      "feature_id": "condens--auto-bookmarks",
+      "parent_feature_id": "condens--condens-ai",
+      "name": "Auto-Bookmarks",
+      "description": "Identify notable moments during recording.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "feature_id": "condens--auto-clustering",
+      "parent_feature_id": "condens--condens-ai",
+      "name": "Auto-clustering",
+      "description": "Group selected highlights by similarity.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "feature_id": "condens--condens-ai",
+      "name": "Condens AI",
+      "description": "Assist evidence-grounded research analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    },
+    {
+      "feature_id": "condens--global-search",
+      "parent_feature_id": "condens--condens-ai",
+      "name": "Global search",
+      "description": "Retrieve relevant evidence across research.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "feature_id": "condens--highlight-reels",
+      "parent_feature_id": "condens--condens-ai",
+      "name": "Highlight reels",
+      "description": "Assemble shareable evidence clips.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "feature_id": "condens--integrations",
+      "name": "Integrations",
+      "description": "Connect sources and delivery destinations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    },
+    {
+      "feature_id": "condens--research-repository",
+      "name": "Research Repository",
+      "description": "Centralize reusable customer research.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    },
+    {
+      "feature_id": "condens--smart-clusters",
+      "parent_feature_id": "condens--condens-ai",
+      "name": "Smart Clusters",
+      "description": "Maintain groups of related evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "feature_id": "condens--stakeholder-experience",
+      "name": "Stakeholder Experience",
+      "description": "Share research with wider teams.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    },
+    {
+      "feature_id": "condens--tag-summaries",
+      "parent_feature_id": "condens--condens-ai",
+      "name": "Tag summaries",
+      "description": "Summarize evidence within a tag.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-ai"
+      ]
+    },
+    {
+      "feature_id": "condens--transcription",
+      "name": "Transcription",
+      "description": "Convert recordings into text.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    },
+    {
+      "feature_id": "condens--whiteboard",
+      "name": "Whiteboard",
+      "description": "Arrange research evidence visually.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-condens-feature-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "scope_notes": "Reads raw data and artifacts; writes highlights, notes and artifact updates.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-condens-mcp"
+      ],
+      "name": "MCP-compatible clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Viewers can read published artifacts; raw data requires a contributor seat. Whiteboards cannot be updated through MCP.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-condens-mcp"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Admin enables MCP and each user authorizes the connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-condens-mcp"
+      ]
+    }
+  ],
+  "primary_category": "research_repository",
+  "mark": {
+    "asset_id": "condens--logo-7847c7102ba7",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "7847c7102ba771d123e1ba01737b48e92ba9fe6d4d6fe63ed9743e8cbd767caa",
+    "width": 331,
+    "height": 100,
+    "file": "condens.png",
+    "source_page_url": "https://condens.io/",
+    "source_url": "https://condens.io/img/website_ui/logo.png"
+  }
+}

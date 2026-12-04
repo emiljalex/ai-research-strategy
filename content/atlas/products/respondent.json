@@ -1,0 +1,453 @@
+{
+  "tool_id": "respondent",
+  "name": "Respondent",
+  "description": "Participant recruitment and research platform with professional targeting, scheduling, AI project creation and AI moderation.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify incentives, currency, full integration mechanics and AI model-provider identities.",
+    "Obtain current exact AI-interview rates and screener controls."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.respondent.io/",
+  "identity_sources": [
+    "core-respondent-pricing",
+    "core-respondent-session-privacy"
+  ],
+  "description_sources": [
+    "core-respondent-pricing"
+  ],
+  "product_status_sources": [
+    "core-respondent-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Adaptive interviews in 50 supported languages.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-respondent-ai-languages",
+        "core-respondent-ai-moderator"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Human API. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-platform"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Export as PDF or slides. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Rewrite with AI. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-ai-project"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Human interviews for depth. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "capability_id": "incentives",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Incentive payouts. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-platform"
+      ]
+    },
+    {
+      "capability_id": "participant_fraud_detection",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Fraud detection. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-platform"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "B2B and consumer recruitment with per-session pricing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-respondent-pricing"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI-generated screener questions. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-ai-project"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Insights report. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "capability_id": "scheduling",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Recruitment workflow includes scheduling.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-respondent-pricing"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Themes with citations. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Project Creation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-respondent-respondent-ai-project"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Themes, sentiment and quotes from completed interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-respondent-ai-moderator"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "respondent--adaptive-followups",
+      "parent_feature_id": "respondent--ai-moderator",
+      "name": "Adaptive follow-ups",
+      "description": "Probes participant responses during interviews.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "feature_id": "respondent--ai-moderator",
+      "name": "AI Moderator",
+      "description": "Conducts parallel interviews with real recruited participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "feature_id": "respondent--ai-project-creation",
+      "name": "AI Project Creation",
+      "description": "Drafts study titles, goals, audiences and screeners.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-ai-project"
+      ]
+    },
+    {
+      "feature_id": "respondent--ai-screeners",
+      "parent_feature_id": "respondent--ai-project-creation",
+      "name": "AI-generated screener questions",
+      "description": "Drafts qualifying questions from study goals.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-ai-project"
+      ]
+    },
+    {
+      "feature_id": "respondent--fraud-detection",
+      "name": "Fraud detection",
+      "description": "Combines identity checks, enrichment and risk scoring.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-platform"
+      ]
+    },
+    {
+      "feature_id": "respondent--human-api",
+      "name": "Human API",
+      "description": "Creates recruitment projects programmatically.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-platform"
+      ]
+    },
+    {
+      "feature_id": "respondent--human-interviews",
+      "name": "Human interviews for depth",
+      "description": "Recruits follow-up interviews using researcher-selected meeting tools.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "feature_id": "respondent--incentive-payouts",
+      "name": "Incentive payouts",
+      "description": "Distributes participant payments through Tremendous.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-platform"
+      ]
+    },
+    {
+      "feature_id": "respondent--insights-report",
+      "parent_feature_id": "respondent--ai-moderator",
+      "name": "Insights report",
+      "description": "Generates themes, quotes and proposed next steps.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "feature_id": "respondent--recruit",
+      "name": "Recruit",
+      "description": "Selects participant candidates using audience criteria.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-platform"
+      ]
+    },
+    {
+      "feature_id": "respondent--report-export",
+      "parent_feature_id": "respondent--insights-report",
+      "name": "Export as PDF or slides",
+      "description": "Exports the synthesized research report.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "feature_id": "respondent--rewrite-ai",
+      "parent_feature_id": "respondent--ai-project-creation",
+      "name": "Rewrite with AI",
+      "description": "Revises selected screener wording.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-ai-project"
+      ]
+    },
+    {
+      "feature_id": "respondent--scheduling",
+      "name": "Scheduling",
+      "description": "Coordinates calendars, invitations and participant reminders.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-platform"
+      ]
+    },
+    {
+      "feature_id": "respondent--themes-citations",
+      "parent_feature_id": "respondent--insights-report",
+      "name": "Themes with citations",
+      "description": "Links reported themes to supporting evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "AI Moderator marketing claims over 100 languages; the dated support article states 50. Confirm required languages before deployment.",
+      "claim_status": "conflicting",
+      "sources": [
+        "r2-core-features-respondent-respondent-ai-languages",
+        "r2-core-features-respondent-respondent-moderator"
+      ]
+    },
+    {
+      "description": "AI outputs may be inaccurate or unsuitable; customers must review. Beta features may change or end. Unused credits expire at termination.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-respondent-ai-terms"
+      ]
+    },
+    {
+      "description": "AI sessions are restricted to adults aged 18 or older. Researcher-exported copies follow researcher privacy practices.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-respondent-session-privacy"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Fund estimated interview and incentive costs before launch.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-respondent-ai-pricing"
+      ]
+    },
+    {
+      "requirement": "Human API access must be set up with Respondent staff.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-respondent-pricing"
+      ]
+    },
+    {
+      "requirement": "Obtain any project-specific or sensitive-data consent beyond platform disclosure.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-respondent-ai-terms"
+      ]
+    }
+  ],
+  "primary_category": "recruitment",
+  "mark": {
+    "asset_id": "respondent--logo-4293f3bd8c21",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "4293f3bd8c219a93925ba7deb80a1d14b5f5b85f279c211da1274f5173f8910b",
+    "width": 590,
+    "height": 89,
+    "file": "respondent.svg",
+    "source_page_url": "https://www.respondent.io/",
+    "source_url": "https://www.respondent.io/assets/brand/logo-color.svg"
+  }
+}

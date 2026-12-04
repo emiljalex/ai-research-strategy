@@ -1,0 +1,265 @@
+{
+  "tool_id": "fullstory",
+  "name": "Fullstory",
+  "description": "Behavioral analytics and replay platform with StoryAI summaries, conversational analysis and opportunity monitoring.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify base replay and capture plan limits, StoryAI Premium pricing and detailed security scope."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.fullstory.com/",
+  "identity_sources": [
+    "r2-behavior-fullstory-storyai"
+  ],
+  "description_sources": [
+    "r2-behavior-fullstory-storyai"
+  ],
+  "product_status_sources": [
+    "r2-behavior-fullstory-storyai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics",
+    "product_discovery"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Ask StoryAI provides scoped analytics answers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "capability_id": "opportunity_identification",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Opportunities. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Individual or playlist-based session summaries.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-fullstory-summaries"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "fullstory--agents",
+      "parent_feature_id": "fullstory--storyai-premium",
+      "name": "StoryAI 24/7 Agents",
+      "description": "Sends proactive summaries to Slack or Teams.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--ask-storyai",
+      "parent_feature_id": "fullstory--storyai-premium",
+      "name": "Ask StoryAI",
+      "description": "Answers questions in analytics and replay views.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--funnel-drops",
+      "parent_feature_id": "fullstory--opportunities",
+      "name": "Opportunities - Funnel Drops",
+      "description": "Identifies conversion drops.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--object-names",
+      "parent_feature_id": "fullstory--storyai-core",
+      "name": "Recommended object names",
+      "description": "Suggests names for defined objects.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--opportunities",
+      "parent_feature_id": "fullstory--storyai-premium",
+      "name": "Opportunities",
+      "description": "Prioritizes candidate experience issues.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--selector-optimization",
+      "parent_feature_id": "fullstory--storyai-core",
+      "name": "Selector optimization",
+      "description": "Suggests more stable element selectors.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--session-summaries",
+      "parent_feature_id": "fullstory--storyai-core",
+      "name": "Session summaries",
+      "description": "Condenses recorded session behavior.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Enterprise and Advanced",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-summaries"
+      ]
+    },
+    {
+      "feature_id": "fullstory--spiking-issues",
+      "parent_feature_id": "fullstory--opportunities",
+      "name": "Opportunities - Spiking Issues",
+      "description": "Identifies growing issue patterns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--storyai-core",
+      "name": "StoryAI Core",
+      "description": "Embedded generative analysis and labeling tools.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--storyai-premium",
+      "name": "StoryAI Premium",
+      "description": "Conversational and proactive analysis package.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--suggested-elements",
+      "parent_feature_id": "fullstory--storyai-core",
+      "name": "Suggested elements",
+      "description": "Identifies elements for labeling.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--suggested-pages",
+      "parent_feature_id": "fullstory--storyai-core",
+      "name": "Suggested pages",
+      "description": "Suggests pages from recurring behavior patterns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    },
+    {
+      "feature_id": "fullstory--summary-notes",
+      "parent_feature_id": "fullstory--storyai-core",
+      "name": "Summary notes",
+      "description": "Adds session context for sharing.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-storyai"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Group summaries do not summarize multiple matching sessions from the same user.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-fullstory-summaries"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "fullstory--logo-8ba92a4d53bd",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "8ba92a4d53bd7e192f18f4a6f19d5fb5a8bb140cd72d8180e6cc862d36579f82",
+    "width": 512,
+    "height": 512,
+    "file": "fullstory.png",
+    "source_page_url": "https://www.fullstory.com/",
+    "source_url": "https://images.ctfassets.net/dkgr2j75jrom/4NftHzy5FtnaLKtb6I9tPa/f22b45118a1dcafa634f08b1ecbbd6dd/fullstory-logo-512.png"
+  }
+}

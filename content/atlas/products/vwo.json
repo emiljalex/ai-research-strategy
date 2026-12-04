@@ -1,0 +1,368 @@
+{
+  "tool_id": "vwo",
+  "name": "Wingify (formerly VWO)",
+  "description": "Experimentation and behavior analytics platform now marketed under Wingify, with Wingz AI.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "renamed",
+  "research_level": "profiled",
+  "ownership_notes": "VWO and AB Tasty announced combination subject to closing conditions; current product pages use Wingify, while existing contracts continue.",
+  "verification_gaps": [
+    "Exact completed legal merger date and legacy contract-to-Wingify entitlement mapping remain unverified.",
+    "Indexed Wandz naming is superseded by Wingz on live pricing."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://wingify.com/",
+  "identity_sources": [
+    "r2-behavior-vwo-behavior",
+    "r2-behavior-vwo-merger"
+  ],
+  "description_sources": [
+    "r2-behavior-vwo-behavior"
+  ],
+  "product_status_sources": [
+    "r2-behavior-vwo-behavior"
+  ],
+  "license_sources": [],
+  "categories": [
+    "experimentation",
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Rage and dead click detection, Advanced user segmentation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Analyze. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "capability_id": "form_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Field friction and abandonment measures.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: MCP. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "capability_id": "observed_heatmaps",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Observed click and scroll aggregation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Analyze. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "capability_id": "session_replay",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Session recordings. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Synthetic AB Test pre-screens hypotheses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Workflow, AI Autopilot. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "vwo--ai-analyze",
+      "parent_feature_id": "vwo--wingz-core",
+      "name": "AI Analyze",
+      "description": "Queries campaigns, heatmaps and recordings; drafts reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "feature_id": "vwo--ai-autopilot",
+      "parent_feature_id": "vwo--wingz-advanced",
+      "name": "AI Autopilot",
+      "description": "Monitors tests and acts within configured guardrails.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "feature_id": "vwo--ai-workflow",
+      "parent_feature_id": "vwo--wingz-advanced",
+      "name": "AI Workflow",
+      "description": "Chains scheduled or event-triggered analysis routines.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "feature_id": "vwo--behavior-analytics",
+      "name": "Behavior Analytics",
+      "description": "Combines observed behavior and contextual investigation.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "feature_id": "vwo--form-analytics",
+      "parent_feature_id": "vwo--behavior-analytics",
+      "name": "Form analytics",
+      "description": "Measures field hesitation and abandonment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "feature_id": "vwo--heatmaps",
+      "parent_feature_id": "vwo--behavior-analytics",
+      "name": "Heatmaps",
+      "description": "Aggregates observed clicks and taps.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "feature_id": "vwo--mcp",
+      "name": "MCP",
+      "description": "Exposes platform data to compatible AI clients.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Core excludes Behavior Analytics data; Advanced includes it",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "feature_id": "vwo--rage-dead-clicks",
+      "parent_feature_id": "vwo--behavior-analytics",
+      "name": "Rage and dead click detection",
+      "description": "Flags repeated or unresponsive clicks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "feature_id": "vwo--scrollmaps",
+      "parent_feature_id": "vwo--behavior-analytics",
+      "name": "Scrollmaps",
+      "description": "Shows observed page depth.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "feature_id": "vwo--session-recordings",
+      "parent_feature_id": "vwo--behavior-analytics",
+      "name": "Session recordings",
+      "description": "Replays captured navigation and interactions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "feature_id": "vwo--synthetic-ab-test",
+      "parent_feature_id": "vwo--wingz-advanced",
+      "name": "Synthetic AB Test",
+      "description": "Simulates responses to pre-screen hypotheses before live testing.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "feature_id": "vwo--user-segmentation",
+      "parent_feature_id": "vwo--behavior-analytics",
+      "name": "Advanced user segmentation",
+      "description": "Filters cohorts by technology, geography or behavior.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    },
+    {
+      "feature_id": "vwo--wingz-advanced",
+      "name": "Wingz Advanced",
+      "description": "Paid workflow and simulation upgrade.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid upgrade",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    },
+    {
+      "feature_id": "vwo--wingz-core",
+      "name": "Wingz Core",
+      "description": "AI analysis package included with Wingify products.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Included with Wingify products",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Synthetic test outputs are simulations; subsequent live validation remains a separate research step.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-behavior-vwo-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Use website instrumentation or supported mobile SDKs.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-vwo-behavior"
+      ]
+    }
+  ],
+  "primary_category": "experimentation",
+  "mark": {
+    "asset_id": "vwo--logo-975ad8a499ab",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "identity_notes": "Current official identity is Wingify, formerly VWO; historical VWO mark is not supplied.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "975ad8a499ab2548a9664cbf5bc26ab368698f8494306793d5ed2749080ec59e",
+    "width": 431,
+    "height": 136,
+    "file": "vwo.svg",
+    "source_page_url": "https://wingify.com/",
+    "source_url": "https://static.wingify.com/gcp/wp-content/plugins/vwo-common-templates/images/wingify/logo-wingify.svg"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "tool_id": "hex",
+  "name": "Hex",
+  "description": "Collaborative data analysis with conversational agents, inspectable notebooks and governed data context.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current role pricing and credit costs; query auditability and governance scope in product."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://hex.tech/",
+  "identity_sources": [
+    "root-hex-threads"
+  ],
+  "description_sources": [
+    "root-hex-threads"
+  ],
+  "product_status_sources": [
+    "root-hex-threads"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Threads queries connected data and semantic models.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-hex-threads"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "MCP can start Threads.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-hex-threads"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Agent generates and executes SQL and visualizations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-hex-threads"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Links results to project cells and underlying notebook logic.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-hex-threads"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "file_import",
+      "direction": "import",
+      "scope_notes": "Uploads can be joined to warehouse data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-hex-threads"
+      ],
+      "name": "CSV"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Start analytics Threads.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-hex-threads"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Start and share Threads.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-hex-threads"
+      ],
+      "name": "Slack"
+    }
+  ],
+  "limits": [],
+  "requirements": [
+    {
+      "requirement": "Curate warehouse metadata and endorsed assets; semantic models improve context but are optional.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-hex-threads"
+      ]
+    },
+    {
+      "requirement": "Explorer role or higher required to create Threads; file upload requires permission.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-hex-threads"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "hex--logo-0998efdb7c72",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "0998efdb7c72f2e681819056a4fa252e3da3a152c0c6ceba0999470b18994609",
+    "width": 52,
+    "height": 20,
+    "file": "hex.svg",
+    "source_page_url": "https://hex.tech/",
+    "source_url": "https://hex.tech/"
+  }
+}

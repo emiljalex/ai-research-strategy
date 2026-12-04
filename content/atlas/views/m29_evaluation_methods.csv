@@ -1,0 +1,246 @@
+tool_id,name,product_status,observed_heatmaps,predictive_attention,session_replay,observed_eye_tracking,facial_expression_analysis,heuristic_evaluation,accessibility_evaluation,usability_testing
+aaru,Aaru,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+affectiva,Affectiva,active,unknown,unknown,unknown,partial,partial,unknown,unknown,unknown
+aha-discovery,Aha! Discovery,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+airops,AirOps,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+airparser,Airparser,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+alchemer,Alchemer,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+alphasense,AlphaSense,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+amplitude,Amplitude,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+answerthis,AnswerThis,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+anypicker,AnyPicker,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+applitools,Applitools,active,unknown,unknown,unknown,unknown,unknown,unknown,partial,unknown
+argilla,Argilla,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+arize-phoenix,Arize Phoenix,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ask-rally,Ask Rally,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+askable,Askable,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+atlas-ti,ATLAS.ti,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+atlassian-rovo,Atlassian Rovo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+attention-insight,Attention Insight,active,unknown,partial,unknown,unknown,unknown,unknown,unknown,unknown
+aurelius,Aurelius,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+axe-devtools,axe DevTools,active,unknown,unknown,unknown,unknown,unknown,unknown,partial,unknown
+baseplate,Baseplate (LLM backend),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+behavly,Behavly,active,unknown,unknown,unknown,unknown,unknown,partial,unknown,unknown
+blok,Blok,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+bolt-intelligence,Bolt Intelligence,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+boltchatai,BoltChatAI,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+braintrust,Braintrust,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+browse-ai,Browse AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+canny,Canny,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+cbinsights,CB Insights,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+chatgpt,ChatGPT,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+chattermill,Chattermill,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+chattydocs,ChattyDocs,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+claude,Claude,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+clickup,ClickUp,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+coefficient,Coefficient,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+coframe,Coframe,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+coloop,CoLoop,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+condens,Condens,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+confident-ai,Confident AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+connected-papers,Connected Papers,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+consensus,Consensus,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+contentsquare,Contentsquare,active,full,unknown,full,unknown,unknown,unknown,unknown,unknown
+conveo,Conveo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+cookiy,Cookiy AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+crayon,Crayon,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+crazy-egg,Crazy Egg,active,partial,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+deepeval,DeepEval,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+defog,Defog,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+delve,Delve,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+descript,Descript,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+dify,Dify,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+dig-one,Dig One,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+discuss,Discuss,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+dovetail,Dovetail,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+dscout,Dscout,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,partial
+dualo,Dualo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+electric-twin,Electric Twin,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+elicit,Elicit,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+enjoyhq,EnjoyHQ,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+enterpret,Enterpret,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+essense,Essense.io,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ethos,EthOS,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+evidenza,Evidenza,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+eyequant,EyeQuant,active,unknown,partial,unknown,unknown,unknown,unknown,unknown,unknown
+fastuna,Fastuna,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fibery,Fibery,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+figjam,FigJam,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fillout,Fillout,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fireflies,Fireflies.ai,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+flowise,Flowise,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+flowpoint,Flowpoint,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+forsta,Forsta Research HX,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fuel-cycle,Fuel Cycle,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fullstory,Fullstory,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+gemini,Gemini,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+notebooklm,Gemini Notebook (formerly NotebookLM),active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+genagents,genagents,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+genei,Genei,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+getwhy,GetWhy,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+giskard,Giskard,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+glaut,Glaut,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+glean,Glean,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+glimpse-trends,Glimpse (trend discovery),active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+google-analytics,Google Analytics,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+google-cloud-automl,Google Cloud AutoML,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+google-forms,Google Forms,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+grain,Grain,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+granola,Granola,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+great-question,Great Question,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+gummysearch,GummySearch,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+guru,Guru,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+heap,Heap,acquired,unknown,unknown,partial,unknown,unknown,unknown,unknown,unknown
+hex,Hex,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+hotjar,Hotjar,renamed,partial,unknown,partial,unknown,unknown,unknown,unknown,unknown
+humanish,humanish,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+humanloop,Humanloop,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+inca,inca,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+incling,incling,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+indeemo,Indeemo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+inquisight,InquiSight,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+insight7,Insight7,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+inspect-ai,Inspect AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+intellibase,Intellibase,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+involve-me,involve.me,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+iris-ai,Iris.ai RSpace,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+itracks,itracks,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+jira-product-discovery,Jira Product Discovery,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+jotform,Jotform,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+julius,Julius AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+kameleoon,Kameleoon,active,unknown,unknown,unknown,unknown,unknown,partial,unknown,unknown
+kapiche,Kapiche,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+kardsort,kardSort,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,partial
+keenious,Keenious,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+klue,Klue,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+knit,Knit,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+kraftful,Kraftful,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+label-studio,Label Studio,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+langfuse,Langfuse,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+langsmith,LangSmith,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+lateral,Lateral,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+lexalytics,Lexalytics,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+lifedata,LifeData,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+listen-labs,Listen Labs,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,partial
+litmaps,Litmaps,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+livesession,LiveSession,active,partial,unknown,partial,unknown,unknown,unknown,unknown,unknown
+lookback,Lookback,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+loom,Loom AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+loop11,Loop11,active,partial,unknown,partial,unknown,unknown,unknown,unknown,partial
+looppanel,Looppanel,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+lyssna,Lyssna,active,partial,unknown,unknown,unknown,unknown,unknown,unknown,full
+magai,Magai,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+marvin,Marvin,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+maxqda,MAXQDA,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+maze,Maze,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+mem,Mem,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+microsoft-365-copilot,Microsoft 365 Copilot,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+miro,Miro,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+mixpanel,Mixpanel,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+monkeylearn,MonkeyLearn,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+mouseflow,Mouseflow,active,unknown,unknown,partial,unknown,unknown,unknown,unknown,unknown
+n8n,n8n,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+narrative-bi,Narrative BI,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+neurons-ai,Neurons AI,active,unknown,partial,unknown,unknown,unknown,unknown,unknown,unknown
+notably,Notably,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+notion-ai,Notion AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+nvivo,NVivo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+odaptos,Odaptos,active,unknown,unknown,unknown,unknown,partial,unknown,unknown,partial
+omniconvert-commander,Omniconvert Commander,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+omniconvert-explore,Omniconvert Explore,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+onyx,Onyx,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+openai-evals,OpenAI Evals open-source framework,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+opinly,Opinly,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+optimal-workshop,Optimal,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+otter,Otter.ai,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+outset,Outset,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+overheard,Overheard,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+panoplai,Panoplai,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+paperform,Paperform,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+papertalk,PaperTalk.io,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+parse,Parse.dev,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+pendo,Pendo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+perplexity,Perplexity,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+personadeck,Personadeck,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+perspective-ai,Perspective AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+posthog,PostHog,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+poth-labs,Poth Labs,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+productboard,Productboard,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+prolific,Prolific,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+promptfoo,Promptfoo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+qoqo,QoQo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+quals-ai,Quals.ai,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+qualtrics,Qualtrics,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+quantilope,quantilope,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+questionpro,QuestionPro,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+quirkos,Quirkos,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+artificial-societies,Radiant by Artificial Societies,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ragas,Ragas,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+read-ai,Read AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+recollective,Recollective,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+remesh,Remesh,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+researchrabbit,ResearchRabbit,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+respondent,Respondent,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+roast-my-web,Roast My Web,active,unknown,unknown,unknown,unknown,unknown,partial,unknown,unknown
+rows,Rows,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sana-agents,Sana Agents,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+academicid,SapienAI (AcademicID),active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+scholarcy,Scholarcy,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+scispace,SciSpace,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+scite,Scite,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sensible,Sensible,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sheetai,SheetAI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+shrota-ai,Shrota AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+simile,Simile,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+smartlook,Smartlook,winding_down,partial,unknown,partial,unknown,unknown,unknown,unknown,unknown
+speak-ai,Speak AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sprig,Sprig,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+statista,Statista,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+strella,Strella,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,partial
+surveylegend,SurveyLegend,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+surveymonkey,SurveyMonkey,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+survicate,Survicate,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+synthetic-humans,Synthetic Humans,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+synthetic-users,Synthetic Users,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,partial
+syntheticusers-io,Synthetic Users (.io developer tool),active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,partial
+tableau,Tableau,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tavily,Tavily,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tellet,Tellet,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+testbirds,Testbirds,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,partial
+tetra-insights,Tetra Insights,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+thematic,Thematic,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tldr-this,TLDR This,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tomat,Tomat,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+trymata,Trymata,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+typeform,Typeform,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+unbounce,Unbounce,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+undermind,Undermind,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+upsiide,Upsiide,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+useberry,Useberry,active,partial,unknown,unknown,unknown,unknown,unknown,unknown,partial
+user-evaluation,User Evaluation,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+user-interviews,User Interviews,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+userbrain,Userbrain,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+userdoc,Userdoc,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+userlytics,Userlytics,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+userninjas,UserNinjas,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+userology,Userology,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+userpeek,UserPeek,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+usertest-pro,UserTest Pro,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+usertesting,UserTesting,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+userzoom,UserZoom,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+uxia,Uxia,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+uxsniff,UXsniff,active,full,unknown,full,unknown,unknown,unknown,unknown,unknown
+uxtweak,UXtweak,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+versive,Versive,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+viable,Viable (Ask Viable),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+visualeyes,VisualEyes,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+voicepanel,Voicepanel,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,full
+wave,WAVE,active,unknown,unknown,unknown,unknown,unknown,unknown,partial,unknown
+webhound,Webhound,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ween-ai,Ween.ai,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+weave,Weights & Biases Weave,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+vwo,Wingify (formerly VWO),renamed,partial,unknown,partial,unknown,unknown,unknown,unknown,unknown
+yasna,Yasna,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+yazi,Yazi,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown

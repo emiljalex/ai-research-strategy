@@ -1,0 +1,276 @@
+{
+  "tool_id": "livesession",
+  "name": "LiveSession",
+  "description": "Session replay and behavior analytics with AI insights advertised as forthcoming.",
+  "scope": "adjacent",
+  "ai_class": "unknown",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Current AI launch, pricing, hosting regions and retention remain unverified."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://livesession.io/",
+  "identity_sources": [
+    "r2-behavior-livesession-features"
+  ],
+  "description_sources": [
+    "r2-behavior-livesession-features"
+  ],
+  "product_status_sources": [
+    "r2-behavior-livesession-features"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Metrics, Funnels, Custom Events, Segments. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "capability_id": "observed_heatmaps",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Observed click aggregation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "capability_id": "pii_redaction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Content Anonymization. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-livesession-masking"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Dashboards. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "capability_id": "session_replay",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Captured-session replay.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "livesession--ai-insights",
+      "name": "AI insights",
+      "description": "Advertised natural-language answers and metric generation.",
+      "name_origin": "editorial_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "feature_id": "livesession--anonymization",
+      "name": "Content Anonymization",
+      "description": "Masks selected text and images in recordings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-masking"
+      ]
+    },
+    {
+      "feature_id": "livesession--dashboards",
+      "name": "Dashboards",
+      "description": "Displays configurable metrics and trends.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "feature_id": "livesession--dev-tools",
+      "name": "Dev Tools",
+      "description": "Connects technical errors with sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "feature_id": "livesession--events",
+      "name": "Custom Events",
+      "description": "Tracks configured actions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "feature_id": "livesession--funnels",
+      "name": "Funnels",
+      "description": "Measures conversion through defined steps.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "feature_id": "livesession--heatmaps",
+      "name": "Heatmaps",
+      "description": "Aggregates observed clicks including rage and error clicks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "feature_id": "livesession--image-masking",
+      "parent_feature_id": "livesession--anonymization",
+      "name": "Image Masking",
+      "description": "Obscures images marked for masking.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-masking"
+      ]
+    },
+    {
+      "feature_id": "livesession--metrics",
+      "name": "Metrics",
+      "description": "Defines activation, adoption and other metrics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "feature_id": "livesession--replay",
+      "name": "Session Replay",
+      "description": "Replays captured sessions with shareable links.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "feature_id": "livesession--segments",
+      "name": "Segments",
+      "description": "Groups sessions using criteria.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    },
+    {
+      "feature_id": "livesession--text-masking",
+      "parent_feature_id": "livesession--anonymization",
+      "name": "Text Masking",
+      "description": "Obscures sensitive text using attributes or selectors.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-masking"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "AI insights are marked coming soon; current availability is unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-features"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure masking attributes or CSS selectors for sensitive page content.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-livesession-masking"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "livesession--logo-0bb8a068972e",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "0bb8a068972e0cf6e1d01baa532bcc92d44e2b89c630bc5e2a090ffdbe23c911",
+    "width": 128,
+    "height": 20,
+    "file": "livesession.svg",
+    "source_page_url": "https://livesession.io/",
+    "source_url": "https://livesession.io/"
+  }
+}

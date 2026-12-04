@@ -1,0 +1,525 @@
+{
+  "tool_id": "notebooklm",
+  "name": "Gemini Notebook (formerly NotebookLM)",
+  "description": "Source-grounded AI notebooks for questioning imported material and producing summaries, reports and audio or visual overviews.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "ownership_notes": "Google documentation says NotebookLM is being renamed Gemini Notebook; stable product ID retained.",
+  "verification_gaps": [
+    "Verify Cloud-specific residency, retention, enterprise API and export portability.",
+    "Verify prices for paid bundles."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://notebooklm.google.com",
+  "identity_sources": [
+    "knowledge-notebooklm-admin",
+    "knowledge-notebooklm-faq",
+    "knowledge-notebooklm-sources"
+  ],
+  "description_sources": [
+    "knowledge-notebooklm-sources"
+  ],
+  "product_status_sources": [
+    "knowledge-notebooklm-sources"
+  ],
+  "license_sources": [],
+  "categories": [
+    "knowledge_management",
+    "qualitative_analysis",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Configure Chat. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-chat"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Answers from selected notebook sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Can synthesize imported studies in one notebook; no universal corpus-level synthesis asserted.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-notebooklm-faq"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Imports supported files and selected Google sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Fast Research, Deep Research. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Source Guide. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Label & Categorize Sources. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Reports and audio/video overviews subject to plan limits.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-notebooklm-admin"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Save to note. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-chat"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Source citations; short sources may receive only document-level references.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-notebooklm-faq"
+      ]
+    },
+    {
+      "capability_id": "storytelling",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Slide decks, Audio Overviews, Video Overviews. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-notebooklm-feature-home"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Mind Maps. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-notebooklm-feature-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "notebooklm--audio-overviews",
+      "name": "Audio Overviews",
+      "description": "Generate spoken explanations of sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-notebooklm-feature-home"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--configure-chat",
+      "name": "Configure Chat",
+      "description": "Sets conversational style and response length.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-chat"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--deep-research",
+      "name": "Deep Research",
+      "description": "Produces reports and candidate sources for notebook import.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--document-report",
+      "parent_feature_id": "notebooklm--reports",
+      "name": "Document",
+      "description": "Generates a report using a selected template.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-reports"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--drive-sync",
+      "name": "Google Drive source synchronization",
+      "description": "Refreshes imported Drive files and respects revoked access.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--experimental-agentic-chat",
+      "name": "Agentic chat actions",
+      "description": "Searches, runs code and generates downloadable files.",
+      "name_origin": "editorial_label",
+      "availability": "preview",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-chat"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--fast-research",
+      "name": "Fast Research",
+      "description": "Finds web or Drive sources for selective import.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--interactive-report",
+      "parent_feature_id": "notebooklm--reports",
+      "name": "Interactive",
+      "description": "Embeds generated studio artifacts in a report.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-reports"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--label-categorize-sources",
+      "name": "Label & Categorize Sources",
+      "description": "Automatically groups sources into editable topic labels.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--live-voice-chat",
+      "name": "Live Voice Chat",
+      "description": "Conducts spoken conversations grounded in notebook sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-chat"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--mind-maps",
+      "name": "Mind Maps",
+      "description": "Organize source concepts visually.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-notebooklm-feature-home"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--reports",
+      "name": "Reports",
+      "description": "Produces structured documents or interactive reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-reports"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--save-to-note",
+      "name": "Save to note",
+      "description": "Preserves an answer with its clickable citations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-chat"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--slide-decks",
+      "name": "Slide decks",
+      "description": "Create presentations from provided sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-notebooklm-feature-home"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--source-guide",
+      "name": "Source Guide",
+      "description": "Summarizes a source when opened in the viewer.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "feature_id": "notebooklm--video-overviews",
+      "name": "Video Overviews",
+      "description": "Generate explanatory videos from sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-notebooklm-feature-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ],
+      "name": "Google Docs"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ],
+      "name": "Google Sheets"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ],
+      "name": "Google Slides"
+    },
+    {
+      "delivery": "file_import",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ],
+      "name": "PDF / DOCX / CSV / PPTX"
+    },
+    {
+      "delivery": "file_import",
+      "direction": "import",
+      "scope_notes": "Public video URL source, not channel API synchronization.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ],
+      "name": "YouTube"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Ordinary source-grounded chat and experimental agentic actions have different source boundaries; experimental actions can operate without uploaded sources.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-chat"
+      ]
+    },
+    {
+      "description": "Copy-protected PDFs cannot be imported; deleted notes cannot be recovered.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-faq"
+      ]
+    },
+    {
+      "description": "Sharing a report link requires recipients to have access to the full notebook.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-reports"
+      ]
+    },
+    {
+      "description": "Each source is limited to 500,000 words or 200MB; Google Slides to 100 slides and Sheets to 100k tokens.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "description": "Web imports exclude embedded media and nested pages; YouTube imports use caption text only.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "description": "Source-only answers cannot supply missing evidence; short sources may lack pinpoint citations.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-faq"
+      ]
+    },
+    {
+      "description": "Updating or deleting sources does not update previously generated studio outputs.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "User must have rights to uploaded documents.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "requirement": "Source material must be supplied or discovered and selected.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-sources"
+      ]
+    },
+    {
+      "requirement": "Managed accounts may require administrator enablement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notebooklm-faq"
+      ]
+    }
+  ],
+  "primary_category": "knowledge_management",
+  "mark": {
+    "asset_id": "notebooklm--logo-50785513aac5",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "identity_notes": "Current official wordmark reads Gemini Notebook; preserved under stable notebooklm identifier.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "50785513aac5bf404b8a98007f06c83b0f52102d5fe49ceefa2d1cb72690671d",
+    "width": 1537,
+    "height": 131,
+    "file": "notebooklm.svg",
+    "source_page_url": "https://notebook.google.com/",
+    "source_url": "https://www.gstatic.com/tailwind/_/static/branding/v6/light_mode/notebook-logo.svg"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "tool_id": "weave",
+  "name": "Weights & Biases Weave",
+  "description": "Developer evaluation and tracing system for comparing LLM application changes against curated examples.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Confirm current ownership via formal announcement.",
+    "Check edition-specific hosting, security and ingestion allowance.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://wandb.ai/site/weave",
+  "identity_sources": [
+    "knowledge-weave-eval"
+  ],
+  "description_sources": [
+    "knowledge-weave-eval"
+  ],
+  "product_status_sources": [
+    "knowledge-weave-eval"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Dataset and scorer objects evaluate application functions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-weave-eval"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Compare prompt/model versions with repeatable cases.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-weave-eval"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Traced inputs, outputs and metadata.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-weave-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "TypeScript lacks the class-based Model and Scorer types available in Python.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-weave-eval"
+      ]
+    },
+    {
+      "description": "Pricing table says custom roles and bring-your-own-bucket are not available with Weave.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-weave-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Use Python or TypeScript SDK and define dataset/scorers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-weave-eval"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "weave--logo-8a4e66d14abe",
+    "asset_type": "wordmark",
+    "branding_scope": "product_family",
+    "identity_notes": "Weights & Biases platform branding shown on the Weave page; no distinct Weave logo asserted.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "8a4e66d14abe1ea836ccde710cdd6be88607586763f90a83c26f434af45a45da",
+    "width": 1360,
+    "height": 269,
+    "file": "weave.svg",
+    "source_page_url": "https://wandb.ai/site/weave/",
+    "source_url": "https://site.wandb.ai/wp-content/uploads/2023/05/wb-cw.svg",
+    "dark_background": true
+  }
+}

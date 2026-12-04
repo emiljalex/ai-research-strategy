@@ -1,0 +1,337 @@
+{
+  "tool_id": "scite",
+  "name": "Scite",
+  "description": "Literature search and citation-context service with an AI assistant and supporting or contrasting citation classifications.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Scite states it is part of Research Solutions.",
+  "verification_gaps": [
+    "Verify monthly billing rates, trial billing terms and MCP overage prices.",
+    "Inspect citation classification evaluation and full-text coverage.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://scite.ai",
+  "identity_sources": [
+    "knowledge-scite-ownership",
+    "knowledge-scite-pricing"
+  ],
+  "description_sources": [
+    "knowledge-scite-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-scite-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Pro lists API access.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scite-pricing"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Assistant. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-scite-features-current"
+      ]
+    },
+    {
+      "capability_id": "feature_extraction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Table Mode, Custom extraction columns. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-scite-table-mode"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Smart Citations, Assistant, Reports, Table Mode, Reference Check. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-scite-features-current",
+        "r2-baseline-knowledge-scite-reference-check",
+        "r2-baseline-knowledge-scite-table-mode"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Search and AI-assisted literature exploration.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scite-ownership"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Plan-specific MCP credits.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scite-pricing"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Expert classified, Reference Check. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-scite-citation-classification",
+        "r2-baseline-knowledge-scite-reference-check"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Collections. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-scite-features-current"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Smart Citations expose citation statements and their classification.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scite-ownership"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "scite--assistant",
+      "name": "Assistant",
+      "description": "Answers research questions using cited literature.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-features-current"
+      ]
+    },
+    {
+      "feature_id": "scite--collections",
+      "name": "Collections",
+      "description": "Organizes and monitors sets of research papers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-features-current"
+      ]
+    },
+    {
+      "feature_id": "scite--custom-extraction-columns",
+      "parent_feature_id": "scite--table-mode",
+      "name": "Custom extraction columns",
+      "description": "Adds requested attributes to Assistant comparison tables.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-table-mode"
+      ]
+    },
+    {
+      "feature_id": "scite--expert-classified",
+      "parent_feature_id": "scite--smart-citations",
+      "name": "Expert classified",
+      "description": "Marks citation classifications reviewed by two human experts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-citation-classification"
+      ]
+    },
+    {
+      "feature_id": "scite--mcp",
+      "name": "Scite MCP",
+      "description": "Exposes scite research tools to compatible AI clients.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid plan or trial",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-mcp-current"
+      ]
+    },
+    {
+      "feature_id": "scite--reference-check",
+      "name": "Reference Check",
+      "description": "Extracts manuscript references and reports citation context or editorial notices.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-reference-check"
+      ]
+    },
+    {
+      "feature_id": "scite--reports",
+      "name": "Reports",
+      "description": "Organizes citation contexts and paper-level citation information.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-features-current"
+      ]
+    },
+    {
+      "feature_id": "scite--smart-citations",
+      "name": "Smart Citations",
+      "description": "Classifies how later publications use a cited study.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-features-current"
+      ]
+    },
+    {
+      "feature_id": "scite--table-mode",
+      "parent_feature_id": "scite--assistant",
+      "name": "Table Mode",
+      "description": "Creates cited paper summaries in a comparison table.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-table-mode"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scite-pricing"
+      ],
+      "name": "API"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scite-pricing"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Official plugin listed.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scite-pricing"
+      ],
+      "name": "Zotero"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Reference Check does not cover references without DOIs, such as some policy or news documents.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-reference-check"
+      ]
+    },
+    {
+      "description": "Citation labels describe rhetorical use, not sentiment. Supporting citations do not necessarily establish independent experimental replication.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scite-citation-classification"
+      ]
+    },
+    {
+      "description": "A citation classified as supporting or contrasting does not itself establish study validity or certainty of an effect.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-scite-ownership"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "scite--logo-8b35b0bcd4ec",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "8b35b0bcd4ecbb79468d2cce1d2b7acb98e76ca28d2d114181c691a93aab9cf2",
+    "width": 114,
+    "height": 36,
+    "file": "scite.svg",
+    "source_page_url": "https://scite.ai",
+    "source_url": "https://cdn.scite.ai/assets/images/logo-blue.svg"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "tool_id": "behavly",
+  "name": "Behavly",
+  "description": "Homepage analysis service proposing copy and layout changes with page-specific references and draft variants.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://behavly.com/",
+  "identity_sources": [
+    "r2-root-behavly-home"
+  ],
+  "description_sources": [
+    "r2-root-behavly-home"
+  ],
+  "product_status_sources": [
+    "r2-root-behavly-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "competitive_intelligence",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "competitive_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: A watch with a monthly read. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-behavly-home"
+      ]
+    },
+    {
+      "capability_id": "heuristic_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Recommend page changes from browser inspection.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-behavly-home"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Mark proposed changes against existing page text.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-behavly-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "behavly--a-watch-with-a-monthly-read",
+      "name": "A watch with a monthly read",
+      "description": "Monitor and summarize page changes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-behavly-home"
+      ]
+    },
+    {
+      "feature_id": "behavly--checks-on-demand",
+      "name": "Checks on demand",
+      "description": "Request a page-specific critique.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-behavly-home"
+      ]
+    },
+    {
+      "feature_id": "behavly--draft-b",
+      "name": "Draft B",
+      "description": "Preview proposed wording on the inspected page.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-behavly-home"
+      ]
+    },
+    {
+      "feature_id": "behavly--the-words-before-and-after",
+      "name": "The words before and after",
+      "description": "Compare existing and proposed copy.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-behavly-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "The vendor directs users to an existing testing tool for variant tests; Draft B does not establish an experiment.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Run controlled or qualitative evaluation before attributing conversion gains.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "behavly--favicon-56ff93b5d0d5",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "56ff93b5d0d54b3e0c8951c9ae02df2174c490995307964b770d867cf9e65f95",
+    "width": 600,
+    "height": 600,
+    "file": "behavly.png",
+    "source_page_url": "https://behavly.com/",
+    "source_url": "https://behavly.com/wp-content/themes/behavly/assets/img/icon.png"
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "tool_id": "notion-ai",
+  "name": "Notion AI",
+  "description": "AI assistance, meeting notes, agents and connected enterprise search within the Notion workspace.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify selected monthly/annual seat rate and additional-credit price.",
+    "Check current Research Mode availability; stale indexed pricing text was not repeated as current fact.",
+    "Inspect meeting-consent and connector permission documentation."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.notion.com/product/ai",
+  "identity_sources": [
+    "knowledge-notion-ai-pricing"
+  ],
+  "description_sources": [
+    "knowledge-notion-ai-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-notion-ai-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "knowledge_management"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Add context, Switch between AI models, Instructions and skills. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-agent-guide",
+        "r2-baseline-knowledge-notion-ai-enterprise-search-help"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Select sources; review outputs.",
+      "scope_notes": "Queries workspace and connected material.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Select sources; review outputs.",
+      "scope_notes": "Business lists Enterprise Search beta.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ]
+    },
+    {
+      "capability_id": "feature_extraction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Basic Autofill, Custom Agent Autofill, Ingest and analyze PDFs. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-agent-guide",
+        "r2-baseline-knowledge-notion-ai-autofill-help"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Ingest and analyze PDFs, AI blocks. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-agent-guide",
+        "r2-baseline-knowledge-notion-ai-ai-overview-current"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Select sources; review outputs.",
+      "scope_notes": "AI meeting notes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Basic Autofill. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-autofill-help"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Select sources; review outputs.",
+      "scope_notes": "Custom Agents perform configured tasks, with usage-specific credit billing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-notion-ai-credits"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "notion-ai--add-context",
+      "parent_feature_id": "notion-ai--enterprise-search",
+      "name": "Add context",
+      "description": "Selects pages or people to inform the answer.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-enterprise-search-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--agent",
+      "name": "Notion Agent",
+      "description": "Creates or edits workspace content through multistep instructions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "A plan including Notion AI",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-agent-guide"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--agent-instructions-skills",
+      "parent_feature_id": "notion-ai--agent",
+      "name": "Instructions and skills",
+      "description": "Stores reusable response rules and prompts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-agent-guide"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--agent-pdf-analysis",
+      "parent_feature_id": "notion-ai--agent",
+      "name": "Ingest and analyze PDFs",
+      "description": "Extracts supplied report information into summaries or databases.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-agent-guide"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--ai-blocks",
+      "name": "AI blocks",
+      "description": "Generates requested content within a Notion page.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-ai-overview-current"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--all-sources",
+      "parent_feature_id": "notion-ai--enterprise-search",
+      "name": "All sources",
+      "description": "Controls whether searches include web, workspace or connected apps.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-enterprise-search-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--basic-autofill",
+      "name": "Basic Autofill",
+      "description": "Summarizes, translates, extracts or categorizes individual database entries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Business and Enterprise; no Notion credits.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-autofill-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--build-with-ai",
+      "name": "Build with AI",
+      "description": "Creates a proposed database structure from instructions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-autofill-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--custom-agent-autofill",
+      "name": "Custom Agent Autofill",
+      "description": "Completes database fields through configurable multistep research.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Consumes Notion credits.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-autofill-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--enterprise-search",
+      "name": "Enterprise Search",
+      "description": "Finds cited answers across authorized workspace, app and web sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Business and Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-enterprise-search-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--meeting-citations",
+      "parent_feature_id": "notion-ai--meeting-notes",
+      "name": "Transcript citations",
+      "description": "Links summary statements to corresponding transcript passages.",
+      "name_origin": "editorial_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-meeting-notes-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--meeting-instructions",
+      "parent_feature_id": "notion-ai--meeting-notes",
+      "name": "Instructions",
+      "description": "Changes the structure used for meeting summaries.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-meeting-notes-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--meeting-notes",
+      "name": "AI Meeting Notes",
+      "description": "Transcribes meetings and produces summaries with transcript citations.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "plan_scope": "Business, Enterprise and eligible mobile subscriptions",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-ai-overview-current",
+        "r2-baseline-knowledge-notion-ai-meeting-notes-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--search-model-selection",
+      "parent_feature_id": "notion-ai--enterprise-search",
+      "name": "Switch between AI models",
+      "description": "Selects the model used for a search response.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-enterprise-search-help"
+      ]
+    },
+    {
+      "feature_id": "notion-ai--upload-audio",
+      "parent_feature_id": "notion-ai--meeting-notes",
+      "name": "Upload audio",
+      "description": "Imports an existing recording for transcription and summarization.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-meeting-notes-help"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Enterprise Search source; plan and beta status vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ],
+      "name": "Asana"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Enterprise Search source; plan and beta status vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ],
+      "name": "Box"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Enterprise Search source; plan and beta status vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ],
+      "name": "GitHub"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Enterprise Search source; plan and beta status vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ],
+      "name": "Jira"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Enterprise Search source; plan and beta status vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Enterprise Search source; plan and beta status vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ],
+      "name": "OneDrive"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Enterprise Search source; plan and beta status vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ],
+      "name": "Salesforce"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Enterprise Search source; plan and beta status vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-pricing"
+      ],
+      "name": "Slack"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Included credit allowances can differ by purchase arrangement. App-store billing does not permit buying additional credits.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-credits"
+      ]
+    },
+    {
+      "description": "Autofill needs sufficient row content; Notion advises checking AI output before relying on critical content.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-autofill-help"
+      ]
+    },
+    {
+      "description": "Speaker attribution can be limited for group meetings, shared microphones, browser capture or mobile capture.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-notion-ai-meeting-notes-help"
+      ]
+    },
+    {
+      "description": "AI Meeting Notes currently does not reduce credit balances, despite being listed as a credit-based feature; rules may change.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-credits"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Workspace owner must allow additional credit use before purchases can unblock a member.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-notion-ai-credits"
+      ]
+    }
+  ],
+  "primary_category": "knowledge_management",
+  "mark": {
+    "asset_id": "notion-ai--logo-abcefd5cb226",
+    "asset_type": "icon",
+    "branding_scope": "product_family",
+    "identity_notes": "Notion platform branding; no separate AI-module logo asserted.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "abcefd5cb2267736e183595753c3a0174863fc3e9701eadf460d0196dd663ff5",
+    "width": 32,
+    "height": 33,
+    "file": "notion-ai.svg",
+    "source_page_url": "https://www.notion.com/product/ai",
+    "source_url": "https://www.notion.com/product/ai"
+  }
+}

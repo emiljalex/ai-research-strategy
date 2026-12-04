@@ -1,0 +1,300 @@
+{
+  "tool_id": "qoqo",
+  "name": "QoQo",
+  "description": "AI companion for drafting personas, journey maps and early research materials from supplied context.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://qoqo.ai/",
+  "identity_sources": [
+    "r2-root-qoqo-home"
+  ],
+  "description_sources": [
+    "r2-root-qoqo-home"
+  ],
+  "product_status_sources": [
+    "r2-root-qoqo-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_discovery"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Document chat. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Prepare interview materials; autonomous moderation is not established.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "capability_id": "journey_mapping",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Generate draft journey visualizations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "capability_id": "persona_development",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Generate hypothetical persona cards from prompts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "capability_id": "problem_framing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Chat assistant, Design brief. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Make it a sticky note. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Discovery questionnaire. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Affinity mapping. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "qoqo--affinity-mapping",
+      "name": "Affinity mapping",
+      "description": "Organize related material.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "feature_id": "qoqo--chat-assistant",
+      "name": "Chat assistant",
+      "description": "Discuss early design and research questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "feature_id": "qoqo--design-brief",
+      "name": "Design brief",
+      "description": "Draft a brief and risks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "feature_id": "qoqo--discovery-questionnaire",
+      "name": "Discovery questionnaire",
+      "description": "Draft discovery questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "feature_id": "qoqo--document-chat",
+      "name": "Document chat",
+      "description": "Ask questions about documents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "feature_id": "qoqo--information-architecture",
+      "name": "Information architecture",
+      "description": "Draft an information structure.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "feature_id": "qoqo--journey-mapping",
+      "name": "Journey mapping",
+      "description": "Draft a journey visualization.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "feature_id": "qoqo--make-it-a-sticky-note",
+      "name": "Make it a sticky note",
+      "description": "Place output into a sticky note.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "feature_id": "qoqo--user-interview",
+      "name": "User interview",
+      "description": "Prepare interview material.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    },
+    {
+      "feature_id": "qoqo--user-persona",
+      "name": "User persona",
+      "description": "Draft persona cards from context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Official product is offered through a Figma plugin.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ],
+      "name": "Figma"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Vendor says QoQo does not replace research and lacks specific context absent from supplied or published evidence.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-qoqo-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Ground generated personas and journeys in actual audience evidence.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "product_discovery",
+  "mark": {
+    "asset_id": "qoqo--logo-2637ec1f491b",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "2637ec1f491bf423233ec9b44ff3aad0e85189d1521e59739ba9d06f08170873",
+    "width": 206,
+    "height": 44,
+    "file": "qoqo.svg",
+    "source_page_url": "https://qoqo.ai/",
+    "source_url": "https://qoqo.ai/assets/images/logo.svg"
+  }
+}

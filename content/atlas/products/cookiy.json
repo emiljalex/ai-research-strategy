@@ -1,0 +1,146 @@
+{
+  "tool_id": "cookiy",
+  "name": "Cookiy AI",
+  "description": "AI research platform with real-person recruitment and interviewing, live researcher observation and a developer CLI.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Pricing and recruitment economics",
+    "Exact authentication and MCP scope",
+    "Security certificates and privacy agreements",
+    "Emotion/tone inference validity"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://cookiy.ai",
+  "identity_sources": [
+    "ainative-cookiy-home"
+  ],
+  "description_sources": [
+    "ainative-cookiy-home"
+  ],
+  "product_status_sources": [
+    "ainative-cookiy-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "surveys",
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI interviews with real recruited participants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-cookiy-home"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Node CLI exposes research and recruitment workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-cookiy-cli"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Consumer and specialist recruitment with credential checks advertised.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-cookiy-home"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Quantitative survey fielding.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-cookiy-home"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Synthetic users marketed for study piloting.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-cookiy-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "scope_notes": "CLI requires Node 18+; backend remains hosted.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-cookiy-cli"
+      ],
+      "name": "Developer terminal"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Synthetic users are positioned for piloting; substantive decisions are positioned around real participants.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-cookiy-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Researcher can observe, translate and steer live interviews.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-cookiy-home"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "cookiy--logo-c8250d181af9",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "c8250d181af9ce48b88bda3d0b97b2dbdc717d3fbee2908c4f5f8648dd3f5f18",
+    "width": 24,
+    "height": 24,
+    "file": "cookiy.svg",
+    "source_page_url": "https://cookiy.ai",
+    "source_url": "https://cookiy.ai/images/cookiy-logo.svg"
+  }
+}

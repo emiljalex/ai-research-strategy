@@ -1,0 +1,523 @@
+{
+  "tool_id": "dscout",
+  "name": "Dscout",
+  "description": "Multimethod research platform for diary and field studies, interviews, usability studies, participant operations and AI analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify AI Training/Evals feature details.",
+    "Verify MCP endpoint details.",
+    "Inspect security scope and geographic availability."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://dscout.com/",
+  "identity_sources": [
+    "core-dscout-info",
+    "core-dscout-pricing"
+  ],
+  "description_sources": [
+    "core-dscout-pricing"
+  ],
+  "product_status_sources": [
+    "core-dscout-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "research_operations",
+    "research_suite",
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "access_control",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Team Workspaces. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-dscout-dscout-methods"
+      ]
+    },
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Voice interviews with configurable probing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dscout-ai-moderator"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Notable moments. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Image stimuli and follow-up questions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dscout-ai-moderator"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Explore your data. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "capability_id": "diary_studies",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Longitudinal multimedia participant submissions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dscout-info"
+      ]
+    },
+    {
+      "capability_id": "ethnography",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Participant-captured field data in real-world settings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dscout-info"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Refine your questions. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "capability_id": "participant_management",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Private Panels. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-dscout-dscout-methods"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Summaries. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Individual recordings and transcripts remain accessible.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dscout-ai-moderator"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Draft your study. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Media-rich surveys. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-dscout-dscout-methods"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Emerging Themes groups patterns into playlists.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dscout-ai-moderator"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Session-level transcripts and summaries.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dscout-ai-moderator"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Website or Figma tasks with screen recording.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dscout-ai-moderator"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "dscout--ai-moderated-study",
+      "parent_feature_id": "dscout--ai-studio",
+      "name": "Run an AI-moderated Study",
+      "description": "Conducts interviews with adaptive clarification questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "feature_id": "dscout--ai-studio",
+      "name": "Dscout AI Studio",
+      "description": "Agent workspace for drafting, moderation and data exploration.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "feature_id": "dscout--diary-studies",
+      "name": "Diary studies",
+      "description": "Combines repeated participant activities across mobile and web.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-methods"
+      ]
+    },
+    {
+      "feature_id": "dscout--draft-study",
+      "parent_feature_id": "dscout--ai-studio",
+      "name": "Draft your study",
+      "description": "Drafts questions and study structure from goals or assets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "feature_id": "dscout--dynamic-followups",
+      "parent_feature_id": "dscout--embedded-ai",
+      "name": "Dynamic follow-ups",
+      "description": "Asks adaptive follow-up questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "feature_id": "dscout--embedded-ai",
+      "name": "Dscout Embedded AI",
+      "description": "AI actions within ordinary research workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "feature_id": "dscout--explore-data",
+      "parent_feature_id": "dscout--ai-studio",
+      "name": "Explore your data",
+      "description": "Answers study-data questions with source links.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "feature_id": "dscout--field-studies",
+      "name": "Field studies",
+      "description": "Captures participant evidence in everyday environments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-methods"
+      ]
+    },
+    {
+      "feature_id": "dscout--media-surveys",
+      "name": "Media-rich surveys",
+      "description": "Combines questions, photos, video and sorting tasks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-methods"
+      ]
+    },
+    {
+      "feature_id": "dscout--notable-moments",
+      "parent_feature_id": "dscout--embedded-ai",
+      "name": "Notable moments",
+      "description": "Surfaces strong opinions and unexpected observations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "feature_id": "dscout--private-panels",
+      "name": "Private Panels",
+      "description": "Manages an organization's own research participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-methods"
+      ]
+    },
+    {
+      "feature_id": "dscout--refine-questions",
+      "parent_feature_id": "dscout--embedded-ai",
+      "name": "Refine your questions",
+      "description": "Suggests improvements to study wording.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "feature_id": "dscout--summaries",
+      "parent_feature_id": "dscout--embedded-ai",
+      "name": "Summaries",
+      "description": "Condenses written and video responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    },
+    {
+      "feature_id": "dscout--team-workspaces",
+      "name": "Team Workspaces",
+      "description": "Separates research workspaces with centralized administration.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-methods"
+      ]
+    },
+    {
+      "feature_id": "dscout--themes",
+      "parent_feature_id": "dscout--embedded-ai",
+      "name": "Themes",
+      "description": "Suggests recurring themes as tags.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-dscout-dscout-ai"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "scope_notes": "Formatted export for upload; not automatic sync.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dscout-integrations"
+      ],
+      "name": "Marvin"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Embeds recordings with deletion synchronization.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dscout-integrations"
+      ],
+      "name": "Miro"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "API-backed panel integration within Dscout.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dscout-integrations"
+      ],
+      "name": "Respondent"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Research notifications and rich-media sharing.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dscout-integrations"
+      ],
+      "name": "Slack"
+    }
+  ],
+  "limits": [
+    {
+      "description": "AI Moderator documents 26 languages; other languages require a request.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dscout-ai-moderator"
+      ]
+    },
+    {
+      "description": "Vendor identifies large quantitative studies, ad-hoc research and budgets below $20,000 as poor fit; this is positioning, not a verified contractual minimum.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dscout-info"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define objectives, questions and probing depth.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dscout-ai-moderator"
+      ]
+    },
+    {
+      "requirement": "Participants complete recorded voice sessions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-dscout-ai-moderator"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "dscout--logo-4e741ba20d41",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "4e741ba20d41e20f187ebe1c6a2f1c9dc9345f80b992b5bfa778350c9e80c912",
+    "width": 49,
+    "height": 49,
+    "file": "dscout.svg",
+    "source_page_url": "https://dscout.com/",
+    "source_url": "https://cdn.prod.website-files.com/6740a730413debfacf115060/67c669a6dae3615f0087d5bc_ctaNav.svg"
+  }
+}

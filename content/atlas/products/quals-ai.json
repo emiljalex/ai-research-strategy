@@ -1,0 +1,173 @@
+{
+  "tool_id": "quals-ai",
+  "name": "Quals.ai",
+  "description": "AI qualitative research platform for adaptive interviews with real participants, participant-level evidence and scoped enterprise connections.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Video interview availability conflict",
+    "Public prices and contract structure",
+    "SOC 2 and ISO certification scope",
+    "Named CRM connectors"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://quals.ai",
+  "identity_sources": [
+    "ainative-quals-ai-interviews"
+  ],
+  "description_sources": [
+    "ainative-quals-ai-interviews"
+  ],
+  "product_status_sources": [
+    "ainative-quals-ai-interviews"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Text and voice interviews follow guides with adaptive probes; video status conflicts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quals-ai-interviews"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Retrieve project, interview and transcript data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quals-ai-enterprise"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "MCP research-data connection scoped for enterprise deployment.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quals-ai-enterprise"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Own audience or Bounty ecosystem/panel/custom recruitment.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quals-ai-recruit"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Embedded screeners, quotas and routing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quals-ai-recruit"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Participant transcripts, voice and context remain reviewable.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-quals-ai-interviews"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-quals-ai-enterprise"
+      ],
+      "name": "Custom applications"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "scope_notes": "Access scope must be agreed.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-quals-ai-enterprise"
+      ],
+      "name": "MCP clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Same interview page labels video both available and coming soon; video recording availability remains unresolved.",
+      "claim_status": "conflicting",
+      "sources": [
+        "ainative-quals-ai-interviews"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Enterprise integration and sensitive-data requirements need project scoping.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-quals-ai-enterprise"
+      ]
+    },
+    {
+      "requirement": "Researcher defines objectives, guide and moderator directives.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-quals-ai-interviews"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "quals-ai--wordmark-ba4b91f1de48",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "ba4b91f1de48d16035090012af72b2815bf67d3922258a387443ae431ef64296",
+    "width": 360,
+    "height": 85,
+    "file": "quals-ai.webp",
+    "source_page_url": "https://www.twentify.com/solutions/qualsai",
+    "source_url": "https://www.twentify.com/hs-fs/hubfs/QualsAI/QualsAI-Positive-Colour-Twentify-LowRes.png?width=360&height=86&name=QualsAI-Positive-Colour-Twentify-LowRes.png"
+  }
+}

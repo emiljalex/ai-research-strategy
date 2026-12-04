@@ -1,0 +1,138 @@
+{
+  "tool_id": "maxqda",
+  "name": "MAXQDA",
+  "description": "Qualitative and mixed-method analysis software with AI Assist for coding, document queries, summaries and local model use.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify minimum hardware and supported local model servers.",
+    "Validate exports and integration-specific mechanics."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.maxqda.com/",
+  "identity_sources": [
+    "core-maxqda-ai-manual",
+    "core-maxqda-ai-product"
+  ],
+  "description_sources": [
+    "core-maxqda-ai-manual"
+  ],
+  "product_status_sources": [
+    "core-maxqda-ai-manual"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Chat with documents, memos and coded segments.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maxqda-ai-product"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI applies criteria and suggests codes/subcodes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maxqda-ai-product"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Structured AI report drafts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maxqda-ai-product"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Report markers link to original passages.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maxqda-ai-product"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Translate selected text.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-maxqda-ai-product"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "AI suggestions require interpretation against the research context.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-maxqda-ai-manual"
+      ]
+    },
+    {
+      "description": "Product page says zero retention while help terms allow up to 30 days; confirm applicable processing terms.",
+      "claim_status": "conflicting",
+      "sources": [
+        "core-maxqda-privacy"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Cloud AI requires add-on, account and internet; local Premium mode has different setup.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-maxqda-ai-manual"
+      ]
+    }
+  ],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "maxqda--logo-c6b1496aaf8f",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "c6b1496aaf8fdf46d7175964c51de53af5e3cec33583355379ebeafffb2bbd7d",
+    "width": 476,
+    "height": 98,
+    "file": "maxqda.svg",
+    "source_page_url": "https://www.maxqda.com/",
+    "source_url": "https://www.maxqda.com/wp/wp-content/themes/max/img/max24/logo-max22.svg"
+  }
+}

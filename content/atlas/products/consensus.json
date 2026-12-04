@@ -1,0 +1,416 @@
+{
+  "tool_id": "consensus",
+  "name": "Consensus",
+  "description": "AI scholarly search and evidence synthesis with cited answers, study summaries and research gap views.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Inspect current API/MCP docs, export formats and access controls.",
+    "Audit security-policy scope against actual subscription contract.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://consensus.app",
+  "identity_sources": [
+    "knowledge-consensus-analysis"
+  ],
+  "description_sources": [
+    "knowledge-consensus-analysis"
+  ],
+  "product_status_sources": [
+    "knowledge-consensus-analysis"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research",
+    "product_discovery"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Search and Threads API expose filtered paper search and cited multistep answers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-consensus-api"
+      ]
+    },
+    {
+      "capability_id": "feature_extraction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study Snapshot, Extract data. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-consensus-product-changelog",
+        "r2-baseline-knowledge-consensus-study-snapshot"
+      ]
+    },
+    {
+      "capability_id": "knowledge_graph",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Citation Graph. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-consensus-product-changelog"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Pro analyzes up to 20 papers; Deep reviews up to 100.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-consensus-analysis"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Paper search and research messages.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-consensus-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Included MCP calls are documented by plan.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-consensus-pricing"
+      ]
+    },
+    {
+      "capability_id": "opportunity_identification",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Research Gaps Matrix links cells to supporting papers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-consensus-analysis"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Cited prose, optional visuals and tables.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-consensus-analysis"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Citation hover exposes supporting quotation and distinguishes full text from abstract-only.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-consensus-analysis"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Skills. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-consensus-product-changelog"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "consensus--citation-graph",
+      "name": "Citation Graph",
+      "description": "Visualizes citation connections among selected papers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-product-changelog"
+      ]
+    },
+    {
+      "feature_id": "consensus--citation-grounding",
+      "name": "Full-text citation indicator",
+      "description": "Marks whether cited analysis used full text.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-deep-review-help"
+      ]
+    },
+    {
+      "feature_id": "consensus--claims-evidence-table",
+      "name": "Claims & Evidence Table",
+      "description": "Connects research claims with supporting papers and reasoning.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-analysis-visuals"
+      ]
+    },
+    {
+      "feature_id": "consensus--consensus-meter",
+      "name": "Consensus Meter",
+      "description": "Classifies selected papers by answer stance.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-meter-help"
+      ]
+    },
+    {
+      "feature_id": "consensus--deep-reviews",
+      "name": "Deep reviews",
+      "description": "Synthesizes evidence from up to one hundred papers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-deep-review-help"
+      ]
+    },
+    {
+      "feature_id": "consensus--extract-data",
+      "name": "Extract data",
+      "description": "Builds custom evidence tables from selected papers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-product-changelog"
+      ]
+    },
+    {
+      "feature_id": "consensus--get-citations-api",
+      "name": "Get Citations",
+      "description": "Returns citing papers through the Consensus API.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "plan_scope": "Paid plans",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-product-changelog"
+      ]
+    },
+    {
+      "feature_id": "consensus--get-references-api",
+      "name": "Get References",
+      "description": "Returns a paper reference list through the API.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "plan_scope": "Paid plans",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-product-changelog"
+      ]
+    },
+    {
+      "feature_id": "consensus--pro-messages",
+      "name": "Pro messages",
+      "description": "Synthesizes evidence from up to twenty papers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-analysis-visuals"
+      ]
+    },
+    {
+      "feature_id": "consensus--research-gaps-matrix",
+      "name": "Research Gaps Matrix",
+      "description": "Maps retrieved evidence across populations, methods or outcomes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-analysis-visuals"
+      ]
+    },
+    {
+      "feature_id": "consensus--results-timeline",
+      "name": "Results Timeline",
+      "description": "Charts when selected evidence was published.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-analysis-visuals"
+      ]
+    },
+    {
+      "feature_id": "consensus--skills",
+      "name": "Skills",
+      "description": "Runs reusable literature and citation-checking workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-product-changelog"
+      ]
+    },
+    {
+      "feature_id": "consensus--study-snapshot",
+      "name": "Study Snapshot",
+      "description": "Extracts study design, population and outcome characteristics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-consensus-study-snapshot"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "scope_notes": "API key required; usage shares pool with MCP.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-consensus-api"
+      ],
+      "name": "Consensus API"
+    },
+    {
+      "delivery": "api",
+      "direction": "import",
+      "scope_notes": "Endpoint details not audited.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-consensus-pricing"
+      ],
+      "name": "Custom applications"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "import",
+      "scope_notes": "Official plan includes MCP calls.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-consensus-pricing"
+      ],
+      "name": "MCP clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Paid full-text excerpts are limited to eligible open-access papers, up to 3 passages/paper and 60/request; missing passages return null.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-consensus-api"
+      ]
+    },
+    {
+      "description": "A sparse research-gap cell does not establish absence of research outside the retrieved evidence set.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-baseline-knowledge-consensus-deep-review-help"
+      ]
+    },
+    {
+      "description": "No full-text citation checkmark means analysis relied on abstract and metadata.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-consensus-analysis"
+      ]
+    },
+    {
+      "description": "Visuals and gap matrices depend on retrieved evidence and full-text availability.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-consensus-analysis"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Confirm source relevance and review boundaries before treating synthesis as a systematic review.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-consensus-analysis"
+      ]
+    },
+    {
+      "requirement": "Check whether a cited conclusion used full text or abstract metadata.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-consensus-analysis"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "consensus--logo-6df2b354cac1",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "6df2b354cac147b7dfe23c624aed9c44ea8a451e125c3b72047272a5a9dab55b",
+    "width": 512,
+    "height": 512,
+    "file": "consensus.png",
+    "source_page_url": "https://consensus.app",
+    "source_url": "https://consensus.app/images/icon-512.png"
+  }
+}

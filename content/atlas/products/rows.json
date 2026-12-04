@@ -1,0 +1,373 @@
+{
+  "tool_id": "rows",
+  "name": "Rows",
+  "description": "Collaborative spreadsheet with AI analysis, connected data and workflow automation; its site now directs users to Superhuman Docs.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "acquired",
+  "research_level": "profiled",
+  "ownership_notes": "Official site says Rows joined Superhuman and directs users to Superhuman Docs.",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://rows.com/",
+  "identity_sources": [
+    "r2-root-rows-ai",
+    "r2-root-rows-features",
+    "r2-root-rows-pricing"
+  ],
+  "description_sources": [
+    "r2-root-rows-ai",
+    "r2-root-rows-features",
+    "r2-root-rows-pricing"
+  ],
+  "product_status_sources": [
+    "r2-root-rows-ai",
+    "r2-root-rows-features",
+    "r2-root-rows-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Rows API for programmatic spreadsheet operations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Import & Export. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Import & Export, Data Tables. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "capability_id": "market_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Web Research. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Inspect and clean-up. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Natural-language metrics, table transformations and charts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Charts, Add a Chart. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-rows-ai",
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Forms. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Scheduled refresh of connected spreadsheet data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "rows--add-a-chart",
+      "parent_feature_id": "rows--ai-analyst",
+      "name": "Add a Chart",
+      "description": "Create charts from requested data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "feature_id": "rows--add-a-column",
+      "parent_feature_id": "rows--ai-analyst",
+      "name": "Add a Column",
+      "description": "Generate formulas or AI-enriched columns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "feature_id": "rows--ai-analyst",
+      "name": "AI Analyst",
+      "description": "Perform spreadsheet operations from natural-language instructions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "feature_id": "rows--automation",
+      "name": "Automation",
+      "description": "Refresh imported data on a schedule.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "feature_id": "rows--charts",
+      "name": "Charts",
+      "description": "Display spreadsheet data visually.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "feature_id": "rows--checkpoints",
+      "parent_feature_id": "rows--ai-analyst",
+      "name": "Checkpoints",
+      "description": "Restore previous spreadsheet states.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "feature_id": "rows--data-analysis",
+      "parent_feature_id": "rows--ai-analyst",
+      "name": "Data Analysis",
+      "description": "Calculate metrics and transform tables.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "feature_id": "rows--data-tables",
+      "name": "Data Tables",
+      "description": "Insert and refresh connected data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "feature_id": "rows--forms",
+      "name": "Forms",
+      "description": "Collect responses through spreadsheet-backed forms.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "feature_id": "rows--import-export",
+      "name": "Import & Export",
+      "description": "Exchange CSV and XLSX files.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "feature_id": "rows--inspect-and-clean-up",
+      "parent_feature_id": "rows--ai-analyst",
+      "name": "Inspect and clean-up",
+      "description": "Inspect cells and clean tabular data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "feature_id": "rows--merge-tables",
+      "parent_feature_id": "rows--ai-analyst",
+      "name": "Merge tables",
+      "description": "Combine referenced tables.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "feature_id": "rows--rows-api",
+      "name": "Rows API",
+      "description": "Read and write spreadsheet data programmatically.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-features"
+      ]
+    },
+    {
+      "feature_id": "rows--web-research",
+      "parent_feature_id": "rows--ai-analyst",
+      "name": "Web Research",
+      "description": "Extract information from supplied webpage URLs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "AI Analyst web research requires specified URLs and does not browse the whole web.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    },
+    {
+      "description": "Current onboarding and standalone plan availability need confirmation following the Superhuman move.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Provide tables with meaningful headers and sample rows.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-rows-ai"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "rows--favicon-5b45f6270335",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5b45f6270335eec549819974b9f9c0a011b99b6d9dcde03feb5f1e275ff8494b",
+    "width": 76,
+    "height": 76,
+    "file": "rows.png",
+    "source_page_url": "https://rows.com/product",
+    "source_url": "https://rows.com/favicons/apple-touch-icon.png?v=1"
+  }
+}

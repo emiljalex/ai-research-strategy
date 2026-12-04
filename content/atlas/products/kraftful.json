@@ -1,0 +1,121 @@
+{
+  "tool_id": "kraftful",
+  "name": "Kraftful",
+  "description": "AI feedback analysis business acquired by Amplitude in July 2025; historical standalone modules retained for reference.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "acquired",
+  "research_level": "discovered",
+  "ownership_notes": "Acquired by Amplitude on July 10, 2025.",
+  "verification_gaps": [
+    "Official standalone homepage returned HTTP 503. No current standalone pricing or account access was verified.",
+    "The acquisition release describes future integration plans; it does not by itself verify current Amplitude module behavior."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.kraftful.com/",
+  "identity_sources": [
+    "r2-knowledge-kraftful-acquisition",
+    "r2-knowledge-kraftful-yc-launches"
+  ],
+  "description_sources": [
+    "r2-knowledge-kraftful-acquisition"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-kraftful-acquisition"
+  ],
+  "license_sources": [],
+  "categories": [
+    "voice_of_customer"
+  ],
+  "capabilities": [],
+  "features": [
+    {
+      "feature_id": "kraftful--ai-interviews",
+      "name": "Kraftful: AI-powered user interviews",
+      "description": "Offered automated interviews in a historical product launch.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-kraftful-yc-launches"
+      ]
+    },
+    {
+      "feature_id": "kraftful--chatgpt-plugin",
+      "name": "Kraftful Plugin for ChatGPT",
+      "description": "Connected a product coaching service to historical ChatGPT plugins.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-kraftful-yc-launches"
+      ]
+    },
+    {
+      "feature_id": "kraftful--inbox",
+      "name": "Kraftful Inbox",
+      "description": "Collected feedback, grouped issues and linked original context.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-kraftful-yc-launches"
+      ]
+    },
+    {
+      "feature_id": "kraftful--market-research",
+      "name": "Market Research by Kraftful",
+      "description": "Analyzed reviews across a product category.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-kraftful-yc-launches"
+      ]
+    },
+    {
+      "feature_id": "kraftful--social-apps-research",
+      "name": "Social Apps Research by Kraftful",
+      "description": "Analyzed feedback in social app reviews.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-kraftful-yc-launches"
+      ]
+    },
+    {
+      "feature_id": "kraftful--surveys",
+      "name": "Kraftful Surveys",
+      "description": "Generated product surveys and analyzed collected responses.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-kraftful-yc-launches"
+      ]
+    },
+    {
+      "feature_id": "kraftful--surveys-gpt",
+      "name": "Kraftful Surveys GPT",
+      "description": "Generated surveys in ChatGPT and analyzed collected responses.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-kraftful-yc-launches"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "voice_of_customer"
+}

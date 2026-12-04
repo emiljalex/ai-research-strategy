@@ -1,0 +1,83 @@
+{
+  "tool_id": "sana-agents",
+  "name": "Sana Agents",
+  "description": "Organizational AI agent technology acquired by Workday and integrated into its agent offerings.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "acquired",
+  "research_level": "profiled",
+  "ownership_notes": "Workday completed acquisition of Sana on 2025-11-04; Sana Learn is a separate learning offering.",
+  "verification_gaps": [
+    "Confirm standalone Sana Agents availability, legacy customer migration, current connectors and governance."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.sana.ai",
+  "identity_sources": [
+    "knowledge-sana-agents-acquisition"
+  ],
+  "description_sources": [
+    "knowledge-sana-agents-acquisition"
+  ],
+  "product_status_sources": [
+    "knowledge-sana-agents-acquisition"
+  ],
+  "license_sources": [],
+  "categories": [
+    "enterprise_search"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Workday describes Sana as an interface for enterprise agents.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-sana-agents-current"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Build or orchestrate agents over organizational data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-sana-agents-acquisition"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Acquisition-era standalone product descriptions may not match current Workday availability and commercial terms.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-sana-agents-current"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "enterprise_search",
+  "mark": {
+    "asset_id": "sana-agents--favicon-bc4955efe6b2",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "bc4955efe6b270ca0216da1a800b74515aa8591640bc374e7e05599741fe586e",
+    "width": 180,
+    "height": 180,
+    "file": "sana-agents.png",
+    "source_page_url": "https://sana.ai/",
+    "source_url": "https://sana.ai/_/b65b0ac992d9/resources/apple-touch-icon.png"
+  }
+}

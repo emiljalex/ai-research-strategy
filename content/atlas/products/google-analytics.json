@@ -1,0 +1,219 @@
+{
+  "tool_id": "google-analytics",
+  "name": "Google Analytics",
+  "description": "Event analytics with predictive metrics and Gemini-powered conversational analysis.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Standard versus 360 quotas, pricing, governance and raw-data exports require separate verification."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://marketingplatform.google.com/about/analytics/",
+  "identity_sources": [
+    "r2-behavior-google-analytics-advisor"
+  ],
+  "description_sources": [
+    "r2-behavior-google-analytics-advisor"
+  ],
+  "product_status_sources": [
+    "r2-behavior-google-analytics-advisor"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Eligibility-dependent predictive behavior metrics.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Gemini-powered questions scoped to one property.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-google-analytics-advisor"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Explorations. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "google-analytics--ask-advisor",
+      "name": "Ask Advisor",
+      "description": "Answers property-specific questions with report links and visualizations.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-advisor"
+      ]
+    },
+    {
+      "feature_id": "google-analytics--audience-builder",
+      "name": "Audience builder",
+      "description": "Builds audiences using eligible predictive metrics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    },
+    {
+      "feature_id": "google-analytics--churn-probability",
+      "parent_feature_id": "google-analytics--predictive-metrics",
+      "name": "Churn probability",
+      "description": "Predicts seven-day inactivity.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    },
+    {
+      "feature_id": "google-analytics--explorations",
+      "name": "Explorations",
+      "description": "Examines purchase and churn predictions in User lifetime.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    },
+    {
+      "feature_id": "google-analytics--inapp-purchase",
+      "parent_feature_id": "google-analytics--predictive-metrics",
+      "name": "In-app purchase probability",
+      "description": "Predicts in-app purchase events.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    },
+    {
+      "feature_id": "google-analytics--predicted-revenue",
+      "parent_feature_id": "google-analytics--predictive-metrics",
+      "name": "Predicted revenue",
+      "description": "Predicts purchase revenue over 28 days.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    },
+    {
+      "feature_id": "google-analytics--predictive-metrics",
+      "name": "Predictive metrics",
+      "description": "Models future behavior from recorded events.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    },
+    {
+      "feature_id": "google-analytics--purchase-probability",
+      "parent_feature_id": "google-analytics--predictive-metrics",
+      "name": "Purchase probability",
+      "description": "Predicts eligible purchase events within seven days.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Ask Advisor requires an eligible account and English property language; unavailable during report customization.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-advisor"
+      ]
+    },
+    {
+      "description": "Predictions may disappear when model quality falls; some users lack enough data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Purchase and revenue models require eligible purchase events with value and currency.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    },
+    {
+      "requirement": "Predictive eligibility requires at least 1,000 positive and 1,000 negative returning-user examples over seven days within 28 days, plus sustained model quality.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-google-analytics-predictive"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "google-analytics--logo-262084257c21",
+    "asset_type": "wordmark",
+    "branding_scope": "parent_brand",
+    "identity_notes": "Google corporate branding; the Analytics-specific chart mark remains unresolved.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "262084257c2103702ef8a25705e3f8dbc1fa3823103ad7b954d54bdb77e6d89d",
+    "width": 544,
+    "height": 184,
+    "file": "google-analytics.png",
+    "source_page_url": "https://marketingplatform.google.com/about/analytics/",
+    "source_url": "https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
+  }
+}

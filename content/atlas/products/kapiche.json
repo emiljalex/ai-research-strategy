@@ -1,0 +1,75 @@
+{
+  "tool_id": "kapiche",
+  "name": "Kapiche",
+  "description": "Customer-feedback theme analysis with a framework researchers can curate.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Deep-check live product documentation, pricing, integrations, governance and source coverage."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.kapiche.com/",
+  "identity_sources": [
+    "root-kapiche-main"
+  ],
+  "description_sources": [
+    "root-kapiche-main"
+  ],
+  "product_status_sources": [
+    "root-kapiche-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "voice_of_customer"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Human-curated theme framework.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-kapiche-main"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Discovers and names themes from supplied feedback.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-kapiche-main"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "voice_of_customer",
+  "mark": {
+    "asset_id": "kapiche--logo-ea944436ebdd",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "ea944436ebdd64f2560d6df18a29b87a24200309d99c80f157cd0c9f55f19181",
+    "width": 175,
+    "height": 45,
+    "file": "kapiche.svg",
+    "source_page_url": "https://www.kapiche.com/",
+    "source_url": "https://www.kapiche.com/"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "tool_id": "omniconvert-explore",
+  "name": "Omniconvert Explore",
+  "description": "Experimentation platform with BYOK test-generation assistance and analytics access through MCP.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify deployment-specific SDK support, current plan quotas, statistical settings and provider billing."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.omniconvert.com/explore/",
+  "identity_sources": [
+    "r2-behavior-omniconvert-explore-prompt-code"
+  ],
+  "description_sources": [
+    "r2-behavior-omniconvert-explore-prompt-code"
+  ],
+  "product_status_sources": [
+    "r2-behavior-omniconvert-explore-prompt-code"
+  ],
+  "license_sources": [],
+  "categories": [
+    "experimentation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Export Main Goal Conversions (.CSV). Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-explore-updates"
+      ]
+    },
+    {
+      "capability_id": "experimentation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Web, server and mobile experiment workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-explore-updates"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Streamable HTTP with OAuth or API-key authentication.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-explore-mcp"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Code review, QA, Sample Size Projections and SRM Alerts. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-explore-prompt-code",
+        "r2-behavior-omniconvert-explore-updates"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Naming and goals. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-explore-prompt-code"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Experiment Status Change Webhooks. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-explore-updates"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "omniconvert-explore--code-review",
+      "parent_feature_id": "omniconvert-explore--prompt-code",
+      "name": "Code review",
+      "description": "Checks generated experiment code for defects.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-prompt-code"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--csv",
+      "name": "Export Main Goal Conversions (.CSV)",
+      "description": "Exports primary conversion data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-updates"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--mcp-server",
+      "name": "Omniconvert MCP Server",
+      "description": "Reads account-scoped experiment objects and performance reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-mcp"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--mobile-testing",
+      "name": "Mobile App Testing",
+      "description": "Supports mobile app experiments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-updates"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--naming-goals",
+      "parent_feature_id": "omniconvert-explore--prompt-code",
+      "name": "Naming and goals",
+      "description": "Suggests experiment names and custom-code goals.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-prompt-code"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--performance-overview",
+      "parent_feature_id": "omniconvert-explore--mcp-server",
+      "name": "list_experiments_performance_overview",
+      "description": "Returns metrics for up to ten experiments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-mcp"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--prompt-code",
+      "name": "Prompt to Code",
+      "description": "Generates experiment code from prompts and page context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-prompt-code"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--qa",
+      "parent_feature_id": "omniconvert-explore--prompt-code",
+      "name": "QA",
+      "description": "Tests generated variations across scenarios.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-prompt-code"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--sample-size",
+      "name": "Sample Size Projections and SRM Alerts",
+      "description": "Projects sample needs and detects traffic allocation mismatch.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-updates"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--server-testing",
+      "name": "Server-Side Testing",
+      "description": "Runs experiments through server integration.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-updates"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-explore--status-webhooks",
+      "name": "Experiment Status Change Webhooks",
+      "description": "Notifies connected systems when experiment status changes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-updates"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "export",
+      "scope_notes": "Documented tools read account-scoped analytics and experiment data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-mcp"
+      ],
+      "name": "MCP-compatible clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Generated custom goals require review alongside variation code.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-behavior-omniconvert-explore-prompt-code"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Provide a selected model provider API key through the browser extension.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-explore-prompt-code"
+      ]
+    }
+  ],
+  "primary_category": "experimentation",
+  "mark": {
+    "asset_id": "omniconvert-explore--logo-1d481d864a12",
+    "asset_type": "wordmark",
+    "branding_scope": "product_family",
+    "identity_notes": "Shared Omniconvert platform branding; no Explore-specific mark asserted.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "1d481d864a128212f0b395b74daaffc41f493f53ee15d8f044773ee0258fc5c8",
+    "width": 380,
+    "height": 70,
+    "file": "omniconvert-explore.webp",
+    "source_page_url": "https://www.omniconvert.com/explore/",
+    "source_url": "https://www.omniconvert.com/_astro/logo.CQ2uThhz_2e2Mhw.webp"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "tool_id": "aha-discovery",
+  "name": "Aha! Discovery",
+  "description": "Interview research management linked to Aha! product planning, with AI-assisted feedback analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Deep-check pricing toggles, shared AI-credit allowance, report traceability and governance."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.aha.io/discovery",
+  "identity_sources": [
+    "root-aha-discovery-pricing"
+  ],
+  "description_sources": [
+    "root-aha-discovery-pricing"
+  ],
+  "product_status_sources": [
+    "root-aha-discovery-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_operations"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "guide_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "AI-assisted interview script drafting.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-aha-discovery-pricing"
+      ]
+    },
+    {
+      "capability_id": "participant_management",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Research participant database.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-aha-discovery-pricing"
+      ]
+    },
+    {
+      "capability_id": "roadmap_linking",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Advanced connects findings to Aha! Roadmaps and Ideas.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-aha-discovery-pricing"
+      ]
+    },
+    {
+      "capability_id": "scheduling",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Interview scheduling.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-aha-discovery-pricing"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Advanced AI extracts takeaways, sentiment and learnings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-aha-discovery-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Interview scheduling and recording/transcription.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-aha-discovery-pricing"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Interview scheduling and recording/transcription.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-aha-discovery-pricing"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [],
+  "requirements": [
+    {
+      "requirement": "Manage and invite research participants; recruitment sourcing not established.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "root-aha-discovery-pricing"
+      ]
+    }
+  ],
+  "primary_category": "research_operations",
+  "mark": {
+    "asset_id": "aha-discovery--logo-917e84e82de3",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "917e84e82de3019a62f5e3d55deddb3c05dd1a54e634071373652dd4c088a569",
+    "width": 327,
+    "height": 44,
+    "file": "aha-discovery.svg",
+    "source_page_url": "https://www.aha.io/discovery/overview",
+    "source_url": "https://www.aha.io/assets/discovery-horizontal-light-m9pfx7p13.svg",
+    "dark_background": true
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "tool_id": "eyequant",
+  "name": "EyeQuant",
+  "description": "Predictive attention and visual-complexity analysis with generated recommendations and asset comparisons.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Product page and pricing differ on benchmarking plan scope; verify with vendor.",
+    "No numeric subscription amount adopted from conflicting title; security terms remain unverified."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.eyequant.com/",
+  "identity_sources": [
+    "r2-behavior-eyequant-product"
+  ],
+  "description_sources": [
+    "r2-behavior-eyequant-product"
+  ],
+  "product_status_sources": [
+    "r2-behavior-eyequant-product"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "predictive_attention",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Predicts initial visual processing from assets.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-eyequant-science"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "eyequant--ad-visibility",
+      "name": "Ad Visibility Score",
+      "description": "Estimates an advertisement's visual salience.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--advisor",
+      "name": "Analysis Advisor Chat",
+      "description": "Answers follow-up questions about results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--attention-map",
+      "name": "Attention Map",
+      "description": "Predicts initial visual attention.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--benchmarking",
+      "name": "Benchmarking",
+      "description": "Compares analysis with identified competitor assets.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--clarity-score",
+      "name": "Clarity Score (1-100)",
+      "description": "Scores predicted visual clarity.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--design-intent",
+      "name": "Design Intent",
+      "description": "Configures the purpose against which an asset is evaluated.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--distraction",
+      "parent_feature_id": "eyequant--experience",
+      "name": "Distraction Detection",
+      "description": "Flags competing motion elements.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--dynamic-content",
+      "parent_feature_id": "eyequant--experience",
+      "name": "Dynamic Content Testing",
+      "description": "Analyzes carousels and dynamic states.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--excitingness-score",
+      "name": "Excitingness Score (1-100)",
+      "description": "Scores predicted visual stimulation.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--experience",
+      "name": "EyeQuant Experience",
+      "description": "Analyzes moving and interactive visual content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--full-page",
+      "name": "Full-page analysis",
+      "description": "Evaluates pages in successive viewport sections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--recommendations",
+      "name": "Actionable Recommendations",
+      "description": "Suggests changes based on analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--scroll-impact",
+      "parent_feature_id": "eyequant--experience",
+      "name": "Scroll Impact Analysis",
+      "description": "Assesses changing visual hierarchy during scrolling.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--summary",
+      "name": "Summary & Explanation",
+      "description": "Explains predictive analysis results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    },
+    {
+      "feature_id": "eyequant--video",
+      "parent_feature_id": "eyequant--experience",
+      "name": "Video & Animation Heatmaps",
+      "description": "Predicts attention across motion content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-product"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Enterprise entitlement; permissions unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-pricing"
+      ],
+      "name": "MCP-compatible clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Pricing page title advertises $97/month, but live plan cards require sales quotes.",
+      "claim_status": "conflicting",
+      "sources": [
+        "r2-behavior-eyequant-pricing"
+      ]
+    },
+    {
+      "description": "EyeQuant explicitly does not predict clicks, conversions or comprehension of complex text.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-science"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply exportable visual assets; no traffic or participant collection is required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-eyequant-science"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "eyequant--logo-ee90350a7915",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "ee90350a791545f17540146efbc30acebef1ff045164de0a6d73630e919a6925",
+    "width": 123,
+    "height": 32,
+    "file": "eyequant.svg",
+    "source_page_url": "https://www.eyequant.com/",
+    "source_url": "https://www.eyequant.com/images/logo.svg"
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "tool_id": "chattydocs",
+  "name": "ChattyDocs",
+  "description": "Document-questioning workspace with source references, shareable datasets, Telegram bots and a GraphQL API.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify legal entity, model providers, retention and access controls."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://chattydocs.com/",
+  "identity_sources": [
+    "r2-knowledge-chattydocs-home"
+  ],
+  "description_sources": [
+    "r2-knowledge-chattydocs-home"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-chattydocs-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "knowledge_management"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Provide a chat context. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "GraphQL API.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-chattydocs-api"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Dataset question answering.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Question-and-answer export.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-chattydocs-pricing"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Upload files from your device, Upload using a website link. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Document-page and URL references.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Share a Dataset. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "chattydocs--chat-context",
+      "parent_feature_id": "chattydocs--chat-with-dataset",
+      "name": "Provide a chat context",
+      "description": "Adds reusable context to session queries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "feature_id": "chattydocs--chat-sessions",
+      "parent_feature_id": "chattydocs--chat-with-dataset",
+      "name": "Utilize the chat sessions",
+      "description": "Retains separate conversations with a dataset.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "feature_id": "chattydocs--chat-with-dataset",
+      "name": "Chat With a Dataset",
+      "description": "Queries a collection of supplied documents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "feature_id": "chattydocs--export-answers",
+      "name": "Export the answers",
+      "description": "Exports questions and answers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "feature_id": "chattydocs--graphql-api",
+      "name": "GraphQL API",
+      "description": "Creates datasets and submits queries programmatically.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Scale or Enterprise",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-api"
+      ]
+    },
+    {
+      "feature_id": "chattydocs--reply-with-sources",
+      "parent_feature_id": "chattydocs--chat-with-dataset",
+      "name": "Get reply with the sources",
+      "description": "Shows document pages or source links.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "feature_id": "chattydocs--share-dataset",
+      "name": "Share a Dataset",
+      "description": "Publishes a dataset through a share link.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "feature_id": "chattydocs--telegram-bots",
+      "name": "Create Telegram bots",
+      "description": "Exposes dataset conversations through Telegram.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-pricing"
+      ]
+    },
+    {
+      "feature_id": "chattydocs--upload-files",
+      "name": "Upload files from your device",
+      "description": "Adds PDFs and text files to datasets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    },
+    {
+      "feature_id": "chattydocs--website-link",
+      "name": "Upload using a website link",
+      "description": "Imports content from a supplied URL.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Dataset chat.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ],
+      "name": "Telegram"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Plan limits meter text-upload volume and query counts separately.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Upload a document collection or provide source URLs.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-chattydocs-home"
+      ]
+    }
+  ],
+  "primary_category": "knowledge_management",
+  "mark": {
+    "asset_id": "chattydocs--logo-3a4497112916",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "3a4497112916916e872e1e30a55557800a05afffe1015e45ae097b21218522aa",
+    "width": 30,
+    "height": 30,
+    "file": "chattydocs.svg",
+    "source_page_url": "https://chattydocs.com/",
+    "source_url": "https://chattydocs.com/_next/image?url=%2Flogo.svg&w=96&q=75"
+  }
+}

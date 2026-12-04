@@ -1,0 +1,286 @@
+{
+  "tool_id": "applitools",
+  "name": "Applitools",
+  "description": "Software evaluation platform using visual comparisons, automated workflows and scoped accessibility checks.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "No human participant-testing capability was established.",
+    "Verify current licensing, supported application stacks, execution limits and security terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://applitools.com/",
+  "identity_sources": [
+    "r2-behavior-applitools-eyes"
+  ],
+  "description_sources": [
+    "r2-behavior-applitools-eyes"
+  ],
+  "product_status_sources": [
+    "r2-behavior-applitools-eyes"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "accessibility_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Contrast checks for specific WCAG criteria.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-applitools-contrast",
+        "r2-behavior-applitools-eyes-overview"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "applitools--api-calls",
+      "parent_feature_id": "applitools--autonomous",
+      "name": "API calls",
+      "description": "Adds API requests to test workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-autonomous"
+      ]
+    },
+    {
+      "feature_id": "applitools--autonomous",
+      "name": "Autonomous",
+      "description": "Creates and executes functional and visual website tests.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-autonomous"
+      ]
+    },
+    {
+      "feature_id": "applitools--baseline-updates",
+      "parent_feature_id": "applitools--eyes",
+      "name": "1-Click Baseline Updates",
+      "description": "Groups related changes for reviewer-approved baseline updates.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-eyes"
+      ]
+    },
+    {
+      "feature_id": "applitools--branch-sync",
+      "parent_feature_id": "applitools--eyes",
+      "name": "Git & Agent Branch Syncing",
+      "description": "Synchronizes reference baselines with source-control branches.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-eyes"
+      ]
+    },
+    {
+      "feature_id": "applitools--contrast-advisor",
+      "parent_feature_id": "applitools--eyes",
+      "name": "Contrast Advisor",
+      "description": "Checks visible text and graphic contrast against selected criteria.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-contrast",
+        "r2-behavior-applitools-eyes-overview"
+      ]
+    },
+    {
+      "feature_id": "applitools--custom-flow",
+      "parent_feature_id": "applitools--autonomous",
+      "name": "Custom Flow Test",
+      "description": "Tests specified interaction workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-visual-ai"
+      ]
+    },
+    {
+      "feature_id": "applitools--execution-cloud",
+      "name": "Execution Cloud",
+      "description": "Runs WebDriver tests with locator-repair infrastructure.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-eyes-overview"
+      ]
+    },
+    {
+      "feature_id": "applitools--eyes",
+      "name": "Eyes",
+      "description": "Adds visual comparison checks to software test frameworks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-eyes"
+      ]
+    },
+    {
+      "feature_id": "applitools--full-website",
+      "parent_feature_id": "applitools--autonomous",
+      "name": "Full Website Test",
+      "description": "Applies visual checks during site traversal.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-visual-ai"
+      ]
+    },
+    {
+      "feature_id": "applitools--live-recorder",
+      "parent_feature_id": "applitools--autonomous",
+      "name": "Live test recorder",
+      "description": "Records website actions for test authoring.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-autonomous"
+      ]
+    },
+    {
+      "feature_id": "applitools--match-levels",
+      "parent_feature_id": "applitools--eyes",
+      "name": "Adaptive Match Levels",
+      "description": "Configures Dynamic, Strict, Layout or Exact comparisons.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-eyes"
+      ]
+    },
+    {
+      "feature_id": "applitools--root-cause",
+      "parent_feature_id": "applitools--eyes",
+      "name": "DOM & CSS Root Cause Analysis",
+      "description": "Links visual changes to page structure and style properties.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-eyes"
+      ]
+    },
+    {
+      "feature_id": "applitools--ultrafast-grid",
+      "name": "Ultrafast Grid",
+      "description": "Renders captured page resources across configured environments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-grid"
+      ]
+    },
+    {
+      "feature_id": "applitools--url-list",
+      "parent_feature_id": "applitools--autonomous",
+      "name": "URL List Test",
+      "description": "Checks a specified collection of pages.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-visual-ai"
+      ]
+    },
+    {
+      "feature_id": "applitools--visual-ai",
+      "parent_feature_id": "applitools--autonomous",
+      "name": "Visual AI",
+      "description": "Compares rendered checkpoints with reference expectations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-visual-ai"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Visual checks through SDK integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-eyes"
+      ],
+      "name": "Cypress"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Visual checks through SDK integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-eyes"
+      ],
+      "name": "Playwright"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Contrast Advisor checks are narrower than a complete accessibility or compliance assessment.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-behavior-applitools-contrast"
+      ]
+    },
+    {
+      "description": "Navigation executes once; Android rendering is emulated and iOS rendering uses a simulator.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-grid"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure browser/device environments and establish reviewed baseline images.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-applitools-grid"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation"
+}

@@ -1,0 +1,56 @@
+{
+  "tool_id": "gummysearch",
+  "name": "GummySearch",
+  "description": "Reddit audience-research product in a phased shutdown; unavailable to new customers.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "winding_down",
+  "research_level": "profiled",
+  "ownership_notes": "No signups or renewals after November 30, 2025. Full shutdown and data deletion scheduled December 1, 2026.",
+  "verification_gaps": [
+    "Confirm final shutdown after December 1, 2026; historical capabilities not reassessed."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://gummysearch.com/",
+  "identity_sources": [
+    "root-gummysearch-shutdown"
+  ],
+  "description_sources": [
+    "root-gummysearch-shutdown"
+  ],
+  "product_status_sources": [
+    "root-gummysearch-shutdown"
+  ],
+  "license_sources": [],
+  "categories": [
+    "market_intelligence"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Not available for new adoption; legacy access depends on existing subscription.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-gummysearch-shutdown"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "market_intelligence",
+  "mark": {
+    "asset_id": "gummysearch--favicon-ad865f0df9e8",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "ad865f0df9e83703ef934469a961448b1eccdbc77586d5fb3402266eb01aa1cb",
+    "width": 48,
+    "height": 48,
+    "file": "gummysearch.png",
+    "source_page_url": "https://gummysearch.com/",
+    "source_url": "https://gummysearch.com/icons/icon-48x48.png?v=67578bfc454efc4eee525a3b92778838"
+  }
+}

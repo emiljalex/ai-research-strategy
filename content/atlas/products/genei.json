@@ -1,0 +1,288 @@
+{
+  "tool_id": "genei",
+  "name": "Genei",
+  "description": "Research-reading workspace for summarizing supplied documents, extracting keywords, searching content and managing notes and references.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current maintenance, academic-plan billing and legacy model references.",
+    "The homepage separately promotes CoLoop; do not transfer CoLoop features to Genei."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.genei.io/",
+  "identity_sources": [
+    "r2-knowledge-genei-faq"
+  ],
+  "description_sources": [
+    "r2-knowledge-genei-faq"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-genei-faq"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Pro multidocument analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-genei-pricing"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Graph, Figure & Table Extraction. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-genei-pricing"
+      ]
+    },
+    {
+      "capability_id": "evidence_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Cloud based notes & annotations. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-genei-pricing"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Semantic and query-based search.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    },
+    {
+      "capability_id": "feature_extraction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Keyword extraction and definition. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Summarization of supplied reading.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: projects. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Note links and references.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-genei-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "genei--graph-figure-table",
+      "name": "Graph, Figure & Table Extraction",
+      "description": "Extracts non-prose source elements.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-pricing"
+      ]
+    },
+    {
+      "feature_id": "genei--keyword-extraction",
+      "name": "Keyword extraction and definition",
+      "description": "Extracts keywords and supplies definitions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    },
+    {
+      "feature_id": "genei--multidocument-analysis",
+      "name": "Multidocument Analysis",
+      "description": "Analyzes multiple resources together.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Pro",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-pricing"
+      ]
+    },
+    {
+      "feature_id": "genei--note-linking",
+      "name": "Note Linking",
+      "description": "Links notes to source material.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-pricing"
+      ]
+    },
+    {
+      "feature_id": "genei--notes-annotations",
+      "name": "Cloud based notes & annotations",
+      "description": "Stores notes, comments and highlights.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-pricing"
+      ]
+    },
+    {
+      "feature_id": "genei--projects",
+      "name": "projects",
+      "description": "Organizes documents into project groups.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    },
+    {
+      "feature_id": "genei--reference-management",
+      "name": "Reference generation & management",
+      "description": "Builds and manages references.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-pricing"
+      ]
+    },
+    {
+      "feature_id": "genei--semantic-search",
+      "name": "Semantic and query-based search",
+      "description": "Searches within and across supplied documents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    },
+    {
+      "feature_id": "genei--summarisation",
+      "name": "Summarisation",
+      "description": "Summarizes documents or selected sections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Homepage and pricing page show different starting prices; use the explicit Professional pricing tab recorded here.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-home",
+        "r2-knowledge-genei-pricing"
+      ]
+    },
+    {
+      "description": "FAQ says English documents only and desktop only.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply PDFs or web content.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-genei-faq"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "genei--logo-5e28a1ae6610",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5e28a1ae6610dc361ca388d9269dc53932c96b4606c999e865555ba65858d05a",
+    "width": 427,
+    "height": 147,
+    "file": "genei.png",
+    "source_page_url": "https://www.genei.io/",
+    "source_url": "https://cdn.prod.website-files.com/5fbbb0e57743e4306afe096a/5fbbb0e57743e40081fe09a2_genei-logo.png"
+  }
+}

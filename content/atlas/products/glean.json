@@ -1,0 +1,325 @@
+{
+  "tool_id": "glean",
+  "name": "Glean",
+  "description": "Enterprise search, assistants and agents that retrieve organizational knowledge through permission-aware connectors.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Confirm current contractual pricing and minimum seats.",
+    "Review exact retention, residency and model-training contract terms.",
+    "Research-specific provenance and study-level synthesis need validation."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.glean.com",
+  "identity_sources": [
+    "knowledge-glean-main"
+  ],
+  "description_sources": [
+    "knowledge-glean-main"
+  ],
+  "product_status_sources": [
+    "knowledge-glean-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "enterprise_search"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "access_control",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Enforces source permissions and identity checks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-glean-security"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Assistant uses company context.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-glean-main"
+      ]
+    },
+    {
+      "capability_id": "decision_support",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Data analysis and research. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-glean-research"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Searches indexed enterprise content with mirrored source permissions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-glean-connectors"
+      ]
+    },
+    {
+      "capability_id": "knowledge_graph",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Connectors ingest content, people and activity to support enterprise graph.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-glean-connectors"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "MCP-only connectors retrieve live tools without indexing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-glean-connectors"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Natural language data analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-glean-research"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Interactive data. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-glean-research"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Agents and orchestration across connected systems.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-glean-main"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "glean--data-analysis-and-research",
+      "name": "Data analysis and research",
+      "description": "Analyze connected enterprise evidence and data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glean-research"
+      ]
+    },
+    {
+      "feature_id": "glean--glean-mcp",
+      "parent_feature_id": "glean--data-analysis-and-research",
+      "name": "Glean MCP",
+      "description": "Expose company context to connected tools.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glean-research"
+      ]
+    },
+    {
+      "feature_id": "glean--interactive-data",
+      "parent_feature_id": "glean--data-analysis-and-research",
+      "name": "Interactive data",
+      "description": "Produce explorable dashboards and spreadsheets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glean-research"
+      ]
+    },
+    {
+      "feature_id": "glean--natural-language-data-analysis",
+      "parent_feature_id": "glean--data-analysis-and-research",
+      "name": "Natural language data analysis",
+      "description": "Translate business questions into warehouse queries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glean-research"
+      ]
+    },
+    {
+      "feature_id": "glean--recurring-reports",
+      "parent_feature_id": "glean--data-analysis-and-research",
+      "name": "Recurring reports",
+      "description": "Schedule agent-generated reports from warehouse data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glean-research"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "import",
+      "scope_notes": "Developer-built connection and indexing.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-glean-connectors"
+      ],
+      "name": "Custom connectors"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Purpose-built source API connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-glean-connectors"
+      ],
+      "name": "Google Drive"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "import",
+      "scope_notes": "Tools may be live-only and not searchable in index.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-glean-connectors"
+      ],
+      "name": "MCP servers"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Purpose-built source API connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-glean-connectors"
+      ],
+      "name": "Salesforce"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Purpose-built source API connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-glean-connectors"
+      ],
+      "name": "Slack"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Some advertised security controls are beta or coming soon; availability must be checked by feature.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-glean-security"
+      ]
+    },
+    {
+      "description": "Live MCP tools do not automatically make their source content searchable.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-glean-connectors"
+      ]
+    },
+    {
+      "description": "Cross-source answers depend on source completeness, access permissions and valid business definitions.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Connector APIs must provide content and permission data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-glean-connectors"
+      ]
+    },
+    {
+      "requirement": "Audit source permissions before indexing sensitive research.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-glean-connectors"
+      ]
+    },
+    {
+      "requirement": "Connect authorized company sources and warehouse data for business analysis.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glean-research"
+      ]
+    }
+  ],
+  "primary_category": "enterprise_search",
+  "mark": {
+    "asset_id": "glean--logo-170615f509d5",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "170615f509d5bf867739b8ffcd6c6340f90eb4e806a12ed729f4c4114183a331",
+    "width": 332,
+    "height": 134,
+    "file": "glean.svg",
+    "source_page_url": "https://www.glean.com",
+    "source_url": "https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/66ded1bc82df72f2e1d56eb7_Glean%20Logomark%20Blue.svg"
+  }
+}

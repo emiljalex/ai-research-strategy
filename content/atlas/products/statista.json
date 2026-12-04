@@ -1,0 +1,138 @@
+{
+  "tool_id": "statista",
+  "name": "Statista",
+  "description": "Market data platform with Research AI for cited answers grounded in selected Statista content.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.statista.com/",
+  "identity_sources": [
+    "r2-root-statista-research-ai"
+  ],
+  "description_sources": [
+    "r2-root-statista-research-ai"
+  ],
+  "product_status_sources": [
+    "r2-root-statista-research-ai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "market_intelligence"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Research AI. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-statista-research-ai"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Semantic search. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-statista-research-ai"
+      ]
+    },
+    {
+      "capability_id": "market_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Question answering over Statista content.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-statista-research-ai"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Inline citations identify answer sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-statista-research-ai"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "statista--inline-citations",
+      "name": "Inline citations",
+      "description": "Link generated answers to source material.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-statista-research-ai"
+      ]
+    },
+    {
+      "feature_id": "statista--research-ai",
+      "name": "Research AI",
+      "description": "Answer questions using Statista sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-statista-research-ai"
+      ]
+    },
+    {
+      "feature_id": "statista--semantic-search",
+      "name": "Semantic search",
+      "description": "Retrieve sources by question meaning.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-statista-research-ai"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Research AI documentation excludes Consumer Insights from its current corpus.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-statista-research-ai"
+      ]
+    },
+    {
+      "description": "The image says Statistica while its logo resembles Statista; the reference mapping remains qualified.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [],
+  "primary_category": "market_intelligence"
+}

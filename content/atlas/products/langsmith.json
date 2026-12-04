@@ -1,0 +1,187 @@
+{
+  "tool_id": "langsmith",
+  "name": "LangSmith",
+  "description": "Agent and LLM evaluation, tracing and dataset infrastructure with automated scorers and human annotation.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify current per-trace and LSU conversion rates.",
+    "Resolve region detail differences between pricing and trust-center pages.",
+    "Collect SSO, audit-log and training clauses from contract.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.langchain.com/langsmith",
+  "identity_sources": [
+    "knowledge-langsmith-eval",
+    "knowledge-langsmith-pricing",
+    "knowledge-langsmith-trust"
+  ],
+  "description_sources": [
+    "knowledge-langsmith-eval"
+  ],
+  "product_status_sources": [
+    "knowledge-langsmith-eval"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation",
+    "ai_observability"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Offline curated datasets and online production evaluations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langsmith-eval"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Evaluation findings can be exported.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langsmith-eval"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Human, code, LLM-judge and pairwise evaluators.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langsmith-eval"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Connects captured runs to reusable evaluation examples; trace evidence, not literature citations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langsmith-eval"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Run evals in CI using pytest, Vitest or GitHub workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langsmith-integration"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "CI evaluation jobs.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langsmith-integration"
+      ],
+      "name": "GitHub Actions"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Evaluation test integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langsmith-integration"
+      ],
+      "name": "pytest"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langsmith-integration"
+      ],
+      "name": "Vitest"
+    }
+  ],
+  "limits": [
+    {
+      "description": "A benchmark only measures the tasks and criteria included in the evaluation dataset.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-langsmith-eval"
+      ]
+    },
+    {
+      "description": "Hosted extended retention is capped at 180 days in retrieved September 2026 documentation; self-hosted differs.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langsmith-retention"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Create datasets from real cases, curated examples or generated tests.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langsmith-eval"
+      ]
+    },
+    {
+      "requirement": "Define scoring criteria and human review standards.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langsmith-eval"
+      ]
+    },
+    {
+      "requirement": "Application instrumentation or evaluation code and API key required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langsmith-eval"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "langsmith--favicon-0c60295f8003",
+    "asset_type": "favicon",
+    "branding_scope": "product_family",
+    "identity_notes": "LangChain family branding displayed on the LangSmith page; no distinct LangSmith mark asserted.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "0c60295f8003df255890bff79d9b006d5b3459f90e02c31c850e05b4365c9029",
+    "width": 256,
+    "height": 256,
+    "file": "langsmith.png",
+    "source_page_url": "https://www.langchain.com/langsmith/observability",
+    "source_url": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69a17e4f0c916c644f4de1cd_webclip%20lg.png"
+  }
+}

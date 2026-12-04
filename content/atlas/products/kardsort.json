@@ -1,0 +1,260 @@
+{
+  "tool_id": "kardsort",
+  "name": "kardSort",
+  "description": "Information architecture research tool with card sorts, tree tests, first-click studies and AI summaries.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Detailed AI processor list, security attestations and contractual residency remain unverified."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://kardsort.com/",
+  "identity_sources": [
+    "r2-behavior-kardsort-product"
+  ],
+  "description_sources": [
+    "r2-behavior-kardsort-product"
+  ],
+  "product_status_sources": [
+    "r2-behavior-kardsort-product"
+  ],
+  "license_sources": [],
+  "categories": [
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "card_sorting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Open, closed and hybrid methods.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study Setup. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Survey. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "capability_id": "tree_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Tree tasks and path analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: First-Click Testing. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "kardsort--card-sorting",
+      "name": "Card Sorting",
+      "description": "Runs open, closed or hybrid sorts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "feature_id": "kardsort--first-click",
+      "name": "First-Click Testing",
+      "description": "Measures initial interaction accuracy.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "feature_id": "kardsort--normalization",
+      "parent_feature_id": "kardsort--card-sorting",
+      "name": "Normalization",
+      "description": "Suggests merging equivalent card labels.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "feature_id": "kardsort--power-filter",
+      "name": "Power Filter",
+      "description": "Recalculates analytics for questionnaire-defined segments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "feature_id": "kardsort--study-analysis",
+      "name": "Study Analysis",
+      "description": "Generates findings linked to KPIs and charts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "feature_id": "kardsort--study-setup",
+      "name": "Study Setup",
+      "description": "Drafts questions and study page content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "feature_id": "kardsort--survey",
+      "name": "Survey",
+      "description": "Collects structured and open-text responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    },
+    {
+      "feature_id": "kardsort--tree-testing",
+      "name": "Tree Testing",
+      "description": "Tests navigation trees and correct destinations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Requires funded Prolific account; recruitment separately paid.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ],
+      "name": "Prolific"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Power Filter requires questionnaires; stakeholder-share and PDF outputs remain unfiltered.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kardsort-product"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "kardsort--logo-cc6a32fd8c3d",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "cc6a32fd8c3d28f27f23de4034a374191d605d3b4c51bfff11259ad986b0db46",
+    "width": 180,
+    "height": 57,
+    "file": "kardsort.png",
+    "source_page_url": "https://kardsort.com/",
+    "source_url": "https://kardsort.com/assets/img/kardsort-logo-color.png"
+  }
+}

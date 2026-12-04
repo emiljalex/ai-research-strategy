@@ -1,0 +1,56 @@
+{
+  "tool_id": "humanloop",
+  "name": "Humanloop",
+  "description": "Legacy LLM development and evaluation platform whose team announced a move to Anthropic and platform sunset.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "winding_down",
+  "research_level": "discovered",
+  "ownership_notes": "Team joining Anthropic; official page announces platform sunset.",
+  "verification_gaps": [
+    "Obtain final shutdown date and customer migration terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://humanloop.com",
+  "identity_sources": [
+    "knowledge-humanloop-sunset"
+  ],
+  "description_sources": [
+    "knowledge-humanloop-sunset"
+  ],
+  "product_status_sources": [
+    "knowledge-humanloop-sunset"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Platform being sunset; not treated as an active procurement option.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-humanloop-sunset"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "humanloop--favicon-a5d46bf5ec1e",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "a5d46bf5ec1e173c14cc6b30c627dc0002ef55de0a6088ab88a4c56e699d6061",
+    "width": 16,
+    "height": 16,
+    "file": "humanloop.svg",
+    "source_page_url": "https://humanloop.com",
+    "source_url": "https://humanloop.com/favicon.svg"
+  }
+}

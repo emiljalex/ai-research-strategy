@@ -1,0 +1,104 @@
+{
+  "tool_id": "forsta",
+  "name": "Forsta Research HX",
+  "description": "Market research platform with survey setup, sampling, AI-assisted open-text analysis and reporting.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Acquired by Press Ganey, effective April 26, 2022.",
+  "verification_gaps": [
+    "Verify ownership, module boundaries, pricing and data-governance controls.",
+    "Do not treat vendor-reported accuracy benchmark as independent comparison."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.forsta.com/platform/market-research/",
+  "identity_sources": [
+    "core-forsta-narrative-hx",
+    "core-forsta-ownership",
+    "core-forsta-research-hx"
+  ],
+  "description_sources": [
+    "core-forsta-research-hx"
+  ],
+  "product_status_sources": [
+    "core-forsta-research-hx"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_suite"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "pii_redaction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI flags PII for quality review.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-forsta-research-hx"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Automated dashboards and decks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-forsta-research-hx"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Templated study setup with research agents.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-forsta-research-hx"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI summaries of open-text responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-forsta-research-hx"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "forsta--logo-0ef001e0a029",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "0ef001e0a029e28719a152ef3f5e0baa08e58584dcb791ec79f967d201436170",
+    "width": 560,
+    "height": 220,
+    "file": "forsta.svg",
+    "source_page_url": "https://www.forsta.com/platform/market-research/",
+    "source_url": "https://www.forsta.com/platform/market-research/"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "tool_id": "visualeyes",
+  "name": "VisualEyes",
+  "description": "Discontinued visual-attention prediction product acquired with Loceye by Neurons.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "discontinued",
+  "research_level": "profiled",
+  "ownership_notes": "Neurons announced acquisition of VisualEyes and Loceye on 2022-06-09.",
+  "verification_gaps": [
+    "Legacy compatibility and historic plan details are not current purchasing options."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.neuronsinc.com/insights/faq-visualeyes-loceye",
+  "identity_sources": [
+    "r2-behavior-visualeyes-acquisition",
+    "r2-behavior-visualeyes-closure-faq"
+  ],
+  "description_sources": [
+    "r2-behavior-visualeyes-acquisition"
+  ],
+  "product_status_sources": [
+    "r2-behavior-visualeyes-closure-faq"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [],
+  "features": [
+    {
+      "feature_id": "visualeyes--areas-of-interest",
+      "name": "Areas of Interest",
+      "description": "Measured predicted attention within selected regions.",
+      "name_origin": "unverified_label",
+      "availability": "discontinued",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-visualeyes-closure-faq"
+      ]
+    },
+    {
+      "feature_id": "visualeyes--attention-heatmap",
+      "name": "Attention heatmap",
+      "description": "Displayed predicted visual attention.",
+      "name_origin": "unverified_label",
+      "availability": "discontinued",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-visualeyes-closure-faq"
+      ]
+    },
+    {
+      "feature_id": "visualeyes--clarity-score",
+      "name": "Clarity score",
+      "description": "Scored predicted visual clarity.",
+      "name_origin": "unverified_label",
+      "availability": "discontinued",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-visualeyes-closure-faq"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "VisualEyes and Loceye operations ceased on 2023-01-31; current Neurons features are separate records.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-visualeyes-closure-faq"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "visualeyes--favicon-b11437cee619",
+    "asset_type": "favicon",
+    "branding_scope": "successor_brand",
+    "identity_notes": "Neurons favicon on its official VisualEyes transition FAQ; historical VisualEyes branding unresolved.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "b11437cee619d2040efdb7e8a5b7a67b12cdf698a53b75c68d7af26d0bc0660a",
+    "width": 256,
+    "height": 256,
+    "file": "visualeyes.png",
+    "source_page_url": "https://www.neuronsinc.com/insights/faq-visualeyes-loceye",
+    "source_url": "https://cdn.prod.website-files.com/6246d2921358dd41407dc44a/62fdfc5bae05caf42b78c4ce_web.png"
+  }
+}

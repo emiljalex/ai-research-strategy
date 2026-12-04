@@ -1,0 +1,186 @@
+{
+  "tool_id": "prolific",
+  "name": "Prolific",
+  "description": "Participant platform for research and AI evaluation, with audience targeting, submission workflows and programmatic recruitment.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify participant-country availability for specific samples.",
+    "Inspect current SOC 2 status and data-processing agreements."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.prolific.com/",
+  "identity_sources": [
+    "core-prolific-ai",
+    "core-prolific-platform",
+    "core-prolific-pricing"
+  ],
+  "description_sources": [
+    "core-prolific-platform"
+  ],
+  "product_status_sources": [
+    "core-prolific-platform"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation",
+    "recruitment",
+    "research_operations"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Programmatic studies, submissions, bonuses and messaging.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-prolific-api"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Recruit humans for model and preference evaluation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-prolific-ai"
+      ]
+    },
+    {
+      "capability_id": "participant_management",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Workspaces and participant messaging.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-prolific-platform"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Audience targeting and specialist participants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-prolific-platform"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Custom and existing screeners; quota samples.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-prolific-platform"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Protocol uses AI-based identity/behavioral checks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-prolific-platform"
+      ]
+    },
+    {
+      "capability_id": "red_teaming",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Recruit participants for safety testing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-prolific-ai"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-prolific-api"
+      ],
+      "name": "Custom research applications"
+    },
+    {
+      "delivery": "webhook",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-prolific-api"
+      ],
+      "name": "Study events"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Workspace currency becomes permanent after first funding or published study. Bonuses attract platform fees; custom-screened-out participants receive compensation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-prolific-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "API automation requires development; ordinary studies can redirect to an external URL.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-prolific-api"
+      ]
+    },
+    {
+      "requirement": "Set adequate compensation and fund study budget.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-prolific-pricing"
+      ]
+    }
+  ],
+  "primary_category": "recruitment",
+  "mark": {
+    "asset_id": "prolific--logo-79656c516365",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "79656c5163659e74e0ae5ead4c26b15dc4be7df28f0752e0e7383f4a6e82a752",
+    "width": 1180,
+    "height": 276,
+    "file": "prolific.svg",
+    "source_page_url": "https://www.prolific.com/",
+    "source_url": "https://www.prolific.com/"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "tool_id": "yasna",
+  "name": "Yasna",
+  "description": "AI-moderated real-person interview platform with recruitment, multilingual probing and customizable analysis.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Legal corporate identity and current relation to Fastuna",
+    "Pricing modality and panel costs",
+    "SOC/ISO certification",
+    "Current API and MCP documentation"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://yasna.ai",
+  "identity_sources": [
+    "ainative-yasna-home"
+  ],
+  "description_sources": [
+    "ainative-yasna-home"
+  ],
+  "product_status_sources": [
+    "ainative-yasna-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Text, voice and newly promoted video interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yasna-home"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Excel and JSON exports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yasna-faq"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI-assisted interview-guide setup.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yasna-home"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Built-in panels in60+markets or own links.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yasna-faq"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Qualitative findings, quotes, tables and subgroup analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yasna-faq"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Interview transcription and summaries.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yasna-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "scope_notes": "JSON export, not a verified API.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yasna-faq"
+      ],
+      "name": "Custom analysis systems"
+    },
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yasna-faq"
+      ],
+      "name": "Excel"
+    }
+  ],
+  "limits": [
+    {
+      "description": "No native digital NDA signing; external signature or opening statement suggested.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yasna-faq"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define goals, guide and target audience; pilot before full launch.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yasna-faq"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "yasna--logo-7bb88f5be22a",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "7bb88f5be22a6fdceb32ee76280622ab334192b5caf903d1debf34d5f6d1b189",
+    "width": 80,
+    "height": 18,
+    "file": "yasna.svg",
+    "source_page_url": "https://yasna.ai",
+    "source_url": "https://yasna.ai"
+  }
+}

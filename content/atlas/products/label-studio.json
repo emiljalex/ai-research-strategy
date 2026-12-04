@@ -1,0 +1,126 @@
+{
+  "tool_id": "label-studio",
+  "name": "Label Studio",
+  "description": "Configurable data annotation and human AI-evaluation workflows across text, audio, images and other modalities.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify latest canonical pricing page and exact Starter seat included.",
+    "Inspect exports, ML backend integration, consent and participant-data controls.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://labelstud.io",
+  "identity_sources": [
+    "knowledge-label-studio-main"
+  ],
+  "description_sources": [
+    "knowledge-label-studio-main"
+  ],
+  "product_status_sources": [
+    "knowledge-label-studio-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation",
+    "qualitative_analysis"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Custom benchmarks, rubrics and side-by-side reviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-label-studio-main"
+      ]
+    },
+    {
+      "capability_id": "human_ai_interaction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Human ratings and trace review support evaluation, but not a complete UX study workflow.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-label-studio-main"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Collect human preferences, rankings and corrections.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-label-studio-main"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Configurable text annotation interfaces.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-label-studio-main"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Human judgments depend on reviewer expertise, rubric clarity and agreement checks.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-label-studio-main"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Design labeling rubrics and recruit qualified annotators.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-label-studio-main"
+      ]
+    },
+    {
+      "requirement": "Self-hosted option requires installation and server operation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-label-studio-main"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "label-studio--favicon-261877a1a892",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "261877a1a8926d9921abf2c4cda0a731262aaf00f1b0ce1ec93fe2291db39fdd",
+    "width": 180,
+    "height": 180,
+    "file": "label-studio.png",
+    "source_page_url": "https://labelstud.io",
+    "source_url": "https://labelstud.io/apple-touch-icon.png"
+  }
+}

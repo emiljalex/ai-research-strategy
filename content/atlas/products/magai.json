@@ -1,0 +1,298 @@
+{
+  "tool_id": "magai",
+  "name": "Magai",
+  "description": "Multi-model AI workspace with web retrieval, memory, reusable agents, scheduling and connected applications.",
+  "scope": "general_purpose",
+  "ai_class": "general_purpose",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Resolve model entitlement wording and usage multipliers.",
+    "Verify retention, SSO and legal entity."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://magai.co/",
+  "identity_sources": [
+    "r2-knowledge-magai-features"
+  ],
+  "description_sources": [
+    "r2-knowledge-magai-features"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-magai-features"
+  ],
+  "license_sources": [],
+  "categories": [
+    "general_ai"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Memory, Prompt library. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Every model. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Web search and supplied-URL reading.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-magai-web-access"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Remote MCP connector.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Canvas. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Web-search responses include sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-magai-web-access"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Teams. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Custom agents and scheduled tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "magai--agents",
+      "name": "Agents",
+      "description": "Defines reusable AI assistants with instructions and skills.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "feature_id": "magai--canvas",
+      "name": "Canvas",
+      "description": "Edits generated documents alongside chat.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "feature_id": "magai--every-model",
+      "name": "Every model",
+      "description": "Switches language models within a conversation.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "feature_id": "magai--mcp-connector",
+      "name": "MCP connector",
+      "description": "Connects remote MCP servers by URL.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "feature_id": "magai--memory",
+      "name": "Memory",
+      "description": "Retains reusable context across models and chats.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "feature_id": "magai--prompt-library",
+      "name": "Prompt library",
+      "description": "Stores and shares reusable prompts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "feature_id": "magai--scheduled-tasks",
+      "name": "Scheduled tasks",
+      "description": "Schedules model or agent runs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "feature_id": "magai--teams",
+      "name": "Teams",
+      "description": "Shares workspaces, chats and agents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-features"
+      ]
+    },
+    {
+      "feature_id": "magai--web-access",
+      "name": "Web access",
+      "description": "Searches and reads external online sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-web-access"
+      ]
+    },
+    {
+      "feature_id": "magai--web-search-sources",
+      "parent_feature_id": "magai--web-access",
+      "name": "Web search with sources",
+      "description": "Returns web-based responses with cited sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-web-access"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Pricing headline says every model on every plan, while tier bullets distinguish Standard and Premium models.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-magai-pricing"
+      ]
+    },
+    {
+      "description": "A general AI workspace does not supply a research sampling or validation method.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-magai-web-access"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define the research question and verify retrieved sources.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-magai-web-access"
+      ]
+    }
+  ],
+  "primary_category": "general_ai",
+  "mark": {
+    "asset_id": "magai--logo-5d97cd7370d6",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5d97cd7370d67a552b498c05128d959ce1bc990e5b6d45fb068e3ebc17cea48d",
+    "width": 534,
+    "height": 534,
+    "file": "magai.svg",
+    "source_page_url": "https://magai.co/",
+    "source_url": "https://magai.co/brand/magai-icon-color.svg"
+  }
+}

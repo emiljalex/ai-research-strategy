@@ -1,0 +1,35 @@
+{
+  "tool_id": "ween-ai",
+  "name": "Ween.ai",
+  "description": "Historically documented interview synthesis and evidence-backed problem backlog for product teams; current service availability unverified.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Official homepage returned HTTP 503. Automatic pattern detection was described as a future release in the 2023 founder post.",
+    "A French government company-registry URL returned no readable content. No legal dissolution or product shutdown date was established.",
+    "This record concerns qualitative research software, not the unrelated smart-building business using a similar name."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://ween.ai/",
+  "identity_sources": [
+    "r2-knowledge-ween-ai-founder-introduction"
+  ],
+  "description_sources": [
+    "r2-knowledge-ween-ai-founder-introduction"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-ween-ai-founder-introduction"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "qualitative_analysis"
+}

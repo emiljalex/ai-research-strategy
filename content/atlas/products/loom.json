@@ -1,0 +1,272 @@
+{
+  "tool_id": "loom",
+  "name": "Loom AI",
+  "description": "AI features within Loom that summarize recordings and transform video explanations into documents or issue reports.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Loom is offered through Atlassian; feature access can differ by signup route.",
+  "verification_gaps": [
+    "Confirm current prices and billing interval directly.",
+    "AI page contains conflicting language statements for AI Workflows; verify supported output languages."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.loom.com/ai",
+  "identity_sources": [
+    "r2-knowledge-loom-ai",
+    "r2-knowledge-loom-pricing"
+  ],
+  "description_sources": [
+    "r2-knowledge-loom-ai"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-loom-ai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "knowledge_management"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Auto Chapters. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-loom-pricing"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "AI Workflows and recording summaries.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ]
+    },
+    {
+      "capability_id": "roadmap_linking",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Create an issue. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Write a message. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Recording transcripts and captions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-loom-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "loom--ai-workflows",
+      "name": "AI Workflows",
+      "description": "Converts video explanations into written artifacts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ]
+    },
+    {
+      "feature_id": "loom--auto-chapters",
+      "name": "Auto Chapters",
+      "description": "Segments video into navigable chapters.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-pricing"
+      ]
+    },
+    {
+      "feature_id": "loom--auto-meeting-notes",
+      "name": "Auto-meeting notes",
+      "description": "Produces notes from captured meetings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-pricing"
+      ]
+    },
+    {
+      "feature_id": "loom--auto-summaries",
+      "name": "Auto Summaries",
+      "description": "Generates recording summaries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-pricing"
+      ]
+    },
+    {
+      "feature_id": "loom--auto-titles",
+      "name": "Auto Titles",
+      "description": "Generates a recording title.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-pricing"
+      ]
+    },
+    {
+      "feature_id": "loom--create-an-issue",
+      "parent_feature_id": "loom--ai-workflows",
+      "name": "Create an issue",
+      "description": "Drafts Jira or Linear issues from videos.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ]
+    },
+    {
+      "feature_id": "loom--transcriptions-closed-captions",
+      "name": "Transcriptions & closed captions",
+      "description": "Provides recording transcripts and captions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-pricing"
+      ]
+    },
+    {
+      "feature_id": "loom--write-a-document",
+      "parent_feature_id": "loom--ai-workflows",
+      "name": "Write a document",
+      "description": "Generates process documentation from recorded explanations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ]
+    },
+    {
+      "feature_id": "loom--write-a-message",
+      "parent_feature_id": "loom--ai-workflows",
+      "name": "Write a message",
+      "description": "Generates accompanying video-sharing messages.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "AI-generated issue content.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ],
+      "name": "Jira"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "AI-generated issue content.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ],
+      "name": "Linear"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Feature access can differ between Loom and Atlassian signup routes.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-pricing"
+      ]
+    },
+    {
+      "description": "Recording summarization does not establish a structured research-study or recruitment system.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply a recording whose content can be transformed into documentation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-loom-ai"
+      ]
+    }
+  ],
+  "primary_category": "knowledge_management",
+  "mark": {
+    "asset_id": "loom--logo-06a9a664e697",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "06a9a664e6971284bc164cd4e79056dc817f9cfbb8d2f84e0e7fe8e5793b05ba",
+    "width": 150,
+    "height": 48,
+    "file": "loom.svg",
+    "source_page_url": "https://www.loom.com/ai",
+    "source_url": "https://www.loom.com/ai"
+  }
+}

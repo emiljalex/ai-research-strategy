@@ -1,0 +1,246 @@
+tool_id,name,product_status,documented_inputs,documented_outputs,data_portability
+aaru,Aaru,active,unknown,unknown,unknown
+affectiva,Affectiva,active,unknown,unknown,unknown
+aha-discovery,Aha! Discovery,active,unknown,unknown,unknown
+airops,AirOps,active,unknown,unknown,unknown
+airparser,Airparser,active,unknown,unknown,unknown
+alchemer,Alchemer,active,unknown,unknown,unknown
+alphasense,AlphaSense,active,unknown,unknown,unknown
+amplitude,Amplitude,active,instrumented product events; MCP server events,unknown,unknown
+answerthis,AnswerThis,active,unknown,unknown,unknown
+anypicker,AnyPicker,unknown,unknown,unknown,unknown
+applitools,Applitools,active,unknown,unknown,unknown
+argilla,Argilla,active,unknown,unknown,unknown
+arize-phoenix,Arize Phoenix,active,unknown,unknown,unknown
+ask-rally,Ask Rally,active,unknown,unknown,unknown
+askable,Askable,active,unknown,unknown,unknown
+atlas-ti,ATLAS.ti,active,unknown,unknown,unknown
+atlassian-rovo,Atlassian Rovo,active,unknown,unknown,unknown
+attention-insight,Attention Insight,active,unknown,unknown,unknown
+aurelius,Aurelius,active,unknown,unknown,unknown
+axe-devtools,axe DevTools,active,unknown,unknown,unknown
+baseplate,Baseplate (LLM backend),unknown,unknown,unknown,unknown
+behavly,Behavly,active,unknown,unknown,unknown
+blok,Blok,unknown,unknown,unknown,unknown
+bolt-intelligence,Bolt Intelligence,active,unknown,unknown,unknown
+boltchatai,BoltChatAI,discontinued,unknown,unknown,unknown
+braintrust,Braintrust,active,unknown,unknown,unknown
+browse-ai,Browse AI,active,unknown,unknown,unknown
+canny,Canny,active,unknown,unknown,unknown
+cbinsights,CB Insights,active,unknown,unknown,unknown
+chatgpt,ChatGPT,active,CSV; JSON; MD; PDF; TXT; XLS; XLSX; XML; YAML,charts; code-backed calculations; reports; tables,unknown
+chattermill,Chattermill,active,unknown,unknown,unknown
+chattydocs,ChattyDocs,active,unknown,unknown,unknown
+claude,Claude,active,unknown,unknown,unknown
+clickup,ClickUp,active,unknown,unknown,unknown
+coefficient,Coefficient,active,unknown,unknown,unknown
+coframe,Coframe,active,unknown,unknown,unknown
+coloop,CoLoop,active,unknown,unknown,unknown
+condens,Condens,active,unknown,unknown,unknown
+confident-ai,Confident AI,active,unknown,unknown,unknown
+connected-papers,Connected Papers,active,unknown,unknown,unknown
+consensus,Consensus,active,unknown,unknown,unknown
+contentsquare,Contentsquare,active,unknown,unknown,unknown
+conveo,Conveo,active,unknown,CSV; MP4; PDF; PNG; PPTX; TXT; XLSX,unknown
+cookiy,Cookiy AI,active,unknown,unknown,unknown
+crayon,Crayon,active,unknown,unknown,unknown
+crazy-egg,Crazy Egg,active,unknown,unknown,unknown
+deepeval,DeepEval,active,unknown,unknown,unknown
+defog,Defog,active,unknown,unknown,unknown
+delve,Delve,active,unknown,unknown,unknown
+descript,Descript,active,unknown,unknown,unknown
+dify,Dify,active,unknown,unknown,unknown
+dig-one,Dig One,active,unknown,unknown,unknown
+discuss,Discuss,active,unknown,unknown,unknown
+dovetail,Dovetail,active,unknown,unknown,unknown
+dscout,Dscout,active,unknown,unknown,unknown
+dualo,Dualo,active,unknown,unknown,unknown
+electric-twin,Electric Twin,active,focus-group data; interview data; question; survey data,unknown,unknown
+elicit,Elicit,active,unknown,unknown,unknown
+enjoyhq,EnjoyHQ,unknown,AAC; CSV; DOC; DOCX; FLAC; M4V; MOV; MP3; MP4; OGG; PDF; PPT; PPTX; RTF; WMV; XLS; XLSX,unknown,unknown
+enterpret,Enterpret,active,unknown,unknown,unknown
+essense,Essense.io,acquired,unknown,unknown,unknown
+ethos,EthOS,active,unknown,PDF; PowerPoint,unknown
+evidenza,Evidenza,active,unknown,unknown,unknown
+eyequant,EyeQuant,active,unknown,unknown,unknown
+fastuna,Fastuna,active,unknown,unknown,unknown
+fibery,Fibery,active,unknown,unknown,unknown
+figjam,FigJam,active,unknown,unknown,unknown
+fillout,Fillout,active,unknown,unknown,unknown
+fireflies,Fireflies.ai,active,unknown,unknown,unknown
+flowise,Flowise,discontinued,unknown,unknown,unknown
+flowpoint,Flowpoint,active,unknown,unknown,unknown
+forsta,Forsta Research HX,active,unknown,unknown,unknown
+fuel-cycle,Fuel Cycle,active,unknown,unknown,unknown
+fullstory,Fullstory,active,unknown,unknown,unknown
+gemini,Gemini,active,unknown,unknown,unknown
+notebooklm,Gemini Notebook (formerly NotebookLM),active,audio; CSV; DOCX; ePub; Google Docs; Google Sheets; Google Slides; images; MD; PDF; PPTX; public YouTube URLs; TXT; web URLs,unknown,unknown
+genagents,genagents,active,categorical/numerical/open questions; interview memories; personal attributes,unknown,unknown
+genei,Genei,active,unknown,unknown,unknown
+getwhy,GetWhy,active,unknown,articles; podcasts; presentations; videos,unknown
+giskard,Giskard,active,unknown,unknown,unknown
+glaut,Glaut,active,unknown,CSV; dashboards; reports; SPSS,unknown
+glean,Glean,active,unknown,unknown,unknown
+glimpse-trends,Glimpse (trend discovery),active,unknown,unknown,unknown
+google-analytics,Google Analytics,active,unknown,unknown,unknown
+google-cloud-automl,Google Cloud AutoML,active,unknown,unknown,unknown
+google-forms,Google Forms,active,unknown,unknown,unknown
+grain,Grain,active,unknown,unknown,unknown
+granola,Granola,active,unknown,unknown,unknown
+great-question,Great Question,active,unknown,unknown,unknown
+gummysearch,GummySearch,winding_down,unknown,unknown,unknown
+guru,Guru,active,unknown,unknown,unknown
+heap,Heap,acquired,unknown,unknown,unknown
+hex,Hex,active,CSV; images; semantic models; warehouse tables,apps; charts; notebooks; tables,unknown
+hotjar,Hotjar,renamed,unknown,unknown,unknown
+humanish,humanish,active,app URL; persona files; spend/time limit; task; YAML study,JSON run bundle; Markdown review; screenshots/replays,unknown
+humanloop,Humanloop,winding_down,unknown,unknown,unknown
+inca,inca,active,unknown,unknown,unknown
+incling,incling,active,audio; Photos; Screen recordings; Text; Video,unknown,unknown
+indeemo,Indeemo,active,mobile video; Photos; Screen recordings; Text,unknown,unknown
+inquisight,InquiSight,active,unknown,unknown,unknown
+insight7,Insight7,active,unknown,unknown,unknown
+inspect-ai,Inspect AI,active,unknown,unknown,unknown
+intellibase,Intellibase,unknown,unknown,unknown,unknown
+involve-me,involve.me,active,unknown,unknown,unknown
+iris-ai,Iris.ai RSpace,active,unknown,unknown,unknown
+itracks,itracks,active,audio; images; Poll responses; Text; Video,unknown,unknown
+jira-product-discovery,Jira Product Discovery,active,unknown,unknown,unknown
+jotform,Jotform,active,unknown,unknown,unknown
+julius,Julius AI,active,unknown,unknown,unknown
+kameleoon,Kameleoon,active,unknown,unknown,unknown
+kapiche,Kapiche,active,unknown,unknown,unknown
+kardsort,kardSort,active,unknown,unknown,unknown
+keenious,Keenious,active,unknown,unknown,unknown
+klue,Klue,active,unknown,unknown,unknown
+knit,Knit,active,unknown,Google Slides exports; PowerPoint exports; report memos,unknown
+kraftful,Kraftful,acquired,unknown,unknown,unknown
+label-studio,Label Studio,active,unknown,unknown,unknown
+langfuse,Langfuse,active,unknown,unknown,unknown
+langsmith,LangSmith,active,unknown,unknown,unknown
+lateral,Lateral,discontinued,unknown,unknown,unknown
+lexalytics,Lexalytics,active,unknown,unknown,unknown
+lifedata,LifeData,active,unknown,unknown,unknown
+listen-labs,Listen Labs,acquired,CSV appended data; objectives; PDF/Word/TXT discussion guide,CSV; decks; Excel; reels; reports; transcripts; videos,unknown
+litmaps,Litmaps,active,unknown,unknown,unknown
+livesession,LiveSession,active,unknown,unknown,unknown
+lookback,Lookback,active,unknown,unknown,unknown
+loom,Loom AI,active,unknown,unknown,unknown
+loop11,Loop11,active,unknown,unknown,unknown
+looppanel,Looppanel,active,unknown,unknown,unknown
+lyssna,Lyssna,active,unknown,unknown,unknown
+magai,Magai,active,unknown,unknown,unknown
+marvin,Marvin,active,unknown,unknown,unknown
+maxqda,MAXQDA,active,unknown,unknown,unknown
+maze,Maze,active,unknown,unknown,unknown
+mem,Mem,winding_down,unknown,unknown,unknown
+microsoft-365-copilot,Microsoft 365 Copilot,active,unknown,unknown,unknown
+miro,Miro,active,unknown,unknown,unknown
+mixpanel,Mixpanel,active,unknown,unknown,unknown
+monkeylearn,MonkeyLearn,acquired,unknown,unknown,unknown
+mouseflow,Mouseflow,active,unknown,unknown,unknown
+n8n,n8n,active,unknown,unknown,unknown
+narrative-bi,Narrative BI,acquired,unknown,unknown,unknown
+neurons-ai,Neurons AI,active,unknown,unknown,unknown
+notably,Notably,unknown,unknown,unknown,unknown
+notion-ai,Notion AI,active,unknown,unknown,unknown
+nvivo,NVivo,active,unknown,unknown,unknown
+odaptos,Odaptos,active,unknown,unknown,unknown
+omniconvert-commander,Omniconvert Commander,active,unknown,unknown,unknown
+omniconvert-explore,Omniconvert Explore,active,unknown,unknown,unknown
+onyx,Onyx,active,unknown,unknown,unknown
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,unknown,unknown,unknown
+openai-evals,OpenAI Evals open-source framework,active,unknown,unknown,unknown
+opinly,Opinly,active,unknown,unknown,unknown
+optimal-workshop,Optimal,active,unknown,unknown,unknown
+otter,Otter.ai,active,unknown,unknown,unknown
+outset,Outset,active,existing interview guide; mobile application; research objectives; website/prototype,audio/video highlight reels; CSV; reports; transcripts,unknown
+overheard,Overheard,active,unknown,unknown,unknown
+panoplai,Panoplai,active,unknown,unknown,unknown
+paperform,Paperform,active,unknown,unknown,unknown
+papertalk,PaperTalk.io,unknown,unknown,unknown,unknown
+parse,Parse.dev,unknown,unknown,unknown,unknown
+pendo,Pendo,active,unknown,unknown,unknown
+perplexity,Perplexity,active,unknown,unknown,unknown
+personadeck,Personadeck,unknown,unknown,unknown,unknown
+perspective-ai,Perspective AI,active,unknown,unknown,unknown
+posthog,PostHog,active,unknown,unknown,unknown
+poth-labs,Poth Labs,active,unknown,unknown,unknown
+productboard,Productboard,active,Confluence pages; CSV; Google Docs; Google Sheets; Google Slides; Markdown; PDF; Text,unknown,unknown
+prolific,Prolific,active,unknown,unknown,unknown
+promptfoo,Promptfoo,active,unknown,unknown,unknown
+qoqo,QoQo,active,unknown,unknown,unknown
+quals-ai,Quals.ai,active,discussion guide; image/audio/video/text stimuli,summaries; transcripts; voice records,unknown
+qualtrics,Qualtrics,active,unknown,unknown,unknown
+quantilope,quantilope,active,unknown,unknown,unknown
+questionpro,QuestionPro,active,unknown,unknown,unknown
+quirkos,Quirkos,active,unknown,Excel; Word,unknown
+artificial-societies,Radiant by Artificial Societies,active,audience description; customer-provided social profile list; optional first-party data,unknown,unknown
+ragas,Ragas,active,unknown,unknown,unknown
+read-ai,Read AI,active,unknown,unknown,unknown
+recollective,Recollective,active,unknown,unknown,unknown
+remesh,Remesh,active,CSV; DOCX; MD; PDF; PPTX; Remesh conversations; TXT; XLSX,evidence-cited answers; PPTX; visuals,unknown
+researchrabbit,ResearchRabbit,active,unknown,unknown,unknown
+respondent,Respondent,active,unknown,unknown,unknown
+roast-my-web,Roast My Web,active,unknown,unknown,unknown
+rows,Rows,acquired,unknown,unknown,unknown
+sana-agents,Sana Agents,acquired,unknown,unknown,unknown
+academicid,SapienAI (AcademicID),active,unknown,unknown,unknown
+scholarcy,Scholarcy,active,unknown,unknown,unknown
+scispace,SciSpace,active,unknown,unknown,unknown
+scite,Scite,active,unknown,unknown,unknown
+sensible,Sensible,active,unknown,JSON,unknown
+sheetai,SheetAI,active,unknown,unknown,unknown
+shrota-ai,Shrota AI,active,unknown,unknown,unknown
+simile,Simile,active,optional customer behavioral data; population definition; scenario,unknown,unknown
+smartlook,Smartlook,winding_down,unknown,unknown,unknown
+speak-ai,Speak AI,active,audio; Text; Video,unknown,unknown
+sprig,Sprig,active,unknown,unknown,unknown
+statista,Statista,active,unknown,unknown,unknown
+strella,Strella,active,guide; research objectives; uploaded previous interview recordings,highlight reels; reports; themes; transcripts,unknown
+surveylegend,SurveyLegend,active,unknown,unknown,unknown
+surveymonkey,SurveyMonkey,active,unknown,unknown,unknown
+survicate,Survicate,active,unknown,unknown,unknown
+synthetic-humans,Synthetic Humans,active,unknown,unknown,unknown
+synthetic-users,Synthetic Users,active,audience definition; concept images/video; documents; research brief,reports; simulated transcripts; study exports,unknown
+syntheticusers-io,Synthetic Users (.io developer tool),active,persona; staging URL,HTML; JSON; Markdown; screenshots,unknown
+tableau,Tableau,active,unknown,unknown,unknown
+tavily,Tavily,acquired,unknown,unknown,unknown
+tellet,Tellet,active,context brief; objective; participant voice/video/photo responses; question guide,charts; CSV; transcripts; TXT,unknown
+testbirds,Testbirds,active,unknown,unknown,unknown
+tetra-insights,Tetra Insights,active,unknown,unknown,unknown
+thematic,Thematic,active,unknown,unknown,unknown
+tldr-this,TLDR This,active,unknown,unknown,unknown
+tomat,Tomat,active,unknown,unknown,unknown
+trymata,Trymata,active,unknown,unknown,unknown
+typeform,Typeform,active,unknown,unknown,unknown
+unbounce,Unbounce,active,unknown,unknown,unknown
+undermind,Undermind,active,unknown,unknown,unknown
+upsiide,Upsiide,unknown,unknown,unknown,unknown
+useberry,Useberry,active,unknown,unknown,unknown
+user-evaluation,User Evaluation,active,unknown,unknown,unknown
+user-interviews,User Interviews,active,unknown,Clips; Data grids; transcripts,Clips export as MP4; shared clips include transcripts.
+userbrain,Userbrain,active,unknown,unknown,unknown
+userdoc,Userdoc,active,unknown,unknown,unknown
+userlytics,Userlytics,active,unknown,unknown,unknown
+userninjas,UserNinjas,active,unknown,unknown,unknown
+userology,Userology,active,unknown,unknown,unknown
+userpeek,UserPeek,unknown,unknown,unknown,unknown
+usertest-pro,UserTest Pro,active,unknown,unknown,unknown
+usertesting,UserTesting,active,unknown,unknown,unknown
+userzoom,UserZoom,acquired,unknown,unknown,unknown
+uxia,Uxia,active,audience profile; Figma prototype; live website; optional prior research; static design,unknown,unknown
+uxsniff,UXsniff,active,unknown,unknown,unknown
+uxtweak,UXtweak,active,unknown,unknown,unknown
+versive,Versive,active,document; Figma prototype; prompt; website,CSV; recordings; reports,unknown
+viable,Viable (Ask Viable),unknown,unknown,unknown,unknown
+visualeyes,VisualEyes,discontinued,unknown,unknown,unknown
+voicepanel,Voicepanel,active,AI outputs; apps; images; prototypes; research objectives; rubrics; videos; websites,analysis; audio/video evidence; highlight reels; quotes; raw responses,unknown
+wave,WAVE,active,unknown,unknown,unknown
+webhound,Webhound,discontinued,unknown,unknown,unknown
+ween-ai,Ween.ai,unknown,unknown,unknown,unknown
+weave,Weights & Biases Weave,active,unknown,unknown,unknown
+vwo,Wingify (formerly VWO),renamed,unknown,unknown,unknown
+yasna,Yasna,active,guide; landing page; mockup; text/images/video stimuli,Excel; JSON; reports,unknown
+yazi,Yazi,active,documents; location; Photos; Text; Video; voice notes,unknown,unknown
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,unknown,unknown,unknown

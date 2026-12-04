@@ -1,0 +1,331 @@
+{
+  "tool_id": "langfuse",
+  "name": "Langfuse",
+  "description": "LLM observability, evaluation and prompt management platform with self-hosted software and managed cloud editions.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "ownership_notes": "Acquired by ClickHouse; announcement commits to continued self-hosting and open-source availability.",
+  "verification_gaps": [
+    "Review license scope for enterprise add-ons and selected version.",
+    "Verify model data handling and configured residency.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://langfuse.com",
+  "identity_sources": [
+    "knowledge-langfuse-eval",
+    "knowledge-langfuse-ownership",
+    "knowledge-langfuse-selfhost"
+  ],
+  "description_sources": [
+    "knowledge-langfuse-eval"
+  ],
+  "product_status_sources": [
+    "knowledge-langfuse-eval"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation",
+    "ai_infrastructure",
+    "ai_observability"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Score production traces and run offline dataset experiments.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langfuse-eval"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Core platform APIs and custom evaluation pipelines.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langfuse-selfhost"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Code, LLM judges, calibrated evaluators and human annotation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langfuse-eval"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Scores and comments linked to traces and experiment items.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langfuse-eval"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "GitHub Action can block regressions using caller-defined thresholds.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-langfuse-eval"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "langfuse--annotation-queues",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "Annotation Queues",
+      "description": "Route trace reviews to human evaluators.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--ci-cd-experiments",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "CI/CD experiments",
+      "description": "Block changes that breach defined evaluation thresholds.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--code-evaluators",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "Code Evaluators",
+      "description": "Score outputs using deterministic functions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--datasets",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "Datasets",
+      "description": "Maintain reusable evaluation examples.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--decision-model-evaluators",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "Decision-model evaluators",
+      "description": "Score live application traces.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--evaluation",
+      "name": "Evaluation",
+      "description": "Assess live traces and offline test datasets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--experiments-via-sdk",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "Experiments via SDK",
+      "description": "Run programmatic evaluation experiments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--experiments-via-ui",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "Experiments via UI",
+      "description": "Compare application variants in the interface.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--llm-as-a-judge",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "LLM-as-a-Judge",
+      "description": "Score outputs using language-model evaluators.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--score-analytics",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "Score Analytics",
+      "description": "Inspect score trends and judge agreement.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    },
+    {
+      "feature_id": "langfuse--user-feedback",
+      "parent_feature_id": "langfuse--evaluation",
+      "name": "User Feedback",
+      "description": "Collect end-user judgments about model outputs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-langfuse-eval"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langfuse-selfhost"
+      ],
+      "name": "Custom applications"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Official experiment action.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langfuse-eval"
+      ],
+      "name": "GitHub Actions"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Tracing interoperability.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langfuse-selfhost"
+      ],
+      "name": "OpenTelemetry"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Historic data-access windows differ from deletion/retention policies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langfuse-selfhost"
+      ]
+    },
+    {
+      "description": "Free software does not remove deployment, compute or model-evaluation costs.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-langfuse-selfhost"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Calibrate automated judges against human labels.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langfuse-eval"
+      ]
+    },
+    {
+      "requirement": "Instrument application traces and configure evaluator/model access.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langfuse-eval"
+      ]
+    },
+    {
+      "requirement": "Self-hosting requires operating Docker/Kubernetes and backing infrastructure.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-langfuse-selfhost"
+      ]
+    }
+  ],
+  "primary_category": "ai_observability",
+  "mark": {
+    "asset_id": "langfuse--logo-674306776980",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "6743067769807c02d2383a27aafdfb1f68505ca2417d44225b97162ec07d0a8d",
+    "width": 2255,
+    "height": 600,
+    "file": "langfuse.svg",
+    "source_page_url": "https://langfuse.com",
+    "source_url": "https://langfuse.com/brand-assets/wordmark/dark/langfuse-by-clickhouse-white.svg?dpl=dpl_FQNngi8Bx83A7vRDkgyLwkbqjL3g",
+    "dark_background": true
+  }
+}

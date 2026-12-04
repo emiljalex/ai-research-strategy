@@ -1,0 +1,107 @@
+{
+  "tool_id": "alphasense",
+  "name": "AlphaSense",
+  "description": "Business research across premium and public information with sourced generative search.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Deep-check live product documentation, pricing, integrations, governance and source coverage."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.alpha-sense.com/",
+  "identity_sources": [
+    "root-alphasense-main"
+  ],
+  "description_sources": [
+    "root-alphasense-main"
+  ],
+  "product_status_sources": [
+    "root-alphasense-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "market_intelligence"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "market_intelligence",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Business questions across curated content.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-alphasense-main"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Research findings can become slide decks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-alphasense-main"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Citations open underlying documents and excerpts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-alphasense-main"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "unknown",
+      "scope_notes": "Source-cited Markdown results; credit-based research modes.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-alphasense-api"
+      ],
+      "name": "AlphaSense GraphQL API"
+    }
+  ],
+  "limits": [
+    {
+      "description": "At most 3 Deep Research reports can run concurrently.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-alphasense-deep"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "market_intelligence",
+  "mark": {
+    "asset_id": "alphasense--logo-8fb857fa5255",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "8fb857fa52550e9eaa7169a8ca0d72a4eb752e17661c072d3ffd6afe1d6265ff",
+    "width": 196,
+    "height": 34,
+    "file": "alphasense.svg",
+    "source_page_url": "https://www.alpha-sense.com/",
+    "source_url": "https://cdn.sanity.io/images/ewv2vq7j/production/d9398ad2bc97eaf1d1d3bab645b7671cccc82772-196x34.svg?fit=max&auto=format",
+    "dark_background": true
+  }
+}

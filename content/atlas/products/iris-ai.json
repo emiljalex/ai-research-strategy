@@ -1,0 +1,116 @@
+{
+  "tool_id": "iris-ai",
+  "name": "Iris.ai RSpace",
+  "description": "Research workspace with exploration, analysis, filtering, summarization and extraction across selected academic collections and supplied PDFs.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current price, corporate status, data retention, model dependencies and exact export formats."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://iris.ai",
+  "identity_sources": [
+    "knowledge-iris-ai-explore"
+  ],
+  "description_sources": [
+    "knowledge-iris-ai-explore"
+  ],
+  "product_status_sources": [
+    "knowledge-iris-ai-explore"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Exports literature lists.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-iris-ai-training"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Internal PDFs can supplement external collections.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-iris-ai-training"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Analyze, Filter, Summarize and Extract modules support review work.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-iris-ai-training"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Explore from a problem description, DOI or paper URL.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-iris-ai-explore"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Available collections and provided documents bound the evidence that can be retrieved.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-iris-ai-training"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Problem-description search requires at least 100 words; 300 to 500 recommended.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-iris-ai-explore"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "iris-ai--logo-39674b0e4802",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "39674b0e4802aba8765de0edd161df42a90a5bbdcb0590da211132f2ef09adcb",
+    "width": 120,
+    "height": 21,
+    "file": "iris-ai.svg",
+    "source_page_url": "https://iris.ai",
+    "source_url": "https://iris.ai"
+  }
+}

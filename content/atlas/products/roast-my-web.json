@@ -1,0 +1,202 @@
+{
+  "tool_id": "roast-my-web",
+  "name": "Roast My Web",
+  "description": "AI website audit service producing page-based UX, conversion and SEO recommendations.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.roastmyweb.com/",
+  "identity_sources": [
+    "r2-root-roast-my-web-home"
+  ],
+  "description_sources": [
+    "r2-root-roast-my-web-home"
+  ],
+  "product_status_sources": [
+    "r2-root-roast-my-web-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "competitive_intelligence",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "competitive_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Outrank Competitors. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    },
+    {
+      "capability_id": "evidence_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Manual Report Editor. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    },
+    {
+      "capability_id": "heuristic_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Generate interface critique from page inspection.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Produce editable audit reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Link findings to page excerpts or screenshots.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Audit +100 Sites in Minutes. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "roast-my-web--audit-100-sites-in-minutes",
+      "name": "Audit +100 Sites in Minutes",
+      "description": "Run audits over multiple URLs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    },
+    {
+      "feature_id": "roast-my-web--evidence-on-every-finding",
+      "name": "Evidence on Every Finding",
+      "description": "Attach page excerpts or screenshot locations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    },
+    {
+      "feature_id": "roast-my-web--manual-report-editor",
+      "name": "Manual Report Editor",
+      "description": "Edit or remove generated findings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    },
+    {
+      "feature_id": "roast-my-web--outrank-competitors",
+      "name": "Outrank Competitors",
+      "description": "Compare audit outputs across websites.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    },
+    {
+      "feature_id": "roast-my-web--seo-ux-in-one-pass",
+      "name": "SEO + UX in One Pass",
+      "description": "Generate combined page-audit suggestions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-roast-my-web-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "AI audit suggestions are hypotheses. No observed user study is established by an audit.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Provide accessible URLs and validate findings against user tasks.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "roast-my-web--logo-df088fdcf7ea",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "df088fdcf7ea8fde2bf39102af3ff0dcb19cf596bd6311d1c087812a6fd884ef",
+    "width": 64,
+    "height": 64,
+    "file": "roast-my-web.webp",
+    "source_page_url": "https://www.roastmyweb.com/",
+    "source_url": "https://www.roastmyweb.com/_next/image?url=%2Fimage%2Flogo.jpg&w=64&q=75"
+  }
+}

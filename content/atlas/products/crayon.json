@@ -1,0 +1,74 @@
+{
+  "tool_id": "crayon",
+  "name": "Crayon",
+  "description": "Competitive intelligence that monitors competitor signals and generates enablement materials.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Deep-check live product documentation, pricing, integrations, governance and source coverage."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.crayon.co/",
+  "identity_sources": [
+    "root-crayon-main"
+  ],
+  "description_sources": [
+    "root-crayon-main"
+  ],
+  "product_status_sources": [
+    "root-crayon-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "competitive_intelligence"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "competitive_intelligence",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Competitor signal collection and analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-crayon-main"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "AI battlecards, SWOTs and scheduled updates.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-crayon-main"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "competitive_intelligence",
+  "mark": {
+    "asset_id": "crayon--logo-abdfe3d8429d",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "abdfe3d8429d4004bde41fba5ab14fa9798f52e49420893db4218fff404230d7",
+    "width": 203,
+    "height": 56,
+    "file": "crayon.svg",
+    "source_page_url": "https://www.crayon.co/",
+    "source_url": "https://www.crayon.co/hubfs/Logo.svg"
+  }
+}

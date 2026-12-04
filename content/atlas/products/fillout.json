@@ -1,0 +1,216 @@
+{
+  "tool_id": "fillout",
+  "name": "Fillout",
+  "description": "Forms and data intake platform with conditional workflows, collaborative results and AI creation powered by Zite.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.fillout.com/",
+  "identity_sources": [
+    "r2-root-fillout-home",
+    "r2-root-fillout-security"
+  ],
+  "description_sources": [
+    "r2-root-fillout-home",
+    "r2-root-fillout-security"
+  ],
+  "product_status_sources": [
+    "r2-root-fillout-home",
+    "r2-root-fillout-security"
+  ],
+  "license_sources": [],
+  "categories": [
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "scheduling",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Scheduling. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Analyze, review, and collaborate. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "AI form creation links to Zite.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Collect and manage form responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Route form submissions into connected workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "fillout--ai-survey-maker",
+      "name": "AI Survey Maker",
+      "description": "Draft survey forms with AI.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "feature_id": "fillout--analyze-review-and-collaborate",
+      "name": "Analyze, review, and collaborate",
+      "description": "Share response views and analytics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "feature_id": "fillout--build-with-ai",
+      "name": "Build with AI",
+      "description": "Generate forms through Zite.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "feature_id": "fillout--forms",
+      "name": "Forms",
+      "description": "Collect structured data through online forms.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "feature_id": "fillout--scheduling",
+      "name": "Scheduling",
+      "description": "Book appointments through forms.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "feature_id": "fillout--secure-editable-responses",
+      "name": "Secure, editable responses",
+      "description": "Allow respondents to update prior submissions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    },
+    {
+      "feature_id": "fillout--workflows",
+      "name": "Workflows",
+      "description": "Route form data through automated processes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-fillout-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Check Zite and Fillout account and plan boundaries for the current AI builder.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Recruit the intended audience and review survey wording.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "fillout--logo-53f2dea0de3e",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "53f2dea0de3e53492d64fe30aa54864970448b60ebae44552cbbf7e0942da9b4",
+    "width": 36,
+    "height": 35,
+    "file": "fillout.svg",
+    "source_page_url": "https://www.fillout.com/",
+    "source_url": "https://www.fillout.com/",
+    "dark_background": true
+  }
+}

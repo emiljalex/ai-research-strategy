@@ -1,0 +1,51 @@
+{
+  "tool_id": "upsiide",
+  "name": "Upsiide",
+  "description": "Innovation-testing component and former platform brand now incorporated into Dig One.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "ownership_notes": "Brand retained within Dig One at February2026 launch; standalone commercial availability unverified.",
+  "verification_gaps": [
+    "Standalone sales/support status",
+    "Component-specific pricing and entitlements"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://support.dig.one",
+  "identity_sources": [
+    "ainative-upsiide-launch",
+    "ainative-upsiide-legal"
+  ],
+  "description_sources": [
+    "ainative-upsiide-launch"
+  ],
+  "product_status_sources": [
+    "ainative-upsiide-launch"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_discovery"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "product_discovery",
+  "mark": {
+    "asset_id": "upsiide--favicon-cb5513c97686",
+    "asset_type": "favicon",
+    "branding_scope": "successor_brand",
+    "identity_notes": "Dig Insights favicon at the current official destination; historical Upsiide wordmark unresolved.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "cb5513c9768634b58c85404607185912319151b7063e3d4e85ef546db807dfa0",
+    "width": 193,
+    "height": 183,
+    "file": "upsiide.png",
+    "source_page_url": "https://support.dig.one/en/",
+    "source_url": "https://support.dig.one/assets/favicon"
+  }
+}

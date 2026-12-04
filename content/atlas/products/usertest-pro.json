@@ -1,0 +1,50 @@
+{
+  "tool_id": "usertest-pro",
+  "name": "UserTest Pro",
+  "description": "AI-moderated research platform offering Indian participant recruitment, interviews and thematic reporting.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Pricing and usage conditions",
+    "Trust/privacy documentation",
+    "Native integration and export details",
+    "Method limits and independent validation"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.usertestpro.com",
+  "identity_sources": [
+    "ainative-usertest-pro-home"
+  ],
+  "description_sources": [
+    "ainative-usertest-pro-home"
+  ],
+  "product_status_sources": [
+    "ainative-usertest-pro-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI interviews with India-panel or supplied participants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-usertest-pro-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "ai_moderation"
+}

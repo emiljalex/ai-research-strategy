@@ -1,0 +1,357 @@
+{
+  "tool_id": "loop11",
+  "name": "Loop11",
+  "description": "Usability testing platform combining human studies, AI summaries and optional browser-agent evaluation.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify supported agent versions, technical execution limits and recruitment charges."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.loop11.com/",
+  "identity_sources": [
+    "r2-behavior-loop11-home"
+  ],
+  "description_sources": [
+    "r2-behavior-loop11-home"
+  ],
+  "product_status_sources": [
+    "r2-behavior-loop11-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics",
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "agent_simulation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Browser Agents. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-agents"
+      ]
+    },
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Examines agent-browser task performance.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-agents"
+      ]
+    },
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Clickstream Analytics. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "capability_id": "benchmarking",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: UX Benchmarking. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Moderated Testing. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "capability_id": "observed_heatmaps",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Heatmap Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI-Generated Summaries, Participant Summaries and Analytics, Summary Reports. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-ai-insights"
+      ]
+    },
+    {
+      "capability_id": "session_replay",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: User Session Recording & Replay. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: True Intent Studies. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Moderated and unmoderated human task studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "loop11--agent-insights",
+      "parent_feature_id": "loop11--browser-agents",
+      "name": "Get AI-Generated Insights",
+      "description": "Reports agent navigation failures and task inefficiencies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-agents"
+      ]
+    },
+    {
+      "feature_id": "loop11--ai-insights",
+      "name": "AI Insights",
+      "description": "Analyzes collected user-test data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-ai-insights"
+      ]
+    },
+    {
+      "feature_id": "loop11--benchmarking",
+      "name": "UX Benchmarking",
+      "description": "Compares website task experiences.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "feature_id": "loop11--browser-agents",
+      "name": "AI Browser Agents",
+      "description": "Executes assigned website tasks with selected AI agents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-agents"
+      ]
+    },
+    {
+      "feature_id": "loop11--clickstream",
+      "name": "Clickstream Analytics",
+      "description": "Tracks study clicks and navigation.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "feature_id": "loop11--heatmaps",
+      "name": "Heatmap Analysis",
+      "description": "Aggregates observed study interactions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "feature_id": "loop11--moderated",
+      "name": "Moderated Testing",
+      "description": "Runs live guided testing sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "feature_id": "loop11--participant-analytics",
+      "parent_feature_id": "loop11--ai-insights",
+      "name": "Participant Summaries and Analytics",
+      "description": "Summarizes task-level participant performance.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-ai-insights"
+      ]
+    },
+    {
+      "feature_id": "loop11--replay",
+      "name": "User Session Recording & Replay",
+      "description": "Captures video, audio and screen interactions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "feature_id": "loop11--summaries",
+      "parent_feature_id": "loop11--ai-insights",
+      "name": "AI-Generated Summaries",
+      "description": "Summarizes participant audio transcripts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-ai-insights"
+      ]
+    },
+    {
+      "feature_id": "loop11--summary-reports",
+      "parent_feature_id": "loop11--ai-insights",
+      "name": "Summary Reports",
+      "description": "Drafts project findings and design recommendations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-ai-insights"
+      ]
+    },
+    {
+      "feature_id": "loop11--true-intent",
+      "name": "True Intent Studies",
+      "description": "Collects visitor goals and satisfaction.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    },
+    {
+      "feature_id": "loop11--unmoderated",
+      "name": "Unmoderated Testing",
+      "description": "Records independent task completion.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Moderated sessions are limited to two hours per participant.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "AI Insights uses captured test data and participant transcripts.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-loop11-ai-insights"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "loop11--logo-fb0214bf5c4d",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "fb0214bf5c4dee2627169490224762129de238501367d6d75577c4c3d9d039a8",
+    "width": 100,
+    "height": 46,
+    "file": "loop11.png",
+    "source_page_url": "https://www.loop11.com/",
+    "source_url": "https://cdn.loop11.com/wp-content/uploads/2023/04/19231803/go_logo.png"
+  }
+}

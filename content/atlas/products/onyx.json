@@ -1,0 +1,288 @@
+{
+  "tool_id": "onyx",
+  "name": "Onyx",
+  "description": "Self-hostable enterprise knowledge search, AI chat and agent platform with configurable models and source connectors.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "ownership_notes": "Onyx announced joining Zoom on 2026-10-21 and says the standalone product, team and subscriptions continue.",
+  "verification_gaps": [
+    "Inspect certificate scope, exact permission-sync behavior, retention and Enterprise license terms.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://onyx.app",
+  "identity_sources": [
+    "knowledge-onyx-pricing",
+    "knowledge-onyx-repository",
+    "knowledge-onyx-search",
+    "knowledge-onyx-security",
+    "knowledge-onyx-zoom"
+  ],
+  "description_sources": [
+    "knowledge-onyx-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-onyx-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "enterprise_search"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "REST API and custom connector framework.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-onyx-security"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "AI chat uses connected knowledge.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-onyx-repository"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Indexes source content, metadata and permissions; embedding and refresh settings are configurable.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-onyx-search"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "MCP server serves permission-aware context to clients.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-onyx-repository"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Cited answers link to retrieved evidence.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-onyx-security"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Custom agents can use tools and actions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-onyx-repository"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "Confluence"
+    },
+    {
+      "delivery": "api",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "Custom sources"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "GitHub"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "Google Drive"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "Jira"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-repository"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "Notion"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "Salesforce"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "SharePoint"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "Slack"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Source permissions synchronized.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-security"
+      ],
+      "name": "Zendesk"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Self-hosting with an external model provider can still send selected content to that provider.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-onyx-repository"
+      ]
+    },
+    {
+      "description": "The acquisition announcement labels the Zoom connector as in development; do not infer an available native Zoom connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-zoom"
+      ]
+    },
+    {
+      "description": "Lite deployment does not index documents; use standard deployment for indexed knowledge search.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-repository"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Audit source access before enabling connectors.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-onyx-security"
+      ]
+    },
+    {
+      "requirement": "Operate deployment, indexing workers and chosen model infrastructure when self-hosted.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-onyx-repository"
+      ]
+    }
+  ],
+  "primary_category": "enterprise_search",
+  "mark": {
+    "asset_id": "onyx--logo-43c198794b4f",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "43c198794b4fdf54ae458b5df92ee5709de332be3317247935656264e3e031c0",
+    "width": 64,
+    "height": 64,
+    "file": "onyx.svg",
+    "source_page_url": "https://onyx.app",
+    "source_url": "https://onyx.app/logos/onyx/onyx-black-logo.svg"
+  }
+}

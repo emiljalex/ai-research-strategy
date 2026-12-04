@@ -1,0 +1,76 @@
+{
+  "tool_id": "dualo",
+  "name": "Dualo",
+  "description": "AI research knowledge platform for querying internal evidence, organizing collections and supplementing research with external sources.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Verify current commercial availability, pricing and security.",
+    "Investigate citation fidelity and external source corpus."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.dualo.io/",
+  "identity_sources": [
+    "core-dualo-platform"
+  ],
+  "description_sources": [
+    "core-dualo-platform"
+  ],
+  "product_status_sources": [
+    "core-dualo-platform"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Assistant queries research documents.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dualo-platform"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Finds patterns across internal document collections.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-dualo-platform"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "research_repository",
+  "mark": {
+    "asset_id": "dualo--logo-88d6c122092e",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "88d6c122092e5ebdb2ace1b1fa08c8ea921c02aba924ec39ebdb0e0856907e4a",
+    "width": 103,
+    "height": 31,
+    "file": "dualo.svg",
+    "source_page_url": "https://www.dualo.io/",
+    "source_url": "https://cdn.prod.website-files.com/6109092fed613e42e7a21b7f/61092df1d1ec42e522062494_Dualo%20logo.svg",
+    "dark_background": true
+  }
+}

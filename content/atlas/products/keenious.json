@@ -1,0 +1,114 @@
+{
+  "tool_id": "keenious",
+  "name": "Keenious",
+  "description": "Academic discovery tool with AI conversations, literature maps and document-editor access.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current paid prices, governance policy scope and provider details."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.keenious.com",
+  "identity_sources": [
+    "knowledge-keenious-main"
+  ],
+  "description_sources": [
+    "knowledge-keenious-main"
+  ],
+  "product_status_sources": [
+    "knowledge-keenious-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "AI conversations about research.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-keenious-main"
+      ]
+    },
+    {
+      "capability_id": "knowledge_graph",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Two-dimensional literature map.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-keenious-main"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Discovers academic papers and maps authors, institutions and journals.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-keenious-main"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-keenious-main"
+      ],
+      "name": "Google Docs"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-keenious-main"
+      ],
+      "name": "Microsoft Word"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Users still need to read and cite original papers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-keenious-main"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "keenious--logo-ca42226950ba",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "ca42226950baedacfa1ed920ab7250e91aebec67e4456aafbfdf242cfa939521",
+    "width": 27,
+    "height": 42,
+    "file": "keenious.svg",
+    "source_page_url": "https://www.keenious.com/landing",
+    "source_url": "https://www.keenious.com/landing"
+  }
+}

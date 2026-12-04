@@ -1,0 +1,199 @@
+{
+  "tool_id": "enterpret",
+  "name": "Enterpret",
+  "description": "Customer feedback intelligence using an adaptive taxonomy, context graph, querying and configurable agents.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Public pricing page returned 404; obtain current quote and consumption basis. Resolve ISO alignment versus certification wording. Verify model-training, residency and deletion details."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.enterpret.com/",
+  "identity_sources": [
+    "root-enterpret-features"
+  ],
+  "description_sources": [
+    "root-enterpret-features"
+  ],
+  "product_status_sources": [
+    "root-enterpret-features"
+  ],
+  "license_sources": [],
+  "categories": [
+    "voice_of_customer"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Agent questions and investigation of feedback.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-enterpret-features"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Feedback integrations ingest calls, reviews, surveys and conversations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-enterpret-sources"
+      ]
+    },
+    {
+      "capability_id": "knowledge_graph",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Links feedback with accounts, users and products.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-enterpret-features"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "MCP feedback access.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-enterpret-intro"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Agent-generated reports and recurring digests.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-enterpret-features"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Review linked feedback, quotes and counts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-enterpret-features"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Five-level taxonomy including themes and subthemes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-enterpret-features"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Configured monitoring and scheduled agent work.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-enterpret-features"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Feedback-source integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-enterpret-intro"
+      ],
+      "name": "Instagram"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Compatible assistants can query feedback.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-enterpret-intro"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Feedback-source integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-enterpret-intro"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Taxonomy changes remain drafts until published; workspace features and permissions vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-enterpret-features"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure entity matching and taxonomy; check unmatched records.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-enterpret-features"
+      ]
+    }
+  ],
+  "primary_category": "voice_of_customer",
+  "mark": {
+    "asset_id": "enterpret--logo-ed8c0c513e71",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "ed8c0c513e7109bffffe85e2ee93cf451d0fab4dfa110dd66f24d8a880ac6532",
+    "width": 120,
+    "height": 24,
+    "file": "enterpret.svg",
+    "source_page_url": "https://www.enterpret.com/",
+    "source_url": "https://www.enterpret.com/"
+  }
+}

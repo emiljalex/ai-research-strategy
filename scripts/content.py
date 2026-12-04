@@ -6,7 +6,7 @@ import re
 from urllib.parse import urlsplit
 
 SECTIONS = {
-    "perspectives": ("Perspectives", "Arguments about how organizations learn, choose what to build, and assign responsibility when machines share the work."),
+    "perspectives": ("Perspectives", "Investigations into research methods, intelligent products, and the decisions evidence can change."),
     "methods": ("Methods", "Working frameworks you can take into a real decision, test with a colleague, and revise."),
     "field-notes": ("Field Notes", "Small experiments with visible inputs, reproducible results, and explicit limits.")
 }

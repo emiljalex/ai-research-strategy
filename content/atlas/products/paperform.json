@@ -1,0 +1,271 @@
+{
+  "tool_id": "paperform",
+  "name": "Paperform",
+  "description": "Form platform for surveys, intake and workflow automation, with AI generation, calculations and response summaries.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://paperform.com/",
+  "identity_sources": [
+    "r2-root-paperform-home",
+    "r2-root-paperform-pricing"
+  ],
+  "description_sources": [
+    "r2-root-paperform-home",
+    "r2-root-paperform-pricing"
+  ],
+  "product_status_sources": [
+    "r2-root-paperform-home",
+    "r2-root-paperform-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Remote MCP endpoint documented in connection instructions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Calculator Forms. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Insights. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "capability_id": "scheduling",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Scheduling Forms. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Draft forms and calculations with AI.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Publish surveys with conditional logic.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "AI Insights summarizes form responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "paperform--ai-insights",
+      "name": "AI Insights",
+      "description": "Summarize responses and identify trends.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "feature_id": "paperform--calculator-forms",
+      "name": "Calculator Forms",
+      "description": "Calculate outputs from submitted fields.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "feature_id": "paperform--conditional-logic",
+      "name": "Conditional Logic",
+      "description": "Tailor question paths using responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "feature_id": "paperform--mcp-server",
+      "name": "MCP server",
+      "description": "Connect AI assistants to form workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "feature_id": "paperform--quiz-maker",
+      "name": "Quiz Maker",
+      "description": "Create scored quizzes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "feature_id": "paperform--scheduling-forms",
+      "name": "Scheduling Forms",
+      "description": "Collect appointment bookings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    },
+    {
+      "feature_id": "paperform--survey-maker",
+      "name": "Survey Maker",
+      "description": "Collect structured feedback.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "third_party_automation",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ],
+      "name": "Make"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ],
+      "name": "MCP"
+    },
+    {
+      "delivery": "third_party_automation",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ],
+      "name": "Zapier"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Automation-app counts combine native integrations, Stepper, Zapier and Make. They are not all native connectors.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-paperform-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply a survey objective and responses for meaningful analysis.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "paperform--logo-c0ca4324f965",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "c0ca4324f9657a4a78ffc94fa64e61e0a1050aedec54f3b3c8d919f4527306b5",
+    "width": 2351,
+    "height": 878,
+    "file": "paperform.png",
+    "source_page_url": "https://paperform.com/",
+    "source_url": "https://paperform.com/website/logo-v3/Paperform_Master_Black.png"
+  }
+}

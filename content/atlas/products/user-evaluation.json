@@ -1,0 +1,418 @@
+{
+  "tool_id": "user-evaluation",
+  "name": "User Evaluation",
+  "description": "Research platform combining AI interviews with people, browser-agent evaluations and cited analysis of collected evidence.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Independently assess claimed panel quality and agent fidelity.",
+    "Verify detailed retention, model providers and price currency."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.userevaluation.com/",
+  "identity_sources": [
+    "r2-knowledge-user-evaluation-docs"
+  ],
+  "description_sources": [
+    "r2-knowledge-user-evaluation-docs"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-user-evaluation-docs"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "research_repository",
+    "research_suite",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "agent_simulation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Swarm browser-agent sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-swarm"
+      ]
+    },
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Adaptive voice interviews with real participants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-docs"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: API and webhooks. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Clips from the transcript. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Eva. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-docs"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "PPTX, DOCX, PDF, Markdown and CSV exports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Eva drafts editable study guides.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-docs"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "MCP server.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Own participants or screened vendor panel.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study report. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-analysis"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-analysis"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Claims link to evidence clips.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-analysis"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Interviews. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-docs"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Study reports organize claims into themes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-user-evaluation-analysis"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "user-evaluation--agent-session-replays",
+      "parent_feature_id": "user-evaluation--swarm",
+      "name": "Agent session replays",
+      "description": "Replays agent interactions for finding inspection.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--analysis",
+      "name": "Analysis",
+      "description": "Combines uploaded and collected study evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-analysis"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--api-and-webhooks",
+      "name": "API and webhooks",
+      "description": "Exposes studies and findings to custom workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "API listed from Pro",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--clips-from-transcript",
+      "parent_feature_id": "user-evaluation--analysis",
+      "name": "Clips from the transcript",
+      "description": "Creates linked excerpts from transcript selections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--eva",
+      "name": "Eva",
+      "description": "Drafts studies and answers from collected evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-docs"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--flow",
+      "parent_feature_id": "user-evaluation--swarm",
+      "name": "Flow",
+      "description": "Shows agent-session screens and friction markers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-swarm"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--follow-up-questions",
+      "parent_feature_id": "user-evaluation--interviews",
+      "name": "Follow-up questions",
+      "description": "Probes participant answers using the approved guide.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--interviews",
+      "name": "Interviews",
+      "description": "Collects voice interviews and survey responses from people.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-docs"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--mcp",
+      "name": "MCP server",
+      "description": "Connects compatible AI clients to research data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Pro and above",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--screened-paid-panel",
+      "parent_feature_id": "user-evaluation--interviews",
+      "name": "A screened, paid panel",
+      "description": "Screens and schedules recruited human participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-home"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--study-report",
+      "parent_feature_id": "user-evaluation--analysis",
+      "name": "Study report",
+      "description": "Synthesizes themes with evidence-linked claims.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-analysis"
+      ]
+    },
+    {
+      "feature_id": "user-evaluation--swarm",
+      "name": "Swarm",
+      "description": "Runs returning browser agents against a live product.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-swarm"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Swarm findings remain medium confidence until confirmed by real people.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-swarm"
+      ]
+    },
+    {
+      "description": "Browser-agent behavior is not a representative sample of human customers.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-user-evaluation-swarm"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Edit and approve the study guide before launch.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-docs"
+      ]
+    },
+    {
+      "requirement": "Supply your own people or buy panel recruitment.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-user-evaluation-docs"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "user-evaluation--logo-b9db0c2a43c5",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "b9db0c2a43c53a683de2f6edcc195dec334247de9e55dd7b0a5d6c78ee211c72",
+    "width": 116,
+    "height": 132,
+    "file": "user-evaluation.svg",
+    "source_page_url": "https://www.userevaluation.com/",
+    "source_url": "https://www.userevaluation.com/assets/logo-mark.svg"
+  }
+}

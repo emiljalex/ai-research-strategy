@@ -1,0 +1,121 @@
+{
+  "tool_id": "userology",
+  "name": "Userology",
+  "description": "AI-moderated research platform for real-person interviews and usability tests, with a separate research-support tier.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Access fee and recruitment economics",
+    "File exports/API/integrations",
+    "Training, residency and deletion",
+    "Limits on session duration and technical access"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.userology.co",
+  "identity_sources": [
+    "ainative-userology-home"
+  ],
+  "description_sources": [
+    "ainative-userology-home"
+  ],
+  "product_status_sources": [
+    "ainative-userology-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Real-participant discovery interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-userology-pricing"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Research+ cross-study search.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-userology-pricing"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Session transcripts and summaries.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-userology-pricing"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI moderation of prototype and live-product tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-userology-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "The pricing headline omits a one-time access fee disclosed in the FAQ; amount unknown.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-userology-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "All sessions involve real recruited people.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-userology-pricing"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "userology--logo-fec30846d1d1",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "fec30846d1d11420e7898dd64a4c24ed1f492ca0c0dcf3356cea137159a2fb40",
+    "width": 285,
+    "height": 53,
+    "file": "userology.svg",
+    "source_page_url": "https://www.userology.co",
+    "source_url": "https://www.userology.co",
+    "dark_background": true
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "tool_id": "lookback",
+  "name": "Lookback",
+  "description": "Moderated and unmoderated video research platform with AI-assisted session analysis and integrated participant recruitment.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Resolve OpenAI screenshot-versus-text-only documentation conflict.",
+    "Verify current additional AI subprocessors and contract terms.",
+    "Confirm dollar currency."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.lookback.com/",
+  "identity_sources": [
+    "core-lookback-ai-data",
+    "core-lookback-homepage",
+    "core-lookback-mcp",
+    "core-lookback-pricing",
+    "core-lookback-security"
+  ],
+  "description_sources": [
+    "core-lookback-pricing"
+  ],
+  "product_status_sources": [
+    "core-lookback-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "research_repository",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Task-level clarifying follow-ups based on researcher intent.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lookback-ai-moderation-docs"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Eureka surfaces video findings aligned to research goals.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lookback-goals"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Eureka chat for research sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lookback-eureka"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Export recordings, transcripts, and Discover logs. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Live moderated sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lookback-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Read and manage projects, rounds, recordings and participants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lookback-mcp"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Flexible Recruitment. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Smart Headlines. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Findings. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "capability_id": "research_strategy",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Stakeholder Goal Generation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Automated Findings. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Recorded unmoderated prototype, website and app tasks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-lookback-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "lookback--ai-moderation",
+      "name": "AI Moderation",
+      "description": "Asks follow-ups when participants give limited responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--automated-findings",
+      "name": "Automated Findings",
+      "description": "Suggests findings related to research goals.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--discover",
+      "name": "Discover AI search",
+      "description": "Queries sessions for quotes, themes and patterns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--export",
+      "name": "Export recordings, transcripts, and Discover logs",
+      "description": "Exports captured evidence and analysis logs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--findings",
+      "name": "Findings",
+      "description": "Organizes source moments into reusable findings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--highlight-reels",
+      "name": "Highlight reels",
+      "description": "Combines selected session clips.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--instant-notes",
+      "name": "Instant Note-taking",
+      "description": "Captures session moments with a click.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--mcp",
+      "name": "MCP",
+      "description": "Connects external AI tools to Lookback research.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-home"
+      ]
+    },
+    {
+      "feature_id": "lookback--mobile",
+      "name": "Native Mobile Research",
+      "description": "Captures mobile screen, camera, voice and gestures.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--recruitment",
+      "name": "Flexible Recruitment",
+      "description": "Combines own participants with integrated recruitment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--smart-headlines",
+      "name": "Smart Headlines",
+      "description": "Adds generated headings to transcripts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    },
+    {
+      "feature_id": "lookback--stakeholder-goals",
+      "name": "Stakeholder Goal Generation",
+      "description": "Turns stakeholder interviews into research objectives.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-lookback-lookback-features"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "scope_notes": "Team enablement and Collaborator-or-higher role required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lookback-mcp"
+      ],
+      "name": "MCP-compatible clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Panel recruitment inside Lookback.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lookback-homepage"
+      ],
+      "name": "User Interviews"
+    }
+  ],
+  "limits": [
+    {
+      "description": "On iOS, camera recording outside Participate requires an open Picture-in-Picture window; background taps are not captured.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lookback-ai-moderation-docs"
+      ]
+    },
+    {
+      "description": "Sessions expire at trial or contract end; trial excludes exports.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lookback-pricing"
+      ]
+    },
+    {
+      "description": "MCP exposes text and player links, not raw audio/video.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lookback-ai-data"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Mobile screen capture requires the Participate app; browser-only mobile Interviews cannot share screens.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lookback-mobile-access"
+      ]
+    },
+    {
+      "requirement": "Customer must collect consent for research and AI analysis.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lookback-ai-data"
+      ]
+    },
+    {
+      "requirement": "Provide participants or pay recruitment and incentives.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lookback-pricing"
+      ]
+    },
+    {
+      "requirement": "Define context and intent for each task; preview on target devices.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-lookback-ai-moderation-docs"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "lookback--logo-edabe2389edc",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "edabe2389edc37a8ec1779f12ae3f9587d934ada691c27f080bb402002ca44d9",
+    "width": 139,
+    "height": 26,
+    "file": "lookback.svg",
+    "source_page_url": "https://www.lookback.com/",
+    "source_url": "https://www.lookback.com/hubfs/logo.svg"
+  }
+}

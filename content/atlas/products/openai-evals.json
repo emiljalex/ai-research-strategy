@@ -1,0 +1,103 @@
+{
+  "tool_id": "openai-evals",
+  "name": "OpenAI Evals open-source framework",
+  "description": "Python framework and registry for custom LLM and LLM-system evaluation, distinct from the hosted Evals platform.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify maintenance trajectory and provider compatibility separately from hosted service retirement."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://github.com/openai/evals",
+  "identity_sources": [
+    "knowledge-openai-evals-repository"
+  ],
+  "description_sources": [
+    "knowledge-openai-evals-repository"
+  ],
+  "product_status_sources": [
+    "knowledge-openai-evals-repository"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Custom completion functions can evaluate LLM systems and prompt chains.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-openai-evals-repository"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Python framework and completion-function interface.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-openai-evals-repository"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Run registered or private evaluation cases.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-openai-evals-repository"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Template scores do not establish human-AI task success or real-world adoption.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-openai-evals-repository"
+      ]
+    },
+    {
+      "description": "Public registry contributions must have adequate data rights; submitted data is public under stated terms.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-openai-evals-repository"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Prepare JSONL examples and YAML configuration for relevant templates.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-openai-evals-build"
+      ]
+    },
+    {
+      "requirement": "Install Python tooling, API credentials and evaluation dependencies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-openai-evals-repository"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation"
+}

@@ -1,0 +1,54 @@
+{
+  "tool_id": "lateral",
+  "name": "Lateral",
+  "description": "Discontinued literature research workspace retained for historical status tracking.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "discontinued",
+  "research_level": "discovered",
+  "ownership_notes": "Official site says Lateral sunset on 2025-06-26 and directs attention to coordination.network.",
+  "verification_gaps": [],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.lateral.io",
+  "identity_sources": [
+    "knowledge-lateral-sunset"
+  ],
+  "description_sources": [
+    "knowledge-lateral-sunset"
+  ],
+  "product_status_sources": [
+    "knowledge-lateral-sunset"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Legacy documentation is not evidence of a currently available service.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-lateral-sunset"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "lateral--logo-252977775d0c",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "252977775d0c90f210e53bcab5bd2a51678068b477aab6b527c06fecc06d5473",
+    "width": 109,
+    "height": 22,
+    "file": "lateral.svg",
+    "source_page_url": "https://www.lateral.io",
+    "source_url": "https://cdn.prod.website-files.com/604f6b2251674c0379a638b8/656f066c929080873e99ef35_Vector.svg"
+  }
+}

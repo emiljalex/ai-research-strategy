@@ -1,0 +1,67 @@
+{
+  "tool_id": "personadeck",
+  "name": "Personadeck",
+  "description": "Historically launched AI customer-persona generator; current service availability and empirical validity unverified.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Official homepage returned HTTP 404; no official closure announcement was located.",
+    "Dataset provenance, model dependencies, evaluation methodology, current pricing and participant-simulation features remain unknown."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://personadeck.io/",
+  "identity_sources": [
+    "r2-knowledge-personadeck-launch"
+  ],
+  "description_sources": [
+    "r2-knowledge-personadeck-launch"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-personadeck-launch"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_discovery"
+  ],
+  "capabilities": [],
+  "features": [
+    {
+      "feature_id": "personadeck--customizable-personas",
+      "name": "Customizable Personas",
+      "description": "Adapted profiles to segments, sectors and locations.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-personadeck-launch"
+      ]
+    },
+    {
+      "feature_id": "personadeck--persona-creation",
+      "name": "Effortless Persona Creation",
+      "description": "Generated draft customer profiles.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-personadeck-launch"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "The launch does not establish population sampling, predictive validity or source-level traceability for generated personas.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-personadeck-launch"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "product_discovery"
+}

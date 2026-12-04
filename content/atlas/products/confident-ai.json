@@ -1,0 +1,112 @@
+{
+  "tool_id": "confident-ai",
+  "name": "Confident AI",
+  "description": "Commercial evaluation and observability platform adding shared datasets, human annotation and production monitoring around AI applications.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Resolve simulation feature availability.",
+    "Inspect trust-center reports and model data handling.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.confident-ai.com",
+  "identity_sources": [
+    "knowledge-confident-ai-pricing"
+  ],
+  "description_sources": [
+    "knowledge-confident-ai-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-confident-ai-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Offline, online and regression evaluation workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-confident-ai-pricing"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Custom metrics, dataset versions and human alignment.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-confident-ai-platform"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Shared dashboards, comments and human annotation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-confident-ai-platform"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Free-tier excess test runs are locked and excess traces are dropped.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-confident-ai-pricing"
+      ]
+    },
+    {
+      "description": "Pricing page lists chat simulations under Starter while navigation says simulation coming soon; exact availability needs confirmation.",
+      "claim_status": "conflicting",
+      "sources": [
+        "knowledge-confident-ai-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply test cases, traces and metrics.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-confident-ai-platform"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "confident-ai--logo-77c1636667f3",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "77c1636667f3f496ad01fb913149a9111db38a9c42e81e597ba83ac52e6bbef7",
+    "width": 24,
+    "height": 24,
+    "file": "confident-ai.svg",
+    "source_page_url": "https://www.confident-ai.com",
+    "source_url": "https://www.confident-ai.com"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "tool_id": "intellibase",
+  "name": "Intellibase",
+  "description": "Historically announced feedback analysis beta for product managers and strategists; current availability unverified.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Official domain returned HTTP 503; current pricing, security, feature names and operating status remain unknown.",
+    "This record identifies intellibase.io, not Teradata IntelliBase, IntelliServices, intel-base.ai or other similarly named businesses."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.intellibase.io/",
+  "identity_sources": [
+    "r2-knowledge-intellibase-company-beta"
+  ],
+  "description_sources": [
+    "r2-knowledge-intellibase-company-beta"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-intellibase-company-beta"
+  ],
+  "license_sources": [],
+  "categories": [
+    "voice_of_customer"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "voice_of_customer"
+}

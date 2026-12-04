@@ -1,0 +1,120 @@
+{
+  "tool_id": "artificial-societies",
+  "name": "Radiant by Artificial Societies",
+  "description": "Enterprise synthetic-audience platform for simulated surveys, individual interviews and group discussions.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "API and MCP availability",
+    "Export file formats",
+    "Independent validity for specific audiences",
+    "Contractual residency and retention schedules"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://societies.ai/radiant",
+  "identity_sources": [
+    "ainative-artificial-societies-radiant",
+    "ainative-artificial-societies-terms"
+  ],
+  "description_sources": [
+    "ainative-artificial-societies-radiant"
+  ],
+  "product_status_sources": [
+    "ainative-artificial-societies-radiant"
+  ],
+  "license_sources": [],
+  "categories": [
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Simulated response to pricing and propositions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-artificial-societies-radiant"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Commercial export of simulation results is permitted.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-artificial-societies-terms"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Survey, interview and convene AI personas.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-artificial-societies-radiant"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Standard or bespoke modeled audiences.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-artificial-societies-radiant"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Generated answers may be inaccurate; terms prohibit high-risk automated individual decisions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-artificial-societies-terms"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Specify population; standard societies contain 300-2,000 personas.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-artificial-societies-terms"
+      ]
+    }
+  ],
+  "primary_category": "synthetic_research",
+  "mark": {
+    "asset_id": "artificial-societies--logo-04db8653c269",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "04db8653c269bac33a1f95248f10c4cad5e3fc5cc9d8b40976335309913835c9",
+    "width": 32,
+    "height": 32,
+    "file": "artificial-societies.svg",
+    "source_page_url": "https://societies.ai/radiant",
+    "source_url": "https://societies.ai/radiant"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "tool_id": "dig-one",
+  "name": "Dig One",
+  "description": "Research platform combining consumer studies, social intelligence, AI analysis and reporting with consulting support.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Dig One combines Upsiide and acquired OneCliq capabilities; component brands retained at launch.",
+  "verification_gaps": [
+    "Current rate card and included consulting",
+    "SOC/ISO evidence and AI training terms",
+    "API/MCP documentation",
+    "Component licensing boundaries"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://diginsights.com/platform/",
+  "identity_sources": [
+    "ainative-dig-one-launch",
+    "ainative-dig-one-legal",
+    "ainative-dig-one-welcome"
+  ],
+  "description_sources": [
+    "ainative-dig-one-welcome"
+  ],
+  "product_status_sources": [
+    "ainative-dig-one-welcome"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_suite",
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "concept_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Consumer Studies supports product and messaging tests.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-dig-one-welcome"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Ask about study and social-report evidence.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-dig-one-updates"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Excel tables and editable PowerPoint charts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-dig-one-updates"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Chat runs significance tests on idea studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-dig-one-updates"
+      ]
+    },
+    {
+      "capability_id": "social_listening",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Social Reports analyzes themes and cultural signals.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-dig-one-welcome"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Answers identify studies, questions and social reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-dig-one-updates"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Dig Agents creates and edits studies through chat.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-dig-one-updates"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Segment Chat models segments from uploaded segmentation reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-dig-one-updates"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-dig-one-updates"
+      ],
+      "name": "Microsoft Excel"
+    },
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-dig-one-updates"
+      ],
+      "name": "Microsoft PowerPoint"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Segment Chat extrapolates from existing segment research; it is not new human fieldwork.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-dig-one-updates"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Dig team uploads segmentation evidence to configure Segment Chat.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-dig-one-updates"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "dig-one--wordmark-282d56ac42dd",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "282d56ac42dd69eedb360b57c91a9d534c3d150eaa3d4749ef3d0ee710085e94",
+    "width": 640,
+    "height": 196,
+    "file": "dig-one.png",
+    "source_page_url": "https://news.dig.one/",
+    "source_url": "https://downloads.intercomcdn.com/i/o/gbd7mpwj/889580/33dbcd5f7fea93b19d029d90fbeb/898d9acc8eed66b20fd8154a5384a82f.png",
+    "dark_background": true
+  }
+}

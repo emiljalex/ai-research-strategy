@@ -1,0 +1,103 @@
+{
+  "tool_id": "amplitude",
+  "name": "Amplitude",
+  "description": "Product analytics with AI agents, MCP access and instrumented AI-agent measurement.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify Plus calculator and AI consumption limits; audit data handling and Agent Analytics evaluators."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://amplitude.com/",
+  "identity_sources": [
+    "root-amplitude-pricing"
+  ],
+  "description_sources": [
+    "root-amplitude-pricing"
+  ],
+  "product_status_sources": [
+    "root-amplitude-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Product cohorts and behavioral exploration.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-amplitude-pricing"
+      ]
+    },
+    {
+      "capability_id": "human_ai_interaction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Measures MCP tool usage, failures and linked product behavior.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-amplitude-mcp-analytics"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "MCP access included in published plans.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-amplitude-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "MCP Analytics is early access; successful calls do not establish user success.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-amplitude-mcp-analytics"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "MCP Analytics needs SDK instrumentation and early-access approval.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-amplitude-mcp-analytics"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "amplitude--logo-a5a8d925d474",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "a5a8d925d474afb1bc7dd76ce7f906c2c45f71ea4a535d17467105c31cc860c9",
+    "width": 1200,
+    "height": 628,
+    "file": "amplitude.png",
+    "source_page_url": "https://amplitude.com/",
+    "source_url": "https://amplitude.com/nextjs-public/amplitude-default-seo.png"
+  }
+}

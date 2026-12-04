@@ -1,0 +1,77 @@
+{
+  "tool_id": "synthetic-humans",
+  "name": "Synthetic Humans",
+  "description": "AI audience simulation and innovation-assistance offering marketed by Fantasy Interactive.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Commercial availability and pricing",
+    "Grounding and independent validation",
+    "Integration and export documentation",
+    "Governance and privacy policies"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://synthetic-humans.ai",
+  "identity_sources": [
+    "ainative-synthetic-humans-home"
+  ],
+  "description_sources": [
+    "ainative-synthetic-humans-home"
+  ],
+  "product_status_sources": [
+    "ainative-synthetic-humans-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Simulated concept desirability exploration.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-synthetic-humans-home"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Modeled audiences for simulated qualitative and quantitative feedback.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-synthetic-humans-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "synthetic_research",
+  "mark": {
+    "asset_id": "synthetic-humans--favicon-172c5dd0e2d1",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "172c5dd0e2d1dfb5e0be9f6c5dff8695cd636ade65eb58d60f05e24f81c921e8",
+    "width": 180,
+    "height": 180,
+    "file": "synthetic-humans.png",
+    "source_page_url": "https://synthetic-humans.ai",
+    "source_url": "https://synthetic-humans.ai/assets/meta/apple-touch-icon.png"
+  }
+}

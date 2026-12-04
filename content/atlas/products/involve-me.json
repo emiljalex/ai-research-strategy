@@ -1,0 +1,229 @@
+{
+  "tool_id": "involve-me",
+  "name": "involve.me",
+  "description": "Lead qualification platform with interactive forms, surveys, assessments, AI creation and response analytics.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.involve.me/",
+  "identity_sources": [
+    "r2-root-involve-features",
+    "r2-root-involve-home"
+  ],
+  "description_sources": [
+    "r2-root-involve-features",
+    "r2-root-involve-home"
+  ],
+  "product_status_sources": [
+    "r2-root-involve-features",
+    "r2-root-involve-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_operations",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "form_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Analyze funnel performance and drop-offs.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "capability_id": "participant_management",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Free CRM. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Formula builder. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Generate interactive question flows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Collect answers through forms and assessments.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Email workflows, AI Email Sequences. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "involve-me--ai-agent",
+      "name": "AI Agent",
+      "description": "Create or edit a question funnel.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "feature_id": "involve-me--ai-email-sequences",
+      "name": "AI Email Sequences",
+      "description": "Draft follow-up email workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "feature_id": "involve-me--ai-insights",
+      "name": "AI Insights",
+      "description": "Summarize performance and drop-offs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "feature_id": "involve-me--email-workflows",
+      "name": "Email workflows",
+      "description": "Branch follow-up communications from responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "feature_id": "involve-me--formula-builder",
+      "name": "Formula builder",
+      "description": "Compute scores and outputs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "feature_id": "involve-me--free-crm",
+      "name": "Free CRM",
+      "description": "Manage contact records and response history.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    },
+    {
+      "feature_id": "involve-me--logic-jumps",
+      "name": "Logic jumps",
+      "description": "Route respondents through conditional paths.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-involve-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Lead qualification and marketing automation do not establish research-panel representativeness.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define scoring and routing logic appropriate to the research question.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "involve-me--logo-a8fa0fea57bc",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "a8fa0fea57bcadefcaeb187c9e4a6a72bd398f189af003435a6b4f4b80d6f6b3",
+    "width": 444,
+    "height": 80,
+    "file": "involve-me.svg",
+    "source_page_url": "https://www.involve.me/",
+    "source_url": "https://cms.involve.me/logos/logo.svg"
+  }
+}

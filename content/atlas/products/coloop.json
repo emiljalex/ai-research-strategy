@@ -1,0 +1,388 @@
+{
+  "tool_id": "coloop",
+  "name": "CoLoop",
+  "description": "Qualitative analysis workspace with evidence-linked synthesis, grids, concept comparison and reusable research prompts.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify plan-specific integration targets and export formats.",
+    "Do not reproduce vendor competitor-accuracy comparisons without independent evaluation."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.coloop.ai/",
+  "identity_sources": [
+    "r2-knowledge-coloop-features",
+    "r2-knowledge-coloop-pricing"
+  ],
+  "description_sources": [
+    "r2-knowledge-coloop-features"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-coloop-features"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Clips & Reels. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Concept Testing Mode. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review linked evidence.",
+      "scope_notes": "Thought Partner Chat.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review linked evidence.",
+      "scope_notes": "CoLoop Memory connects and combines projects.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Meeting Bot. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Quote Finder, CoLoop Memory. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review linked evidence.",
+      "scope_notes": "OAuth-protected MCP.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Content Analysis Reports. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: CoLoop Memory. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review linked evidence.",
+      "scope_notes": "Evidence Panel with original transcript context.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review linked evidence.",
+      "scope_notes": "Guide-linked Content Analysis Reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review linked evidence.",
+      "scope_notes": "Multilingual transcription.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: CoLoop Skills. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "coloop--analysis-grid",
+      "name": "Analysis Grid",
+      "description": "Compares research questions across participants or segments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--clips-reels",
+      "name": "Clips & Reels",
+      "description": "Creates downloadable excerpts and combined highlight reels.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--coloop-memory",
+      "name": "CoLoop Memory",
+      "description": "Provides searchable context across projects.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--coloop-skills",
+      "name": "CoLoop Skills",
+      "description": "Reuses configurable research-analysis prompt templates.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--concept-testing-mode",
+      "name": "Concept Testing Mode",
+      "description": "Separates analysis of multiple stimuli.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--content-analysis-reports",
+      "name": "Content Analysis Reports",
+      "description": "Synthesizes evidence by discussion-guide question.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--evidence-panel",
+      "name": "Evidence Panel",
+      "description": "Opens supporting quotes and original transcript context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--mcp",
+      "name": "Model Context Protocol (MCP)",
+      "description": "Connects external AI clients to workspace projects.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--meeting-bot",
+      "name": "Meeting Bot",
+      "description": "Records calls and uploads sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--multilingual-transcription",
+      "name": "Multilingual Transcription",
+      "description": "Transcribes recordings in supported source languages.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--quote-finder",
+      "name": "Quote Finder",
+      "description": "Locates relevant verbatims with full context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    },
+    {
+      "feature_id": "coloop--thought-partner-chat",
+      "name": "Thought Partner Chat",
+      "description": "Answers research questions from the dataset.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "CoLoop 2.0 agentic assistant is marked coming soon, with a waitlist.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-pricing"
+      ]
+    },
+    {
+      "description": "Concept Testing Mode analyzes supplied evidence; collection and experimental design need separate verification.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply recordings, transcripts, spreadsheets or imported research data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-coloop-features"
+      ]
+    }
+  ],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "coloop--logo-fdfca9653337",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "fdfca9653337f66263ddd49b47bb34c3beb6a1ed4f870b29b9ea158fec3906fc",
+    "width": 1200,
+    "height": 400,
+    "file": "coloop.png",
+    "source_page_url": "https://www.coloop.ai/",
+    "source_url": "https://www.coloop.ai/logo.png"
+  }
+}

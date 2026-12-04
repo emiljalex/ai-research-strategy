@@ -1,0 +1,286 @@
+{
+  "tool_id": "versive",
+  "name": "Versive",
+  "description": "Research platform combining real-participant AI interviews, surveys, usability tasks and separately identified synthetic tests.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "ISO currency",
+    "Monthly billing amount",
+    "Exact realtime-voice credit wording",
+    "Independent synthetic-test validity and calibration",
+    "Retention and residency"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.versive.co",
+  "identity_sources": [
+    "ainative-versive-home",
+    "ainative-versive-pricing"
+  ],
+  "description_sources": [
+    "ainative-versive-home"
+  ],
+  "product_status_sources": [
+    "ainative-versive-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "research_suite",
+    "surveys",
+    "synthetic_research",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Adaptive multilingual interviews with human participants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-home"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "REST API and webhooks for custom workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-integrations"
+      ]
+    },
+    {
+      "capability_id": "card_sorting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Card sorting in research studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-home"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Workspace assistant queries and analyzes results.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-assistant"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Assistant can export study responses to CSV.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-assistant"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Assistant-based study creation and results access.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-mcp"
+      ]
+    },
+    {
+      "capability_id": "mixed_methods",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI-moderated, quantitative and usability tasks in a single study.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-home"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Respondent panel recruitment with separate billing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-pricing"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Branching and over 20 question types.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-home"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI personas test concepts and interfaces.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-home"
+      ]
+    },
+    {
+      "capability_id": "tree_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Tree testing in research studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-home"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Figma prototype and website tasks with follow-up questions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-versive-integrations"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Prototype link or Figma plugin.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-versive-integrations"
+      ],
+      "name": "Figma"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "export",
+      "scope_notes": "Requires Versive and Atlassian MCP connected to the same assistant.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-versive-integrations"
+      ],
+      "name": "Jira"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-versive-mcp"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-versive-pricing"
+      ],
+      "name": "Respondent"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Completion notifications.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-versive-integrations"
+      ],
+      "name": "Slack"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Free tier excludes AI-moderated interviews and synthetic tests.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-versive-pricing"
+      ]
+    },
+    {
+      "description": "Study pauses when allowance is exhausted; unused allowance resets.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-versive-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply people or buy recruitment separately for human research.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-versive-pricing"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "versive--logo-a91459242a9f",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "a91459242a9fe6c35241784fa263a6180e4e922b90f76401f4a9b40cd1d961a6",
+    "width": 110,
+    "height": 32,
+    "file": "versive.svg",
+    "source_page_url": "https://www.versive.co",
+    "source_url": "https://www.versive.co"
+  }
+}

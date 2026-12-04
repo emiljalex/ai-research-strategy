@@ -1,0 +1,300 @@
+{
+  "tool_id": "neurons-ai",
+  "name": "Neurons AI",
+  "description": "Predictive image and video evaluation with attention metrics, benchmark comparisons and AI recommendations.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Reference label Neurons Predict maps to current Neurons AI documentation; exact rename date unverified.",
+    "Verify model validation by audience, subscription quotas and security terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.neuronsinc.com/neurons-ai",
+  "identity_sources": [
+    "r2-behavior-neurons-ai-first-prediction"
+  ],
+  "description_sources": [
+    "r2-behavior-neurons-ai-first-prediction"
+  ],
+  "product_status_sources": [
+    "r2-behavior-neurons-ai-first-prediction"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "benchmarking",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Neurons AI Benchmarks. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-neurons-ai-first-prediction"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Raw Results. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-neurons-ai-downloads"
+      ]
+    },
+    {
+      "capability_id": "predictive_attention",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Predictive image/video metrics, not new participant eye tracking.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Presentation Results. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-neurons-ai-downloads"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "neurons-ai--areas-of-interest",
+      "name": "Areas of Interest (AOIs)",
+      "description": "Detects branded elements for researcher review.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-first-prediction"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--benchmarks",
+      "name": "Neurons AI Benchmarks",
+      "description": "Compares metrics against reference collections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-first-prediction"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--cognitive-demand",
+      "name": "Cognitive Demand Heatmap",
+      "description": "Maps predicted processing complexity.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--compare",
+      "name": "Compare",
+      "description": "Compares predictions across up to six images.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-first-prediction"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--end-attention",
+      "name": "End Attention map",
+      "description": "Predicts attention during the final two seconds.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--engagement",
+      "name": "Engagement Heatmap",
+      "description": "Maps predicted engagement.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--impact-score",
+      "name": "Neurons Impact Score (NIS)",
+      "description": "Combines model metrics into a vendor-defined predictive score.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-first-prediction"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--insights",
+      "name": "AI Insights & Recommendations",
+      "description": "Suggests improvements from asset predictions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-first-prediction"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--memory",
+      "name": "Memory Heatmap",
+      "description": "Maps predicted memorability.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--percentage-seen",
+      "parent_feature_id": "neurons-ai--total-attention",
+      "name": "Percentage Seen",
+      "description": "Predicts share of viewers noticing an image area.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--presentation-results",
+      "name": "Presentation Results",
+      "description": "Exports editable presentation results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-downloads"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--raw-results",
+      "name": "Raw Results",
+      "description": "Exports score and area metrics with optional asset images.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-downloads"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--start-attention",
+      "name": "Start Attention map",
+      "description": "Predicts attention during the first two seconds.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--time-spent",
+      "parent_feature_id": "neurons-ai--total-attention",
+      "name": "Time Spent",
+      "description": "Predicts image-area viewing time during five-second exposure.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    },
+    {
+      "feature_id": "neurons-ai--total-attention",
+      "name": "Total Attention map",
+      "description": "Predicts overall visual attention.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Time Spent and Percentage Seen are image-only metrics; video metrics use different availability conditions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-aoi-metrics"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Upload creative assets, confirm detected objectives and review suggested areas of interest.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-neurons-ai-first-prediction"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "neurons-ai--favicon-b11437cee619",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "b11437cee619d2040efdb7e8a5b7a67b12cdf698a53b75c68d7af26d0bc0660a",
+    "width": 256,
+    "height": 256,
+    "file": "neurons-ai.png",
+    "source_page_url": "https://www.neuronsinc.com/neurons-ai",
+    "source_url": "https://cdn.prod.website-files.com/6246d2921358dd41407dc44a/62fdfc5bae05caf42b78c4ce_web.png"
+  }
+}

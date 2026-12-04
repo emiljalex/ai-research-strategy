@@ -1,0 +1,11 @@
+{
+  "status": "synthetic",
+  "question": "Should we prioritize a tracking dashboard?",
+  "join_limit": "Stage and region are shared context. No person-level joins were verified.",
+  "records": [
+    {"id":"interview","kind":"Interview","source":"Interview 04","title":"The status says pending","observation":"A participant in Region B cannot tell which document is needed while their request is pending.","limit":"One reported experience. The account does not establish how long verification took."},
+    {"id":"case","kind":"Support","source":"Case 17","title":"A request was reopened","observation":"A service case in Region B records a proof type that was rejected at verification.","limit":"Same region and stage as the interview. The two records cannot be linked to the same person."},
+    {"id":"sample","kind":"Operations","source":"Extract 03","title":"11 of 27 delayed cases stopped at verification","observation":"Within a sample restricted to delayed cases, eleven had a recorded hold at this stage.","limit":"The denominator excludes on-time cases. This sample cannot establish the overall probability of delay.","held":11,"denominator":27},
+    {"id":"policy","kind":"Policy","source":"Rule 02","title":"Contractors need a secondary check","observation":"The regional policy requires a second verification for contractor requests in Region B.","limit":"A rule describes what should happen. It cannot explain an individual case without a matching event record."}
+  ]
+}

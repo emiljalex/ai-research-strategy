@@ -1,0 +1,740 @@
+{
+  "categories": {
+    "ai_evaluation": "AI evaluation",
+    "ai_infrastructure": "AI infrastructure",
+    "ai_moderation": "AI moderation",
+    "ai_observability": "AI observability",
+    "competitive_intelligence": "Competitive intelligence",
+    "enterprise_search": "Enterprise search",
+    "experimentation": "Experimentation",
+    "general_ai": "General-purpose AI",
+    "knowledge_management": "Knowledge management",
+    "literature_research": "Literature research",
+    "market_intelligence": "Market intelligence",
+    "open_source_research": "Open-source research infrastructure",
+    "product_analytics": "Behavioral and data analytics",
+    "product_discovery": "Product discovery and strategy",
+    "qualitative_analysis": "Qualitative analysis",
+    "recruitment": "Recruitment",
+    "research_automation": "Research automation",
+    "research_operations": "Research operations",
+    "research_repository": "Research repositories",
+    "research_suite": "Research suites",
+    "surveys": "Surveys and quantitative research",
+    "synthetic_research": "Synthetic research",
+    "transcription": "Transcription and meeting intelligence",
+    "usability_testing": "Evaluative research",
+    "voice_of_customer": "Voice of customer"
+  },
+  "capabilities": {
+    "access_control": {
+      "name": "Access control",
+      "parent_capability_id": "domain_govern",
+      "node_type": "task",
+      "sort_order": 804,
+      "description": "Control authorized access to research data."
+    },
+    "accessibility_evaluation": {
+      "name": "Accessibility evaluation",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 314,
+      "description": "Identify accessibility issues through automated or manual evaluation; no automatic compliance conclusion."
+    },
+    "agent_simulation": {
+      "name": "Agent simulation",
+      "parent_capability_id": "domain_simulate",
+      "node_type": "task",
+      "sort_order": 903,
+      "description": "Model interactions among computational agents or personas."
+    },
+    "ai_context_preparation": {
+      "name": "AI context preparation",
+      "parent_capability_id": "domain_knowledge",
+      "node_type": "task",
+      "sort_order": 509,
+      "description": "Prepare and scope evidence for retrieval or model use."
+    },
+    "ai_moderation": {
+      "name": "AI moderation",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 302,
+      "description": "Use AI to conduct adaptive questioning with real participants."
+    },
+    "ai_product_evaluation": {
+      "name": "AI product evaluation",
+      "parent_capability_id": "domain_ai_evaluate",
+      "node_type": "task",
+      "sort_order": 1002,
+      "description": "Evaluate AI application behavior against explicit tasks or criteria."
+    },
+    "ai_readiness": {
+      "name": "AI readiness assessment",
+      "parent_capability_id": "domain_ai_evaluate",
+      "node_type": "task",
+      "sort_order": 1006,
+      "description": "Assess organizational capacity, process or data readiness for AI."
+    },
+    "api_extensibility": {
+      "name": "API extensibility",
+      "parent_capability_id": "domain_orchestrate",
+      "node_type": "task",
+      "sort_order": 1102,
+      "description": "Programmatically access or extend documented product functions."
+    },
+    "behavioral_analytics": {
+      "name": "Behavioral analytics",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 311,
+      "description": "Analyze instrumented behavior, events or sessions."
+    },
+    "benchmarking": {
+      "name": "Benchmark evaluation",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 319,
+      "description": "Compare results over time, products or reference measures with comparable methods."
+    },
+    "card_sorting": {
+      "name": "Card sorting",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 309,
+      "description": "Collect participant grouping of information items."
+    },
+    "clips_highlights": {
+      "name": "Clips and highlights",
+      "parent_capability_id": "domain_communicate",
+      "node_type": "task",
+      "sort_order": 602,
+      "description": "Create shareable evidence clips or highlights."
+    },
+    "competitive_intelligence": {
+      "name": "Competitive intelligence",
+      "parent_capability_id": "domain_secondary",
+      "node_type": "task",
+      "sort_order": 104,
+      "description": "Monitor and synthesize competitor activity and positioning."
+    },
+    "concept_testing": {
+      "name": "Concept validation",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 308,
+      "description": "Gather evidence about proposed concepts or propositions."
+    },
+    "consent_management": {
+      "name": "Consent management",
+      "parent_capability_id": "domain_recruit",
+      "node_type": "task",
+      "sort_order": 206,
+      "description": "Collect or manage research consent."
+    },
+    "conversational_query": {
+      "name": "Conversational querying",
+      "parent_capability_id": "domain_knowledge",
+      "node_type": "task",
+      "sort_order": 503,
+      "description": "Ask natural-language questions of a defined corpus or data source."
+    },
+    "cross_study_synthesis": {
+      "name": "Cross-study synthesis",
+      "parent_capability_id": "domain_analyze",
+      "node_type": "task",
+      "sort_order": 407,
+      "description": "Synthesize evidence across distinct studies or research projects."
+    },
+    "data_export": {
+      "name": "Data export",
+      "parent_capability_id": "domain_knowledge",
+      "node_type": "task",
+      "sort_order": 507,
+      "description": "Extract data or evidence for use outside the tool."
+    },
+    "data_import": {
+      "name": "Data import",
+      "parent_capability_id": "domain_knowledge",
+      "node_type": "task",
+      "sort_order": 506,
+      "description": "Bring external evidence into a tool."
+    },
+    "decision_support": {
+      "name": "Organizational decision support",
+      "parent_capability_id": "domain_decide",
+      "node_type": "task",
+      "sort_order": 704,
+      "description": "Support an explicit decision with retrievable evidence and context."
+    },
+    "diary_studies": {
+      "name": "Diary studies",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 304,
+      "description": "Collect longitudinal participant entries or media."
+    },
+    "domain_ai_evaluate": {
+      "name": "AI experience and evaluation",
+      "node_type": "domain",
+      "sort_order": 1000,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_analyze": {
+      "name": "Analysis and synthesis",
+      "node_type": "domain",
+      "sort_order": 400,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_collect": {
+      "name": "Evidence collection",
+      "node_type": "domain",
+      "sort_order": 300,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_communicate": {
+      "name": "Communication and sharing",
+      "node_type": "domain",
+      "sort_order": 600,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_decide": {
+      "name": "Strategy and decisions",
+      "node_type": "domain",
+      "sort_order": 700,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_govern": {
+      "name": "Governance and quality",
+      "node_type": "domain",
+      "sort_order": 800,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_knowledge": {
+      "name": "Research knowledge",
+      "node_type": "domain",
+      "sort_order": 500,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_orchestrate": {
+      "name": "Workflow infrastructure",
+      "node_type": "domain",
+      "sort_order": 1100,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_plan": {
+      "name": "Research planning",
+      "node_type": "domain",
+      "sort_order": 0,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_recruit": {
+      "name": "Participants and operations",
+      "node_type": "domain",
+      "sort_order": 200,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_secondary": {
+      "name": "Secondary research",
+      "node_type": "domain",
+      "sort_order": 100,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "domain_simulate": {
+      "name": "Simulation",
+      "node_type": "domain",
+      "sort_order": 900,
+      "description": "Grouping of related research tasks, not a linear prerequisite."
+    },
+    "ethnography": {
+      "name": "Ethnographic and field research",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 305,
+      "description": "Support contextual observation or field-data collection."
+    },
+    "evidence_review": {
+      "name": "Evidence review",
+      "parent_capability_id": "domain_govern",
+      "node_type": "task",
+      "sort_order": 805,
+      "description": "Review generated or extracted output against original source material."
+    },
+    "evidence_search": {
+      "name": "Evidence retrieval",
+      "parent_capability_id": "domain_knowledge",
+      "node_type": "task",
+      "sort_order": 502,
+      "description": "Find relevant records, excerpts or research evidence."
+    },
+    "experimentation": {
+      "name": "Experimentation",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 312,
+      "description": "Run and evaluate controlled product experiments."
+    },
+    "facial_expression_analysis": {
+      "name": "Facial-expression analysis",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 322,
+      "description": "Analyze observed facial signals; internal emotion is not directly established."
+    },
+    "feature_extraction": {
+      "name": "Structured feature extraction",
+      "parent_capability_id": "domain_knowledge",
+      "node_type": "task",
+      "sort_order": 508,
+      "description": "Extract defined attributes from documents or datasets."
+    },
+    "focus_groups": {
+      "name": "Focus groups",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 303,
+      "description": "Support interactive group discussion involving multiple participants."
+    },
+    "form_analytics": {
+      "name": "Form analytics",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 320,
+      "description": "Analyze response paths, abandonment and completion of forms."
+    },
+    "guide_creation": {
+      "name": "Interview guide development",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 7,
+      "description": "Draft or refine interview guides and prompts."
+    },
+    "heuristic_evaluation": {
+      "name": "Heuristic evaluation",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 313,
+      "description": "Inspect an experience against explicit usability heuristics; separate from participant observation."
+    },
+    "human_ai_interaction": {
+      "name": "Human-AI interaction",
+      "parent_capability_id": "domain_ai_evaluate",
+      "node_type": "task",
+      "sort_order": 1001,
+      "description": "Study actual human use or instrumented interaction with AI experiences."
+    },
+    "human_interviews": {
+      "name": "Human interviews",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 301,
+      "description": "Support interviews conducted by a human researcher."
+    },
+    "hypothesis_development": {
+      "name": "Hypothesis development",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 3,
+      "description": "Develop explicit hypotheses or assumptions to investigate."
+    },
+    "impact_measurement": {
+      "name": "Research impact measurement",
+      "parent_capability_id": "domain_decide",
+      "node_type": "task",
+      "sort_order": 705,
+      "description": "Track evidence use, decisions or resulting outcomes over time."
+    },
+    "incentives": {
+      "name": "Incentives",
+      "parent_capability_id": "domain_recruit",
+      "node_type": "task",
+      "sort_order": 205,
+      "description": "Administer participant compensation."
+    },
+    "journey_mapping": {
+      "name": "Journey mapping",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 10,
+      "description": "Represent steps, touchpoints and evidence in a user journey."
+    },
+    "knowledge_graph": {
+      "name": "Knowledge graph",
+      "parent_capability_id": "domain_knowledge",
+      "node_type": "task",
+      "sort_order": 505,
+      "description": "Represent relationships among research, customer or business entities."
+    },
+    "literature_review": {
+      "name": "Literature review",
+      "parent_capability_id": "domain_secondary",
+      "node_type": "task",
+      "sort_order": 102,
+      "description": "Extract and synthesize findings across scholarly sources."
+    },
+    "literature_search": {
+      "name": "Literature search",
+      "parent_capability_id": "domain_secondary",
+      "node_type": "task",
+      "sort_order": 101,
+      "description": "Find relevant scholarly publications."
+    },
+    "market_intelligence": {
+      "name": "Market intelligence",
+      "parent_capability_id": "domain_secondary",
+      "node_type": "task",
+      "sort_order": 103,
+      "description": "Investigate markets, companies, trends or audiences from external evidence."
+    },
+    "mcp_support": {
+      "name": "MCP interoperability",
+      "parent_capability_id": "domain_orchestrate",
+      "node_type": "task",
+      "sort_order": 1103,
+      "description": "Provide or consume documented Model Context Protocol interfaces."
+    },
+    "methodology_selection": {
+      "name": "Method selection",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 4,
+      "description": "Choose methods appropriate to the question and constraints."
+    },
+    "mixed_methods": {
+      "name": "Mixed-method synthesis",
+      "parent_capability_id": "domain_analyze",
+      "node_type": "task",
+      "sort_order": 406,
+      "description": "Connect qualitative and quantitative findings in an analysis."
+    },
+    "model_evaluation": {
+      "name": "Model evaluation",
+      "parent_capability_id": "domain_ai_evaluate",
+      "node_type": "task",
+      "sort_order": 1003,
+      "description": "Evaluate model outputs against tests, datasets or evaluators."
+    },
+    "observed_eye_tracking": {
+      "name": "Observed eye tracking",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 321,
+      "description": "Measure gaze from human participants, distinct from image-based prediction."
+    },
+    "observed_heatmaps": {
+      "name": "Observed interaction heatmaps",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 315,
+      "description": "Aggregate recorded clicks, scrolling or related participant interaction."
+    },
+    "opportunity_identification": {
+      "name": "Opportunity identification",
+      "parent_capability_id": "domain_decide",
+      "node_type": "task",
+      "sort_order": 701,
+      "description": "Surface potential opportunities supported by evidence."
+    },
+    "participant_fraud_detection": {
+      "name": "Participant fraud detection",
+      "parent_capability_id": "domain_recruit",
+      "node_type": "task",
+      "sort_order": 207,
+      "description": "Flag or prevent suspected fraudulent participation or responses."
+    },
+    "participant_management": {
+      "name": "Participant management",
+      "parent_capability_id": "domain_recruit",
+      "node_type": "task",
+      "sort_order": 203,
+      "description": "Maintain participant records and research-contact history."
+    },
+    "participant_recruitment": {
+      "name": "Participant recruitment",
+      "parent_capability_id": "domain_recruit",
+      "node_type": "task",
+      "sort_order": 201,
+      "description": "Source or supply real participants for research."
+    },
+    "participant_screening": {
+      "name": "Screening",
+      "parent_capability_id": "domain_recruit",
+      "node_type": "task",
+      "sort_order": 202,
+      "description": "Assess participant eligibility against explicit criteria."
+    },
+    "persona_development": {
+      "name": "Persona development",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 9,
+      "description": "Create or maintain persona descriptions; empirical and hypothetical personas must be distinguished."
+    },
+    "pii_redaction": {
+      "name": "PII redaction",
+      "parent_capability_id": "domain_govern",
+      "node_type": "task",
+      "sort_order": 803,
+      "description": "Remove or mask identifying information."
+    },
+    "predictive_attention": {
+      "name": "Predicted visual attention",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 316,
+      "description": "Estimate attention from a model; not observed behavior of the target audience."
+    },
+    "problem_framing": {
+      "name": "Problem framing",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 2,
+      "description": "Articulate the problem, decision and scope before collecting evidence."
+    },
+    "qualitative_coding": {
+      "name": "Qualitative coding",
+      "parent_capability_id": "domain_analyze",
+      "node_type": "task",
+      "sort_order": 403,
+      "description": "Apply or generate codes and tags on qualitative data."
+    },
+    "quality_assurance": {
+      "name": "Research quality assurance",
+      "parent_capability_id": "domain_govern",
+      "node_type": "task",
+      "sort_order": 802,
+      "description": "Detect or review problems in collection, data or analysis quality."
+    },
+    "quantitative_analysis": {
+      "name": "Quantitative analysis",
+      "parent_capability_id": "domain_analyze",
+      "node_type": "task",
+      "sort_order": 405,
+      "description": "Calculate statistics, models or quantitative summaries."
+    },
+    "red_teaming": {
+      "name": "AI red teaming",
+      "parent_capability_id": "domain_ai_evaluate",
+      "node_type": "task",
+      "sort_order": 1004,
+      "description": "Probe AI systems for safety, security or failure behavior."
+    },
+    "reporting": {
+      "name": "Research reporting",
+      "parent_capability_id": "domain_communicate",
+      "node_type": "task",
+      "sort_order": 601,
+      "description": "Generate or assemble research reports or dashboards."
+    },
+    "requirements_synthesis": {
+      "name": "Requirements synthesis",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 12,
+      "description": "Translate research and product context into requirements with explicit assumptions."
+    },
+    "research_democratization": {
+      "name": "Research democratization",
+      "parent_capability_id": "domain_decide",
+      "node_type": "task",
+      "sort_order": 706,
+      "description": "Enable non-specialists to undertake or access governed research work."
+    },
+    "research_governance": {
+      "name": "Research governance",
+      "parent_capability_id": "domain_govern",
+      "node_type": "task",
+      "sort_order": 801,
+      "description": "Apply research policy, approval or methodological controls."
+    },
+    "research_prioritization": {
+      "name": "Research prioritization",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 5,
+      "description": "Prioritize research questions and effort across a program."
+    },
+    "research_repository": {
+      "name": "Research repository",
+      "parent_capability_id": "domain_knowledge",
+      "node_type": "task",
+      "sort_order": 501,
+      "description": "Store and organize research material for institutional reuse."
+    },
+    "research_strategy": {
+      "name": "Research strategy",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 1,
+      "description": "Define a program of research aligned to organizational decisions."
+    },
+    "roadmap_linking": {
+      "name": "Roadmap connection",
+      "parent_capability_id": "domain_decide",
+      "node_type": "task",
+      "sort_order": 703,
+      "description": "Connect evidence or findings to product plans and delivery items."
+    },
+    "scheduling": {
+      "name": "Scheduling",
+      "parent_capability_id": "domain_recruit",
+      "node_type": "task",
+      "sort_order": 204,
+      "description": "Coordinate study sessions and calendars."
+    },
+    "search_log_analysis": {
+      "name": "Search-log analysis",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 318,
+      "description": "Analyze recorded search queries and outcomes."
+    },
+    "sentiment_analysis": {
+      "name": "Sentiment analysis",
+      "parent_capability_id": "domain_analyze",
+      "node_type": "task",
+      "sort_order": 409,
+      "description": "Assign sentiment or emotional labels to research data."
+    },
+    "session_replay": {
+      "name": "Session replay",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 317,
+      "description": "Record and review actual user interactions."
+    },
+    "simulated_research": {
+      "name": "Simulated research",
+      "parent_capability_id": "domain_simulate",
+      "node_type": "task",
+      "sort_order": 902,
+      "description": "Use generated behavior or responses to explore a research scenario."
+    },
+    "social_listening": {
+      "name": "Social listening",
+      "parent_capability_id": "domain_secondary",
+      "node_type": "task",
+      "sort_order": 105,
+      "description": "Analyze public community or social conversations for research questions."
+    },
+    "source_traceability": {
+      "name": "Source traceability",
+      "parent_capability_id": "domain_knowledge",
+      "node_type": "task",
+      "sort_order": 504,
+      "description": "Link an output to identifiable underlying evidence."
+    },
+    "stakeholder_collaboration": {
+      "name": "Stakeholder collaboration",
+      "parent_capability_id": "domain_communicate",
+      "node_type": "task",
+      "sort_order": 603,
+      "description": "Share, comment or collaborate on research material."
+    },
+    "storytelling": {
+      "name": "Research storytelling",
+      "parent_capability_id": "domain_communicate",
+      "node_type": "task",
+      "sort_order": 604,
+      "description": "Structure a narrative or presentation from research evidence."
+    },
+    "strategic_prioritization": {
+      "name": "Strategic prioritization",
+      "parent_capability_id": "domain_decide",
+      "node_type": "task",
+      "sort_order": 702,
+      "description": "Compare opportunities against explicit decision criteria."
+    },
+    "study_design": {
+      "name": "Study design",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 6,
+      "description": "Specify a study, sampling logic and protocol."
+    },
+    "survey_creation": {
+      "name": "Survey development",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 8,
+      "description": "Create survey questions, logic or response options."
+    },
+    "surveys": {
+      "name": "Surveys",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 306,
+      "description": "Distribute structured questions and collect real responses."
+    },
+    "synthetic_participants": {
+      "name": "Synthetic respondents",
+      "parent_capability_id": "domain_simulate",
+      "node_type": "task",
+      "sort_order": 901,
+      "description": "Generate simulated responses representing an intended audience."
+    },
+    "task_analysis": {
+      "name": "Task analysis",
+      "parent_capability_id": "domain_plan",
+      "node_type": "task",
+      "sort_order": 11,
+      "description": "Describe tasks, goals, actions and contextual dependencies."
+    },
+    "thematic_analysis": {
+      "name": "Thematic analysis",
+      "parent_capability_id": "domain_analyze",
+      "node_type": "task",
+      "sort_order": 404,
+      "description": "Develop themes from qualitative evidence."
+    },
+    "transcription": {
+      "name": "Transcription",
+      "parent_capability_id": "domain_analyze",
+      "node_type": "task",
+      "sort_order": 401,
+      "description": "Convert speech recordings into text."
+    },
+    "translation": {
+      "name": "Translation",
+      "parent_capability_id": "domain_analyze",
+      "node_type": "task",
+      "sort_order": 402,
+      "description": "Translate research inputs or outputs across languages."
+    },
+    "tree_testing": {
+      "name": "Tree testing",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 310,
+      "description": "Evaluate navigation through an information hierarchy."
+    },
+    "triangulation": {
+      "name": "Evidence triangulation",
+      "parent_capability_id": "domain_analyze",
+      "node_type": "task",
+      "sort_order": 408,
+      "description": "Explicitly compare agreement, contradiction and context across sources or methods."
+    },
+    "trust_adoption": {
+      "name": "Trust and adoption assessment",
+      "parent_capability_id": "domain_ai_evaluate",
+      "node_type": "task",
+      "sort_order": 1005,
+      "description": "Assess human trust, reliance, acceptance or adoption of AI."
+    },
+    "usability_testing": {
+      "name": "Usability testing",
+      "parent_capability_id": "domain_collect",
+      "node_type": "task",
+      "sort_order": 307,
+      "description": "Collect observed task performance and evaluation of a product experience."
+    },
+    "workflow_automation": {
+      "name": "Workflow automation",
+      "parent_capability_id": "domain_orchestrate",
+      "node_type": "task",
+      "sort_order": 1101,
+      "description": "Coordinate repeatable research or evidence workflows."
+    }
+  }
+}

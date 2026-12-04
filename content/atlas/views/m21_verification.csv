@@ -1,0 +1,246 @@
+tool_id,name,product_status,research_level,source_records,official_source_urls,opened_official_urls,capabilities,pricing,integrations,prerequisites,limitations,governance
+aaru,Aaru,active,profiled,2,2,1,recorded,unknown,unknown,recorded,recorded,recorded
+affectiva,Affectiva,active,profiled,2,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+aha-discovery,Aha! Discovery,active,profiled,1,1,0,recorded,recorded,recorded,recorded,unknown,unknown
+airops,AirOps,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+airparser,Airparser,active,profiled,2,2,2,recorded,unknown,recorded,recorded,recorded,unknown
+alchemer,Alchemer,active,profiled,3,3,0,recorded,recorded,unknown,unknown,recorded,unknown
+alphasense,AlphaSense,active,profiled,3,3,0,recorded,recorded,recorded,unknown,recorded,unknown
+amplitude,Amplitude,active,profiled,2,2,0,recorded,recorded,unknown,recorded,recorded,recorded
+answerthis,AnswerThis,active,profiled,3,2,0,recorded,recorded,recorded,recorded,recorded,unknown
+anypicker,AnyPicker,unknown,discovered,1,1,0,recorded,unknown,unknown,unknown,recorded,unknown
+applitools,Applitools,active,profiled,6,6,6,recorded,unknown,recorded,recorded,recorded,unknown
+argilla,Argilla,active,profiled,2,2,0,recorded,recorded,recorded,recorded,recorded,unknown
+arize-phoenix,Arize Phoenix,active,profiled,3,3,1,recorded,recorded,recorded,recorded,recorded,unknown
+ask-rally,Ask Rally,active,profiled,3,3,2,recorded,recorded,recorded,recorded,recorded,recorded
+askable,Askable,active,in_depth,13,11,9,recorded,recorded,recorded,recorded,recorded,recorded
+atlas-ti,ATLAS.ti,active,profiled,5,5,0,recorded,recorded,unknown,recorded,recorded,recorded
+atlassian-rovo,Atlassian Rovo,active,profiled,1,1,0,recorded,recorded,unknown,recorded,recorded,unknown
+attention-insight,Attention Insight,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+aurelius,Aurelius,active,in_depth,6,6,6,recorded,recorded,recorded,recorded,recorded,recorded
+axe-devtools,axe DevTools,active,profiled,3,3,3,recorded,unknown,unknown,recorded,recorded,unknown
+baseplate,Baseplate (LLM backend),unknown,discovered,2,2,0,recorded,unknown,unknown,recorded,recorded,unknown
+behavly,Behavly,active,profiled,1,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+blok,Blok,unknown,discovered,1,0,0,unknown,unknown,unknown,unknown,unknown,unknown
+bolt-intelligence,Bolt Intelligence,active,profiled,9,7,5,recorded,unknown,unknown,recorded,recorded,recorded
+boltchatai,BoltChatAI,discontinued,discovered,2,1,1,unknown,unknown,unknown,unknown,unknown,unknown
+braintrust,Braintrust,active,in_depth,6,6,2,recorded,recorded,recorded,recorded,recorded,recorded
+browse-ai,Browse AI,active,profiled,2,2,2,recorded,unknown,recorded,recorded,recorded,unknown
+canny,Canny,active,profiled,2,2,0,recorded,unknown,recorded,unknown,unknown,unknown
+cbinsights,CB Insights,active,profiled,1,1,0,recorded,unknown,unknown,unknown,unknown,unknown
+chatgpt,ChatGPT,active,in_depth,9,8,6,recorded,recorded,recorded,recorded,recorded,recorded
+chattermill,Chattermill,active,profiled,4,4,1,recorded,unknown,recorded,recorded,recorded,recorded
+chattydocs,ChattyDocs,active,profiled,3,3,3,recorded,recorded,recorded,recorded,recorded,unknown
+claude,Claude,active,in_depth,8,7,6,recorded,recorded,recorded,recorded,recorded,recorded
+clickup,ClickUp,active,profiled,1,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+coefficient,Coefficient,active,profiled,1,1,1,recorded,unknown,recorded,recorded,recorded,unknown
+coframe,Coframe,active,profiled,1,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+coloop,CoLoop,active,profiled,3,3,3,recorded,recorded,unknown,recorded,recorded,recorded
+condens,Condens,active,in_depth,8,7,5,recorded,recorded,recorded,recorded,recorded,recorded
+confident-ai,Confident AI,active,profiled,2,2,1,recorded,recorded,unknown,recorded,recorded,recorded
+connected-papers,Connected Papers,active,profiled,1,1,0,recorded,recorded,unknown,recorded,recorded,unknown
+consensus,Consensus,active,in_depth,9,8,8,recorded,recorded,recorded,recorded,recorded,recorded
+contentsquare,Contentsquare,active,profiled,2,2,1,recorded,unknown,unknown,recorded,recorded,unknown
+conveo,Conveo,active,in_depth,8,7,6,recorded,recorded,recorded,recorded,recorded,recorded
+cookiy,Cookiy AI,active,profiled,2,2,1,recorded,unknown,recorded,recorded,recorded,unknown
+crayon,Crayon,active,profiled,1,1,0,recorded,unknown,unknown,unknown,unknown,unknown
+crazy-egg,Crazy Egg,active,profiled,2,2,2,recorded,unknown,unknown,recorded,unknown,unknown
+deepeval,DeepEval,active,profiled,2,2,0,recorded,recorded,recorded,recorded,recorded,unknown
+defog,Defog,active,profiled,2,2,2,recorded,unknown,recorded,recorded,recorded,unknown
+delve,Delve,active,profiled,3,3,0,recorded,recorded,unknown,recorded,recorded,unknown
+descript,Descript,active,profiled,1,1,1,recorded,unknown,unknown,unknown,recorded,unknown
+dify,Dify,active,profiled,3,3,0,recorded,recorded,recorded,recorded,recorded,unknown
+dig-one,Dig One,active,profiled,4,3,1,recorded,unknown,recorded,recorded,recorded,unknown
+discuss,Discuss,active,profiled,3,3,0,recorded,recorded,unknown,recorded,recorded,recorded
+dovetail,Dovetail,active,in_depth,10,9,5,recorded,recorded,recorded,recorded,recorded,recorded
+dscout,Dscout,active,in_depth,7,7,4,recorded,recorded,recorded,recorded,recorded,recorded
+dualo,Dualo,active,discovered,1,1,0,recorded,unknown,unknown,unknown,unknown,unknown
+electric-twin,Electric Twin,active,profiled,3,3,1,recorded,recorded,unknown,recorded,recorded,recorded
+elicit,Elicit,active,in_depth,12,11,10,recorded,recorded,recorded,recorded,recorded,recorded
+enjoyhq,EnjoyHQ,unknown,profiled,8,8,2,recorded,unknown,recorded,recorded,recorded,recorded
+enterpret,Enterpret,active,profiled,5,5,3,recorded,unknown,recorded,recorded,recorded,recorded
+essense,Essense.io,acquired,discovered,1,1,1,unknown,unknown,unknown,unknown,unknown,unknown
+ethos,EthOS,active,profiled,2,2,0,recorded,unknown,unknown,recorded,recorded,unknown
+evidenza,Evidenza,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+eyequant,EyeQuant,active,profiled,3,3,3,recorded,recorded,recorded,recorded,recorded,unknown
+fastuna,Fastuna,active,profiled,2,2,0,recorded,recorded,unknown,unknown,unknown,unknown
+fibery,Fibery,active,profiled,1,1,0,recorded,unknown,recorded,recorded,unknown,recorded
+figjam,FigJam,active,profiled,4,4,1,recorded,recorded,unknown,recorded,recorded,unknown
+fillout,Fillout,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+fireflies,Fireflies.ai,active,profiled,6,6,3,recorded,recorded,recorded,unknown,recorded,recorded
+flowise,Flowise,discontinued,discovered,3,3,1,unknown,unknown,unknown,unknown,recorded,unknown
+flowpoint,Flowpoint,active,profiled,2,2,2,recorded,recorded,unknown,recorded,recorded,recorded
+forsta,Forsta Research HX,active,profiled,3,3,0,recorded,unknown,unknown,unknown,unknown,unknown
+fuel-cycle,Fuel Cycle,active,profiled,2,2,1,recorded,unknown,recorded,recorded,recorded,recorded
+fullstory,Fullstory,active,profiled,2,2,2,recorded,unknown,unknown,unknown,recorded,recorded
+gemini,Gemini,active,profiled,8,8,5,recorded,recorded,recorded,recorded,recorded,recorded
+notebooklm,Gemini Notebook (formerly NotebookLM),active,in_depth,9,9,8,recorded,recorded,recorded,recorded,recorded,recorded
+genagents,genagents,active,profiled,1,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+genei,Genei,active,profiled,3,3,3,recorded,recorded,unknown,recorded,recorded,unknown
+getwhy,GetWhy,active,profiled,11,10,6,recorded,recorded,unknown,recorded,recorded,recorded
+giskard,Giskard,active,profiled,2,2,1,recorded,recorded,unknown,recorded,recorded,recorded
+glaut,Glaut,active,profiled,2,2,1,recorded,unknown,recorded,recorded,recorded,recorded
+glean,Glean,active,profiled,4,4,4,recorded,recorded,recorded,recorded,recorded,recorded
+glimpse-trends,Glimpse (trend discovery),active,profiled,1,1,1,recorded,unknown,unknown,unknown,recorded,unknown
+google-analytics,Google Analytics,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+google-cloud-automl,Google Cloud AutoML,active,profiled,3,3,0,recorded,unknown,unknown,recorded,recorded,unknown
+google-forms,Google Forms,active,profiled,3,3,3,recorded,unknown,unknown,recorded,recorded,unknown
+grain,Grain,active,profiled,3,3,3,recorded,unknown,recorded,recorded,recorded,unknown
+granola,Granola,active,profiled,4,4,4,recorded,recorded,recorded,recorded,recorded,recorded
+great-question,Great Question,active,profiled,10,10,2,recorded,recorded,recorded,recorded,recorded,recorded
+gummysearch,GummySearch,winding_down,profiled,1,1,1,unknown,unknown,unknown,unknown,recorded,recorded
+guru,Guru,active,profiled,2,2,0,recorded,recorded,recorded,recorded,recorded,recorded
+heap,Heap,acquired,profiled,4,4,2,recorded,recorded,unknown,recorded,recorded,unknown
+hex,Hex,active,profiled,1,1,0,recorded,unknown,recorded,recorded,unknown,recorded
+hotjar,Hotjar,renamed,profiled,1,1,1,recorded,unknown,unknown,unknown,recorded,unknown
+humanish,humanish,active,profiled,1,1,0,recorded,unknown,unknown,recorded,recorded,recorded
+humanloop,Humanloop,winding_down,discovered,1,1,1,unknown,unknown,unknown,unknown,recorded,unknown
+inca,inca,active,profiled,3,3,3,recorded,recorded,recorded,recorded,recorded,recorded
+incling,incling,active,profiled,6,6,5,recorded,recorded,unknown,recorded,recorded,recorded
+indeemo,Indeemo,active,profiled,3,3,0,recorded,recorded,unknown,recorded,recorded,recorded
+inquisight,InquiSight,active,discovered,1,1,0,recorded,unknown,unknown,unknown,unknown,unknown
+insight7,Insight7,active,discovered,1,1,0,recorded,unknown,unknown,unknown,recorded,unknown
+inspect-ai,Inspect AI,active,profiled,4,4,1,recorded,recorded,unknown,recorded,recorded,unknown
+intellibase,Intellibase,unknown,discovered,1,1,1,unknown,unknown,unknown,unknown,unknown,unknown
+involve-me,involve.me,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+iris-ai,Iris.ai RSpace,active,profiled,2,2,0,recorded,unknown,unknown,recorded,recorded,unknown
+itracks,itracks,active,profiled,5,5,2,recorded,recorded,recorded,recorded,recorded,recorded
+jira-product-discovery,Jira Product Discovery,active,profiled,2,2,0,recorded,unknown,recorded,unknown,unknown,unknown
+jotform,Jotform,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+julius,Julius AI,active,profiled,1,1,0,recorded,recorded,recorded,recorded,unknown,unknown
+kameleoon,Kameleoon,active,profiled,3,3,3,recorded,unknown,unknown,recorded,recorded,recorded
+kapiche,Kapiche,active,profiled,2,2,0,recorded,recorded,unknown,unknown,unknown,unknown
+kardsort,kardSort,active,profiled,2,2,2,recorded,recorded,recorded,unknown,recorded,recorded
+keenious,Keenious,active,profiled,1,1,0,recorded,recorded,recorded,unknown,recorded,recorded
+klue,Klue,active,profiled,1,1,0,recorded,unknown,unknown,unknown,unknown,unknown
+knit,Knit,active,profiled,6,4,3,recorded,unknown,recorded,recorded,recorded,recorded
+kraftful,Kraftful,acquired,discovered,2,2,2,unknown,unknown,unknown,unknown,unknown,unknown
+label-studio,Label Studio,active,profiled,2,2,0,recorded,recorded,unknown,recorded,recorded,recorded
+langfuse,Langfuse,active,in_depth,6,5,5,recorded,recorded,recorded,recorded,recorded,recorded
+langsmith,LangSmith,active,in_depth,5,5,2,recorded,recorded,recorded,recorded,recorded,recorded
+lateral,Lateral,discontinued,discovered,1,1,0,unknown,unknown,unknown,unknown,recorded,unknown
+lexalytics,Lexalytics,active,profiled,3,3,3,recorded,recorded,unknown,recorded,recorded,unknown
+lifedata,LifeData,active,profiled,3,3,3,recorded,unknown,unknown,recorded,recorded,unknown
+listen-labs,Listen Labs,acquired,in_depth,18,16,10,recorded,recorded,recorded,recorded,recorded,recorded
+litmaps,Litmaps,active,profiled,1,1,1,recorded,recorded,unknown,recorded,recorded,unknown
+livesession,LiveSession,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,recorded
+lookback,Lookback,active,in_depth,11,10,6,recorded,recorded,recorded,recorded,recorded,recorded
+loom,Loom AI,active,profiled,2,2,1,recorded,unknown,recorded,recorded,recorded,recorded
+loop11,Loop11,active,profiled,3,3,2,recorded,unknown,unknown,recorded,recorded,unknown
+looppanel,Looppanel,active,in_depth,7,7,6,recorded,recorded,recorded,recorded,recorded,recorded
+lyssna,Lyssna,active,in_depth,6,6,4,recorded,recorded,recorded,recorded,recorded,recorded
+magai,Magai,active,profiled,3,3,3,recorded,recorded,unknown,recorded,recorded,recorded
+marvin,Marvin,active,in_depth,8,8,6,recorded,recorded,recorded,recorded,recorded,recorded
+maxqda,MAXQDA,active,profiled,4,4,0,recorded,recorded,unknown,recorded,recorded,recorded
+maze,Maze,active,in_depth,7,7,4,recorded,recorded,recorded,recorded,recorded,recorded
+mem,Mem,winding_down,profiled,4,4,4,recorded,recorded,unknown,unknown,recorded,unknown
+microsoft-365-copilot,Microsoft 365 Copilot,active,profiled,3,3,0,recorded,recorded,recorded,recorded,recorded,unknown
+miro,Miro,active,profiled,1,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+mixpanel,Mixpanel,active,profiled,1,1,1,recorded,recorded,unknown,recorded,unknown,unknown
+monkeylearn,MonkeyLearn,acquired,discovered,1,1,1,unknown,unknown,unknown,unknown,unknown,unknown
+mouseflow,Mouseflow,active,profiled,4,4,1,recorded,unknown,recorded,recorded,recorded,unknown
+n8n,n8n,active,profiled,3,3,0,recorded,recorded,unknown,recorded,recorded,unknown
+narrative-bi,Narrative BI,acquired,discovered,1,1,1,unknown,unknown,unknown,unknown,recorded,unknown
+neurons-ai,Neurons AI,active,profiled,3,3,3,recorded,unknown,unknown,recorded,recorded,unknown
+notably,Notably,unknown,discovered,1,1,1,unknown,unknown,unknown,unknown,unknown,unknown
+notion-ai,Notion AI,active,profiled,9,9,7,recorded,recorded,recorded,recorded,recorded,recorded
+nvivo,NVivo,active,profiled,3,2,1,recorded,recorded,unknown,recorded,recorded,recorded
+odaptos,Odaptos,active,profiled,3,3,2,recorded,recorded,unknown,recorded,recorded,unknown
+omniconvert-commander,Omniconvert Commander,active,profiled,3,3,3,recorded,unknown,unknown,recorded,recorded,unknown
+omniconvert-explore,Omniconvert Explore,active,profiled,3,3,3,recorded,unknown,recorded,recorded,recorded,recorded
+onyx,Onyx,active,in_depth,5,5,5,recorded,recorded,recorded,recorded,recorded,recorded
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,discovered,2,2,0,unknown,unknown,unknown,unknown,recorded,unknown
+openai-evals,OpenAI Evals open-source framework,active,profiled,3,3,0,recorded,recorded,unknown,recorded,recorded,unknown
+opinly,Opinly,active,profiled,3,3,3,recorded,unknown,recorded,recorded,recorded,unknown
+optimal-workshop,Optimal,active,profiled,3,3,0,recorded,recorded,recorded,recorded,recorded,recorded
+otter,Otter.ai,active,profiled,5,5,4,recorded,recorded,recorded,recorded,recorded,recorded
+outset,Outset,active,in_depth,11,8,7,recorded,recorded,recorded,recorded,recorded,recorded
+overheard,Overheard,active,discovered,1,0,0,recorded,unknown,unknown,unknown,unknown,unknown
+panoplai,Panoplai,active,profiled,2,2,1,recorded,unknown,unknown,recorded,recorded,unknown
+paperform,Paperform,active,profiled,2,2,2,recorded,unknown,recorded,recorded,recorded,unknown
+papertalk,PaperTalk.io,unknown,discovered,1,1,1,unknown,unknown,unknown,unknown,unknown,unknown
+parse,Parse.dev,unknown,discovered,1,0,0,unknown,unknown,unknown,unknown,recorded,unknown
+pendo,Pendo,active,profiled,1,1,1,recorded,recorded,unknown,recorded,unknown,unknown
+perplexity,Perplexity,active,in_depth,9,9,9,recorded,recorded,recorded,recorded,recorded,recorded
+personadeck,Personadeck,unknown,discovered,1,1,1,unknown,unknown,unknown,unknown,recorded,unknown
+perspective-ai,Perspective AI,active,in_depth,4,4,3,recorded,recorded,recorded,recorded,recorded,recorded
+posthog,PostHog,active,in_depth,4,4,4,recorded,recorded,recorded,recorded,recorded,recorded
+poth-labs,Poth Labs,active,profiled,2,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+productboard,Productboard,active,in_depth,5,5,5,recorded,recorded,recorded,recorded,recorded,recorded
+prolific,Prolific,active,in_depth,5,5,2,recorded,recorded,recorded,recorded,recorded,recorded
+promptfoo,Promptfoo,active,in_depth,4,4,3,recorded,recorded,recorded,recorded,recorded,recorded
+qoqo,QoQo,active,profiled,1,1,1,recorded,unknown,recorded,recorded,recorded,unknown
+quals-ai,Quals.ai,active,profiled,4,4,2,recorded,unknown,recorded,recorded,recorded,recorded
+qualtrics,Qualtrics,active,in_depth,10,9,9,recorded,recorded,recorded,recorded,recorded,recorded
+quantilope,quantilope,active,profiled,5,4,1,recorded,recorded,recorded,recorded,recorded,recorded
+questionpro,QuestionPro,active,profiled,2,2,0,recorded,recorded,unknown,unknown,unknown,unknown
+quirkos,Quirkos,active,profiled,4,4,0,recorded,recorded,unknown,recorded,recorded,recorded
+artificial-societies,Radiant by Artificial Societies,active,profiled,4,4,3,recorded,recorded,unknown,recorded,recorded,recorded
+ragas,Ragas,active,profiled,4,4,0,recorded,recorded,recorded,recorded,recorded,unknown
+read-ai,Read AI,active,profiled,3,3,2,recorded,recorded,recorded,recorded,recorded,recorded
+recollective,Recollective,active,in_depth,5,5,2,recorded,recorded,recorded,recorded,recorded,recorded
+remesh,Remesh,active,in_depth,6,4,2,recorded,recorded,recorded,recorded,recorded,recorded
+researchrabbit,ResearchRabbit,active,profiled,4,4,4,recorded,recorded,recorded,unknown,recorded,unknown
+respondent,Respondent,active,profiled,10,8,6,recorded,recorded,unknown,recorded,recorded,recorded
+roast-my-web,Roast My Web,active,profiled,1,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+rows,Rows,acquired,profiled,3,3,3,recorded,recorded,unknown,recorded,recorded,unknown
+sana-agents,Sana Agents,acquired,profiled,2,2,0,recorded,recorded,unknown,unknown,recorded,unknown
+academicid,SapienAI (AcademicID),active,profiled,4,4,4,recorded,unknown,recorded,recorded,recorded,unknown
+scholarcy,Scholarcy,active,profiled,2,2,0,recorded,recorded,recorded,recorded,recorded,unknown
+scispace,SciSpace,active,profiled,6,6,3,recorded,recorded,unknown,unknown,recorded,recorded
+scite,Scite,active,profiled,7,7,6,recorded,recorded,recorded,unknown,recorded,recorded
+sensible,Sensible,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+sheetai,SheetAI,active,profiled,1,1,1,recorded,unknown,recorded,recorded,recorded,unknown
+shrota-ai,Shrota AI,active,discovered,1,1,0,recorded,unknown,unknown,recorded,unknown,unknown
+simile,Simile,active,profiled,3,3,1,recorded,unknown,unknown,recorded,recorded,recorded
+smartlook,Smartlook,winding_down,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+speak-ai,Speak AI,active,profiled,3,3,3,recorded,unknown,recorded,recorded,recorded,unknown
+sprig,Sprig,active,profiled,3,3,3,recorded,recorded,recorded,recorded,recorded,recorded
+statista,Statista,active,profiled,1,1,0,recorded,unknown,unknown,unknown,recorded,unknown
+strella,Strella,active,in_depth,8,7,5,recorded,recorded,recorded,recorded,recorded,recorded
+surveylegend,SurveyLegend,active,profiled,2,2,2,recorded,unknown,unknown,unknown,recorded,unknown
+surveymonkey,SurveyMonkey,active,in_depth,9,8,8,recorded,recorded,recorded,recorded,recorded,recorded
+survicate,Survicate,active,profiled,3,3,0,recorded,recorded,unknown,recorded,recorded,unknown
+synthetic-humans,Synthetic Humans,active,discovered,1,1,0,recorded,unknown,unknown,unknown,unknown,unknown
+synthetic-users,Synthetic Users,active,in_depth,4,4,3,recorded,recorded,recorded,recorded,recorded,recorded
+syntheticusers-io,Synthetic Users (.io developer tool),active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+tableau,Tableau,active,profiled,2,2,0,recorded,unknown,unknown,recorded,recorded,unknown
+tavily,Tavily,acquired,profiled,6,6,6,recorded,recorded,unknown,recorded,recorded,recorded
+tellet,Tellet,active,in_depth,10,7,5,recorded,recorded,recorded,recorded,recorded,recorded
+testbirds,Testbirds,active,profiled,6,6,6,recorded,recorded,unknown,recorded,recorded,recorded
+tetra-insights,Tetra Insights,active,discovered,1,1,0,recorded,unknown,recorded,unknown,unknown,unknown
+thematic,Thematic,active,in_depth,4,4,3,recorded,recorded,recorded,recorded,recorded,recorded
+tldr-this,TLDR This,active,profiled,2,2,2,recorded,recorded,unknown,recorded,recorded,unknown
+tomat,Tomat,active,profiled,2,2,1,recorded,unknown,unknown,recorded,recorded,unknown
+trymata,Trymata,active,profiled,1,1,0,recorded,recorded,unknown,recorded,recorded,unknown
+typeform,Typeform,active,profiled,2,2,0,recorded,recorded,recorded,recorded,unknown,unknown
+unbounce,Unbounce,active,profiled,2,2,2,recorded,unknown,unknown,recorded,recorded,unknown
+undermind,Undermind,active,profiled,2,1,0,recorded,recorded,unknown,unknown,recorded,recorded
+upsiide,Upsiide,unknown,discovered,2,1,0,unknown,unknown,unknown,unknown,unknown,unknown
+useberry,Useberry,active,profiled,3,3,2,recorded,unknown,recorded,unknown,recorded,recorded
+user-evaluation,User Evaluation,active,profiled,5,5,5,recorded,recorded,unknown,recorded,recorded,recorded
+user-interviews,User Interviews,active,in_depth,9,8,4,recorded,recorded,recorded,recorded,recorded,recorded
+userbrain,Userbrain,active,profiled,2,2,1,recorded,recorded,recorded,unknown,recorded,unknown
+userdoc,Userdoc,active,profiled,1,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+userlytics,Userlytics,active,profiled,2,2,1,recorded,recorded,unknown,recorded,recorded,recorded
+userninjas,UserNinjas,active,profiled,3,3,0,recorded,recorded,recorded,recorded,recorded,recorded
+userology,Userology,active,profiled,2,2,1,recorded,recorded,unknown,recorded,recorded,recorded
+userpeek,UserPeek,unknown,discovered,1,0,0,unknown,unknown,unknown,unknown,unknown,unknown
+usertest-pro,UserTest Pro,active,discovered,1,1,0,recorded,unknown,unknown,unknown,unknown,unknown
+usertesting,UserTesting,active,in_depth,8,7,4,recorded,recorded,recorded,recorded,recorded,recorded
+userzoom,UserZoom,acquired,discovered,2,2,0,recorded,unknown,unknown,unknown,unknown,unknown
+uxia,Uxia,active,in_depth,4,4,2,recorded,recorded,recorded,recorded,recorded,recorded
+uxsniff,UXsniff,active,profiled,1,1,1,recorded,unknown,unknown,recorded,recorded,unknown
+uxtweak,UXtweak,active,discovered,1,1,0,unknown,unknown,recorded,unknown,recorded,unknown
+versive,Versive,active,in_depth,6,6,2,recorded,recorded,recorded,recorded,recorded,recorded
+viable,Viable (Ask Viable),unknown,discovered,1,1,1,unknown,unknown,unknown,unknown,unknown,unknown
+visualeyes,VisualEyes,discontinued,profiled,2,2,2,unknown,unknown,unknown,unknown,recorded,unknown
+voicepanel,Voicepanel,active,in_depth,9,8,7,recorded,recorded,recorded,recorded,recorded,recorded
+wave,WAVE,active,profiled,2,2,2,recorded,recorded,unknown,recorded,recorded,unknown
+webhound,Webhound,discontinued,profiled,4,4,0,recorded,recorded,unknown,recorded,recorded,unknown
+ween-ai,Ween.ai,unknown,discovered,1,1,1,unknown,unknown,unknown,unknown,unknown,unknown
+weave,Weights & Biases Weave,active,profiled,2,2,1,recorded,recorded,unknown,recorded,recorded,unknown
+vwo,Wingify (formerly VWO),renamed,profiled,3,3,3,recorded,unknown,unknown,recorded,recorded,unknown
+yasna,Yasna,active,profiled,3,3,2,recorded,recorded,recorded,recorded,recorded,recorded
+yazi,Yazi,active,profiled,4,4,2,recorded,recorded,recorded,recorded,recorded,recorded
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,profiled,2,2,1,recorded,recorded,unknown,recorded,recorded,unknown

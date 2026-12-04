@@ -1,0 +1,66 @@
+{
+  "tool_id": "flowise",
+  "name": "Flowise",
+  "description": "Legacy visual AI workflow builder whose official announcement states end of life and repository archival.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "discontinued",
+  "research_level": "discovered",
+  "ownership_notes": "Official announcement sets end of life at 2026-08-31; repository is archived and no longer accepts security reports.",
+  "verification_gaps": [
+    "Verify any surviving cloud service and migration terms independently before considering use."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://flowiseai.com",
+  "identity_sources": [
+    "knowledge-flowise-security",
+    "knowledge-flowise-sunset"
+  ],
+  "description_sources": [
+    "knowledge-flowise-sunset"
+  ],
+  "product_status_sources": [
+    "knowledge-flowise-sunset"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_infrastructure"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Announcement planned archival August 10; GitHub records archival August 13, 2026.",
+      "claim_status": "conflicting",
+      "sources": [
+        "knowledge-flowise-security"
+      ]
+    },
+    {
+      "description": "Vendor maintenance has ended; archived code and old pricing pages do not establish a supported current service.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-flowise-sunset"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "ai_infrastructure",
+  "mark": {
+    "asset_id": "flowise--logo-68419f147cb4",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "identity_notes": "Workday Flowise co-branded artwork. The catalog records end of life on 2026-08-31; this asset does not establish an active standalone offering.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "68419f147cb4f6ca5453a70a16607c222469f16e476d60b1a4cb07b4027dbb87",
+    "width": 384,
+    "height": 161,
+    "file": "flowise.webp",
+    "source_page_url": "https://flowiseai.com",
+    "source_url": "https://flowiseai.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fworkday-flowise-logo-white.e4a24a3b.png&w=384&q=75",
+    "dark_background": true
+  }
+}

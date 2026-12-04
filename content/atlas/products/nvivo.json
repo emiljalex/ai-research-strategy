@@ -1,0 +1,106 @@
+{
+  "tool_id": "nvivo",
+  "name": "NVivo",
+  "description": "Qualitative research product family combining NVivo Desktop with a separate NVivo AI Cloud environment for AURA-assisted coding, inquiry and analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current currency, regional pricing and additional-credit costs.",
+    "Reconcile legacy NVivo 15 AI Assistant documentation with AI Cloud.",
+    "Verify cloud export and migration formats."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://lumivero.com/products/nvivo/",
+  "identity_sources": [
+    "core-nvivo-ai-manual",
+    "core-nvivo-current-shop"
+  ],
+  "description_sources": [
+    "core-nvivo-current-shop"
+  ],
+  "product_status_sources": [
+    "core-nvivo-current-shop"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AURA suggests codes in AI Cloud.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-nvivo-current-shop"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AURA coding summaries in AI Cloud.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-nvivo-current-shop"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "unknown",
+      "delivery": "native",
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Legacy NVivo 15 assistant docs describe sentiment; current AI Cloud availability unverified.",
+      "claim_status": "conflicting",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-nvivo-ai-manual"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Desktop currently excludes AI Assistant. Earlier $250 assistant add-on is not verified in the current shop.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-nvivo-current-shop"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "AI Cloud requires internet access and a supported browser.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-nvivo-current-shop"
+      ]
+    }
+  ],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "nvivo--logo-bc9bae434b02",
+    "asset_type": "wordmark",
+    "branding_scope": "parent_brand",
+    "identity_notes": "Lumivero corporate branding; no NVivo-specific mark recovered.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "bc9bae434b020284cc94e161dcea082df72e82efb07662ee225aec44e96a6666",
+    "width": 500,
+    "height": 75,
+    "file": "nvivo.webp",
+    "source_page_url": "https://lumivero.com/products/nvivo/",
+    "source_url": "https://lumivero.com/wp-content/smush-webp/2026/04/lumivero-logo-full-color-rgb-.png.webp"
+  }
+}

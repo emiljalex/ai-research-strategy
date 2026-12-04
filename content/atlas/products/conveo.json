@@ -1,0 +1,575 @@
+{
+  "tool_id": "conveo",
+  "name": "Conveo",
+  "description": "AI-led video interview platform with recruitment, synthesis, a research library and syndicated research querying.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Independent emotion-recognition validity",
+    "Enterprise prices outside agency offer",
+    "Daily free question wording on Foundations page"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://conveo.ai",
+  "identity_sources": [
+    "ainative-conveo-product"
+  ],
+  "description_sources": [
+    "ainative-conveo-product"
+  ],
+  "product_status_sources": [
+    "ainative-conveo-product"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "research_repository",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Asynchronous video interviews with adaptive follow-ups.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Quote stitching. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Conversations tab. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Synthesis across current and uploaded historical studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Export options. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "diary_studies",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Repeated participant conversations for longitudinal experiences.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-conveo-agency"
+      ]
+    },
+    {
+      "capability_id": "ethnography",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Self-recorded shop-along activities.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-conveo-agency"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Conversations tab. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "focus_groups",
+      "coverage": "unsupported",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Explicitly excludes group interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-conveo-agency"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study assistant. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "MCP exposes research reading and authorized study actions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-conveo-mcp"
+      ]
+    },
+    {
+      "capability_id": "mixed_methods",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Surveys combined with AI probes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Recruitment options. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Maxdiff, TREND CHARTS. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo",
+        "r2-moderation-conveo-storylines"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: CHAPTERS REPORTS. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-storylines"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Searchable library of transcripts, quotes and themes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Findings link to underlying source data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Study assistant. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Quant questions. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Thematic analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Conveo StoryLines, CUSTOM CADENCE. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-conveo-storylines"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "conveo--ai-moderator",
+      "name": "AI moderator",
+      "description": "Conducts multilingual asynchronous voice and video interviews.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--chapters-reports",
+      "parent_feature_id": "conveo--storylines",
+      "name": "CHAPTERS REPORTS",
+      "description": "Synthesizes each completed wave into an evidence-backed digest.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-storylines"
+      ]
+    },
+    {
+      "feature_id": "conveo--click-through-charts",
+      "name": "Click-through charts",
+      "description": "Links summary statistics to source quotations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--conjoint-kano-turf",
+      "name": "Conjoint, Kano & Turf",
+      "description": "Plans trade-off and feature-prioritization research methods.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo"
+      ]
+    },
+    {
+      "feature_id": "conveo--conversations-tab",
+      "name": "Conversations tab",
+      "description": "Queries accumulated historical study evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--cross-study-synthesis",
+      "name": "Cross-study synthesis",
+      "description": "Surfaces shared patterns across multiple completed studies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--custom-cadence",
+      "parent_feature_id": "conveo--storylines",
+      "name": "CUSTOM CADENCE",
+      "description": "Schedules weekly, biweekly or monthly research waves.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-storylines"
+      ]
+    },
+    {
+      "feature_id": "conveo--export-options",
+      "name": "Export options",
+      "description": "Exports transcripts, tables, reels and insight cards.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--maxdiff",
+      "name": "Maxdiff",
+      "description": "Combines preference rankings with qualitative follow-ups.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo"
+      ]
+    },
+    {
+      "feature_id": "conveo--pricing-methods",
+      "name": "Gabor-Granger, Van Westendorp",
+      "description": "Plans structured pricing research methods.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo"
+      ]
+    },
+    {
+      "feature_id": "conveo--quant-questions",
+      "name": "Quant questions",
+      "description": "Collects single-select, multi-select and open-ended answers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--quote-stitching",
+      "name": "Quote stitching",
+      "description": "Assembles narrative reels from tagged quotations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--recruitment-options",
+      "name": "Recruitment options",
+      "description": "Supports panels, CSV lists, links and invitation channels.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--storylines",
+      "name": "Conveo StoryLines",
+      "description": "Runs recurring AI-moderated research programs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-storylines"
+      ]
+    },
+    {
+      "feature_id": "conveo--study-assistant",
+      "name": "Study assistant",
+      "description": "Generates study setup, quotas and question sequences.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--thematic-analysis",
+      "name": "Thematic analysis",
+      "description": "Clusters responses into patterns and themes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-product"
+      ]
+    },
+    {
+      "feature_id": "conveo--trend-charts",
+      "parent_feature_id": "conveo--storylines",
+      "name": "TREND CHARTS",
+      "description": "Connects tracked metrics with participant video evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-conveo-storylines"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "scope_notes": "OAuth study actions; API-key access is limited.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-conveo-mcp"
+      ],
+      "name": "MCP clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Viewer comments on quotes and custom participant domains are described as roadmap items.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-conveo-agency"
+      ]
+    },
+    {
+      "description": "No live researcher intervention in AI interviews; no product shipping for home-use studies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-conveo-agency"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Customer must add any special consent disclosures before launch.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-conveo-terms"
+      ]
+    },
+    {
+      "requirement": "B2B audiences may need self-recruitment.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-conveo-agency"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "conveo--logo-232381541ba9",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "232381541ba99e003fb61de4b1f58c4a301eda0432e50b38604bad359c5a1ff6",
+    "width": 160,
+    "height": 164,
+    "file": "conveo.webp",
+    "source_page_url": "https://conveo.ai",
+    "source_url": "https://assets.conveo.ai/assets/images/CgeHz7y9kMWYMJ74ezRizal5vvM.png"
+  }
+}

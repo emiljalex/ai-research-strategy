@@ -1,0 +1,161 @@
+{
+  "tool_id": "dify",
+  "name": "Dify",
+  "description": "Platform for building AI agents, workflows and retrieval-based applications from models, tools and knowledge sources.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify self-hosting license restrictions, deployment instructions, governance and model-provider data terms.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://dify.ai",
+  "identity_sources": [
+    "knowledge-dify-main"
+  ],
+  "description_sources": [
+    "knowledge-dify-main"
+  ],
+  "product_status_sources": [
+    "knowledge-dify-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_infrastructure"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Publish applications as APIs.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-dify-main"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Knowledge Pipeline provides retrieval infrastructure; research relevance depends on supplied content.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-dify-main"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Consume and publish MCP tools.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-dify-main"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Visual Agent/Workflow Studio orchestrates configured models and tools.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-dify-main"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "scope_notes": "Integration requires developer implementation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-dify-main"
+      ],
+      "name": "Custom application API"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-dify-main"
+      ],
+      "name": "MCP servers"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Provider-specific plugins; catalog not individually audited.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-dify-main"
+      ],
+      "name": "Model and tool marketplace"
+    }
+  ],
+  "limits": [
+    {
+      "description": "A workflow builder does not supply a validated research protocol or representative participants.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-dify-main"
+      ]
+    },
+    {
+      "description": "Knowledge storage quota prevents additional documents when full.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-dify-cloud"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Design and test the workflow, retrieval pipeline and evaluation approach.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-dify-main"
+      ]
+    },
+    {
+      "requirement": "Use a model-provider API key after included provider credits are exhausted.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-dify-cloud"
+      ]
+    }
+  ],
+  "primary_category": "ai_infrastructure",
+  "mark": {
+    "asset_id": "dify--logo-97cd981c9005",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "97cd981c90054ab97e6d4bffd86d41a51f88db059c7581496e5471a0c443f90c",
+    "width": 225,
+    "height": 100,
+    "file": "dify.svg",
+    "source_page_url": "https://dify.ai",
+    "source_url": "https://dify.ai/assets/dify-logo.svg"
+  }
+}

@@ -1,0 +1,246 @@
+tool_id,name,product_status,data,participants,technical,integration,setup,methodology,language,organization
+aaru,Aaru,active,unknown,unknown,unknown,unknown,unknown,Define target population and changed conditions.,unknown,unknown
+affectiva,Affectiva,active,unknown,Obtain participant opt-in and suitable camera recordings.,unknown,unknown,unknown,unknown,unknown,unknown
+aha-discovery,Aha! Discovery,active,unknown,Manage and invite research participants; recruitment sourcing not established.,unknown,unknown,unknown,unknown,unknown,unknown
+airops,AirOps,active,unknown,unknown,unknown,unknown,unknown,"Define audience, decision criteria and suitable data sources.",unknown,unknown
+airparser,Airparser,active,unknown,unknown,unknown,unknown,Define an extraction schema and review errors against source documents.,unknown,unknown,unknown
+alchemer,Alchemer,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+alphasense,AlphaSense,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+amplitude,Amplitude,active,unknown,unknown,MCP Analytics needs SDK instrumentation and early-access approval.,unknown,unknown,unknown,unknown,unknown
+answerthis,AnswerThis,active,unknown,unknown,unknown,unknown,unknown,Review generated text and verify claims against original sources.,unknown,unknown
+anypicker,AnyPicker,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+applitools,Applitools,active,unknown,unknown,Configure browser/device environments and establish reviewed baseline images.,unknown,unknown,unknown,unknown,unknown
+argilla,Argilla,active,unknown,unknown,Deploy the UI using Docker or Hugging Face Spaces.,unknown,unknown,Define annotation questions and human reviewer criteria.,unknown,unknown
+arize-phoenix,Arize Phoenix,active,unknown,unknown,Install and operate local/container infrastructure and instrument the AI application.,unknown,unknown,unknown,unknown,unknown
+ask-rally,Ask Rally,active,Use calibrated audience or supply customer transcripts/surveys for custom personas.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+askable,Askable,active,unknown,unknown,unknown,unknown,AI-Enabled entitlement required for Ask AI and MCP.,unknown,unknown,unknown
+atlas-ti,ATLAS.ti,active,unknown,unknown,unknown,unknown,Explicitly consent to upload document content for AI coding.,Trained user reviews scientific and contextual adequacy.,unknown,unknown
+atlassian-rovo,Atlassian Rovo,active,unknown,unknown,unknown,unknown,Eligible paid Atlassian Cloud product plan.,unknown,unknown,Administrator must enable AI for Chat and agents.
+attention-insight,Attention Insight,active,Upload images or capture webpages; researchers should define relevant areas of interest.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+aurelius,Aurelius,active,unknown,unknown,unknown,unknown,unknown,Supply project goals and method to focus analysis.,unknown,unknown
+axe-devtools,axe DevTools,active,unknown,unknown,Remaining Testing requires WCAG knowledge and assistive-technology testing skills.,unknown,unknown,unknown,unknown,unknown
+baseplate,Baseplate (LLM backend),unknown,unknown,unknown,Provide model-provider keys for deployment; completion costs are billed by providers.,unknown,unknown,unknown,unknown,unknown
+behavly,Behavly,active,unknown,unknown,unknown,unknown,unknown,Run controlled or qualitative evaluation before attributing conversion gains.,unknown,unknown
+blok,Blok,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+bolt-intelligence,Bolt Intelligence,active,Personas require underlying research data.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+boltchatai,BoltChatAI,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+braintrust,Braintrust,active,Provide representative versioned evaluation data and expected behavior.,unknown,Instrument the application and define task functions/scorers.,unknown,unknown,Human reviewers establish expected behavior and meaningful thresholds.,unknown,unknown
+browse-ai,Browse AI,active,Select accessible pages and review the extracted schema.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+canny,Canny,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+cbinsights,CB Insights,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+chatgpt,ChatGPT,active,Supply well-structured data with named columns for reliable calculations.,unknown,unknown,Authenticate sources and obtain workspace approval where required.,unknown,Specify statistical methods and inspect generated code and assumptions.,unknown,unknown
+chattermill,Chattermill,active,Supply representative feedback across connected channels.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+chattydocs,ChattyDocs,active,Upload a document collection or provide source URLs.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+claude,Claude,active,unknown,unknown,Remote custom servers must be reachable from Anthropic infrastructure on HTTPS port 443.,unknown,Research requires a paid plan and web search enabled.,unknown,unknown,Team/Enterprise owners configure custom connectors before individual authentication.
+clickup,ClickUp,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Configure permissions and source connections before enabling shared AI workflows.
+coefficient,Coefficient,active,unknown,unknown,unknown,Configure authorized source connections and spreadsheet access.,unknown,unknown,unknown,unknown
+coframe,Coframe,active,unknown,unknown,unknown,unknown,"Set revenue goals, provide site access and approve what goes live.",unknown,unknown,unknown
+coloop,CoLoop,active,"Supply recordings, transcripts, spreadsheets or imported research data.",unknown,unknown,unknown,unknown,unknown,unknown,unknown
+condens,Condens,active,unknown,unknown,unknown,unknown,Admin enables MCP and each user authorizes the connector.,unknown,unknown,unknown
+confident-ai,Confident AI,active,"Supply test cases, traces and metrics.",unknown,unknown,unknown,unknown,unknown,unknown,unknown
+connected-papers,Connected Papers,active,unknown,unknown,unknown,unknown,Commercial organizations require the Business plan.,unknown,unknown,unknown
+consensus,Consensus,active,unknown,unknown,unknown,unknown,unknown,Confirm source relevance and review boundaries before treating synthesis as a systematic review. | Check whether a cited conclusion used full text or abstract metadata.,unknown,unknown
+contentsquare,Contentsquare,active,unknown,unknown,unknown,unknown,Pro/Enterprise administrators must accept the AI schedule.,unknown,unknown,unknown
+conveo,Conveo,active,unknown,B2B audiences may need self-recruitment.,unknown,unknown,unknown,Customer must add any special consent disclosures before launch.,unknown,unknown
+cookiy,Cookiy AI,active,unknown,unknown,unknown,unknown,unknown,"Researcher can observe, translate and steer live interviews.",unknown,unknown
+crayon,Crayon,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+crazy-egg,Crazy Egg,active,unknown,unknown,unknown,unknown,Install tracking; Page Camera extension supports authenticated or dynamic pages.,unknown,unknown,unknown
+deepeval,DeepEval,active,unknown,unknown,Install SDK and write evaluation tests.,unknown,unknown,Choose metrics matching actual product outcomes.,unknown,unknown
+defog,Defog,active,unknown,unknown,"Configure source credentials, metadata and appropriate database permissions.",unknown,unknown,unknown,unknown,unknown
+delve,Delve,active,unknown,unknown,unknown,unknown,unknown,Develop code names/descriptions and review AI coding.,unknown,unknown
+descript,Descript,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+dify,Dify,active,unknown,unknown,"Design and test the workflow, retrieval pipeline and evaluation approach.",unknown,Use a model-provider API key after included provider credits are exhausted.,unknown,unknown,unknown
+dig-one,Dig One,active,Dig team uploads segmentation evidence to configure Segment Chat.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+discuss,Discuss,active,Supply recorded research to ground Virtual Personas.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+dovetail,Dovetail,active,Digital Twins require existing customer evidence in the workspace. | Agents require customer evidence already connected to Dovetail.,unknown,Custom HTTP clients require supported authentication; DCR/CIMD auto-registration is unavailable.,unknown,unknown,Review AI output for accuracy and disclose AI involvement in external publication.,unknown,unknown
+dscout,Dscout,active,unknown,Participants complete recorded voice sessions.,unknown,unknown,unknown,"Define objectives, questions and probing depth.",unknown,unknown
+dualo,Dualo,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+electric-twin,Electric Twin,active,Relevant seed evidence is required for audience grounding and holdout checks.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+elicit,Elicit,active,Supply inaccessible full texts where needed.,unknown,API requires paid eligible plan and API key.,unknown,unknown,"Specify focused review question, eligibility criteria and extraction parameters.",unknown,unknown
+enjoyhq,EnjoyHQ,unknown,unknown,unknown,unknown,Zoom requires a paid account and admin/owner authorization.,unknown,unknown,unknown,unknown
+enterpret,Enterpret,active,unknown,unknown,unknown,unknown,Configure entity matching and taxonomy; check unmatched records.,unknown,unknown,unknown
+essense,Essense.io,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ethos,EthOS,active,Select tasks/segments and provide project entries.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+evidenza,Evidenza,active,Provide target audience definition; existing market research can enrich profiles.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+eyequant,EyeQuant,active,Supply exportable visual assets; no traffic or participant collection is required.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fastuna,Fastuna,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fibery,Fibery,active,unknown,unknown,unknown,unknown,"Configure databases, relationships and prioritization logic for the team.",unknown,unknown,unknown
+figjam,FigJam,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Eligible plan and file edit access are required.
+fillout,Fillout,active,unknown,Recruit the intended audience and review survey wording.,unknown,unknown,unknown,unknown,unknown,unknown
+fireflies,Fireflies.ai,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+flowise,Flowise,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+flowpoint,Flowpoint,active,Collect relevant site events before interpreting funnels.,unknown,Deploy infrastructure and install the website tracking script.,unknown,unknown,unknown,unknown,unknown
+forsta,Forsta Research HX,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+fuel-cycle,Fuel Cycle,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Maintain an owned audience and participant profile data.
+fullstory,Fullstory,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+gemini,Gemini,active,unknown,unknown,unknown,Workspace app connection required for Gmail and Drive sources.,Deep Research in Gemini Apps requires a signed-in account and age 18 or above.,unknown,unknown,Workspace Deep Research eligibility depends on account plan.
+notebooklm,Gemini Notebook (formerly NotebookLM),active,User must have rights to uploaded documents. | Source material must be supplied or discovered and selected.,unknown,unknown,unknown,unknown,unknown,unknown,Managed accounts may require administrator enablement.
+genagents,genagents,active,unknown,unknown,"Python 3.7+, dependency installation and API-key configuration.",unknown,unknown,unknown,unknown,unknown
+genei,Genei,active,Supply PDFs or web content.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+getwhy,GetWhy,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Embedded senior researcher reviews design and validates study delivery.
+giskard,Giskard,active,unknown,unknown,Open-source use requires Python; scan extra must be installed.,unknown,unknown,Configure scenarios and business checks to reflect intended behavior.,unknown,unknown
+glaut,Glaut,active,unknown,unknown,unknown,unknown,unknown,Researcher writes outline and analysis/codebook instructions.,unknown,unknown
+glean,Glean,active,unknown,unknown,unknown,Connector APIs must provide content and permission data. | Connect authorized company sources and warehouse data for business analysis.,unknown,unknown,unknown,Audit source permissions before indexing sensitive research.
+glimpse-trends,Glimpse (trend discovery),active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+google-analytics,Google Analytics,active,"Predictive eligibility requires at least 1,000 positive and 1,000 negative returning-user examples over seven days within 28 days, plus sustained model quality.",unknown,unknown,unknown,Purchase and revenue models require eligible purchase events with value and currency.,unknown,unknown,unknown
+google-cloud-automl,Google Cloud AutoML,active,"Prepare suitable data, labels, splits and an objective before training.",unknown,Configure a cloud project and interpret model metrics in the research context.,unknown,unknown,unknown,unknown,unknown
+google-forms,Google Forms,active,Suggest questions requires a title and at least two existing questions.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+grain,Grain,active,Provide recorded meetings accessible to the workspace.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+granola,Granola,active,unknown,unknown,Install a supported device app and permit audio capture.,unknown,unknown,unknown,unknown,unknown
+great-question,Great Question,active,unknown,unknown,unknown,unknown,unknown,Review candidate qualification and contact rules.,unknown,unknown
+gummysearch,GummySearch,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+guru,Guru,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"Configure verifiers, owners and review rules to make verification meaningful."
+heap,Heap,acquired,unknown,unknown,unknown,unknown,Accept the AI Service Schedule before Sense Chat use.,unknown,unknown,unknown
+hex,Hex,active,Curate warehouse metadata and endorsed assets; semantic models improve context but are optional.,unknown,unknown,unknown,Explorer role or higher required to create Threads; file upload requires permission.,unknown,unknown,unknown
+hotjar,Hotjar,renamed,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+humanish,humanish,active,unknown,unknown,"Node 22.19+; actor/runtime setup, keys or account login depending on route.",unknown,unknown,unknown,unknown,unknown
+humanloop,Humanloop,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+inca,inca,active,unknown,"Use own participants, panel links or other recruitment channels.",unknown,unknown,unknown,unknown,unknown,unknown
+incling,incling,active,unknown,"Engage participants to submit repeated entries on mobile, tablet or desktop.",Participants complete camera and microphone checks; no app download required.,unknown,unknown,Review suggested probes and retain researcher interpretation.,unknown,unknown
+indeemo,Indeemo,active,unknown,Bring recruited participants or arrange recruitment support.,unknown,unknown,unknown,Researcher confirms the code framework and suggested themes.,unknown,unknown
+inquisight,InquiSight,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+insight7,Insight7,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+inspect-ai,Inspect AI,active,unknown,unknown,Agentic tasks may require isolated sandbox environments. | Develop evaluation tasks and configure models and tools.,unknown,unknown,"Define samples, solvers and scorers, with appropriate statistical interpretation.",unknown,unknown
+intellibase,Intellibase,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+involve-me,involve.me,active,unknown,unknown,unknown,unknown,unknown,Define scoring and routing logic appropriate to the research question.,unknown,unknown
+iris-ai,Iris.ai RSpace,active,Problem-description search requires at least 100 words; 300 to 500 recommended.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+itracks,itracks,active,unknown,unknown,Participants need browser audio/video access; no plugin or app required for Realtime.,unknown,unknown,unknown,unknown,unknown
+jira-product-discovery,Jira Product Discovery,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+jotform,Jotform,active,unknown,unknown,unknown,unknown,unknown,"Review question wording, response options and logic before publishing.",unknown,unknown
+julius,Julius AI,active,unknown,unknown,unknown,unknown,unknown,"Check generated code, assumptions and statistical interpretation.",unknown,unknown
+kameleoon,Kameleoon,active,Live tests require visitor traffic and defined conversion outcomes.,unknown,unknown,unknown,PBX requires a Chrome-compatible extension; live execution requires the site script and compatible CSP/cookie settings.,unknown,unknown,unknown
+kapiche,Kapiche,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+kardsort,kardSort,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+keenious,Keenious,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+klue,Klue,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+knit,Knit,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Dedicated researcher and client collaborate on scoping and final questionnaire.
+kraftful,Kraftful,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+label-studio,Label Studio,active,unknown,unknown,Self-hosted option requires installation and server operation.,unknown,unknown,Design labeling rubrics and recruit qualified annotators.,unknown,unknown
+langfuse,Langfuse,active,unknown,unknown,Instrument application traces and configure evaluator/model access. | Self-hosting requires operating Docker/Kubernetes and backing infrastructure.,unknown,unknown,Calibrate automated judges against human labels.,unknown,unknown
+langsmith,LangSmith,active,"Create datasets from real cases, curated examples or generated tests.",unknown,Application instrumentation or evaluation code and API key required.,unknown,unknown,Define scoring criteria and human review standards.,unknown,unknown
+lateral,Lateral,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+lexalytics,Lexalytics,active,Provide text documents and tune domain-specific vocabulary where needed.,unknown,Integrate Salience libraries or configure Semantria API access.,unknown,unknown,unknown,unknown,unknown
+lifedata,LifeData,active,unknown,Participants install the mobile app and study protocol.,unknown,unknown,unknown,unknown,unknown,unknown
+listen-labs,Listen Labs,acquired,unknown,Use panel recruitment or distribute a self-recruit link.,unknown,unknown,"Create a guide, recruitment criteria and review launch costs.",unknown,unknown,unknown
+litmaps,Litmaps,active,unknown,unknown,unknown,unknown,Education price requires an academic email.,unknown,unknown,unknown
+livesession,LiveSession,active,unknown,unknown,unknown,unknown,Configure masking attributes or CSS selectors for sensitive page content.,unknown,unknown,unknown
+lookback,Lookback,active,unknown,Provide participants or pay recruitment and incentives.,Mobile screen capture requires the Participate app; browser-only mobile Interviews cannot share screens.,unknown,unknown,Customer must collect consent for research and AI analysis. | Define context and intent for each task; preview on target devices.,unknown,unknown
+loom,Loom AI,active,Supply a recording whose content can be transformed into documentation.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+loop11,Loop11,active,AI Insights uses captured test data and participant transcripts.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+looppanel,Looppanel,active,unknown,unknown,unknown,unknown,Create MCP configuration and add it to a compatible AI client.,unknown,unknown,unknown
+lyssna,Lyssna,active,unknown,unknown,unknown,unknown,Connect a paid Lyssna account to a compatible AI assistant.,unknown,unknown,unknown
+magai,Magai,active,unknown,unknown,unknown,unknown,unknown,Define the research question and verify retrieved sources.,unknown,unknown
+marvin,Marvin,active,unknown,unknown,Developer support may be needed for custom API imports.,unknown,Explicitly grant write permissions; existing connectors may need reconnection.,"Prepare objectives, discussion guide and realistic session duration.",unknown,unknown
+maxqda,MAXQDA,active,unknown,unknown,unknown,unknown,"Cloud AI requires add-on, account and internet; local Premium mode has different setup.",unknown,unknown,unknown
+maze,Maze,active,unknown,unknown,unknown,unknown,unknown,"Review generated questions, study logic and settings before launch. | Treat generated analysis as suggestions requiring researcher review.",unknown,unknown
+mem,Mem,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+microsoft-365-copilot,Microsoft 365 Copilot,active,unknown,unknown,unknown,unknown,Purchase an eligible Microsoft 365 base subscription for the add-on.,unknown,unknown,Enable tenant billing and credits before custom Work IQ API use.
+miro,Miro,active,Bring research evidence and preserve source links during synthesis.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+mixpanel,Mixpanel,active,unknown,unknown,Instrument reliable events and identities before interpreting funnels.,unknown,unknown,unknown,unknown,unknown
+monkeylearn,MonkeyLearn,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+mouseflow,Mouseflow,active,unknown,unknown,unknown,unknown,Install the Mouseflow tracking snippet.,unknown,unknown,unknown
+n8n,n8n,active,unknown,unknown,Self-hosting requires server operations and credential management.,unknown,unknown,Design the research workflow and validate its outputs.,unknown,unknown
+narrative-bi,Narrative BI,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+neurons-ai,Neurons AI,active,"Upload creative assets, confirm detected objectives and review suggested areas of interest.",unknown,unknown,unknown,unknown,unknown,unknown,unknown
+notably,Notably,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+notion-ai,Notion AI,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Workspace owner must allow additional credit use before purchases can unblock a member.
+nvivo,NVivo,active,unknown,unknown,AI Cloud requires internet access and a supported browser.,unknown,unknown,unknown,unknown,unknown
+odaptos,Odaptos,active,unknown,unknown,The iPhone app requires iOS 16.6 or later.,unknown,unknown,unknown,unknown,unknown
+omniconvert-commander,Omniconvert Commander,active,unknown,unknown,NLP documentation requires an OpenAI API key and selected or extracted topics.,"Connect commerce, analytics and marketing data for integrated analysis.",unknown,unknown,unknown,unknown
+omniconvert-explore,Omniconvert Explore,active,unknown,unknown,Provide a selected model provider API key through the browser extension.,unknown,unknown,unknown,unknown,unknown
+onyx,Onyx,active,unknown,unknown,"Operate deployment, indexing workers and chosen model infrastructure when self-hosted.",unknown,unknown,unknown,unknown,Audit source access before enabling connectors.
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+openai-evals,OpenAI Evals open-source framework,active,Prepare JSONL examples and YAML configuration for relevant templates.,unknown,"Install Python tooling, API credentials and evaluation dependencies.",unknown,unknown,unknown,unknown,unknown
+opinly,Opinly,active,unknown,unknown,unknown,unknown,Select relevant tracked competitors before gap analysis.,unknown,unknown,unknown
+optimal-workshop,Optimal,active,unknown,unknown,unknown,Connect conferencing account for automated recordings.,unknown,unknown,unknown,unknown
+otter,Otter.ai,active,unknown,Arrange interview access and participant recording consent.,unknown,unknown,unknown,unknown,unknown,unknown
+outset,Outset,active,unknown,Recruit real participants through partners or bring a participant list.,Mobile-app testing participants must install the Outset app and start via code.,unknown,"Define objectives, guide and moderator behavior before fielding.",unknown,unknown,unknown
+overheard,Overheard,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+panoplai,Panoplai,active,unknown,unknown,unknown,unknown,unknown,Validate modeled audience responses against held-out human evidence.,unknown,unknown
+paperform,Paperform,active,unknown,unknown,unknown,unknown,unknown,Supply a survey objective and responses for meaningful analysis.,unknown,unknown
+papertalk,PaperTalk.io,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+parse,Parse.dev,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+pendo,Pendo,active,unknown,unknown,Install product instrumentation for behavioral history.,unknown,unknown,unknown,unknown,unknown
+perplexity,Perplexity,active,unknown,unknown,API usage requires separately purchased credits.,Internal search requires File Connector configuration or project uploads.,unknown,unknown,unknown,unknown
+personadeck,Personadeck,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+perspective-ai,Perspective AI,active,unknown,unknown,unknown,unknown,"Define interview outline, workspace access and participant recruitment route.",unknown,unknown,unknown
+posthog,PostHog,active,unknown,unknown,"Self-hosting requires infrastructure, upgrades, deployment and scaling expertise.",unknown,AI-powered MCP tools require AI data processing enabled.,unknown,unknown,unknown
+poth-labs,Poth Labs,active,Connect authorized customer sources or import bounded files.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+productboard,Productboard,active,"Connect relevant feedback and strategy context; analytics needed for quantitative signal. | Connect feedback, strategy and product sources for context-grounded outputs.",unknown,unknown,unknown,unknown,unknown,unknown,unknown
+prolific,Prolific,active,unknown,Set adequate compensation and fund study budget.,API automation requires development; ordinary studies can redirect to an external URL.,unknown,unknown,unknown,unknown,unknown
+promptfoo,Promptfoo,active,unknown,unknown,Install Node.js at documented supported version and configure target/model access.,unknown,unknown,Describe application purpose and choose relevant tests and attack strategies.,unknown,unknown
+qoqo,QoQo,active,unknown,unknown,unknown,unknown,unknown,Ground generated personas and journeys in actual audience evidence.,unknown,unknown
+quals-ai,Quals.ai,active,unknown,unknown,unknown,Enterprise integration and sensitive-data requirements need project scoping.,unknown,"Researcher defines objectives, guide and moderator directives.",unknown,unknown
+qualtrics,Qualtrics,active,unknown,unknown,unknown,unknown,"Synthetic panels require eligible packaging, panel permission and purchased subscription credits.",unknown,Synthetic panel documented for US general population in English.,unknown
+quantilope,quantilope,active,unknown,unknown,unknown,unknown,unknown,Select research methods and a suitable sample before fielding.,unknown,unknown
+questionpro,QuestionPro,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+quirkos,Quirkos,active,unknown,unknown,unknown,unknown,unknown,Human researchers code and interpret qualitative data.,unknown,unknown
+artificial-societies,Radiant by Artificial Societies,active,"Specify population; standard societies contain 300-2,000 personas.",unknown,unknown,unknown,unknown,unknown,unknown,unknown
+ragas,Ragas,active,Provide source documents or representative evaluation cases.,unknown,Configure language and embedding models for generation where required.,unknown,unknown,"Maintain representative, adequately sized and updated test datasets.",unknown,unknown
+read-ai,Read AI,active,Grant access to meetings and any connected email or messaging sources.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+recollective,Recollective,active,unknown,"Configure profiles, screening and segmentation before onboarding.",unknown,unknown,unknown,unknown,unknown,unknown
+remesh,Remesh,active,unknown,unknown,unknown,unknown,Enable generative AI for workspace and at least one team.,unknown,unknown,Live and Video sessions need a human moderator; Flex can run asynchronously.
+researchrabbit,ResearchRabbit,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+respondent,Respondent,active,unknown,unknown,Human API access must be set up with Respondent staff.,unknown,Fund estimated interview and incentive costs before launch.,Obtain any project-specific or sensitive-data consent beyond platform disclosure.,unknown,unknown
+roast-my-web,Roast My Web,active,unknown,unknown,unknown,unknown,unknown,Provide accessible URLs and validate findings against user tasks.,unknown,unknown
+rows,Rows,acquired,Provide tables with meaningful headers and sample rows.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sana-agents,Sana Agents,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+academicid,SapienAI (AcademicID),active,Supply project documents; optional Zotero connection expands the search corpus.,unknown,Install Docker and Docker Compose; configure at least one model provider.,unknown,unknown,unknown,unknown,unknown
+scholarcy,Scholarcy,active,Supply article text; paywalled articles require a legally accessible PDF import.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+scispace,SciSpace,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+scite,Scite,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sensible,Sensible,active,unknown,unknown,Configure extraction logic for source document layouts and desired fields.,unknown,unknown,unknown,unknown,unknown
+sheetai,SheetAI,active,unknown,unknown,Install the Google Sheets add-on and provide a supported key or hosted plan.,unknown,unknown,unknown,unknown,unknown
+shrota-ai,Shrota AI,active,Provide contact list and branching questionnaire.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+simile,Simile,active,unknown,unknown,unknown,unknown,unknown,Specify audience and scenario; custom models can use customer data.,unknown,unknown
+smartlook,Smartlook,winding_down,unknown,unknown,unknown,unknown,Export retained data before subscription expiry or shutdown.,unknown,unknown,unknown
+speak-ai,Speak AI,active,"Supply recordings, text or meeting access.",unknown,unknown,unknown,unknown,unknown,unknown,unknown
+sprig,Sprig,active,unknown,unknown,In-product collection requires SDK deployment and targeting setup.,unknown,unknown,unknown,unknown,unknown
+statista,Statista,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+strella,Strella,active,unknown,Recruit from supported panels or supply participant links.,unknown,unknown,unknown,Encode branching through structured survey/screener answers.,unknown,unknown
+surveylegend,SurveyLegend,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+surveymonkey,SurveyMonkey,active,unknown,Provide a distribution audience or purchase Audience responses separately.,unknown,unknown,unknown,unknown,unknown,unknown
+survicate,Survicate,active,Import or collect feedback into Research Hub before project querying.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+synthetic-humans,Synthetic Humans,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+synthetic-users,Synthetic Users,active,Define target audience; optionally provide existing customer evidence.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+syntheticusers-io,Synthetic Users (.io developer tool),active,Supply an accessible staging URL.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tableau,Tableau,active,unknown,unknown,unknown,unknown,Administrators must enable each AI feature; some require Tableau+ and a connected Salesforce organization.,unknown,unknown,unknown
+tavily,Tavily,acquired,unknown,unknown,"Integrate an API or SDK; Research, Crawl and Map need an API key.",unknown,unknown,unknown,unknown,unknown
+tellet,Tellet,active,unknown,Supply a participant link or recruit through panels.,unknown,unknown,unknown,"Participant consent is required, with fixed uneditable wording.",unknown,unknown
+testbirds,Testbirds,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,"Self-Service customers set up studies, manage participants and analyze results; managed services provide researcher support."
+tetra-insights,Tetra Insights,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+thematic,Thematic,active,Provide customer feedback; omit unnecessary PII or configure redaction.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tldr-this,TLDR This,active,"Supply an article URL, pasted text or supported document.",unknown,unknown,unknown,unknown,unknown,unknown,unknown
+tomat,Tomat,active,Specify input columns in each prompt and select a suitable model.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+trymata,Trymata,active,unknown,Purchase panel credits or own-participant invitations.,unknown,unknown,unknown,unknown,unknown,unknown
+typeform,Typeform,active,Smart Insights qualitative analysis requires at least 10 open-ended responses and enabled AI settings.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+unbounce,Unbounce,active,Learning begins optimizing after 30 visitors; each added variant requires 30 additional visitors.,unknown,unknown,unknown,Use a custom-domain landing page and conversion goal for every variant.,unknown,unknown,unknown
+undermind,Undermind,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+upsiide,Upsiide,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+useberry,Useberry,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+user-evaluation,User Evaluation,active,unknown,Supply your own people or buy panel recruitment.,unknown,unknown,unknown,Edit and approve the study guide before launch.,unknown,unknown
+user-interviews,User Interviews,active,unknown,unknown,unknown,unknown,Set up a separate research collection tool for integrated testing workflows.,unknown,unknown,unknown
+userbrain,Userbrain,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+userdoc,Userdoc,active,unknown,unknown,unknown,unknown,unknown,"Provide business rules, code or stakeholder knowledge and review omissions.",unknown,unknown
+userlytics,Userlytics,active,unknown,Bring participants or purchase panel sessions.,unknown,unknown,unknown,unknown,unknown,unknown
+userninjas,UserNinjas,active,unknown,Fund participant rewards separately in wallet.,unknown,unknown,unknown,unknown,unknown,unknown
+userology,Userology,active,unknown,All sessions involve real recruited people.,unknown,unknown,unknown,unknown,unknown,unknown
+userpeek,UserPeek,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+usertest-pro,UserTest Pro,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+usertesting,UserTesting,active,unknown,unknown,unknown,unknown,unknown,Review AI-generated test drafts before launch.,unknown,unknown
+userzoom,UserZoom,acquired,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+uxia,Uxia,active,Provide a prototype/site and define tasks and audience.,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+uxsniff,UXsniff,active,unknown,unknown,unknown,unknown,Install tracking and gather enough relevant sessions to compare.,unknown,unknown,unknown
+uxtweak,UXtweak,active,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+versive,Versive,active,unknown,Supply people or buy recruitment separately for human research.,unknown,unknown,unknown,unknown,unknown,unknown
+viable,Viable (Ask Viable),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+visualeyes,VisualEyes,discontinued,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+voicepanel,Voicepanel,active,unknown,Select a panel or supply own participants for licensed studies.,unknown,unknown,unknown,Provide AI outputs and a quality rubric for human evaluation.,unknown,unknown
+wave,WAVE,active,unknown,unknown,unknown,unknown,Subscription API requires an API key and page URL.,unknown,unknown,unknown
+webhound,Webhound,discontinued,unknown,unknown,unknown,unknown,Set a research task and effort budget; default new run budget is $5.,unknown,unknown,unknown
+ween-ai,Ween.ai,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+weave,Weights & Biases Weave,active,unknown,unknown,Use Python or TypeScript SDK and define dataset/scorers.,unknown,unknown,unknown,unknown,unknown
+vwo,Wingify (formerly VWO),renamed,unknown,unknown,unknown,unknown,Use website instrumentation or supported mobile SDKs.,unknown,unknown,unknown
+yasna,Yasna,active,unknown,unknown,unknown,unknown,unknown,"Define goals, guide and target audience; pilot before full launch.",unknown,unknown
+yazi,Yazi,active,unknown,Participants use WhatsApp for the principal collection channel.,unknown,unknown,unknown,unknown,unknown,unknown
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,unknown,unknown,unknown,unknown,unknown,"Set objectives and screening conditions, edit and preview guide.",unknown,unknown

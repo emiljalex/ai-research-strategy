@@ -1,0 +1,119 @@
+{
+  "tool_id": "aaru",
+  "name": "Aaru",
+  "description": "Simulation platform modeling population responses to product, pricing, market and strategic scenarios.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Numeric pricing and usage basis",
+    "Source grounding and dataset provenance per project",
+    "Exports and integrations",
+    "Certification report availability"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://aaru.com",
+  "identity_sources": [
+    "ainative-aaru-home"
+  ],
+  "description_sources": [
+    "ainative-aaru-home"
+  ],
+  "product_status_sources": [
+    "ainative-aaru-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "agent_simulation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Define populations and change conditions to model behavior.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-aaru-home"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Model responses to product concepts and prices.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-aaru-home"
+      ]
+    },
+    {
+      "capability_id": "decision_support",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Scenario planning for entry, competition and communication.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-aaru-home"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Explore hypothetical market and customer responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-aaru-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Published benchmark and superiority statements are vendor claims; accuracy on an unseen client decision is unverified.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-aaru-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define target population and changed conditions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-aaru-home"
+      ]
+    }
+  ],
+  "primary_category": "synthetic_research",
+  "mark": {
+    "asset_id": "aaru--favicon-6f7bcc47b075",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "6f7bcc47b0752e2f1e8357413bc920d564da5c1646d6e3fbe355907dbc31a6c5",
+    "width": 48,
+    "height": 48,
+    "file": "aaru.ico",
+    "source_page_url": "https://aaru.com",
+    "source_url": "https://aaru.com/favicon.ico"
+  }
+}

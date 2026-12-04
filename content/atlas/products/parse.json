@@ -1,0 +1,41 @@
+{
+  "tool_id": "parse",
+  "name": "Parse.dev",
+  "description": "Historical launch listing for a natural-language data analyst. Current product availability and features remain unverified.",
+  "scope": "adjacent",
+  "ai_class": "unknown",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.parse.dev/",
+  "identity_sources": [
+    "r2-root-parse-discovery"
+  ],
+  "description_sources": [
+    "r2-root-parse-discovery"
+  ],
+  "product_status_sources": [
+    "r2-root-parse-discovery"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Official website returned 503. No current capability or pricing assertion is made.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [],
+  "primary_category": "product_analytics"
+}

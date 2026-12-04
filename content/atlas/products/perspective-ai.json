@@ -1,0 +1,206 @@
+{
+  "tool_id": "perspective-ai",
+  "name": "Perspective AI",
+  "description": "Conversational platform with a research Interviewer agent, structured intake, analysis and automation.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Current certification scope",
+    "Retention and data residency",
+    "Exact ISO currency",
+    "MCP export formats and vendor training terms"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://getperspective.ai",
+  "identity_sources": [
+    "ainative-perspective-ai-interviewer",
+    "ainative-perspective-ai-pricing"
+  ],
+  "description_sources": [
+    "ainative-perspective-ai-interviewer"
+  ],
+  "product_status_sources": [
+    "ainative-perspective-ai-interviewer"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Adaptive voice/text research interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-perspective-ai-interviewer"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Compare conversations across research projects.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Import outside interview transcripts for analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Build interviews, invite participants, analyze and automate.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Managed research service can source participants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-perspective-ai-pricing"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Summaries and interactive analysis of conversations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-perspective-ai-pricing"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Follow-up actions to Slack, HubSpot, Gmail or webhooks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ],
+      "name": "Gmail"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ],
+      "name": "HubSpot"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ],
+      "name": "Slack"
+    },
+    {
+      "delivery": "sdk",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-perspective-ai-sdk"
+      ],
+      "name": "Websites"
+    }
+  ],
+  "limits": [
+    {
+      "description": "MCP may invite participants and trigger outreach; user access scope governs exposed workspace data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define interview outline, workspace access and participant recruitment route.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-perspective-ai-mcp"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "perspective-ai--logo-2e296a90d054",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "2e296a90d0548a0487f3e37b3c46e22012d4512a351cb85caac52e84f1611919",
+    "width": 1143,
+    "height": 157,
+    "file": "perspective-ai.svg",
+    "source_page_url": "https://getperspective.ai",
+    "source_url": "https://getperspective.ai"
+  }
+}

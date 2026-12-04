@@ -1,0 +1,93 @@
+{
+  "tool_id": "tetra-insights",
+  "name": "Tetra Insights",
+  "description": "Interview research platform combining participant sourcing, recording, AI analysis and a source-linked repository.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Verify pricing, security, source formats and participant-recruitment terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://tetrainsights.com/",
+  "identity_sources": [
+    "core-tetra-insights-home"
+  ],
+  "description_sources": [
+    "core-tetra-insights-home"
+  ],
+  "product_status_sources": [
+    "core-tetra-insights-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_suite"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI identifies themes across selected transcripts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-tetra-insights-home"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "TetraBot transcribes interview recordings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-tetra-insights-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-tetra-insights-home"
+      ],
+      "name": "Google Meet"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-tetra-insights-home"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "tetra-insights--logo-bc0535be5ef7",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "bc0535be5ef73c84d581bd8d05ed338d19a5e04d27a14f00be1e2845be679a01",
+    "width": 314,
+    "height": 127,
+    "file": "tetra-insights.webp",
+    "source_page_url": "https://tetrainsights.com/",
+    "source_url": "https://tetrainsights.com/_next/image?url=%2Fa29f97b9-012c-4d55-8a86-06b11961c181.png&w=3840&q=75&dpl=dpl_aK7uU7tBK3WRu5NAYXyEb5niNJJN"
+  }
+}

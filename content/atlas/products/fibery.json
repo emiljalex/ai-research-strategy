@@ -1,0 +1,142 @@
+{
+  "tool_id": "fibery",
+  "name": "Fibery",
+  "description": "Configurable product workspace linking feedback, insights, specifications and development work.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Audit research-specific evidence lineage, model settings, pricing and migration/export formats."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://fibery.com/",
+  "identity_sources": [
+    "root-fibery-product"
+  ],
+  "description_sources": [
+    "root-fibery-product"
+  ],
+  "product_status_sources": [
+    "root-fibery-product"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_discovery"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Rediscover relevant feedback.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-fibery-product"
+      ]
+    },
+    {
+      "capability_id": "roadmap_linking",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Feedback and features linked through configurable databases.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-fibery-product"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "AI sentiment scoring.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-fibery-product"
+      ]
+    },
+    {
+      "capability_id": "strategic_prioritization",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Custom prioritization formulas.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-fibery-product"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Interview summaries and feedback insights.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-fibery-product"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Sync pull requests, branches and commits.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-fibery-product"
+      ],
+      "name": "GitHub"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Sync development records.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-fibery-product"
+      ],
+      "name": "GitLab"
+    }
+  ],
+  "limits": [],
+  "requirements": [
+    {
+      "requirement": "Configure databases, relationships and prioritization logic for the team.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "root-fibery-product"
+      ]
+    }
+  ],
+  "primary_category": "product_discovery",
+  "mark": {
+    "asset_id": "fibery--logo-3f479460b370",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "3f479460b3705192511c5867900984ed383ab51cec939c9f309482f70f8dd15f",
+    "width": 127,
+    "height": 36,
+    "file": "fibery.svg",
+    "source_page_url": "https://fibery.com/",
+    "source_url": "https://static.fibery.io/website-static/common/brand/fibery-logo.svg"
+  }
+}

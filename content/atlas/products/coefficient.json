@@ -1,0 +1,252 @@
+{
+  "tool_id": "coefficient",
+  "name": "Coefficient",
+  "description": "Spreadsheet connectors and AI agents for importing data, analysis, dashboards and metric monitoring.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://coefficient.io/",
+  "identity_sources": [
+    "r2-root-coefficient-home"
+  ],
+  "description_sources": [
+    "r2-root-coefficient-home"
+  ],
+  "product_status_sources": [
+    "r2-root-coefficient-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: API Agent. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Sync business sources into Sheets or Excel.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Spreadsheet analysis, modeling and pivots.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Create dashboards from connected data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Monitoring Agent, GPT Functions. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "coefficient--api-agent",
+      "name": "API Agent",
+      "description": "Build connections to additional APIs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "feature_id": "coefficient--browser-agent",
+      "name": "Browser Agent",
+      "description": "Extract data from websites.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "feature_id": "coefficient--dashboard-agent",
+      "name": "Dashboard Agent",
+      "description": "Generate dashboards from connected data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "feature_id": "coefficient--gpt-functions",
+      "name": "GPT Functions",
+      "description": "Run prompt-driven spreadsheet functions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "feature_id": "coefficient--import-agent",
+      "name": "Import Agent",
+      "description": "Sync connected data into spreadsheets.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "feature_id": "coefficient--monitoring-agent",
+      "name": "Monitoring Agent",
+      "description": "Alert when metric conditions occur.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "feature_id": "coefficient--sheets-assistant",
+      "name": "Sheets Assistant",
+      "description": "Clean, model and analyze spreadsheet data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    },
+    {
+      "feature_id": "coefficient--sql-query-builder",
+      "name": "SQL Query Builder",
+      "description": "Draft SQL queries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ],
+      "name": "Google Sheets"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ],
+      "name": "Microsoft Excel"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-coefficient-home"
+      ],
+      "name": "Snowflake"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Consistent business definitions and validation remain necessary across connected sources.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure authorized source connections and spreadsheet access.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "coefficient--logo-8db5755eef9b",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "8db5755eef9bb7dedab27a201c7168f30045e16e62691541b43b9ffb14b87af7",
+    "width": 160,
+    "height": 40,
+    "file": "coefficient.svg",
+    "source_page_url": "https://coefficient.io/",
+    "source_url": "https://coefficient.io/assets/v3-navbar/v3-navbar-logo-placeholder.svg"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "tool_id": "arize-phoenix",
+  "name": "Arize Phoenix",
+  "description": "Self-hosted LLM tracing, evaluation, datasets and prompt experimentation software.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review exact license restrictions and self-hosted access-control setup.",
+    "Inspect model-provider data flow and trace deletion defaults."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://arize.com/phoenix",
+  "identity_sources": [
+    "knowledge-arize-phoenix-license",
+    "knowledge-arize-phoenix-repo"
+  ],
+  "description_sources": [
+    "knowledge-arize-phoenix-repo"
+  ],
+  "product_status_sources": [
+    "knowledge-arize-phoenix-repo"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation",
+    "ai_observability"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Response/retrieval evaluations and dataset experiments.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-arize-phoenix-repo"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Instrumentation through OpenTelemetry/OpenInference.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-arize-phoenix-repo"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Compare model and prompt changes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-arize-phoenix-repo"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "OpenTelemetry traces retain application runtime steps.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-arize-phoenix-repo"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Deployment options, not research data connectors.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-arize-phoenix-repo"
+      ],
+      "name": "Docker / Kubernetes"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Instrumentation standards.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-arize-phoenix-repo"
+      ],
+      "name": "OpenTelemetry / OpenInference"
+    }
+  ],
+  "limits": [
+    {
+      "description": "The managed AX platform has separate limits and commercial terms.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-arize-phoenix-pricing"
+      ]
+    },
+    {
+      "description": "Elastic License 2.0 applies; do not assume an unrestricted permissive open-source license.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-arize-phoenix-license"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Install and operate local/container infrastructure and instrument the AI application.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-arize-phoenix-repo"
+      ]
+    }
+  ],
+  "primary_category": "ai_observability",
+  "mark": {
+    "asset_id": "arize-phoenix--logo-6ec6b25586b5",
+    "asset_type": "wordmark",
+    "branding_scope": "parent_brand",
+    "identity_notes": "Arize corporate brand; a Phoenix-specific mark has not been recovered.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "6ec6b25586b55c4df8e4fcb3ab52fbc47a10ec4c62f2d21796cc2b3e0b5cd9b2",
+    "width": 97,
+    "height": 26,
+    "file": "arize-phoenix.svg",
+    "source_page_url": "https://arize.com/phoenix/",
+    "source_url": "https://arize.com/wp-content/uploads/2021/10/logo2.svg"
+  }
+}

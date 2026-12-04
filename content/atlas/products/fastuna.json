@@ -1,0 +1,92 @@
+{
+  "tool_id": "fastuna",
+  "name": "Fastuna",
+  "description": "Consumer testing platform with fixed study templates and a linked Yasna AI interview offering.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Governance and exports",
+    "Exact current corporate/product relationship to Yasna",
+    "Numeric study rates",
+    "AI-native features of Fastuna beyond linked interview offer"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://fastuna.com",
+  "identity_sources": [
+    "ainative-fastuna-faq"
+  ],
+  "description_sources": [
+    "ainative-fastuna-faq"
+  ],
+  "product_status_sources": [
+    "ainative-fastuna-faq"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Yasna offering linked from Fastuna AI.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-fastuna-ai"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Idea and concept selection tests.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-fastuna-faq"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Template tests with configurable response counts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-fastuna-faq"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "fastuna--logo-a5cf8794e1b1",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "a5cf8794e1b152058f636c72e2b28a575496e4efaa16bba385da70ea9ec7dbeb",
+    "width": 370,
+    "height": 100,
+    "file": "fastuna.png",
+    "source_page_url": "https://fastuna.com",
+    "source_url": "https://static.tildacdn.net/tild3361-3436-4330-a435-326535653466/Logo-RGB-inversion_1.png",
+    "dark_background": true
+  }
+}

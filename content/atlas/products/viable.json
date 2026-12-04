@@ -1,0 +1,34 @@
+{
+  "tool_id": "viable",
+  "name": "Viable (Ask Viable)",
+  "description": "Historically documented AI analysis of customer feedback, themes and changing issues; current product availability unverified.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "The current askviable.com search result showed unrelated casino content. Do not treat that domain as a current product signup route.",
+    "No official shutdown date, successor or acquisition was verified. Historical integrations and model references were not promoted to current capabilities."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": null,
+  "identity_sources": [
+    "r2-knowledge-viable-openai-case-study"
+  ],
+  "description_sources": [
+    "r2-knowledge-viable-openai-case-study"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-viable-openai-case-study"
+  ],
+  "license_sources": [],
+  "categories": [
+    "voice_of_customer"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "voice_of_customer"
+}

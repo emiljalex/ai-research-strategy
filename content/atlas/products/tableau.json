@@ -1,0 +1,182 @@
+{
+  "tool_id": "tableau",
+  "name": "Tableau",
+  "description": "Business intelligence platform with conversational metric analysis, visualization assistance and AI summaries.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.tableau.com/",
+  "identity_sources": [
+    "r2-root-tableau-agent",
+    "r2-root-tableau-pulse"
+  ],
+  "description_sources": [
+    "r2-root-tableau-agent",
+    "r2-root-tableau-pulse"
+  ],
+  "product_status_sources": [
+    "r2-root-tableau-agent",
+    "r2-root-tableau-pulse"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Explore configured metric groups.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-tableau-pulse"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Tableau Pulse Semantic Matching. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-tableau-agent"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Metric exploration, calculations and data preparation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-tableau-agent"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Tableau Pulse Insight Summaries. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-tableau-agent"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "tableau--tableau-agent-in-authoring",
+      "name": "Tableau Agent in Authoring",
+      "description": "Build visualizations and calculations conversationally.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tableau-agent"
+      ]
+    },
+    {
+      "feature_id": "tableau--tableau-agent-in-pulse",
+      "name": "Tableau Agent in Pulse",
+      "description": "Explore groups of configured metrics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tableau-agent"
+      ]
+    },
+    {
+      "feature_id": "tableau--tableau-agent-in-tableau-prep",
+      "name": "Tableau Agent in Tableau Prep",
+      "description": "Assist data preparation workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tableau-agent"
+      ]
+    },
+    {
+      "feature_id": "tableau--tableau-pulse-insight-summaries",
+      "name": "Tableau Pulse Insight Summaries",
+      "description": "Summarize changes in followed metrics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tableau-agent"
+      ]
+    },
+    {
+      "feature_id": "tableau--tableau-pulse-semantic-matching",
+      "name": "Tableau Pulse Semantic Matching",
+      "description": "Improve natural-language matching to insights.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tableau-agent"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Enabling Tableau Pulse does not automatically enable its generative AI features.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tableau-pulse"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Administrators must enable each AI feature; some require Tableau+ and a connected Salesforce organization.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-tableau-pulse"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "tableau--logo-7416a5cf1b26",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "7416a5cf1b26cb75279cbe0862f3d8ddcb50028525a168ef8e30b6015b2441d6",
+    "width": 340,
+    "height": 92,
+    "file": "tableau.svg",
+    "source_page_url": "https://www.tableau.com/",
+    "source_url": "https://www.tableau.com/themes/custom/tableau_www/logo.v2.svg"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "tool_id": "mixpanel",
+  "name": "Mixpanel",
+  "description": "Event analytics, replay and experimentation with AI agent and MCP access.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Deep verification of AI reasoning, source traceability, hosting and integration entitlements."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://mixpanel.com/",
+  "identity_sources": [
+    "root-mixpanel-pricing"
+  ],
+  "description_sources": [
+    "root-mixpanel-pricing"
+  ],
+  "product_status_sources": [
+    "root-mixpanel-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Funnels, retention and flows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-mixpanel-pricing"
+      ]
+    },
+    {
+      "capability_id": "experimentation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Experiments subject to monthly experiment-user limits.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-mixpanel-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "MCP server listed across plans.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-mixpanel-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [
+    {
+      "requirement": "Instrument reliable events and identities before interpreting funnels.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "root-mixpanel-pricing"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "mixpanel--logo-5c4856b821b2",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5c4856b821b2ca8cb4c2cc89c0b322068ed639e387969b315fa93875fa0e4af4",
+    "width": 180,
+    "height": 180,
+    "file": "mixpanel.avif",
+    "source_page_url": "https://mixpanel.com/home/",
+    "source_url": "https://framerusercontent.com/images/j6EPdIw4BKPE9dPx3zrTjkkAM14.png"
+  }
+}

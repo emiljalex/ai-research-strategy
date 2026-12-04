@@ -1,0 +1,72 @@
+{
+  "tool_id": "shrota-ai",
+  "name": "Shrota AI",
+  "description": "Invitation-access platform for AI telephone surveys oriented toward Indian languages.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Pricing and usage conditions",
+    "Trust/privacy documentation",
+    "Native integration and export details",
+    "Method limits and independent validation"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.getaicati.com/in/",
+  "identity_sources": [
+    "ainative-shrota-ai-home"
+  ],
+  "description_sources": [
+    "ainative-shrota-ai-home"
+  ],
+  "product_status_sources": [
+    "ainative-shrota-ai-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI telephone interviews from an uploaded contact list.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-shrota-ai-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [
+    {
+      "requirement": "Provide contact list and branching questionnaire.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-shrota-ai-home"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "shrota-ai--logo-48f7f0b48577",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "48f7f0b48577f0fb1c4e66b51dc0fd16c6bdc972f9a47acdc1f6448cd6bf42ce",
+    "width": 64,
+    "height": 64,
+    "file": "shrota-ai.svg",
+    "source_page_url": "https://getaicati.com/in/",
+    "source_url": "https://getaicati.com/shrota-mark.svg"
+  }
+}

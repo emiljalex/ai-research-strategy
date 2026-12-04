@@ -1,0 +1,412 @@
+{
+  "tool_id": "fireflies",
+  "name": "Fireflies.ai",
+  "description": "Meeting transcription, searchable records and AI assistance with connected workflow tools.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Audit consent, AI model training, data deletion, named integrations and research evidence exports."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://fireflies.ai/",
+  "identity_sources": [
+    "root-fireflies-pricing"
+  ],
+  "description_sources": [
+    "root-fireflies-pricing"
+  ],
+  "product_status_sources": [
+    "root-fireflies-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "transcription"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "access_control",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Manage Connectors. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-global-askfred-current"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "AskFred queries meeting content.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-fireflies-pricing"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Global AskFred. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-global-askfred-current"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Manage Connectors. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-global-askfred-current"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Search meetings and recordings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-fireflies-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "AskFred retrieves and acts through MCP connectors.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-fireflies-mcp"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Filters. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Speaker Talk Time, Analytics Dashboard. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Visualizations, AI Skills. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-askfred-current",
+        "r2-baseline-knowledge-fireflies-global-askfred-current"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Sentiments. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Transcription in over 100 documented languages.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-fireflies-pricing"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Skills, Save as Skill. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-askfred-current"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "fireflies--ai-filters",
+      "parent_feature_id": "fireflies--smart-search",
+      "name": "AI Filters",
+      "description": "Identifies questions, tasks, dates and numerical references.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--ai-skills",
+      "name": "AI Skills",
+      "description": "Runs reusable prompts for meeting summaries and follow-up content.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-askfred-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--analytics-dashboard",
+      "name": "Analytics Dashboard",
+      "description": "Aggregates conversation metrics across recorded meetings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Business and Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--custom-mcp-connector",
+      "parent_feature_id": "fireflies--global-askfred",
+      "name": "Custom Connector",
+      "description": "Connects an external MCP server to AskFred.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-global-askfred-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--global-askfred",
+      "name": "Global AskFred",
+      "description": "Synthesizes meeting history, connected content and web results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-global-askfred-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--manage-connectors",
+      "parent_feature_id": "fireflies--global-askfred",
+      "name": "Manage Connectors",
+      "description": "Controls enabled applications and their permitted actions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-global-askfred-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--meeting-askfred",
+      "name": "AskFred",
+      "description": "Answers questions with one processed meeting as context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-askfred-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--save-as-skill",
+      "parent_feature_id": "fireflies--ai-skills",
+      "name": "Save as Skill",
+      "description": "Saves a prompt for recurring execution after meetings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-askfred-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--sentiments",
+      "parent_feature_id": "fireflies--smart-search",
+      "name": "Sentiments",
+      "description": "Classifies conversation tone as positive, neutral or negative.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--smart-search",
+      "name": "Smart Search",
+      "description": "Organizes meeting-level filters, speaker statistics and topic counts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--speaker-talk-time",
+      "parent_feature_id": "fireflies--smart-search",
+      "name": "Speaker Talk Time",
+      "description": "Reports speaking proportions and words per minute.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--topic-trackers",
+      "parent_feature_id": "fireflies--smart-search",
+      "name": "Topic Trackers",
+      "description": "Counts configured topic keywords and links transcript occurrences.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "feature_id": "fireflies--visualizations",
+      "parent_feature_id": "fireflies--global-askfred",
+      "name": "Visualizations",
+      "description": "Generates reports, tables, timelines and boards from answers.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-global-askfred-current"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Inbound services connected to AskFred; distinct from exposing Fireflies as an MCP server.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-fireflies-mcp"
+      ],
+      "name": "MCP services"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Advanced AI features consume dynamic credits based on query complexity and sources.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-fireflies-credits"
+      ]
+    },
+    {
+      "description": "Global AskFred, live assistants and AI Skills use dynamic credits. Included paid Notepad questions do not imply included usage across those other experiences.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-askfred-current"
+      ]
+    },
+    {
+      "description": "Conversation metrics are not currently tracked for Chrome-extension meetings; other unsupported platforms may need manual speaker labels.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-conversation-intelligence-current"
+      ]
+    },
+    {
+      "description": "Meeting capture, summaries and chatbot answers do not themselves conduct a participant interview or establish research-method validity.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-baseline-knowledge-fireflies-askfred-current"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "transcription",
+  "mark": {
+    "asset_id": "fireflies--logo-2c84e86c0009",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "2c84e86c0009d6f68035f0ec62e3f7682ecbc6e5a8ad2cbc01350f7cf6557aa4",
+    "width": 200,
+    "height": 200,
+    "file": "fireflies.png",
+    "source_page_url": "https://fireflies.ai/",
+    "source_url": "https://fireflies.ai/logo.png"
+  }
+}

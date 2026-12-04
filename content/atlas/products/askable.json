@@ -1,0 +1,560 @@
+{
+  "tool_id": "askable",
+  "name": "Askable",
+  "description": "Human research platform combining recruitment, multiple study methods, AI moderation, a research repository and evidence querying.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "AI-Enabled add-on pricing versus all-features marketing",
+    "Contractual platform retention and residency",
+    "Current ISO27001/SOC2 certificates",
+    "Detailed exports and deletion controls"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.askable.com",
+  "identity_sources": [
+    "ainative-askable-home",
+    "ainative-askable-terms"
+  ],
+  "description_sources": [
+    "ainative-askable-home"
+  ],
+  "product_status_sources": [
+    "ainative-askable-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "qualitative_analysis",
+    "recruitment",
+    "research_operations",
+    "research_repository",
+    "research_suite",
+    "surveys",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Adaptive interviews with real participants.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-home"
+      ]
+    },
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: VOICE-H. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-voiceh"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Docs and Reels. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-truth"
+      ]
+    },
+    {
+      "capability_id": "consent_management",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Custom terms & conditions. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-recruit"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Ask AI answers across processed interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-ask-ai"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Joint querying of human- and AI-moderated interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-ask-ai"
+      ]
+    },
+    {
+      "capability_id": "human_ai_interaction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: VOICE-H. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-voiceh"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Researcher-moderated remote sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-home"
+      ]
+    },
+    {
+      "capability_id": "market_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Streams. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-streams"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Read and query permitted research through assistant connectors.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-mcp"
+      ]
+    },
+    {
+      "capability_id": "participant_management",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Exclude previous participants, Additional participant instructions. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-recruit"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Built-in recruitment and niche audiences.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-pricing"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Targeting and screener setup for AI studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-recruit"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Truth Engine, Every quote, structured. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-truth"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Docs and Reels. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-truth"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Interview evidence retained in a queryable library.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-ask-ai"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Answers link to quotes, recordings and transcripts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-ask-ai"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Conventional survey collection.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-home"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Truth Engine. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-truth"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Askable Sessions ingestion. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-askable-askai"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Unmoderated evaluation studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-askable-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "askable--ai-moderated-interviews",
+      "name": "AI-moderated interviews",
+      "description": "Conducts adaptive interviews with recruited participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable"
+      ]
+    },
+    {
+      "feature_id": "askable--ask-ai",
+      "name": "Ask AI",
+      "description": "Queries interview research with cited answers and confidence scores.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "AI-Enabled add-on for Study Tracks.",
+      "delivery": "native",
+      "claim_status": "conflicting",
+      "sources": [
+        "r2-moderation-askable-askai",
+        "r2-moderation-askable-truth"
+      ]
+    },
+    {
+      "feature_id": "askable--askable-sessions-ingestion",
+      "parent_feature_id": "askable--ask-ai",
+      "name": "Askable Sessions ingestion",
+      "description": "Automatically processes human-moderated interviews for Ask AI.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-askai"
+      ]
+    },
+    {
+      "feature_id": "askable--custom-terms",
+      "name": "Custom terms & conditions",
+      "description": "Requires invited participants to sign supplied agreements.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-recruit"
+      ]
+    },
+    {
+      "feature_id": "askable--device-requirements",
+      "name": "Device requirements",
+      "description": "Restricts recruitment by mobile or desktop device.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-recruit"
+      ]
+    },
+    {
+      "feature_id": "askable--docs-and-reels",
+      "parent_feature_id": "askable--truth-engine",
+      "name": "Docs and Reels",
+      "description": "Generates editable documents or reels from selected insights.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-truth"
+      ]
+    },
+    {
+      "feature_id": "askable--every-action-timestamped",
+      "parent_feature_id": "askable--truth-engine",
+      "name": "Every action, timestamped",
+      "description": "Aligns observed screen actions with participant statements.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "plan_scope": "Private beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-truth"
+      ]
+    },
+    {
+      "feature_id": "askable--every-quote-structured",
+      "parent_feature_id": "askable--truth-engine",
+      "name": "Every quote, structured",
+      "description": "Tags transcript statements by entity, topic and meaning.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-truth"
+      ]
+    },
+    {
+      "feature_id": "askable--exclude-previous-participants",
+      "name": "Exclude previous participants",
+      "description": "Filters prior participants by a specified timeframe.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-recruit"
+      ]
+    },
+    {
+      "feature_id": "askable--participant-instructions",
+      "name": "Additional participant instructions",
+      "description": "Requires acknowledgement of study preparation instructions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-recruit"
+      ]
+    },
+    {
+      "feature_id": "askable--participant-selection",
+      "name": "Participant selection",
+      "description": "Supports manual approval or automatic eligible-participant invitations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-recruit"
+      ]
+    },
+    {
+      "feature_id": "askable--remote-interviews",
+      "name": "Remote interviews",
+      "description": "Supports researcher-led remote sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable"
+      ]
+    },
+    {
+      "feature_id": "askable--screener-questions",
+      "name": "Screener questions",
+      "description": "Uses answer rules and branching to qualify respondents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-recruit"
+      ]
+    },
+    {
+      "feature_id": "askable--streams",
+      "name": "Streams",
+      "description": "Provides ongoing industry research from repeated consumer interviews.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-streams"
+      ]
+    },
+    {
+      "feature_id": "askable--truth-engine",
+      "name": "Truth Engine",
+      "description": "Structures session evidence and groups recurring research findings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-truth"
+      ]
+    },
+    {
+      "feature_id": "askable--voice-h",
+      "name": "VOICE-H",
+      "description": "Publishes human evaluations of synthesized versus recorded speech.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-askable-voiceh"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "scope_notes": "OAuth and team AI-Enabled entitlement; custom connector setup.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-askable-mcp"
+      ],
+      "name": "MCP clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Ask AI currently excludes unmoderated task tests, card sorts and tree tests.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-askable-ask-ai"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "AI-Enabled entitlement required for Ask AI and MCP.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-askable-ask-ai"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "askable--logo-50fbd5da3fd2",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "50fbd5da3fd2627c069da9d28aced7c38ad1c9bca5bed66e39ef5496bea6bdeb",
+    "width": 1002,
+    "height": 211,
+    "file": "askable.svg",
+    "source_page_url": "https://www.askable.com",
+    "source_url": "https://cdn.prod.website-files.com/614d1273c24b3028d627b227/6af28eae0479f4deb80dc87e_askable_white.svg",
+    "dark_background": true
+  }
+}

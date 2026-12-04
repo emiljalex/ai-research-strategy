@@ -1,0 +1,112 @@
+{
+  "tool_id": "canny",
+  "name": "Canny",
+  "description": "Customer feedback collection and organization with Autopilot AI assistance.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Deep-check live product documentation, pricing, integrations, governance and source coverage."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://canny.io/",
+  "identity_sources": [
+    "root-canny-main"
+  ],
+  "description_sources": [
+    "root-canny-main"
+  ],
+  "product_status_sources": [
+    "root-canny-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_discovery",
+    "qualitative_analysis"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Assistant connection through MCP.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-canny-interoperability"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Extracts and organizes feedback requests.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-canny-main"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Comment summaries and reply assistance.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-canny-main"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Duplicate merging and spam handling.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-canny-main"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Connect assistants to Canny.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-canny-interoperability"
+      ],
+      "name": "MCP clients"
+    }
+  ],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "product_discovery",
+  "mark": {
+    "asset_id": "canny--logo-f3e96ec9161c",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "f3e96ec9161ccb29e64da67e072c7b9751a201e6eab615eb05b228a051908d39",
+    "width": 260,
+    "height": 72,
+    "file": "canny.svg",
+    "source_page_url": "https://canny.io/",
+    "source_url": "https://assets.canny.io/85d41d49637119c01a46bef09771479bfe3331e8/canny-wordmark-94c2dc73ded6425bc855ce78ca176d82.svg"
+  }
+}

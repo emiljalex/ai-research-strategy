@@ -1,0 +1,105 @@
+{
+  "tool_id": "baseplate",
+  "name": "Baseplate (LLM backend)",
+  "description": "Documented backend for configuring LLM applications over private datasets. Current hosted availability remains unverified.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://baseplate.ai/",
+  "identity_sources": [
+    "r2-root-baseplate-apps",
+    "r2-root-baseplate-keys"
+  ],
+  "description_sources": [
+    "r2-root-baseplate-apps",
+    "r2-root-baseplate-keys"
+  ],
+  "product_status_sources": [
+    "r2-root-baseplate-apps",
+    "r2-root-baseplate-keys"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_infrastructure"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Configure retrieval-backed LLM applications through documented app settings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-baseplate-apps"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "baseplate--apps",
+      "name": "Apps",
+      "description": "Configure prompts over a Baseplate database.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-baseplate-apps"
+      ]
+    },
+    {
+      "feature_id": "baseplate--filters",
+      "parent_feature_id": "baseplate--apps",
+      "name": "Filters",
+      "description": "Restrict retrieved rows by properties.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-baseplate-apps"
+      ]
+    },
+    {
+      "feature_id": "baseplate--variables",
+      "parent_feature_id": "baseplate--apps",
+      "name": "Variables",
+      "description": "Pass dynamic inputs into prompts.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-baseplate-apps"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Current homepage retrieval failed. Other similarly named Baseplate products were not treated as successors.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Provide model-provider keys for deployment; completion costs are billed by providers.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-baseplate-keys"
+      ]
+    }
+  ],
+  "primary_category": "ai_infrastructure"
+}

@@ -1,0 +1,356 @@
+pricing_plan_id,tool_id,product_status,plan_name,price_amount,currency,billing_period,billing_unit,annual_commitment,free_trial,free_trial_terms,included_limits,ai_allowance,recruitment_costs,minimum_commitment,cost_drivers,pricing_notes,claim_status,verification_date
+aha-discovery--advanced-monthly,aha-discovery,active,Advanced monthly,74,,monthly,seat,,,,Minimum 3 paid users; AI feedback analysis and planning links.,,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+aha-discovery--essentials-monthly,aha-discovery,active,Essentials monthly,49,,monthly,seat,,,,Minimum 3 paid users; 30-day trial.,,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+alchemer--collaborator-monthly,alchemer,active,Collaborator monthly,55,,monthly,seat,,,,"75,000 annual responses.",,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+alchemer--full-access-monthly,alchemer,active,Full Access monthly,275,,monthly,seat,,,,,,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+alchemer--professional-monthly,alchemer,active,Professional monthly,165,,monthly,seat,,,,Maximum 3 users.,,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+alphasense--api-research-credits,alphasense,active,API research credits,,,usage,credit,,,,Fast/auto 10 credits; Think Longer 25; Deep Research 100.,,,,,Credit currency conversion unverified.,vendor_reported,2026-11-25
+amplitude--enterprise,amplitude,active,Enterprise,,,quote,event,,,,Event-based contract pricing.,,,,,,vendor_reported,2026-11-25
+amplitude--free,amplitude,active,Free,0,,free,event,,,,2 million events/month; unlimited seats.,,,,,,vendor_reported,2026-11-25
+amplitude--growth,amplitude,active,Growth,,,quote,event,,,,Event-based contract pricing.,,,,,,vendor_reported,2026-11-25
+answerthis--free,answerthis,active,Free,0,,free,seat,,,,Paid limits and plan names conflict within the retrieved pricing page.,,,,,,vendor_reported,2026-11-25
+answerthis--paid-plans-conflicting-page,answerthis,active,"Paid plans, conflicting page",,,unknown,seat,,,,,,,,,"Top cards list Pro $35/month, Lab $75/month annually with minimum 3 seats, Max $250/month; lower table lists Pro $14, Research $30 and Max $100. No reconciled paid rate asserted.",conflicting,2026-11-25
+argilla--open-source-self-hosted,argilla,active,Open-source self-hosted,0,,free,other,,,,,,,,,Hosting and annotation labor separate.,vendor_reported,2026-11-25
+arize-phoenix--self-hosted-phoenix,arize-phoenix,active,Self-hosted Phoenix,0,,free,other,,,,,,,,,User supplies infrastructure; managed Arize AX is a separate offering.,vendor_reported,2026-11-25
+artificial-societies--base-license,artificial-societies,active,Base license,,,quote,workspace,,,,Monthly response quota; add-on quotas/audiences.,,,,Responses and bespoke societies.,One persona answering one question consumes one response.,vendor_reported,2026-11-25
+artificial-societies--project-engagement,artificial-societies,active,Project engagement,,,quote,project,,,,Fixed response allocation.,,,,,Default access term 12 months unless statement of work differs.,vendor_reported,2026-11-25
+ask-rally--advanced-research,ask-rally,active,Advanced research,,,quote,workspace,,,,,,,,,Custom scale and requirements.,vendor_reported,2026-11-25
+ask-rally--ask,ask-rally,active,Ask,20,USD,monthly,workspace,,,,10 messages/day; sample up to 15; 5 cloned audiences/month; image analysis; API.,,,,,,vendor_reported,2026-11-25
+ask-rally--growth,ask-rally,active,Growth,500,USD,monthly,workspace,,,,300 messages/day; sample up to 500; 150 cloned audiences/month; API.,,,,,,vendor_reported,2026-11-25
+ask-rally--study,ask-rally,active,Study,100,USD,monthly,workspace,,,,60 messages/day; sample up to 100; 30 cloned audiences/month; video analysis; API.,,,,,,vendor_reported,2026-11-25
+ask-rally--trial,ask-rally,active,Trial,0,USD,free,workspace,,,,5 messages/day; sample up to 5; GenPop.,,,,,,vendor_reported,2026-11-25
+askable--custom-research-plan,askable,active,Custom research plan,,,quote,workspace,,,,Unlimited seats advertised.,Ask AI help requires AI-Enabled add-on for Study Tracks.,,,,Public pricing promotes broad access; confirm AI add-on scope. Numeric quote required.,vendor_reported,2026-11-25
+atlas-ti--ai-usage-credits,atlas-ti,active,AI usage credits,,,usage,credit,,,,,,,,,Additional fees may apply; consumption depends on text language/structure.,vendor_reported,2026-11-25
+atlas-ti--free-trial,atlas-ti,active,Free trial,0,,free,workspace,,true,,,,,,,AI word limits; transcription minutes not included.,vendor_reported,2026-11-25
+atlassian-rovo--bundled-rovo-entitlement,atlassian-rovo,active,Bundled Rovo entitlement,,,unknown,seat,,,,,,,,Underlying product seats and Rovo credit consumption.,Included with eligible paid Atlassian Cloud plans; free-only sites have no allowance.,vendor_reported,2026-11-25
+atlassian-rovo--usage-credits,atlassian-rovo,active,Usage credits,,,usage,credit,,,,Basic billable events consume 10 credits; numerical unit price not established.,,,,,,vendor_reported,2026-11-25
+aurelius--enterprise,aurelius,active,Enterprise,,,quote,workspace,,,,,,,,,Quote based; SAML SSO and advanced permissions.,vendor_reported,2026-11-25
+aurelius--premium,aurelius,active,Premium,199,,monthly,workspace,true,,,,,,,,Monthly equivalent billed annually.,vendor_reported,2026-11-25
+aurelius--professional,aurelius,active,Professional,49,,monthly,workspace,true,true,,,,,,,Monthly equivalent billed annually; 30-day trial.,vendor_reported,2026-11-25
+braintrust--enterprise,braintrust,active,Enterprise,,,quote,workspace,,,,,,,,,,vendor_reported,2026-11-25
+braintrust--pro,braintrust,active,Pro,249,,monthly,workspace,,,,"5GB processed, 50,000 scores, 30-day retention.",,,,"Overages $3/GB, $1.50/1,000 scores; extended storage $0.50/GB-month.",Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+braintrust--starter,braintrust,active,Starter,0,,monthly,workspace,,,,"1GB processed, 10,000 scores, 14-day retention.",,,,"Overages $4/GB and $2.50/1,000 scores; credits/model usage separate.",,vendor_reported,2026-11-25
+chatgpt--business-premium-annual,chatgpt,active,Business Premium annual,100,USD,monthly,seat,true,,,,,,,,,vendor_reported,2026-11-25
+chatgpt--business-premium-monthly,chatgpt,active,Business Premium monthly,125,USD,monthly,seat,,,,,,,,,,vendor_reported,2026-11-25
+chatgpt--business-standard-annual,chatgpt,active,Business Standard annual,20,USD,monthly,seat,true,,,,,,,,Per seat/month billed annually.,vendor_reported,2026-11-25
+chatgpt--business-standard-monthly,chatgpt,active,Business Standard monthly,25,USD,monthly,seat,,,,,,,,,US dollar wording on official page; localized headline may differ.,vendor_reported,2026-11-25
+chatgpt--enterprise,chatgpt,active,Enterprise,,,quote,seat,,,,,,,,Seats and usage allowances; contract-specific terms.,,vendor_reported,2026-11-25
+chattydocs--casual,chattydocs,active,Casual,9,,monthly,workspace,false,true,,"20 datasets; 30 documents/dataset; 1,000 queries/month; 7 MB text uploads/month.",,,,,"Free trial: 20 queries and 900 KB text, no card. Dollar currency code not stated.",vendor_reported,2026-11-25
+chattydocs--enterprise,chattydocs,active,Enterprise,399,,monthly,workspace,false,true,,"Unlimited datasets; 30,000 queries/month; 200 MB text uploads/month.",,,,,"Free trial: 20 queries and 900 KB text, no card. Dollar currency code not stated.",vendor_reported,2026-11-25
+chattydocs--scale,chattydocs,active,Scale,49,,monthly,workspace,false,true,,"100 datasets; 5,000 queries/month; 35 MB text uploads/month.",,,,,"Free trial: 20 queries and 900 KB text, no card. Dollar currency code not stated.",vendor_reported,2026-11-25
+chattydocs--self-hosted-custom,chattydocs,active,Self-hosted custom,,,quote,workspace,,,,,,,,,Docker-based deployment priced by support.,vendor_reported,2026-11-25
+claude--enterprise-seat-fee,claude,active,Enterprise seat fee,20,USD,monthly,seat,true,,,,,,,Seats plus model/task usage.,20-seat minimum; model usage billed separately at API rates.,vendor_reported,2026-11-25
+claude--free,claude,active,Free,0,USD,free,seat,,,,Limited recurring usage.,,,,,,vendor_reported,2026-11-25
+claude--max,claude,active,Max,100,USD,monthly,seat,,,,5x Pro usage.,,,,,,vendor_reported,2026-11-25
+claude--pro-annual,claude,active,Pro annual,200,USD,annual,seat,true,,,,,,,,Annual total; headline rounds monthly equivalent to $17.,vendor_reported,2026-11-25
+claude--pro-monthly,claude,active,Pro monthly,20,USD,monthly,seat,,,,,,,,,,vendor_reported,2026-11-25
+claude--team-standard-annual,claude,active,Team Standard annual,20,USD,monthly,seat,true,,,,,,,,,vendor_reported,2026-11-25
+claude--team-standard-monthly,claude,active,Team Standard monthly,25,USD,monthly,seat,,,,,,,,,,vendor_reported,2026-11-25
+claude--ultra,claude,active,Ultra,200,USD,monthly,seat,,,,10x Pro weekly usage.,,,,,,vendor_reported,2026-11-25
+coloop--custom-monthly-or-annual,coloop,active,Custom monthly or annual,,,quote,seat,,,,,,,,,Plans depend on seats or projects; free viewers. Independent plans advertised without minimums.,vendor_reported,2026-11-25
+condens--business,condens,active,Business,6000,EUR,annual,workspace,true,,,5 contributors; unlimited viewers; 3 stakeholder repositories.,AI search and analysis.,,,Additional contributors and optional SSO/HIPAA/Slack/Teams add-ons.,,vendor_reported,2026-11-25
+condens--enterprise,condens,active,Enterprise,,,quote,workspace,,,,,,,5 contributors,,"API, custom retention and expanded permissions.",vendor_reported,2026-11-25
+condens--lite-annual,condens,active,Lite annual,165,EUR,annual,seat,true,,,,,,,,,vendor_reported,2026-11-25
+condens--lite-monthly,condens,active,Lite monthly,15,EUR,monthly,seat,,true,,1 contributor; unlimited transcription and projects.,,,,,"15-day trial. Lite AI access is limited, not entirely absent.",vendor_reported,2026-11-25
+confident-ai--enterprise,confident-ai,active,Enterprise,,,quote,workspace,,,,,,,,,,vendor_reported,2026-11-25
+confident-ai--free,confident-ai,active,Free,0,,free,workspace,,,,"2 seats, 1 project, 5 runs/week, 1GB-month traces.",,,,,,vendor_reported,2026-11-25
+confident-ai--starter,confident-ai,active,Starter,200,,monthly,workspace,,,,"5 projects, 5GB-months; $1/GB-month overage.",,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+confident-ai--team,confident-ai,active,Team,2000,,monthly,workspace,,,,75GB-months; $1/GB-month overage.,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+connected-papers--academic,connected-papers,active,Academic,,,unknown,seat,,,,Unlimited graphs; eligibility restricted to academic/personal use.,,,,,,vendor_reported,2026-11-25
+connected-papers--business,connected-papers,active,Business,,,unknown,seat,,,,Unlimited graphs; commercial use.,,,,,,vendor_reported,2026-11-25
+connected-papers--free,connected-papers,active,Free,0,,free,seat,,,,5 graphs/month.,,,,,,vendor_reported,2026-11-25
+consensus--deep-annual,consensus,active,Deep annual,540,,annual,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+consensus--deep-monthly,consensus,active,Deep monthly,65,,monthly,seat,,,,"200 Deep reviews and 2,000 API/MCP calls monthly.",,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+consensus--free,consensus,active,Free,0,,free,seat,,,,3 Deep reviews and 30 API/MCP calls monthly.,,,,,,vendor_reported,2026-11-25
+consensus--optional-api-mcp-overage,consensus,active,Optional API/MCP overage,0.05,,usage,other,,,,,,,,,"Per call beyond included pool. Pro/Team/Enterprise maximum 1,000 total calls; Deep maximum 10,000. Free cannot purchase overage. Displayed $; ISO currency unverified.",vendor_reported,2026-11-25
+consensus--pro-annual,consensus,active,Pro annual,144,,annual,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+consensus--pro-monthly,consensus,active,Pro monthly,20,,monthly,seat,,,,15 Deep reviews and 500 API/MCP calls monthly.,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+consensus--teams-enterprise,consensus,active,Teams / Enterprise,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+conveo--agency-interview-analysis,conveo,active,Agency interview analysis,5,USD,usage,minute,,,,"USD 5/min first 1500 minutes per study, USD 2/min thereafter.",,Panel recruitment and incentives additional.,USD 5000 prepaid credits.,,"Credits last 12 months; rollover on renewal. Agency offer, not universal enterprise pricing.",vendor_reported,2026-11-25
+conveo--foundations-free-questions,conveo,active,Foundations free questions,0,,free,other,,,,50 questions/company/month; daily wording differs between page sections.,,,,,Syndicated research product; not free fieldwork.,vendor_reported,2026-11-25
+conveo--foundations-starter,conveo,active,Foundations Starter,25000,USD,annual,workspace,true,,,500 questions per month.,,,,,"Currency confirmed by agency FAQ. Syndicated corpus querying, not custom interview pricing.",vendor_reported,2026-11-25
+deepeval--framework,deepeval,active,Framework,0,,free,other,,,,,,,,,Apache 2.0 software; evaluator models and compute may cost separately.,vendor_reported,2026-11-25
+delve--monthly,delve,active,Monthly,50,,monthly,seat,false,true,,"Unlimited projects, transcripts and codes.",,,,,14-day trial; education/group options.,vendor_reported,2026-11-25
+dify--professional-annual,dify,active,Professional annual,590,,annual,workspace,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+dify--professional-monthly,dify,active,Professional monthly,59,,monthly,workspace,,,,"3 members, 50 apps, 500 knowledge documents, 5GB, 5,000 message credits and 20,000 trigger events.",,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+dify--sandbox,dify,active,Sandbox,0,,free,workspace,,,,,,,,,,vendor_reported,2026-11-25
+dify--team-annual,dify,active,Team annual,1590,,annual,workspace,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+dify--team-monthly,dify,active,Team monthly,159,,monthly,workspace,,,,"50 members, 200 apps, 1,000 knowledge documents and 10,000 credits.",,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+discuss--essentials-elevate-expert-enterprise,discuss,active,Essentials / Elevate / Expert / Enterprise,,,quote,workspace,,,,,,,,"Research volume, storage, recruiting and services.","All tiers request pricing; recruitment, consent and services vary by plan.",vendor_reported,2026-11-25
+dovetail--bronze-announced,dovetail,active,"Bronze, announced",4800,USD,annual,workspace,true,,,5 users; listed as coming soon.,Metered shared credits at $0.15 each.,,,Credits and user count,Platform fee plus credits. Current live page takes precedence over stale Free-plan search result.,vendor_reported,2026-11-25
+dovetail--gold,dovetail,active,Gold,,,quote,workspace,,true,,100+ users,,,,,30-day trial. LLM choice and custom retention listed.,vendor_reported,2026-11-25
+dovetail--silver,dovetail,active,Silver,,,quote,workspace,,,,25+ users,,,,Users and shared credits,,vendor_reported,2026-11-25
+dscout--core,dscout,active,Core,,,quote,workspace,,,,,AI Studio access.,Bring participants or use Dscout panel; researcher chooses incentive amount.,,,"Custom subscription. AI Studio, flex seats and concurrent studies.",vendor_reported,2026-11-25
+electric-twin--audience-license,electric-twin,active,Audience license,,,quote,workspace,,,,Unlimited queries after audience setup.,,,,Audiences built and seats.,No public amount established.,vendor_reported,2026-11-25
+elicit--basic,elicit,active,Basic,0,,free,seat,,,,Limited Research Agent and Reports usage.,,,,,,vendor_reported,2026-11-25
+elicit--enterprise,elicit,active,Enterprise,,,quote,seat,,,,"Screen up to 40,000 papers.",,,,,,vendor_reported,2026-11-25
+elicit--plus-annual,elicit,active,Plus annual,132,,annual,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+elicit--pro-annual,elicit,active,Pro annual,468,,annual,seat,true,,,"Systematic-review screening up to 5,000 papers.",,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+elicit--scale-annual,elicit,active,Scale annual,1068,,annual,seat,true,,,Reports up to 200 data sources.,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+eyequant--basic,eyequant,active,Basic,,,quote,workspace,,true,,1 user; 50 analyses/month,,,,,,vendor_reported,2026-11-25
+eyequant--enterprise,eyequant,active,Enterprise,,,quote,workspace,,,,Custom user allowance; unlimited analyses,,,,,API and MCP access listed; benchmarking beta.,vendor_reported,2026-11-25
+eyequant--performance,eyequant,active,Performance,,,quote,workspace,,true,,1 user; 100 analyses/month,,,,,,vendor_reported,2026-11-25
+eyequant--team,eyequant,active,Team,,,quote,workspace,,,,3-30 users; unlimited analyses,,,,,,vendor_reported,2026-11-25
+fastuna--per-study-solutions,fastuna,active,Per-study solutions,,,quote,project,,,,"Basic50, Standard100, Pro200-400responses/item.",,,,Ideas and responses per idea.,"Fixed schedules described, numeric prices not captured.",vendor_reported,2026-11-25
+figjam--ai-credit-consumption,figjam,active,AI credit consumption,,,usage,credit,,,,,,,,,Agent tasks consume AI credits. Marketing-page beta/free wording is not a current pricing guarantee.,vendor_reported,2026-11-25
+fireflies--business-annual,fireflies,active,Business annual,228,,annual,seat,true,,,Unlimited storage; 30 AI credits.,,,,,$19/month equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+fireflies--enterprise-annual,fireflies,active,Enterprise annual,468,,annual,seat,true,,,50 AI credits.,,,,,$39/month equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+fireflies--free,fireflies,active,Free,0,,free,workspace,,,,400 minutes storage/team; 20 AI credits; transcription subject to conditions.,,,,,,vendor_reported,2026-11-25
+fireflies--pro-annual,fireflies,active,Pro annual,120,,annual,seat,true,,,"8,000 minutes storage/seat; 20 AI credits.",,,,,$10/month equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+flowpoint--commercial-on-premise-license,flowpoint,active,Commercial on-premise license,,,quote,other,,,,,,,,,"Scope, term and price agreed per customer.",vendor_reported,2026-11-25
+gemini--google-ai-plus-pro-ultra,gemini,active,Google AI Plus / Pro / Ultra,,,unknown,seat,,,,,,,,"Plan tier, account region and associated Google services.",Plans retrieved; localized numerical prices not exposed in retrieved page.,vendor_reported,2026-11-25
+genei--professional-basic,genei,active,Professional Basic,9.99,GBP,monthly,seat,false,true,,,,,,,14-day trial; academic pricing is a separate tab.,vendor_reported,2026-11-25
+genei--professional-basic-annual-billing,genei,active,Professional Basic annual billing,7.99,GBP,monthly_billed_annually,seat,true,true,,,,,,,,vendor_reported,2026-11-25
+genei--professional-pro,genei,active,Professional Pro,29.99,GBP,monthly,seat,false,true,,,,,,,,vendor_reported,2026-11-25
+genei--professional-pro-annual-billing,genei,active,Professional Pro annual billing,24.99,GBP,monthly_billed_annually,seat,true,true,,,,,,,,vendor_reported,2026-11-25
+getwhy--first-study,getwhy,active,First study,,,one_time,project,false,,,,,,,"Study scope, participant requirements and service scope.",Advertised starting range $2000 to $4000; no single price selected and ISO currency unconfirmed.,vendor_reported,2026-11-25
+giskard--enterprise-hub,giskard,active,Enterprise Hub,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+giskard--open-source-library,giskard,active,Open-source library,0,,free,other,,,,"Basic scans, local deployment and best-effort maintenance.",,,,,,vendor_reported,2026-11-25
+glean--commercial-enterprise-contract,glean,active,Commercial enterprise contract,,,unknown,seat,,,,,,,,,No numerical price verified; attempted /pricing redirected to homepage.,vendor_reported,2026-11-25
+granola--basic,granola,active,Basic,0,,free,seat,,,,Limited meeting history.,,,,,,vendor_reported,2026-11-25
+granola--business,granola,active,Business,14,,monthly,seat,,,,,,,,,Dollar symbol shown; currency code and billing commitment not established.,vendor_reported,2026-11-25
+granola--enterprise,granola,active,Enterprise,35,,monthly,seat,,,,,,,,,Dollar symbol shown; currency code and billing commitment not established.,vendor_reported,2026-11-25
+great-question--enterprise,great-question,active,Enterprise,,,quote,workspace,true,,,,,,5 seats,"Modules, CRM size, workflows, storage and participant credits.",AI moderation and HIPAA are add-ons; MCP included.,vendor_reported,2026-11-25
+great-question--self-serve-annual,great-question,active,Self-serve annual,1290,,annual,seat,true,,,,,,,,,vendor_reported,2026-11-25
+great-question--self-serve-monthly,great-question,active,Self-serve monthly,129,,monthly,seat,,true,,Maximum 5 seats; 100 participants and 100 video hours.,AI analysis and repository; AI moderation excluded.,External recruitment credits extra.,,,14-day trial; no permanent free plan.,vendor_reported,2026-11-25
+guru--custom-package,guru,active,Custom package,,,quote,seat,,,,,,,,,Current page uses organization scale and knowledge complexity; no public numerical price verified.,vendor_reported,2026-11-25
+heap--sense-chat-beta,heap,acquired,Sense Chat Beta,0,,free,other,,,,,,,,,Free to beta participants; platform subscription requirements separate.,vendor_reported,2026-11-25
+inca--conversational-platform-credits,inca,active,Conversational platform credits,,,quote,credit,,true,Available,Project or survey-complete credits; unlimited seats.,,,,,"Prepaid usage, no subscription required.",vendor_reported,2026-11-25
+inca--smartcoding-app-api,inca,active,SmartCoding app/API,,,quote,credit,,,,,,,,,Character-based coding credits; summarization included.,vendor_reported,2026-11-25
+inca--smartprobe-api,inca,active,SmartProbe API,,,quote,credit,,,,,,,,,Probing packs include2x demerit credits.,vendor_reported,2026-11-25
+incling--paid-evaluation-period,incling,active,Paid evaluation period,,,quote,workspace,,false,,,,,,,Quote for 1-3 months; no long-term commitment.,vendor_reported,2026-11-25
+incling--platform-hire,incling,active,Platform hire,,,quote,workspace,,,,"No task, account or media-upload caps within hire period.",All incAI tools included.,,Project hire can start at three days.,"Project duration, community size and optional research services.","Quote per project, ongoing community or annual multi-project subscription.",vendor_reported,2026-11-25
+indeemo--study-or-fieldwork-window,indeemo,active,Study or fieldwork window,,,quote,workspace,,,,,,,,,"Quote-based, volume arrangements available.",vendor_reported,2026-11-25
+inspect-ai--open-source-framework,inspect-ai,active,Open-source framework,0,,free,other,,,,,,,,,"MIT license; inference, compute, sandbox and human-review costs separate.",vendor_reported,2026-11-25
+itracks--management-tool-annual,itracks,active,Management tool Annual,499,,annual,workspace,true,,,500 records per project; unlimited projects.,,,,,"Realtime, AI and storage fee inclusion unverified.",vendor_reported,2026-11-25
+itracks--management-tool-project-access,itracks,active,Management tool Project Access,199,,one_time,project,,,,"200 records, texts and emails; up to 10 observers.",,,,,Not established as an all-inclusive Realtime/AI suite price.,vendor_reported,2026-11-25
+itracks--management-tool-trial,itracks,active,Management tool trial,0,,free,workspace,,true,,"1 project, 30 days, 10 records.",,,,,,vendor_reported,2026-11-25
+julius--business-monthly,julius,active,Business monthly,450,,monthly,workspace,,,,"60,000 credits/month; up to 50 members.",,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+julius--free,julius,active,Free,0,,free,workspace,,,,,,,,,,vendor_reported,2026-11-25
+julius--max-monthly,julius,active,Max monthly,200,,monthly,seat,,,,"25,000 credits/month.",,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+julius--plus-monthly,julius,active,Plus monthly,20,,monthly,seat,,,,"2,000 credits/month.",,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+julius--pro-monthly,julius,active,Pro monthly,45,,monthly,seat,,,,"5,000 credits/month.",,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+kapiche--bronze,kapiche,active,Bronze,2000,,monthly,workspace,,,,"Starting price; 50,000 rows/project and 10 fields.",,,,,Currency and contract term need confirmation. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+kardsort--premium,kardsort,active,Premium,99,EUR,annual,other,,,,"100 studies; 1,000 participants/study; 90-day retention",,,,,AI included; no per-credit billing.,vendor_reported,2026-11-25
+keenious--free,keenious,active,Free,0,,free,seat,,,,3 conversations/day and 5 replies per conversation.,,,,,,vendor_reported,2026-11-25
+keenious--plus,keenious,active,Plus,,,unknown,seat,,,,,,,,,Paid functionality documented; live price not established. Staging pricing pages excluded.,vendor_reported,2026-11-25
+label-studio--enterprise,label-studio,active,Enterprise,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+label-studio--open-source,label-studio,active,Open source,0,,free,other,,,,,,,,,Infrastructure and annotation labor separate.,vendor_reported,2026-11-25
+label-studio--starter-hosted,label-studio,active,Starter hosted,99,,monthly,workspace,,,,Up to 12 users; additional users $49/month.,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+langfuse--core-cloud,langfuse,active,Core cloud,29,,monthly,workspace,,,,"100,000 units included; 90-day access.",,,,"Additional units start $8/100,000; graduated discounts.",Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+langfuse--enterprise-cloud,langfuse,active,Enterprise cloud,2499,,monthly,workspace,,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+langfuse--hobby-cloud,langfuse,active,Hobby cloud,0,,monthly,workspace,,,,"50,000 units/month, 2 users, 30-day access.",,,,,,vendor_reported,2026-11-25
+langfuse--pro-cloud,langfuse,active,Pro cloud,199,,monthly,workspace,,,,"100,000 units; three-year access.",,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+langfuse--self-hosted-core,langfuse,active,Self-hosted core,0,,free,other,,,,,,,,,Software free; infrastructure and model calls remain external costs.,vendor_reported,2026-11-25
+langfuse--self-hosted-enterprise,langfuse,active,Self-hosted Enterprise,,,quote,other,,,,,,,,,,vendor_reported,2026-11-25
+langfuse--teams-add-on,langfuse,active,Teams add-on,300,,monthly,workspace,,,,,,,,,Adds SSO and fine-grained RBAC. Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+langsmith--developer,langsmith,active,Developer,0,,monthly,seat,,,,"One seat; 5,000 base traces, then usage charges.",,,,Trace volume and retention.,,vendor_reported,2026-11-25
+langsmith--enterprise,langsmith,active,Enterprise,,,quote,seat,,,,,,,,,"Annual invoice; cloud, hybrid or self-hosted.",vendor_reported,2026-11-25
+langsmith--plus,langsmith,active,Plus,39,,monthly,seat,,,,"10,000 base traces, then usage charges.",,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+lexalytics--semantria-commercial-plans,lexalytics,active,Semantria commercial plans,,,quote,other,,,,,,,,,Contact sales; public amount not retrieved.,vendor_reported,2026-11-25
+listen-labs--workspace-credits,listen-labs,acquired,Workspace credits,,,quote,credit,,,,Project and interview balances are separately tracked.,,Separate recruitment credits and incentive balance.,,"Projects, interviews, recruitments and incentives.",Additional credits requested by form and quoted by team; no public numeric rate established.,vendor_reported,2026-11-25
+litmaps--free,litmaps,active,Free,0,,free,seat,,,,20 input articles; conflicting page sections say 1 versus 2 maps.,,,,,,vendor_reported,2026-11-25
+litmaps--pro-education-annual,litmaps,active,Pro Education annual,10,,monthly,seat,true,,,"Unlimited maps, articles and inputs.",,,,,$120/year; academic email required. Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+litmaps--team,litmaps,active,Team,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+lookback--enterprise,lookback,active,Enterprise,,,quote,workspace,,,,Unlimited sessions; custom seats.,,,,,SSO and custom legal options.,vendor_reported,2026-11-25
+lookback--free-trial,lookback,active,Free trial,0,,free,workspace,,true,,5 sessions; 60 days; exports excluded.,,,,,,vendor_reported,2026-11-25
+lookback--freelance,lookback,active,Freelance,299,,annual,workspace,true,,,10 sessions; 1 collaborator.,,1 recruitment fee included; incentives extra.,,,,vendor_reported,2026-11-25
+lookback--insights-hub,lookback,active,Insights Hub,4122,,annual,workspace,true,,,300 sessions; 30 collaborators.,,,,,,vendor_reported,2026-11-25
+lookback--team,lookback,active,Team,1782,,annual,workspace,true,,,100 sessions; 10 collaborators.,,10 recruitment fees included; incentives extra.,,,,vendor_reported,2026-11-25
+looppanel--enterprise,looppanel,active,Enterprise,,,quote,workspace,,,,10 editors listed.,,,,"Editors, tier and contractual services",Custom annual pricing.,vendor_reported,2026-11-25
+looppanel--pro-regular-price,looppanel,active,"Pro, regular price",395,USD,monthly,workspace,,,,5 editors; 3 auto-analysis runs per project.,,,,,MCP and global search included; verify annual-versus-monthly toggle at purchase.,vendor_reported,2026-11-25
+looppanel--solo-regular-price,looppanel,active,"Solo, regular price",49,USD,monthly,workspace,,true,,1 editor; 1 auto-analysis run per project.,,,,,"15-day trial; annual toggle shown. Regular displayed monthly price, billing-toggle selection not programmatically confirmed.",vendor_reported,2026-11-25
+lyssna--enterprise,lyssna,active,Enterprise,,,quote,workspace,,,,Unlimited seats; custom in-depth studies.,,,,,Custom pricing.,vendor_reported,2026-11-25
+lyssna--free,lyssna,active,Free,0,USD,free,workspace,,,,3 seats; 15 self-recruited test/survey responses.,,Panel responses charged separately.,,,,vendor_reported,2026-11-25
+lyssna--growth,lyssna,active,Growth,166,USD,monthly,workspace,,,,5 seats; 5 in-depth studies/month.,,Panel separate.,,,Displayed monthly rate with annual/monthly toggles; exact active billing term unverified.,vendor_reported,2026-11-25
+magai--pro,magai,active,Pro,40,,monthly,seat,false,false,,"1,000 scheduled task runs.",,,,,"30-day money-back guarantee, not a free trial; dollar currency code not established.",vendor_reported,2026-11-25
+magai--standard,magai,active,Standard,20,,monthly,seat,false,false,,100 scheduled task runs.,,,,,"30-day money-back guarantee, not a free trial; dollar currency code not established.",vendor_reported,2026-11-25
+magai--ultra,magai,active,Ultra,200,,monthly,seat,false,false,,Unlimited scheduled task runs.,,,,,"30-day money-back guarantee, not a free trial; dollar currency code not established.",vendor_reported,2026-11-25
+marvin--ai-research-suite-add-on,marvin,active,AI Research Suite add-on,,,quote,workspace,,,,,,,,,AI interviews and live intercepts on paid plans; mixed-method studies marked coming soon.,vendor_reported,2026-11-25
+marvin--enterprise,marvin,active,Enterprise,,,quote,workspace,,,,,,,,,"Advanced agentic Ask AI, redaction and Salesforce.",vendor_reported,2026-11-25
+marvin--pro,marvin,active,Pro,,,quote,workspace,,,,,Thematic and sentiment analysis; API and MCP.,,,Seats and add-ons,,vendor_reported,2026-11-25
+marvin--starter,marvin,active,Starter,,,quote,workspace,,,,,"Ask AI, assisted analysis and translation.",,,,Quote-based paid plan; free option linked but current limits unverified.,vendor_reported,2026-11-25
+maxqda--ai-assist-free,maxqda,active,AI Assist Free,0,,free,workspace,,,,,,,,,Limited AI capacity; base MAXQDA license remains necessary.,vendor_reported,2026-11-25
+maxqda--ai-assist-premium,maxqda,active,AI Assist Premium,,,unknown,workspace,,,,,,,,"Base license, AI add-on and local compute.",Subscription add-on in 6/12 month packages; amount varies by selected license.,vendor_reported,2026-11-25
+maze--enterprise,maze,active,Enterprise,,,quote,workspace,,,,,AI features and MCP included; AI Moderator is an add-on.,Panel credits included subject to contract.,,,Custom study volume and unlimited seats.,vendor_reported,2026-11-25
+maze--free,maze,active,Free,0,,free,workspace,,,,1 study per month; 5 seats.,AI features not included.,Panel pay per use.,,,,vendor_reported,2026-11-25
+mem--wind-down-no-new-paid-subscriptions,mem,winding_down,Wind-down: no new paid subscriptions,,,unknown,seat,,,,,,,,,Charging paused; previously purchased features and limits honored during remaining availability.,vendor_reported,2026-11-25
+microsoft-365-copilot--business-premium-with-copilot-annual,microsoft-365-copilot,active,Business Premium with Copilot annual,32,,monthly,seat,true,,,,,,,,Bundle includes base Microsoft 365 services and security. Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+microsoft-365-copilot--business-standard-with-copilot-annual,microsoft-365-copilot,active,Business Standard with Copilot annual,23.5,,monthly,seat,true,,,,,,,,Bundle includes base Microsoft 365 services. Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+microsoft-365-copilot--copilot-business-monthly-add-on,microsoft-365-copilot,active,Copilot Business monthly add-on,25.2,,monthly,seat,,,,,,,,,Requires eligible Microsoft 365 subscription; excludes temporary annual promotions. Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+microsoft-365-copilot--work-iq-api,microsoft-365-copilot,active,Work IQ API,,,usage,credit,,,,,,,,,"Separately charged Copilot Credits, not included API use.",vendor_reported,2026-11-25
+mixpanel--enterprise,mixpanel,active,Enterprise,,,quote,event,,,,,,,,,,vendor_reported,2026-11-25
+mixpanel--free,mixpanel,active,Free,0,,free,event,,,,"1 million events/month; 10,000 replays; 1,000 monthly experiment users; 10 flags.",,,,,,vendor_reported,2026-11-25
+mixpanel--growth,mixpanel,active,Growth,,,usage,event,,,,Usage calculator; $0 starting base is not an unlimited free plan.,,,,,,vendor_reported,2026-11-25
+n8n--business-annual-self-hosted,n8n,active,Business annual self-hosted,667,EUR,monthly,workspace,true,,,"40,000 executions/month; companies below 100 employees.",,,,,,vendor_reported,2026-11-25
+n8n--community-self-hosted,n8n,active,Community self-hosted,0,EUR,free,other,,,,,,,,,"Sustainable Use License, not an unrestricted open-source license; infrastructure/model costs separate.",vendor_reported,2026-11-25
+n8n--enterprise,n8n,active,Enterprise,,,quote,workspace,,,,,,,,,,vendor_reported,2026-11-25
+n8n--pro-annual,n8n,active,Pro annual,50,EUR,monthly,workspace,true,,,"10,000 executions/month.",,,,,,vendor_reported,2026-11-25
+n8n--starter-annual,n8n,active,Starter annual,20,EUR,monthly,workspace,true,,,"2,500 executions/month.",,,,,,vendor_reported,2026-11-25
+notebooklm--paid-access-tiers,notebooklm,active,Paid access tiers,,,unknown,seat,,,,,,,,,Bundled Google AI/Workspace/Cloud options; exact current prices unresolved.,vendor_reported,2026-11-25
+notebooklm--standard-access,notebooklm,active,Standard access,0,,free,other,,,,50 sources/notebook; 100 notebooks; 50 chats/day in admin comparison.,,,,,,vendor_reported,2026-11-25
+notion-ai--additional-notion-credits,notion-ai,active,Additional Notion credits,,,usage,credit,,,,"Business typical allowance: 1,500 Standard and 500 Select/member/month, separate nontransferable pools; no rollover.",,,,,Owner-managed additional credits; unit price not verified.,vendor_reported,2026-11-25
+notion-ai--business-displayed-rate,notion-ai,active,Business displayed rate,20,USD,monthly,seat,,,,,,,,,Billing selector was not exposed; annual commitment unresolved.,vendor_reported,2026-11-25
+notion-ai--enterprise,notion-ai,active,Enterprise,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+notion-ai--free-workspace,notion-ai,active,Free workspace,0,USD,free,seat,,,,"Limited AI trial, not unlimited ongoing AI.",,,,,,vendor_reported,2026-11-25
+notion-ai--plus-displayed-rate,notion-ai,active,Plus displayed rate,10,USD,monthly,seat,,,,Limited AI trial.,,,,,Billing selector was not exposed; annual commitment unresolved.,vendor_reported,2026-11-25
+nvivo--nvivo-ai-cloud-individual,nvivo,active,"NVivo AI Cloud, individual",770,,annual,seat,true,,,Desktop included; 5 transcription hours annually.,"1,000 AURA credits and 200 literature searches monthly.",,,,Displayed researcher/commercial/government selection; currency unresolved. Temporary discount excluded.,vendor_reported,2026-11-25
+nvivo--nvivo-ai-cloud-student,nvivo,active,"NVivo AI Cloud, student",199,,annual,seat,true,,,Desktop included; 2 transcription hours annually.,500 AURA credits and 100 literature searches monthly.,,,,,vendor_reported,2026-11-25
+odaptos--growth,odaptos,active,Growth,399,,monthly,workspace,,,,20 interviews/month,,,,,,vendor_reported,2026-11-25
+odaptos--solo,odaptos,active,Solo,59,,monthly,workspace,,,,5 interviews/month,,,,,Indexed official page only; dollar denomination unverified.,vendor_reported,2026-11-25
+odaptos--team,odaptos,active,Team,179,,monthly,workspace,,,,12 interviews/month,,,,,,vendor_reported,2026-11-25
+onyx--business-annual,onyx,active,Business annual,20,,monthly,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+onyx--community-edition-self-hosted,onyx,active,Community Edition self-hosted,0,,free,other,,,,,,,,,"MIT-licensed community edition; hosting, operations and external model usage remain separate.",vendor_reported,2026-11-25
+onyx--enterprise,onyx,active,Enterprise,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+openai-evals--open-source-software,openai-evals,active,Open-source software,0,,free,other,,,,,,,,,MIT for code; individual datasets can have different licenses. API/model use billed separately.,vendor_reported,2026-11-25
+optimal-workshop--enterprise,optimal-workshop,active,Enterprise,,,quote,workspace,,,,,,,,,Custom study bundles.,vendor_reported,2026-11-25
+optimal-workshop--starter,optimal-workshop,active,Starter,199,,monthly,workspace,true,,,5 launched studies/year; unlimited seats.,,Recruitment credits extra.,,,Monthly equivalent billed annually.,vendor_reported,2026-11-25
+otter--basic,otter,active,Basic,0,,free,seat,,,,300 transcription minutes/month; 3 lifetime file imports.,,,,,,vendor_reported,2026-11-25
+otter--enterprise,otter,active,Enterprise,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+otter--pro-monthly,otter,active,Pro monthly,16.99,,monthly,seat,,,,"1,200 recording minutes; 10 file imports/month; 90-minute meetings.",,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+outset--custom-subscription,outset,active,Custom subscription,,,quote,workspace,,,,,Varies by custom plan and add-ons.,,,"Research usage, team needs, recruitment and service support.",No public numeric subscription price established.,vendor_reported,2026-11-25
+pendo--base-core-ultimate,pendo,active,Base/Core/Ultimate,,,quote,monthly_active_user,,,,Custom MAU volume; modules differ by plan.,,,,,,vendor_reported,2026-11-25
+perplexity--enterprise-max-annual,perplexity,active,Enterprise Max annual,3250,,annual,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+perplexity--enterprise-max-monthly,perplexity,active,Enterprise Max monthly,325,,monthly,seat,,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+perplexity--enterprise-pro-annual,perplexity,active,Enterprise Pro annual,400,,annual,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+perplexity--enterprise-pro-monthly,perplexity,active,Enterprise Pro monthly,40,,monthly,seat,,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+perplexity--free,perplexity,active,Free,0,,free,seat,,,,Basic search and limited uploads; advanced access constrained.,,,,,,vendor_reported,2026-11-25
+perspective-ai--pro,perspective-ai,active,Pro,99,,monthly,workspace,,,,"1,000 credits/month; unlimited seats.",,,,"10 credits/conversation; 2 voice minutes included, then 5 credits/minute; project/analysis credits.",Dollar currency unverified; flexible-credit option exists but current rate not retrieved.,vendor_reported,2026-11-25
+perspective-ai--starter-credits,perspective-ai,active,Starter credits,0,,free,workspace,,,,100 initial credits.,,,,,Conversation10 credits; project1; analysis1.,vendor_reported,2026-11-25
+posthog--product-analytics-first-paid-band,posthog,active,Product Analytics first paid band,5e-05,,usage,event,,,,Rate applies to 1 million to 2 million events/month.,,,,"Captured events, separate AI and replay usage.",Volume tiers decline; other products billed separately. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+posthog--product-analytics-free-allowance,posthog,active,Product Analytics free allowance,0,,free,event,,,,1 million events/month.,,,,,,vendor_reported,2026-11-25
+productboard--ai-top-up-monthly,productboard,active,AI top-up monthly,5,,monthly,50-credit pack,,,,50 additional credits; expire monthly.,,,,,Paid plans only; credits pooled. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+productboard--business-annual,productboard,active,Business annual,708,,annual,seat,true,,,500 credits/maker/month.,,,,,$59 monthly equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+productboard--business-monthly,productboard,active,Business monthly,75,,monthly,seat,,,,500 credits/maker/month.,,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+productboard--enterprise,productboard,active,Enterprise,,,quote,workspace,,,,"1,500 base plus 800 credits/maker/month.",,,,,,vendor_reported,2026-11-25
+productboard--free,productboard,active,Free,0,,free,workspace,,,,50 AI credits/month.,,,,,,vendor_reported,2026-11-25
+productboard--plus-annual,productboard,active,Plus annual,228,,annual,seat,true,,,250 credits/maker/month.,,,,,$19 monthly equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+productboard--plus-monthly,productboard,active,Plus monthly,25,,monthly,seat,,,,250 credits/maker/month.,,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+prolific--academic-nonprofit-payg,prolific,active,Academic/nonprofit PAYG,,,usage,response,,,,,,,,,Participant reward plus one-third platform fee; institutional eligibility required.,vendor_reported,2026-11-25
+prolific--corporate-payg,prolific,active,Corporate PAYG,,,usage,response,,,,,,Minimum reward $8 or GBP6/hour; recommended $12 or GBP9/hour.,,"Duration, rewards, sample size, bonuses and tax.",Participant reward plus 42.857% platform fee; USD or GBP.,vendor_reported,2026-11-25
+promptfoo--community,promptfoo,active,Community,0,,free,other,,,,"10,000 red-team probes/month; model usage may create external costs.",,,,,,vendor_reported,2026-11-25
+promptfoo--enterprise,promptfoo,active,Enterprise,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+promptfoo--on-premise,promptfoo,active,On-Premise,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+qualtrics--strategic-research-enterprise,qualtrics,active,Strategic Research Enterprise,,,quote,workspace,,,,"5,000+ responses; interactions-based contract.",,,,,,vendor_reported,2026-11-25
+qualtrics--strategic-research-online,qualtrics,active,Strategic Research Online,5040,,annual,workspace,true,,,"1,000 responses shared across users.",,,,Responses and qualitative interactions.,$420 monthly equivalent; 30-day trial. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+qualtrics--surveys-free,qualtrics,active,Surveys Free,0,,free,workspace,,,,One user; 3 active surveys; 30 questions; 500 total responses.,,,,,,vendor_reported,2026-11-25
+quantilope--business,quantilope,active,Business,2300,,monthly,workspace,,,,3users; subset of advanced methods or tracking.,quinn included.,,,,"Starting price, dollar currency and commitment unspecified.",vendor_reported,2026-11-25
+quantilope--enterprise,quantilope,active,Enterprise,,,quote,workspace,,,,10users; conjoint/segmentation; SSO/API.,,,,,,vendor_reported,2026-11-25
+quantilope--pro,quantilope,active,Pro,,,quote,workspace,,,,5users; qualitative/implicit methods and multilingual studies.,,,,,,vendor_reported,2026-11-25
+questionpro--advanced,questionpro,active,Advanced,1188,,annual,seat,true,,,"25,000 responses/year; 10-day trial.",,,,,$99/month equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+questionpro--essentials,questionpro,active,Essentials,0,,free,seat,,,,One user; 200 responses per survey.,,,,,,vendor_reported,2026-11-25
+questionpro--research-suite,questionpro,active,Research Suite,,,quote,workspace,,,,"10+ users; community, audience and qualitative tools.",,,,,,vendor_reported,2026-11-25
+questionpro--team-edition,questionpro,active,Team Edition,996,,annual,seat,true,,,"At least 5 users; 100,000 responses/year.",,,,,$83/month equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+quirkos--transcribe-trial,quirkos,active,Transcribe trial,0,,free,workspace,,true,,100 transcription minutes.,,,,,,vendor_reported,2026-11-25
+ragas--self-hosted-library,ragas,active,Self-hosted library,0,,free,other,,,,,,,,,"Apache 2.0 license. Model, embedding, infrastructure and maintenance costs remain separate.",vendor_reported,2026-11-25
+read-ai--enterprise,read-ai,active,Enterprise,29.75,USD,monthly,seat,false,,,,,,,,,vendor_reported,2026-11-25
+read-ai--enterprise-6,read-ai,active,Enterprise+,39.75,USD,monthly,seat,false,,,,,,,,,vendor_reported,2026-11-25
+read-ai--enterprise-annual-billing,read-ai,active,Enterprise annual billing,22.5,USD,monthly_billed_annually,seat,true,,,,,,,,Monthly equivalent billed annually.,vendor_reported,2026-11-25
+read-ai--enterprise-annual-billing-7,read-ai,active,Enterprise+ annual billing,29.75,USD,monthly_billed_annually,seat,true,,,,,,,,Monthly equivalent billed annually.,vendor_reported,2026-11-25
+read-ai--free,read-ai,active,Free,0,USD,free,seat,,,,5 reports monthly; 1-hour maximum meetings.,,,,,,vendor_reported,2026-11-25
+read-ai--pro,read-ai,active,Pro,19.75,USD,monthly,seat,false,,,,,,,,,vendor_reported,2026-11-25
+read-ai--pro-annual-billing,read-ai,active,Pro annual billing,15,USD,monthly_billed_annually,seat,true,,,,,,,,Monthly equivalent billed annually.,vendor_reported,2026-11-25
+recollective--connect-starting,recollective,active,"Connect, starting",1250,USD,monthly,workspace,true,,,"Community tiers start at 1,000 participants.",,,,,"Starting guidance, final quote varies.",vendor_reported,2026-11-25
+recollective--live-only-starting,recollective,active,"Live Only, starting",475,USD,monthly,workspace,true,,,,,,,,Per-project pricing also available.,vendor_reported,2026-11-25
+recollective--qual-live-async-starting,recollective,active,"Qual Live + Async, starting",750,USD,monthly,workspace,true,,,Example: 10 participants.,,,,,Final quote depends on duration and scope.,vendor_reported,2026-11-25
+remesh--discrete-study-or-subscription,remesh,active,Discrete study or subscription,,,quote,project,,,,,,,,,Official demo page offers project purchase or software subscription. No verified numeric rates.,vendor_reported,2026-11-25
+researchrabbit--free,researchrabbit,active,Free,0,USD,free,seat,,,,Core discovery and collections.,,,,,,vendor_reported,2026-11-25
+researchrabbit--institution,researchrabbit,active,Institution,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+researchrabbit--rr-annual,researchrabbit,active,RR+ annual,10,USD,monthly,seat,true,,,,,,,,,vendor_reported,2026-11-25
+researchrabbit--rr-monthly,researchrabbit,active,RR+ monthly,12.5,USD,monthly,seat,,,,,,,,,,vendor_reported,2026-11-25
+respondent--ai-interviews,respondent,active,AI interviews,,,usage,interview,,,,,,Participant incentives are separate.,,Completed interviews and chosen incentives.,Charged as moderated sessions from recruitment funds; numeric rate unverified.,vendor_reported,2026-11-25
+respondent--moderated-b2b-payg,respondent,active,Moderated B2B PAYG,80,,usage,interview,,,,,,,,,,vendor_reported,2026-11-25
+respondent--moderated-b2c-payg,respondent,active,Moderated B2C PAYG,40,,usage,interview,,,,,,,,,Listed base per-session rate; incentive terms need confirmation.,vendor_reported,2026-11-25
+respondent--unmoderated-b2b-payg,respondent,active,Unmoderated B2B PAYG,40,,usage,response,,,,,,,,,,vendor_reported,2026-11-25
+respondent--unmoderated-b2c-payg,respondent,active,Unmoderated B2C PAYG,25,,usage,response,,,,,,,,,,vendor_reported,2026-11-25
+rows--legacy-displayed-plus-monthly,rows,acquired,Legacy displayed Plus monthly,8,,monthly,seat,,,,200 AI tasks/month,,,,,"Dollar symbol only, currency not explicit. Site redirects onboarding to Superhuman Docs, so this is not a verified purchasable current offer.",vendor_reported,2026-11-25
+sana-agents--workday-flex-credits,sana-agents,acquired,Workday Flex Credits,,,usage,credit,,,,,,,,,Current offering uses Flex Credits; exact price and standalone Sana availability not established.,vendor_reported,2026-11-25
+scholarcy--free-article-summarizer,scholarcy,active,Free Article Summarizer,0,,free,seat,,,,Page says 10 summaries in card and 1 summary/day in FAQ; scope unresolved.,,,,,,vendor_reported,2026-11-25
+scholarcy--paid-annual,scholarcy,active,Paid annual,,,annual,seat,true,,,,,,,,Numerical rate not exposed in retrieved page.,vendor_reported,2026-11-25
+scholarcy--paid-monthly,scholarcy,active,Paid monthly,,,monthly,seat,,true,,Up to 100 flashcards exported at once.,,,,,Numerical rate not exposed in retrieved page. 7 days; converts to paid billing unless canceled.,vendor_reported,2026-11-25
+scispace--advanced-annual,scispace,active,Advanced annual,70,,monthly,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+scispace--advanced-monthly,scispace,active,Advanced monthly,90,,monthly,seat,,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+scispace--basic,scispace,active,Basic,0,,free,seat,,,,100 credits.,,,,,,vendor_reported,2026-11-25
+scispace--enterprise,scispace,active,Enterprise,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+scispace--max-annual,scispace,active,Max annual,160,,monthly,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+scispace--max-monthly,scispace,active,Max monthly,200,,monthly,seat,,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+scispace--premium-annual,scispace,active,Premium annual,12,,monthly,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+scispace--premium-monthly,scispace,active,Premium monthly,20,,monthly,seat,,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+scite--basic-annual,scite,active,Basic annual,12,,monthly,seat,true,true,,"250 MCP credits/month; collections up to 1,000 papers.",,,,,Displayed $; ISO currency unverified. 7 days,vendor_reported,2026-11-25
+scite--enterprise,scite,active,Enterprise,,,quote,seat,,,,"Pooled users and usage; 50,000-paper collections.",,,,,,vendor_reported,2026-11-25
+scite--pro-annual,scite,active,Pro annual,40,,monthly,seat,true,,,"2,500 MCP credits/month; 10,000-paper collections.",,,,Additional MCP usage payable separately.,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+sprig--enterprise-research-program,sprig,active,Enterprise research program,,,quote,workspace,,,,,,,,"Response volume, activated capabilities and deployment channels.",Onboarding/support included; current public numeric rate not established.,vendor_reported,2026-11-25
+strella--platform-subscription,strella,active,Platform subscription,,,quote,workspace,,,,,,,,,Usage-based tiers advertised without numeric rates.,vendor_reported,2026-11-25
+strella--recruitment-and-incentives,strella,active,Recruitment and incentives,,,usage,response,,,,,,"Wallet, one-time card checkout, or enterprise invoice.",,"Panel recruitment, participant payments and card processing fees.",Wallet credits do not expire until organization closes; numeric unit prices not established.,vendor_reported,2026-11-25
+surveymonkey--advantage-annual,surveymonkey,active,Advantage Annual,468,,annual,seat,true,,,"15,000 responses/year.",,,,,$39 monthly equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+surveymonkey--basic,surveymonkey,active,Basic,0,,free,seat,,,,10 questions; visible response limit requires login.,,,,,,vendor_reported,2026-11-25
+surveymonkey--premier-annual,surveymonkey,active,Premier Annual,1668,,annual,seat,true,,,"40,000 responses/year.",,,,,$139 monthly equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+surveymonkey--standard-monthly,surveymonkey,active,Standard Monthly,149,,monthly,seat,,,,"1,000 responses/month.",,,,,Panel responses separate; $0.15 per response overage. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+surveymonkey--team-advantage,surveymonkey,active,Team Advantage,360,,annual,seat,true,,,"At least 3 users; 50,000 responses/year.",,,,,$30 per user monthly equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+surveymonkey--team-premier,surveymonkey,active,Team Premier,1104,,annual,seat,true,,,"At least 3 users; 100,000 responses/year.",,,,,$92 per user monthly equivalent. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+survicate--free,survicate,active,Free,0,,free,workspace,,,,"No time limit; plan-specific response, Hub and chat limits.",,,,,,vendor_reported,2026-11-25
+survicate--paid-plans,survicate,active,Paid plans,,,unknown,workspace,,,,Help page says starting $56/month; billing commitment not verified.,,,,,,vendor_reported,2026-11-25
+synthetic-users--annual-plan-starting-tier,synthetic-users,active,Annual plan starting tier,12500,,annual,workspace,true,,,"Typical 10-question text interview: 1,250 tokens; 20-question survey response: 160 tokens.",Research-token pool.,,,"Questions, responses and token tier.","Displayed dollar currency not explicitly identified; unlimited collaborative seats. Up to 20% token renewal rollover, 50% for Scale/Enterprise.",vendor_reported,2026-11-25
+tavily--bootstrap,tavily,acquired,Bootstrap,100,,monthly,workspace,false,,,15000 credits/month.,,,,,,vendor_reported,2026-11-25
+tavily--enterprise,tavily,acquired,Enterprise,,,quote,workspace,,,,,,,,,,vendor_reported,2026-11-25
+tavily--growth,tavily,acquired,Growth,500,,monthly,workspace,false,,,100000 credits/month.,,,,,,vendor_reported,2026-11-25
+tavily--pay-as-you-go,tavily,acquired,Pay as you go,0.008,,usage,credit,,,,,,,,,Displayed $; currency code not established.,vendor_reported,2026-11-25
+tavily--project,tavily,acquired,Project,30,,monthly,workspace,false,,,4000 credits/month.,,,,,,vendor_reported,2026-11-25
+tavily--researcher,tavily,acquired,Researcher,0,,free,workspace,,,,"1,000 credits/month.",,,,,,vendor_reported,2026-11-25
+tavily--startup,tavily,acquired,Startup,220,,monthly,workspace,false,,,38000 credits/month.,,,,,,vendor_reported,2026-11-25
+tellet--quoted-plan,tellet,active,Quoted plan,,,quote,workspace,,,,,,,,,"Quote request path verified, public numeric pricing not established.",vendor_reported,2026-11-25
+testbirds--birdcoin,testbirds,active,BirdCoin,28,EUR,usage,credit,,,,,,,,"Test type, testers, devices and service level.",Strategic-partner discounts may differ.,vendor_reported,2026-11-25
+thematic--enterprise,thematic,active,Enterprise,,,quote,workspace,,,,Volume-based; unlimited Lenses.,,,,,SSO and SCIM listed.,vendor_reported,2026-11-25
+thematic--foundation,thematic,active,Foundation,25000,,annual,workspace,true,,,"25,000 comments/year across 3 datasets.",,,,,Onboarding included. Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+tldr-this--free-v1-pricing-page,tldr-this,active,Free (v1 pricing page),0,,free,other,,,,Unlimited Basic Summaries; 10 Advanced AI Summaries and 10 paraphrases once.,,,,,Legacy v1 billing page; confirm applicability to current application.,vendor_reported,2026-11-25
+trymata--enterprise,trymata,active,Enterprise,2000,,monthly,workspace,,,,,AI paid add-on.,,,,Displayed starting plan; exact tier details inconsistent across page.,vendor_reported,2026-11-25
+trymata--paygo,trymata,active,PayGO,0,,free,workspace,,,,,,$89 per extra panel credit listed.,,,No subscription; test credits are purchased separately.,vendor_reported,2026-11-25
+trymata--team,trymata,active,Team,399,,monthly,workspace,,,,"2 seats, 10 panel testers/month.",AI analysis is paid add-on.,,,,Billing toggle visible; verify chosen term.,vendor_reported,2026-11-25
+typeform--basic-monthly,typeform,active,Basic monthly,39,,monthly,workspace,,,,100 responses/month; 1 user.,,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+typeform--business-monthly,typeform,active,Business monthly,129,,monthly,workspace,,,,"10,000 responses/month; 5 users.",,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+typeform--plus-monthly,typeform,active,Plus monthly,79,,monthly,workspace,,,,"1,000 responses/month; 3 users.",,,,,Displayed with $; ISO currency not independently established from the captured extract.,vendor_reported,2026-11-25
+typeform--research-flow,typeform,active,Research Flow,,,quote,workspace,,,,"Recruitment, video research and synthesis package.",,,,,,vendor_reported,2026-11-25
+undermind--enterprise,undermind,active,Enterprise,,,quote,seat,,,,,,,,,Rates are those in the retrieved page; academic/industry eligibility needs checking.,vendor_reported,2026-11-25
+undermind--free,undermind,active,Free,0,,free,seat,,,,Standard usage limits.,,,,,,vendor_reported,2026-11-25
+undermind--pro-annual,undermind,active,Pro annual,16,,monthly,seat,true,,,10x free limits; expanded full-text research.,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+undermind--team-annual,undermind,active,Team annual,15,,monthly,seat,true,,,,,,,,Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+unii-research-ai--current-interview-starting-rate,unii-research-ai,active,Current interview starting rate,5000,JPY,usage,interview,,,,10-100 participants; up to 40 minutes; 5 screener questions.,,"Includes participant reward from JPY 2,000.",,,Tax excluded; no setup or monthly fee. Live page supersedes July launch rates.,vendor_reported,2026-11-25
+user-evaluation--everyday-people,user-evaluation,active,Everyday people,39,,usage,interview,,,,,,Panel price includes recruitment and participant payment; own-people route requires supplying participants.,,,Completed interview price. Paid separately from workspace subscription; displayed currency symbol is $.,vendor_reported,2026-11-25
+user-evaluation--free,user-evaluation,active,Free,0,,free,workspace,,,,1 seat; 3 own-participant interviews; 3 upload hours/month; 50 Eva questions/month; 1 Swarm run/month.,,,,,,vendor_reported,2026-11-25
+user-evaluation--own-people,user-evaluation,active,Own people,10,,usage,interview,,,,,,Panel price includes recruitment and participant payment; own-people route requires supplying participants.,,,Completed interview price. Paid separately from workspace subscription; displayed currency symbol is $.,vendor_reported,2026-11-25
+user-evaluation--pro,user-evaluation,active,Pro,49,,monthly,workspace,false,,,10 upload hours/month; 5 Swarm runs/month; interviews extra.,,,,,,vendor_reported,2026-11-25
+user-evaluation--professionals,user-evaluation,active,Professionals,99,,usage,interview,,,,,,Panel price includes recruitment and participant payment; own-people route requires supplying participants.,,,Completed interview price. Paid separately from workspace subscription; displayed currency symbol is $.,vendor_reported,2026-11-25
+user-evaluation--scale,user-evaluation,active,Scale,,,quote,workspace,,,,,,,,,,vendor_reported,2026-11-25
+user-evaluation--team,user-evaluation,active,Team,199,,monthly,workspace,false,,,5 seats; unlimited viewers; 50 upload hours/month; 25 Swarm runs/month.,,,,,,vendor_reported,2026-11-25
+user-interviews--recruit-custom,user-interviews,active,Recruit Custom,,,quote,workspace,true,,,,,,,,Annual plan starts at 250 sessions; negotiated rate.,vendor_reported,2026-11-25
+user-interviews--recruit-pay-as-you-go,user-interviews,active,Recruit pay as you go,49,,usage,interview,,,,,,Incentives billed separately.,,"Audience targeting, number of sessions and incentives.",Base $49/session shown alongside $98 and targeting toggle values; verify selected audience in checkout.,vendor_reported,2026-11-25
+userbrain--flex,userbrain,active,Flex,1100,,annual,workspace,true,,,30 testers/year; unlimited setups.,,,,,Additional testers $45 each.,vendor_reported,2026-11-25
+userbrain--plus,userbrain,active,Plus,249,,monthly,workspace,false,,,10 testers and 3 setups/month.,,,,,,vendor_reported,2026-11-25
+userbrain--starter,userbrain,active,Starter,49,,monthly,workspace,false,,,3 testers and 1 test setup/month.,,Tester payment included.,,,,vendor_reported,2026-11-25
+userlytics--project-based,userlytics,active,Project Based,,,usage,interview,,,,,,,5 sessions,,Quote depends on participant/session requirements.,vendor_reported,2026-11-25
+userlytics--self-recruitment-starting,userlytics,active,"Self Recruitment, starting",699,,monthly,workspace,true,,,,,,,,"Displayed base; paid annually, limits vary by selected tier.",vendor_reported,2026-11-25
+userninjas--business,userninjas,active,Business,9999,INR,monthly,workspace,,,,"10 seats; 50 open studies; 500 participants/study; 1,000 AI interviews/month.",,,,,Actual PayU charge shown in INR; display label also says USD 199/month.,vendor_reported,2026-11-25
+userninjas--enterprise,userninjas,active,Enterprise,,,quote,workspace,true,,,,,,,,Custom annual agreement.,vendor_reported,2026-11-25
+userninjas--free,userninjas,active,Free,0,USD,free,workspace,,,,"1seat, unlimited open studies/AI interviews, very small study-budget cap.",,,,,50 initial credits; participant rewards separately wallet-funded.,vendor_reported,2026-11-25
+userninjas--professional,userninjas,active,Professional,2499,INR,monthly,workspace,,,,1 seat; 10 open studies; 100 participants/study; 100 AI interviews/month.,,,,,Actual PayU charge shown in INR; display label also says USD 49/month.,vendor_reported,2026-11-25
+userology--pay-as-you-go,userology,active,Pay as you go,20,,usage,interview,,true,Offered without card,,,,Unpriced one-time platform access fee.,,Dollar currency unspecified; unlimited seats. Recruitment/incentives inclusion unverified.,vendor_reported,2026-11-25
+userology--research,userology,active,Research+,,,quote,workspace,,,,,,,,,"Managed recruitment, custom flows, repository, reporting and exports.",vendor_reported,2026-11-25
+usertesting--advanced,usertesting,active,Advanced,,,quote,workspace,,,,,,,,,Request pricing; contract may be test-based or team-based.,vendor_reported,2026-11-25
+usertesting--ultimate,usertesting,active,Ultimate,,,quote,workspace,,,,,,,,,Request pricing; advanced AI and repository features.,vendor_reported,2026-11-25
+usertesting--ultimate-3,usertesting,active,Ultimate+,,,quote,workspace,,,,,,,,,Request pricing; team-based unlimited and services.,vendor_reported,2026-11-25
+uxia--custom,uxia,active,Custom,,,quote,workspace,,,,Unlimited testing/credits/audiences advertised; scope requires contract.,,,,,SSO/SCIM and managed-research option; separate recruitment economics unverified.,vendor_reported,2026-11-25
+uxia--free-trial,uxia,active,Free trial,0,,trial,workspace,,,,"1 free test, 3 audiences, 3 testers/test; limited transcripts/insights.",,,,,,vendor_reported,2026-11-25
+versive--enterprise,versive,active,Enterprise,,,quote,workspace,true,,,,,,,,"Custom quotas/seats, SSO and API.",vendor_reported,2026-11-25
+versive--free,versive,active,Free,0,,monthly,workspace,,,,100 conventional survey responses/month; 20 questions/survey; 1 seat; no AI moderation/tests.,,,,,No card required; MCP included.,vendor_reported,2026-11-25
+versive--pro-annual,versive,active,Pro annual,99,,monthly_billed_annually,workspace,true,true,"14 days, payment method required.","240 AI interviews/tests and 6,000 survey responses/year; 2 seats; 40 questions/survey.",,,,,Dollar currency unspecified. Credits reset; top-ups available; recruitment extra.,vendor_reported,2026-11-25
+voicepanel--enterprise,voicepanel,active,Enterprise,30000,,annual,workspace,true,true,,"Contracted or unlimited volume, plus self-recruited studies.",,Recruitment and incentives require credits in addition to license.,,Recruitment and incentives.,Starting annual license; $ currency symbol without explicit ISO currency.,vendor_reported,2026-11-25
+voicepanel--pay-per-project,voicepanel,active,Pay per project,5000,,one_time,project,,,,12 months access to raw data and analysis.,,"All-in managed project includes platform, recruitment and incentives.",5000 in displayed dollar currency.,"Completes, incentives, audience and project scope.","Starting price; site uses $ without explicit ISO currency. Managed service, not self-serve.",vendor_reported,2026-11-25
+wave--api-credits,wave,active,API credits,0.04,,usage,credit,,,,Basic page costs one credit; advanced reports use two or three.,,,,,Displayed dollar currency lacks explicit ISO denomination; minimum 250 credits.,vendor_reported,2026-11-25
+weave--enterprise,weave,active,Enterprise,,,quote,seat,,,,,,,,,,vendor_reported,2026-11-25
+weave--free-cloud,weave,active,Free cloud,0,,monthly,workspace,,,,1GB/month Weave data ingestion listed.,,,,,,vendor_reported,2026-11-25
+weave--pro-cloud-starting-price,weave,active,Pro cloud starting price,60,,monthly,workspace,,,,1.5GB ingestion; added ingestion $0.10/MB.,,,,,For teams below 50 employees; larger organizations directed to Enterprise. Displayed $; ISO currency unverified.,vendor_reported,2026-11-25
+webhound--hound-1-0-pay-as-you-go,webhound,discontinued,Hound 1.0 pay as you go,1,,usage,other,,,,,,,,Output tokens and web access also consume budget; runtime varies.,"Budget uses a displayed dollar amount, not a guaranteed time allotment. $1 is approximately one million input tokens at retrieved rates. Displayed $; ISO currency unverified. New accounts include one $5 Report or Dataset.",vendor_reported,2026-11-25
+yasna--interview-bundle-starting-price,yasna,active,Interview bundle starting price,300,EUR,usage,other,,,,100 interviews.,,,,,Starting bundle price; recruitment inclusion and minimum term unspecified.,vendor_reported,2026-11-25
+yazi--audience-panels,yazi,active,Audience panels,,,usage,response,,,,,,,,,Starting range $6-9/response; no single price or ISO currency established.,vendor_reported,2026-11-25
+yazi--basic,yazi,active,Basic,600,,monthly,workspace,,,,Up to 100 AI interview or 250 survey respondents.,,,,Volume and audience recruitment.,Starting $600/month or project; exact term and ISO currency require quote.,vendor_reported,2026-11-25
+yazi--enterprise,yazi,active,Enterprise,,,quote,workspace,,,,3000+ responses/month advertised.,,,,,Custom requirements and integrations.,vendor_reported,2026-11-25

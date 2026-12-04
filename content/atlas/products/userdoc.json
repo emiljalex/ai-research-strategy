@@ -1,0 +1,248 @@
+{
+  "tool_id": "userdoc",
+  "name": "Userdoc",
+  "description": "Software definition workspace generating requirements, personas, journeys and implementation context from ideas, code and team knowledge.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://userdoc.fyi/",
+  "identity_sources": [
+    "r2-root-userdoc-home"
+  ],
+  "description_sources": [
+    "r2-root-userdoc-home"
+  ],
+  "product_status_sources": [
+    "r2-root-userdoc-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_discovery"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Prepare development context for AI tools.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "capability_id": "journey_mapping",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: User personas & journeys. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "capability_id": "persona_development",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Draft personas in requirements workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Detailed test cases. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "capability_id": "requirements_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Generate and maintain software requirements.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "userdoc--acceptance-criteria",
+      "name": "Acceptance criteria",
+      "description": "Specify conditions for acceptance.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "feature_id": "userdoc--ai-development-plans",
+      "name": "AI development plans",
+      "description": "Prepare context for coding agents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "feature_id": "userdoc--code-to-functional-specs",
+      "name": "Code to functional specs",
+      "description": "Extract functional descriptions from code.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "feature_id": "userdoc--detailed-test-cases",
+      "name": "Detailed test cases",
+      "description": "Draft verification scenarios.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "feature_id": "userdoc--epics",
+      "name": "Epics",
+      "description": "Organize related requirements.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "feature_id": "userdoc--full-change-tracking",
+      "name": "Full change tracking",
+      "description": "Track requirement revisions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "feature_id": "userdoc--non-functional-requirements",
+      "name": "Non-functional requirements",
+      "description": "Describe system constraints.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "feature_id": "userdoc--technical-specs",
+      "name": "Technical specs",
+      "description": "Describe implementation requirements.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "feature_id": "userdoc--user-personas-journeys",
+      "name": "User personas & journeys",
+      "description": "Draft user and journey descriptions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    },
+    {
+      "feature_id": "userdoc--user-stories",
+      "name": "User stories",
+      "description": "Draft behavior-oriented requirements.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-userdoc-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Generated test cases and personas do not establish observed usability or participant research.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Provide business rules, code or stakeholder knowledge and review omissions.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "product_discovery",
+  "mark": {
+    "asset_id": "userdoc--logo-9279ffcd06ad",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "9279ffcd06ad1965ab475683a030ebc9dc9c3e24290a96d92e25dba46fadd25f",
+    "width": 200,
+    "height": 39,
+    "file": "userdoc.webp",
+    "source_page_url": "https://userdoc.fyi/",
+    "source_url": "https://userdoc.fyi/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fuserdoc-logo.b32b242a.png&w=640&q=75"
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "tool_id": "researchrabbit",
+  "name": "ResearchRabbit",
+  "description": "Literature discovery workspace with seed-based exploration, collections and reference-manager connectivity.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify algorithms, corpus boundaries, export formats and privacy policies.",
+    "Determine whether recommendations qualify as AI in current technical documentation."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.researchrabbit.ai",
+  "identity_sources": [
+    "knowledge-researchrabbit-pricing"
+  ],
+  "description_sources": [
+    "knowledge-researchrabbit-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-researchrabbit-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Zotero Sync. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-free-vs-plus"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Reference-manager imports and paid Zotero synchronization.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-researchrabbit-pricing"
+      ]
+    },
+    {
+      "capability_id": "knowledge_graph",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Basemap. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Finds papers from multiple seed articles and topic filters.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-researchrabbit-pricing"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "integration",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Signals. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-signals"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Analyze. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Search Journey. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Shared collections.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-researchrabbit-pricing"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Project Alerts. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-free-vs-plus"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "researchrabbit--analyze",
+      "name": "Analyze",
+      "description": "Shows publication-year patterns within the current paper set.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--basemap",
+      "name": "Basemap",
+      "description": "Displays the paper network used for exploration.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--cites",
+      "name": "Cites",
+      "description": "Finds later papers citing the selected paper.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--combined-filters",
+      "name": "Combined Filters",
+      "description": "Combines field constraints to narrow the current literature set.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "RR+",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-free-vs-plus"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--grow",
+      "name": "Grow",
+      "description": "Expands a literature network from selected seed papers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--project-alerts",
+      "name": "Project Alerts",
+      "description": "Sends updates about papers relevant to a project.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "RR+",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-free-vs-plus"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--rabbit-hole",
+      "name": "Rabbit-hole",
+      "description": "Opens a focused exploration without replacing the main map.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--refs",
+      "name": "Refs",
+      "description": "Finds earlier papers cited by the selected paper.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--search-journey",
+      "name": "Search Journey",
+      "description": "Preserves the path taken through a literature search.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--signals",
+      "name": "Signals",
+      "description": "Shows external integrity indicators beside research papers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "RR+",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-signals"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--similar",
+      "name": "Similar",
+      "description": "Finds papers connected through citation relationships.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-glossary"
+      ]
+    },
+    {
+      "feature_id": "researchrabbit--zotero-sync",
+      "name": "Zotero Sync",
+      "description": "Synchronizes organized references with Zotero.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "RR+",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-free-vs-plus"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Institutional full-text linking.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-researchrabbit-pricing"
+      ],
+      "name": "LibKey"
+    },
+    {
+      "delivery": "file_import",
+      "direction": "import",
+      "scope_notes": "Import compatibility, not a native connector claim.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-researchrabbit-pricing"
+      ],
+      "name": "Reference managers"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "RR+ synchronizes Zotero; free imports are separately listed.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-researchrabbit-pricing"
+      ],
+      "name": "Zotero"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Free supports fifty seeds, one project and seven-day search history; RR+ raises seed limits and retains longer histories.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-free-vs-plus"
+      ]
+    },
+    {
+      "description": "Discovery around seed papers can inherit seed selection and citation-network biases.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-researchrabbit-pricing"
+      ]
+    },
+    {
+      "description": "An integrity badge does not replace critical appraisal of study design or relevance.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-baseline-knowledge-researchrabbit-signals"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "researchrabbit--logo-233e1557663e",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "233e1557663e3c9a7574bb24dbf6d3438e0db9e3348f943c11e131b8fbe7cc09",
+    "width": 3000,
+    "height": 608,
+    "file": "researchrabbit.png",
+    "source_page_url": "https://www.researchrabbit.ai",
+    "source_url": "https://cdn.prod.website-files.com/68367775ca3b1655a71e1698/6882ee33a89d674e2219ed92_RR_logo_primary.png"
+  }
+}

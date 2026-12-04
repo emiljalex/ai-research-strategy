@@ -1,0 +1,211 @@
+{
+  "tool_id": "yazi",
+  "name": "Yazi",
+  "description": "WhatsApp-based research platform for surveys, diary studies and adaptive AI interviews, with transcription and analysis.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "ISO currency and project versus monthly term",
+    "MCP protocol details, assistant connector documented but protocol not independently identified",
+    "Sample coverage by country and dialect",
+    "Certification completion"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.askyazi.com",
+  "identity_sources": [
+    "ainative-yazi-home",
+    "ainative-yazi-privacy"
+  ],
+  "description_sources": [
+    "ainative-yazi-home"
+  ],
+  "product_status_sources": [
+    "ainative-yazi-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Adaptive voice/text interviews over WhatsApp.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yazi-home"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "REST API and webhooks advertised.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yazi-pricing"
+      ]
+    },
+    {
+      "capability_id": "diary_studies",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Multiday photo, voice and video contributions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yazi-home"
+      ]
+    },
+    {
+      "capability_id": "incentives",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "WhatsApp reward claims, with external-panel payouts handled by panels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yazi-participant"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Structured surveys with routing and randomization.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yazi-pricing"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Themes and summaries of responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yazi-home"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI transcribes participant responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yazi-home"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Translation for over 100 languages advertised.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-yazi-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yazi-pricing"
+      ],
+      "name": "Custom applications"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "OAuth response sync to selected spreadsheets.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yazi-privacy"
+      ],
+      "name": "Google Sheets"
+    },
+    {
+      "delivery": "webhook",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yazi-pricing"
+      ],
+      "name": "Webhook endpoints"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yazi-home"
+      ],
+      "name": "WhatsApp"
+    }
+  ],
+  "limits": [
+    {
+      "description": "WhatsApp Business processing exposes messages to the research business; it differs from personal-chat privacy.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yazi-privacy"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Participants use WhatsApp for the principal collection channel.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-yazi-home"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "yazi--logo-e5b434684cb8",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "e5b434684cb8488deb0749dc0195b690015dd24e7d4a95b9df64ec5e93cfb2bf",
+    "width": 1125,
+    "height": 473,
+    "file": "yazi.png",
+    "source_page_url": "https://www.askyazi.com",
+    "source_url": "https://cdn.prod.website-files.com/6272638340e1582d672d16e2/65d3c645f58827c096bffee6_Yazi%20(2)%202.png"
+  }
+}

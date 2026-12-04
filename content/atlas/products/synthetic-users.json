@@ -1,0 +1,172 @@
+{
+  "tool_id": "synthetic-users",
+  "name": "Synthetic Users",
+  "description": "Synthetic-audience platform for simulated interviews, surveys and concept evaluation, with optional grounding in customer data.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Exact ISO currency and tier token allowances",
+    "Independently validated behavioral fidelity by domain",
+    "Original-human evidence traceability",
+    "API entitlements and retention contract"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.syntheticusers.com",
+  "identity_sources": [
+    "ainative-synthetic-users-connectors"
+  ],
+  "description_sources": [
+    "ainative-synthetic-users-connectors"
+  ],
+  "product_status_sources": [
+    "ainative-synthetic-users-connectors"
+  ],
+  "license_sources": [],
+  "categories": [
+    "synthetic_research",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Reactions to concept stimuli from synthetic respondents.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Reports, transcripts and study files can be exported.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Workspace-scoped MCP for study creation, execution and retrieval.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Simulated interviews and quantitative scripts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Create AI respondents from an audience definition.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Synthetic interaction with a live website; human usability validity not established.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ],
+      "name": "ChatGPT"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ],
+      "name": "Claude"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Simulations support hypotheses and planning; they do not establish real human attitudes or behavior.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ]
+    },
+    {
+      "description": "Standard studies run up to 20 synthetic users; included quantitative studies support 50-300.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-synthetic-users-connectors"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define target audience; optionally provide existing customer evidence.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-synthetic-users-faqs"
+      ]
+    }
+  ],
+  "primary_category": "synthetic_research",
+  "mark": {
+    "asset_id": "synthetic-users--logo-925bd9172d19",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "925bd9172d191a108c7f2594622d53835df9f65c715de40a50c13f9d1e4f7868",
+    "width": 838,
+    "height": 136,
+    "file": "synthetic-users.svg",
+    "source_page_url": "https://www.syntheticusers.com",
+    "source_url": "https://www.syntheticusers.com/logo.svg"
+  }
+}

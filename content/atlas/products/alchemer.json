@@ -1,0 +1,109 @@
+{
+  "tool_id": "alchemer",
+  "name": "Alchemer",
+  "description": "Survey platform with in-survey AI actions and a separate Pulse feedback-analysis offering.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Retrieve annual contract terms, Pulse price and integration entitlement; verify governance."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.alchemer.com/",
+  "identity_sources": [
+    "root-alchemer-ai"
+  ],
+  "description_sources": [
+    "root-alchemer-ai"
+  ],
+  "product_status_sources": [
+    "root-alchemer-ai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Custom AI prompts evaluate survey response data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-alchemer-ai"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Pulse sentiment analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-alchemer-pulse"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Survey collection, logic and reporting.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-alchemer-pricing"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Pulse themes across open-text feedback.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-alchemer-pulse"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Survey license prices do not establish separate Pulse pricing or entitlements.",
+      "claim_status": "unknown",
+      "sources": [
+        "root-alchemer-pulse"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "alchemer--logo-8fa83d06fe80",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "8fa83d06fe807ca4551726824fb61cce2ac0ee14c829a225ab60d8af30485f46",
+    "width": 1599,
+    "height": 318,
+    "file": "alchemer.webp",
+    "source_page_url": "https://www.alchemer.com/",
+    "source_url": "https://www.alchemer.com/wp-content/uploads/2026/03/Alchemer_wspace.png"
+  }
+}

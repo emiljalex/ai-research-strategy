@@ -1,0 +1,139 @@
+{
+  "tool_id": "scholarcy",
+  "name": "Scholarcy",
+  "description": "Reading and synthesis aid that summarizes supplied papers into editable flashcards and literature matrices.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Retrieve dynamic paid prices, reconcile free quota and inspect actual security policy."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.scholarcy.com",
+  "identity_sources": [
+    "knowledge-scholarcy-pricing"
+  ],
+  "description_sources": [
+    "knowledge-scholarcy-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-scholarcy-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Export flashcards and a literature matrix to Excel.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scholarcy-faq"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Import academic texts and references.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scholarcy-faq"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Summaries and comparative flashcards support reading and synthesis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scholarcy-faq"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "file_export",
+      "direction": "import",
+      "scope_notes": "Literature matrix export.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scholarcy-faq"
+      ],
+      "name": "Microsoft Excel"
+    },
+    {
+      "delivery": "file_import",
+      "direction": "import",
+      "scope_notes": "Import saved papers; synchronization not established.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scholarcy-faq"
+      ],
+      "name": "Zotero"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Some summary sections are rewritten in English even when the input is another language.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scholarcy-faq"
+      ]
+    },
+    {
+      "description": "File maximum is 11MB free or 50MB paid.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scholarcy-faq"
+      ]
+    },
+    {
+      "description": "Not a literature-review writing tool; intended for academic articles and chapters rather than whole textbooks.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scholarcy-faq"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply article text; paywalled articles require a legally accessible PDF import.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scholarcy-faq"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "scholarcy--logo-998ef957512e",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "998ef957512e874834e539234c5bd14561406dbf3e6716ffdc30b0abc803f08e",
+    "width": 1694,
+    "height": 304,
+    "file": "scholarcy.svg",
+    "source_page_url": "https://www.scholarcy.com",
+    "source_url": "https://cdn.prod.website-files.com/65388e98a52fc34922751f84/657c38ce774e27c25d13bf69_logo__light.svg",
+    "dark_background": true
+  }
+}

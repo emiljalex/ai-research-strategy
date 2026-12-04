@@ -1,0 +1,160 @@
+{
+  "tool_id": "glimpse-trends",
+  "name": "Glimpse (trend discovery)",
+  "description": "Search-demand and trend intelligence platform, distinct from the former Glimpse consumer-research platform now called Panoplai.",
+  "scope": "adjacent",
+  "ai_class": "unknown",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://meetglimpse.com/",
+  "identity_sources": [
+    "r2-root-glimpse-trends-home"
+  ],
+  "description_sources": [
+    "r2-root-glimpse-trends-home"
+  ],
+  "product_status_sources": [
+    "r2-root-glimpse-trends-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "market_intelligence"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "market_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Search-demand discovery and trend forecasting.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-glimpse-trends-home"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Search Volume, Trajectory + Forecasting. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-glimpse-trends-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "glimpse-trends--channel-breakdown",
+      "name": "Channel Breakdown",
+      "description": "Compare topic activity across channels.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glimpse-trends-home"
+      ]
+    },
+    {
+      "feature_id": "glimpse-trends--discover",
+      "name": "Discover",
+      "description": "Find emerging topics and trends.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glimpse-trends-home"
+      ]
+    },
+    {
+      "feature_id": "glimpse-trends--people-also-search",
+      "name": "People Also Search",
+      "description": "Explore related search interests.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glimpse-trends-home"
+      ]
+    },
+    {
+      "feature_id": "glimpse-trends--search-volume",
+      "name": "Search Volume",
+      "description": "Inspect demand and growth metrics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glimpse-trends-home"
+      ]
+    },
+    {
+      "feature_id": "glimpse-trends--trajectory-forecasting",
+      "name": "Trajectory + Forecasting",
+      "description": "Model future trend direction.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glimpse-trends-home"
+      ]
+    },
+    {
+      "feature_id": "glimpse-trends--trend-alerts",
+      "name": "Trend Alerts",
+      "description": "Monitor search activity changes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-glimpse-trends-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Forecast accuracy claims are vendor-reported and were not independently benchmarked.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    },
+    {
+      "description": "Search activity is a behavioral proxy and does not establish respondents’ motivations.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [],
+  "primary_category": "market_intelligence",
+  "mark": {
+    "asset_id": "glimpse-trends--favicon-f11ae9b37664",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "f11ae9b376640e08ac0ad379c2eeca49190db6f26115e381afc6db8f373b6015",
+    "width": 32,
+    "height": 32,
+    "file": "glimpse-trends.svg",
+    "source_page_url": "https://meetglimpse.com/",
+    "source_url": "https://meetglimpse.com/favicon.svg"
+  }
+}

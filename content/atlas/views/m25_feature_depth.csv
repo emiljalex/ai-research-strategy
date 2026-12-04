@@ -1,0 +1,246 @@
+tool_id,name,product_status,feature_records,vendor_labels,current,beta,preview,roadmap,legacy,discontinued,unknown,subfeatures,feature_inventory_status
+aaru,Aaru,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+affectiva,Affectiva,active,3,3,3,0,0,0,0,0,0,0,partial inventory
+aha-discovery,Aha! Discovery,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+airops,AirOps,active,10,10,10,0,0,0,0,0,0,0,partial inventory
+airparser,Airparser,active,7,7,7,0,0,0,0,0,0,0,partial inventory
+alchemer,Alchemer,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+alphasense,AlphaSense,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+amplitude,Amplitude,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+answerthis,AnswerThis,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+anypicker,AnyPicker,unknown,4,4,0,0,0,0,0,0,4,0,partial inventory
+applitools,Applitools,active,15,15,15,0,0,0,0,0,0,11,partial inventory
+argilla,Argilla,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+arize-phoenix,Arize Phoenix,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+ask-rally,Ask Rally,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+askable,Askable,active,16,15,15,1,0,0,0,0,0,4,partial inventory
+atlas-ti,ATLAS.ti,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+atlassian-rovo,Atlassian Rovo,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+attention-insight,Attention Insight,active,11,11,11,0,0,0,0,0,0,0,partial inventory
+aurelius,Aurelius,active,13,13,13,0,0,0,0,0,0,0,partial inventory
+axe-devtools,axe DevTools,active,14,14,14,0,0,0,0,0,0,11,partial inventory
+baseplate,Baseplate (LLM backend),unknown,3,3,0,0,0,0,0,0,3,2,partial inventory
+behavly,Behavly,active,4,4,4,0,0,0,0,0,0,0,partial inventory
+blok,Blok,unknown,0,0,0,0,0,0,0,0,0,0,pending inventory
+bolt-intelligence,Bolt Intelligence,active,20,20,20,0,0,0,0,0,0,14,partial inventory
+boltchatai,BoltChatAI,discontinued,1,1,0,0,0,0,1,0,0,0,partial inventory
+braintrust,Braintrust,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+browse-ai,Browse AI,active,7,7,7,0,0,0,0,0,0,0,partial inventory
+canny,Canny,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+cbinsights,CB Insights,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+chatgpt,ChatGPT,active,15,13,13,2,0,0,0,0,0,11,partial inventory
+chattermill,Chattermill,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+chattydocs,ChattyDocs,active,10,10,10,0,0,0,0,0,0,3,partial inventory
+claude,Claude,active,13,13,9,4,0,0,0,0,0,9,partial inventory
+clickup,ClickUp,active,8,8,8,0,0,0,0,0,0,0,partial inventory
+coefficient,Coefficient,active,8,8,8,0,0,0,0,0,0,0,partial inventory
+coframe,Coframe,active,7,7,7,0,0,0,0,0,0,0,partial inventory
+coloop,CoLoop,active,12,12,12,0,0,0,0,0,0,0,partial inventory
+condens,Condens,active,16,16,16,0,0,0,0,0,0,9,partial inventory
+confident-ai,Confident AI,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+connected-papers,Connected Papers,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+consensus,Consensus,active,13,12,11,2,0,0,0,0,0,0,partial inventory
+contentsquare,Contentsquare,active,13,12,13,0,0,0,0,0,0,8,partial inventory
+conveo,Conveo,active,17,17,15,0,0,2,0,0,0,3,partial inventory
+cookiy,Cookiy AI,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+crayon,Crayon,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+crazy-egg,Crazy Egg,active,11,9,11,0,0,0,0,0,0,8,partial inventory
+deepeval,DeepEval,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+defog,Defog,active,11,11,11,0,0,0,0,0,0,0,partial inventory
+delve,Delve,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+descript,Descript,active,9,9,9,0,0,0,0,0,0,0,partial inventory
+dify,Dify,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+dig-one,Dig One,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+discuss,Discuss,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+dovetail,Dovetail,active,28,28,27,1,0,0,0,0,0,20,partial inventory
+dscout,Dscout,active,15,15,15,0,0,0,0,0,0,8,partial inventory
+dualo,Dualo,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+electric-twin,Electric Twin,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+elicit,Elicit,active,19,19,19,0,0,0,0,0,0,10,partial inventory
+enjoyhq,EnjoyHQ,unknown,12,12,0,0,0,0,0,0,12,10,partial inventory
+enterpret,Enterpret,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+essense,Essense.io,acquired,0,0,0,0,0,0,0,0,0,0,pending inventory
+ethos,EthOS,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+evidenza,Evidenza,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+eyequant,EyeQuant,active,15,15,14,1,0,0,0,0,0,4,partial inventory
+fastuna,Fastuna,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+fibery,Fibery,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+figjam,FigJam,active,5,5,5,0,0,0,0,0,0,0,partial inventory
+fillout,Fillout,active,7,7,7,0,0,0,0,0,0,0,partial inventory
+fireflies,Fireflies.ai,active,13,12,13,0,0,0,0,0,0,8,partial inventory
+flowise,Flowise,discontinued,0,0,0,0,0,0,0,0,0,0,pending inventory
+flowpoint,Flowpoint,active,8,4,8,0,0,0,0,0,0,0,partial inventory
+forsta,Forsta Research HX,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+fuel-cycle,Fuel Cycle,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+fullstory,Fullstory,active,13,13,13,0,0,0,0,0,0,11,partial inventory
+gemini,Gemini,active,8,7,8,0,0,0,0,0,0,4,partial inventory
+notebooklm,Gemini Notebook (formerly NotebookLM),active,16,14,15,0,1,0,0,0,0,2,partial inventory
+genagents,genagents,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+genei,Genei,active,9,9,9,0,0,0,0,0,0,0,partial inventory
+getwhy,GetWhy,active,21,20,21,0,0,0,0,0,0,14,partial inventory
+giskard,Giskard,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+glaut,Glaut,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+glean,Glean,active,5,5,5,0,0,0,0,0,0,4,partial inventory
+glimpse-trends,Glimpse (trend discovery),active,6,6,6,0,0,0,0,0,0,0,partial inventory
+google-analytics,Google Analytics,active,8,8,7,1,0,0,0,0,0,4,partial inventory
+google-cloud-automl,Google Cloud AutoML,active,9,9,8,0,0,0,0,1,0,0,partial inventory
+google-forms,Google Forms,active,3,3,3,0,0,0,0,0,0,0,partial inventory
+grain,Grain,active,10,10,10,0,0,0,0,0,0,5,partial inventory
+granola,Granola,active,9,8,9,0,0,0,0,0,0,1,partial inventory
+great-question,Great Question,active,8,8,8,0,0,0,0,0,0,7,partial inventory
+gummysearch,GummySearch,winding_down,0,0,0,0,0,0,0,0,0,0,pending inventory
+guru,Guru,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+heap,Heap,acquired,10,10,9,1,0,0,0,0,0,6,partial inventory
+hex,Hex,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+hotjar,Hotjar,renamed,3,3,0,0,0,0,3,0,0,0,partial inventory
+humanish,humanish,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+humanloop,Humanloop,winding_down,0,0,0,0,0,0,0,0,0,0,pending inventory
+inca,inca,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+incling,incling,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+indeemo,Indeemo,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+inquisight,InquiSight,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+insight7,Insight7,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+inspect-ai,Inspect AI,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+intellibase,Intellibase,unknown,0,0,0,0,0,0,0,0,0,0,pending inventory
+involve-me,involve.me,active,7,7,7,0,0,0,0,0,0,0,partial inventory
+iris-ai,Iris.ai RSpace,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+itracks,itracks,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+jira-product-discovery,Jira Product Discovery,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+jotform,Jotform,active,16,16,16,0,0,0,0,0,0,7,partial inventory
+julius,Julius AI,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+kameleoon,Kameleoon,active,11,10,11,0,0,0,0,0,0,4,partial inventory
+kapiche,Kapiche,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+kardsort,kardSort,active,8,8,8,0,0,0,0,0,0,1,partial inventory
+keenious,Keenious,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+klue,Klue,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+knit,Knit,active,10,10,10,0,0,0,0,0,0,2,partial inventory
+kraftful,Kraftful,acquired,7,7,0,0,0,0,7,0,0,0,partial inventory
+label-studio,Label Studio,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+langfuse,Langfuse,active,11,11,11,0,0,0,0,0,0,10,partial inventory
+langsmith,LangSmith,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+lateral,Lateral,discontinued,0,0,0,0,0,0,0,0,0,0,pending inventory
+lexalytics,Lexalytics,active,8,7,8,0,0,0,0,0,0,5,partial inventory
+lifedata,LifeData,active,11,11,11,0,0,0,0,0,0,0,partial inventory
+listen-labs,Listen Labs,acquired,18,18,18,0,0,0,0,0,0,8,partial inventory
+litmaps,Litmaps,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+livesession,LiveSession,active,12,11,11,0,0,1,0,0,0,2,partial inventory
+lookback,Lookback,active,12,11,12,0,0,0,0,0,0,0,partial inventory
+loom,Loom AI,active,9,9,9,0,0,0,0,0,0,3,partial inventory
+loop11,Loop11,active,13,13,13,0,0,0,0,0,0,4,partial inventory
+looppanel,Looppanel,active,13,12,8,5,0,0,0,0,0,10,partial inventory
+lyssna,Lyssna,active,19,18,17,1,0,1,0,0,0,16,partial inventory
+magai,Magai,active,10,10,10,0,0,0,0,0,0,1,partial inventory
+marvin,Marvin,active,15,15,15,0,0,0,0,0,0,11,partial inventory
+maxqda,MAXQDA,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+maze,Maze,active,17,15,16,0,0,1,0,0,0,3,partial inventory
+mem,Mem,winding_down,6,6,1,0,0,0,5,0,0,3,partial inventory
+microsoft-365-copilot,Microsoft 365 Copilot,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+miro,Miro,active,8,8,8,0,0,0,0,0,0,0,partial inventory
+mixpanel,Mixpanel,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+monkeylearn,MonkeyLearn,acquired,6,0,0,0,0,0,6,0,0,0,partial inventory
+mouseflow,Mouseflow,active,10,8,9,1,0,0,0,0,0,6,partial inventory
+n8n,n8n,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+narrative-bi,Narrative BI,acquired,0,0,0,0,0,0,0,0,0,0,pending inventory
+neurons-ai,Neurons AI,active,15,15,15,0,0,0,0,0,0,2,partial inventory
+notably,Notably,unknown,2,2,0,0,0,0,2,0,0,0,partial inventory
+notion-ai,Notion AI,active,15,14,11,4,0,0,0,0,0,8,partial inventory
+nvivo,NVivo,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+odaptos,Odaptos,active,9,9,9,0,0,0,0,0,0,0,partial inventory
+omniconvert-commander,Omniconvert Commander,active,9,9,8,1,0,0,0,0,0,4,partial inventory
+omniconvert-explore,Omniconvert Explore,active,11,11,11,0,0,0,0,0,0,4,partial inventory
+onyx,Onyx,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,0,0,0,0,0,0,0,0,0,0,pending inventory
+openai-evals,OpenAI Evals open-source framework,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+opinly,Opinly,active,8,8,8,0,0,0,0,0,0,3,partial inventory
+optimal-workshop,Optimal,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+otter,Otter.ai,active,14,14,14,0,0,0,0,0,0,10,partial inventory
+outset,Outset,active,21,21,20,1,0,0,0,0,0,11,partial inventory
+overheard,Overheard,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+panoplai,Panoplai,active,10,10,10,0,0,0,0,0,0,0,partial inventory
+paperform,Paperform,active,7,7,7,0,0,0,0,0,0,0,partial inventory
+papertalk,PaperTalk.io,unknown,3,3,0,0,0,0,3,0,0,0,partial inventory
+parse,Parse.dev,unknown,0,0,0,0,0,0,0,0,0,0,pending inventory
+pendo,Pendo,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+perplexity,Perplexity,active,14,14,12,0,2,0,0,0,0,8,partial inventory
+personadeck,Personadeck,unknown,2,2,0,0,0,0,2,0,0,0,partial inventory
+perspective-ai,Perspective AI,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+posthog,PostHog,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+poth-labs,Poth Labs,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+productboard,Productboard,active,7,7,7,0,0,0,0,0,0,6,partial inventory
+prolific,Prolific,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+promptfoo,Promptfoo,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+qoqo,QoQo,active,10,10,10,0,0,0,0,0,0,0,partial inventory
+quals-ai,Quals.ai,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+qualtrics,Qualtrics,active,26,25,26,0,0,0,0,0,0,20,partial inventory
+quantilope,quantilope,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+questionpro,QuestionPro,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+quirkos,Quirkos,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+artificial-societies,Radiant by Artificial Societies,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+ragas,Ragas,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+read-ai,Read AI,active,8,8,8,0,0,0,0,0,0,2,partial inventory
+recollective,Recollective,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+remesh,Remesh,active,13,13,13,0,0,0,0,0,0,5,partial inventory
+researchrabbit,ResearchRabbit,active,12,12,12,0,0,0,0,0,0,0,partial inventory
+respondent,Respondent,active,14,13,14,0,0,0,0,0,0,6,partial inventory
+roast-my-web,Roast My Web,active,5,5,5,0,0,0,0,0,0,0,partial inventory
+rows,Rows,acquired,14,14,14,0,0,0,0,0,0,7,partial inventory
+sana-agents,Sana Agents,acquired,0,0,0,0,0,0,0,0,0,0,pending inventory
+academicid,SapienAI (AcademicID),active,10,10,7,0,0,3,0,0,0,4,partial inventory
+scholarcy,Scholarcy,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+scispace,SciSpace,active,12,12,12,0,0,0,0,0,0,9,partial inventory
+scite,Scite,active,9,8,9,0,0,0,0,0,0,3,partial inventory
+sensible,Sensible,active,4,4,4,0,0,0,0,0,0,0,partial inventory
+sheetai,SheetAI,active,4,4,4,0,0,0,0,0,0,0,partial inventory
+shrota-ai,Shrota AI,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+simile,Simile,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+smartlook,Smartlook,winding_down,6,6,0,0,0,0,6,0,0,0,partial inventory
+speak-ai,Speak AI,active,12,12,12,0,0,0,0,0,0,6,partial inventory
+sprig,Sprig,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+statista,Statista,active,3,1,3,0,0,0,0,0,0,0,partial inventory
+strella,Strella,active,12,12,12,0,0,0,0,0,0,3,partial inventory
+surveylegend,SurveyLegend,active,12,12,10,0,0,2,0,0,0,2,partial inventory
+surveymonkey,SurveyMonkey,active,20,20,20,0,0,0,0,0,0,16,partial inventory
+survicate,Survicate,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+synthetic-humans,Synthetic Humans,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+synthetic-users,Synthetic Users,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+syntheticusers-io,Synthetic Users (.io developer tool),active,0,0,0,0,0,0,0,0,0,0,pending inventory
+tableau,Tableau,active,5,5,5,0,0,0,0,0,0,0,partial inventory
+tavily,Tavily,acquired,9,8,9,0,0,0,0,0,0,3,partial inventory
+tellet,Tellet,active,13,13,10,0,1,2,0,0,0,2,partial inventory
+testbirds,Testbirds,active,14,13,14,0,0,0,0,0,0,9,partial inventory
+tetra-insights,Tetra Insights,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+thematic,Thematic,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+tldr-this,TLDR This,active,7,7,7,0,0,0,0,0,0,0,partial inventory
+tomat,Tomat,active,3,3,3,0,0,0,0,0,0,2,partial inventory
+trymata,Trymata,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+typeform,Typeform,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+unbounce,Unbounce,active,8,8,8,0,0,0,0,0,0,5,partial inventory
+undermind,Undermind,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+upsiide,Upsiide,unknown,0,0,0,0,0,0,0,0,0,0,pending inventory
+useberry,Useberry,active,13,13,13,0,0,0,0,0,0,0,partial inventory
+user-evaluation,User Evaluation,active,12,12,12,0,0,0,0,0,0,6,partial inventory
+user-interviews,User Interviews,active,14,14,13,0,0,0,0,0,1,10,partial inventory
+userbrain,Userbrain,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+userdoc,Userdoc,active,10,10,10,0,0,0,0,0,0,0,partial inventory
+userlytics,Userlytics,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+userninjas,UserNinjas,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+userology,Userology,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+userpeek,UserPeek,unknown,0,0,0,0,0,0,0,0,0,0,pending inventory
+usertest-pro,UserTest Pro,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+usertesting,UserTesting,active,14,14,13,0,1,0,0,0,0,4,partial inventory
+userzoom,UserZoom,acquired,0,0,0,0,0,0,0,0,0,0,pending inventory
+uxia,Uxia,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+uxsniff,UXsniff,active,8,8,8,0,0,0,0,0,0,0,partial inventory
+uxtweak,UXtweak,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+versive,Versive,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+viable,Viable (Ask Viable),unknown,0,0,0,0,0,0,0,0,0,0,pending inventory
+visualeyes,VisualEyes,discontinued,3,0,0,0,0,0,0,3,0,0,partial inventory
+voicepanel,Voicepanel,active,14,14,14,0,0,0,0,0,0,7,partial inventory
+wave,WAVE,active,6,6,6,0,0,0,0,0,0,0,partial inventory
+webhound,Webhound,discontinued,0,0,0,0,0,0,0,0,0,0,pending inventory
+ween-ai,Ween.ai,unknown,0,0,0,0,0,0,0,0,0,0,pending inventory
+weave,Weights & Biases Weave,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+vwo,Wingify (formerly VWO),renamed,14,14,14,0,0,0,0,0,0,10,partial inventory
+yasna,Yasna,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+yazi,Yazi,active,0,0,0,0,0,0,0,0,0,0,pending inventory
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,0,0,0,0,0,0,0,0,0,0,pending inventory

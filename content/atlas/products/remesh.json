@@ -1,0 +1,445 @@
+{
+  "tool_id": "remesh",
+  "name": "Remesh",
+  "description": "Live, asynchronous and video group-research platform with AI analysis and a research assistant.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Current contractual recruitment terms",
+    "Native external integrations",
+    "Residency and retention",
+    "MCP availability"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.remesh.ai",
+  "identity_sources": [
+    "ainative-remesh-methods"
+  ],
+  "description_sources": [
+    "ainative-remesh-methods"
+  ],
+  "product_status_sources": [
+    "ainative-remesh-methods"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_suite",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Remy answers questions about selected research conversations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-remesh-remy"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "A Remy thread references up to five conversations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-remesh-remy"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Analysis Visuals and PPTX Export. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-remesh-remy"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "External survey responses can enter AI analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-remesh-commercial"
+      ]
+    },
+    {
+      "capability_id": "focus_groups",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Video interviews support up to 25 participants; human moderator required.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-remesh-methods"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Remesh Live, Remesh Video. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    },
+    {
+      "capability_id": "mixed_methods",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Remy. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-remesh-remy"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Participant-level crosstabs; not LLM-estimated counts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-remesh-remy"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Remy visuals can be exported to PowerPoint.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-remesh-remy"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Inline citations expose quotes, themes, summaries and tables.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-remesh-remy"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Share Your Remy Thread. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-remesh-remy"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Polls, rankings and open responses in Live and Flex conversations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-remesh-methods"
+      ]
+    },
+    {
+      "capability_id": "translation",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Multi-Language Conversation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Convert. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "remesh--analysis-visuals",
+      "parent_feature_id": "remesh--remy",
+      "name": "Analysis Visuals and PPTX Export",
+      "description": "Creates editable charts from structured research questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-remy"
+      ]
+    },
+    {
+      "feature_id": "remesh--audit-citations",
+      "parent_feature_id": "remesh--remy",
+      "name": "Read Answers and Audit Citations",
+      "description": "Opens source evidence behind numbered answer footnotes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-remy"
+      ]
+    },
+    {
+      "feature_id": "remesh--convert",
+      "name": "Convert",
+      "description": "Continues a completed live conversation as asynchronous fieldwork.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    },
+    {
+      "feature_id": "remesh--crosstab-analysis",
+      "parent_feature_id": "remesh--remy",
+      "name": "Crosstab Analysis",
+      "description": "Calculates participant-level categorical cross-tabulations from natural-language requests.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-remy"
+      ]
+    },
+    {
+      "feature_id": "remesh--flex",
+      "name": "Remesh Flex",
+      "description": "Collects asynchronous responses and participant voting.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    },
+    {
+      "feature_id": "remesh--import-data",
+      "name": "Import Data",
+      "description": "Adds external data alongside Remesh conversations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    },
+    {
+      "feature_id": "remesh--live",
+      "name": "Remesh Live",
+      "description": "Collects synchronized text responses and participant votes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    },
+    {
+      "feature_id": "remesh--merge",
+      "name": "Merge",
+      "description": "Combines conversation data for joint analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    },
+    {
+      "feature_id": "remesh--multi-language-conversation",
+      "name": "Multi-Language Conversation",
+      "description": "Runs Live or Flex conversations in multiple languages.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    },
+    {
+      "feature_id": "remesh--remy",
+      "name": "Remy",
+      "description": "Answers analytical questions using scoped conversation evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-remy"
+      ]
+    },
+    {
+      "feature_id": "remesh--share-remy-thread",
+      "parent_feature_id": "remesh--remy",
+      "name": "Share Your Remy Thread",
+      "description": "Shares password-protected, read-only analysis conversations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-remy"
+      ]
+    },
+    {
+      "feature_id": "remesh--upload-context",
+      "parent_feature_id": "remesh--remy",
+      "name": "Upload Context",
+      "description": "Adds documents as contextual material for analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-remy"
+      ]
+    },
+    {
+      "feature_id": "remesh--video",
+      "name": "Remesh Video",
+      "description": "Runs video interviews with pre- and post-session questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-remesh-methods"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "file_import",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-remesh-commercial"
+      ],
+      "name": "External survey datasets"
+    },
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-remesh-remy"
+      ],
+      "name": "Microsoft PowerPoint"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Remy custom segments/personas and open-ended-response charts are not yet supported.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-remesh-remy"
+      ]
+    },
+    {
+      "description": "Remy scopes to five conversations and only accesses conversations from August 1, 2023 onward.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-remesh-remy"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Live and Video sessions need a human moderator; Flex can run asynchronously.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-remesh-methods"
+      ]
+    },
+    {
+      "requirement": "Enable generative AI for workspace and at least one team.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-remesh-remy"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "remesh--logo-6f6212c28d36",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "6f6212c28d36eda3ae81e0d56f3e1807dad429d180b34e7eb1ad8e7b6bae5eea",
+    "width": 570,
+    "height": 110,
+    "file": "remesh.webp",
+    "source_page_url": "https://www.remesh.ai",
+    "source_url": "https://cdn.prod.website-files.com/65cd328c26efff1737ac9b66/6619be2db0e7d37fe23ed355_Remesh%20Logo%20KO.webp",
+    "dark_background": true
+  }
+}

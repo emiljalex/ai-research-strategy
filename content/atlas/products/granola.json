@@ -1,0 +1,320 @@
+{
+  "tool_id": "granola",
+  "name": "Granola",
+  "description": "Device-audio notepad that enhances meeting notes and queries shared meeting context.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify audio retention, recording-consent controls and exact plan billing terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.granola.ai/",
+  "identity_sources": [
+    "r2-knowledge-granola-home"
+  ],
+  "description_sources": [
+    "r2-knowledge-granola-home"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-granola-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "transcription"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: API access. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-granola-pricing"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Granola Chat across meetings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-granola-chat"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Brief, Smart Search. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-granola-home",
+        "r2-knowledge-granola-mcp"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Granola MCP.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-granola-mcp"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI meeting notes, Customized note templates. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-granola-home",
+        "r2-knowledge-granola-pricing"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Smart Search returns meeting citations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-granola-mcp"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Shared folders. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-granola-pricing"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Device-audio capture for meeting notes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-granola-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "granola--ai-meeting-notes",
+      "name": "AI meeting notes",
+      "description": "Combines user notes with meeting context.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-home"
+      ]
+    },
+    {
+      "feature_id": "granola--api-access",
+      "name": "API access",
+      "description": "Exposes programmatic access.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Business and Enterprise",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-pricing"
+      ]
+    },
+    {
+      "feature_id": "granola--brief",
+      "name": "Brief",
+      "description": "Prepares context for upcoming external meetings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-home"
+      ]
+    },
+    {
+      "feature_id": "granola--customized-note-templates",
+      "name": "Customized note templates",
+      "description": "Shapes generated note structure.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-pricing"
+      ]
+    },
+    {
+      "feature_id": "granola--granola-chat",
+      "name": "Granola Chat",
+      "description": "Answers questions within and across meetings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-chat"
+      ]
+    },
+    {
+      "feature_id": "granola--mcp",
+      "name": "MCP",
+      "description": "Supplies meeting context to compatible AI clients.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Business and Enterprise",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-mcp"
+      ]
+    },
+    {
+      "feature_id": "granola--shared-folders",
+      "name": "Shared folders",
+      "description": "Shares groups of meeting notes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-pricing"
+      ]
+    },
+    {
+      "feature_id": "granola--smart-search",
+      "parent_feature_id": "granola--mcp",
+      "name": "Smart Search",
+      "description": "Retrieves passages with meeting citations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-mcp"
+      ]
+    },
+    {
+      "feature_id": "granola--voice-typing",
+      "name": "Voice typing",
+      "description": "Dictates text into other applications.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-pricing"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "export",
+      "scope_notes": "Enterprise administrators must enable MCP.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-mcp"
+      ],
+      "name": "ChatGPT"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "export",
+      "scope_notes": "Enterprise administrators must enable MCP.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-mcp"
+      ],
+      "name": "Claude"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "export",
+      "scope_notes": "Enterprise administrators must enable MCP.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-mcp"
+      ],
+      "name": "Cursor"
+    }
+  ],
+  "limits": [
+    {
+      "description": "MCP is disabled by default for enterprise workspaces.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-mcp"
+      ]
+    },
+    {
+      "description": "Capture, note enhancement and retrieval do not establish adaptive interview moderation.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-granola-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Install a supported device app and permit audio capture.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-granola-home"
+      ]
+    }
+  ],
+  "primary_category": "transcription",
+  "mark": {
+    "asset_id": "granola--logo-db3e7bbbb575",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "db3e7bbbb575b31bd30189e225ea5ba1903fd43c01d8e45887855e10b68b178b",
+    "width": 550,
+    "height": 550,
+    "file": "granola.png",
+    "source_page_url": "https://www.granola.ai/",
+    "source_url": "https://www.granola.ai/icon.png"
+  }
+}

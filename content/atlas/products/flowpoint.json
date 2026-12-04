@@ -1,0 +1,229 @@
+{
+  "tool_id": "flowpoint",
+  "name": "Flowpoint",
+  "description": "Commercial on-premise website analytics with AI-generated dashboards and an MCP interface.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Reconcile broad homepage no-data-leaves language with cloud-provider prompt processing in terms.",
+    "Verify deployment guide, security controls and supported event schema."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://flowpoint.ai/",
+  "identity_sources": [
+    "r2-knowledge-flowpoint-home",
+    "r2-knowledge-flowpoint-terms"
+  ],
+  "description_sources": [
+    "r2-knowledge-flowpoint-home"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-flowpoint-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Website sessions, clicks, events and conversion funnels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-flowpoint-terms"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: export to PDF. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-flowpoint-home"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Built-in MCP server.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-flowpoint-home"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Natural-language dashboard generation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-flowpoint-terms"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "flowpoint--ai-dashboard-generation",
+      "name": "AI Dashboard Generation",
+      "description": "Generates dashboard interfaces from natural-language instructions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-terms"
+      ]
+    },
+    {
+      "feature_id": "flowpoint--custom-event-tracking",
+      "name": "Custom event tracking",
+      "description": "Captures configured product interactions.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-terms"
+      ]
+    },
+    {
+      "feature_id": "flowpoint--custom-filters-funnels",
+      "name": "Custom Filters & Funnels",
+      "description": "Segments traffic and examines conversion drop-off.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-home"
+      ]
+    },
+    {
+      "feature_id": "flowpoint--mcp-server",
+      "name": "MCP Server for Any Client",
+      "description": "Exposes analytics tools to compatible AI clients.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-home"
+      ]
+    },
+    {
+      "feature_id": "flowpoint--pdf-export",
+      "name": "export to PDF",
+      "description": "Exports dashboards for stakeholders.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-home"
+      ]
+    },
+    {
+      "feature_id": "flowpoint--real-time-data",
+      "name": "Real-Time Data",
+      "description": "Tracks sessions, events and conversions as they occur.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-home"
+      ]
+    },
+    {
+      "feature_id": "flowpoint--reporting-templates",
+      "name": "Pre-built analytics dashboards and reporting templates",
+      "description": "Provides starting dashboards for common questions.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-terms"
+      ]
+    },
+    {
+      "feature_id": "flowpoint--tracking-script",
+      "name": "JavaScript tracking script",
+      "description": "Collects website analytics events.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-terms"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "AI generates interface code; terms say it does not process raw analytics data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-terms"
+      ]
+    },
+    {
+      "description": "Local hosting alone does not establish regulatory compliance or causal explanation of behavior.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-flowpoint-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Collect relevant site events before interpreting funnels.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-terms"
+      ]
+    },
+    {
+      "requirement": "Deploy infrastructure and install the website tracking script.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-flowpoint-terms"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "flowpoint--logo-9c15a2724e3e",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "9c15a2724e3e6eefac7fe62c748e54076beb0a880aca1e477cc18780b70ba0ae",
+    "width": 630,
+    "height": 105,
+    "file": "flowpoint.svg",
+    "source_page_url": "https://flowpoint.ai/",
+    "source_url": "https://flowpoint.ai/logo.svg"
+  }
+}

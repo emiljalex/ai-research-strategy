@@ -1,0 +1,239 @@
+{
+  "tool_id": "attention-insight",
+  "name": "Attention Insight",
+  "description": "Predictive visual-attention analysis for static design assets and captured webpages.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "FAQ contains stale recommendations and benchmarking statements; feature page takes precedence provisionally.",
+    "Verify current demographic limits, credit policies, MCP availability and security."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://attentioninsight.com/",
+  "identity_sources": [
+    "r2-behavior-attention-insight-features"
+  ],
+  "description_sources": [
+    "r2-behavior-attention-insight-features"
+  ],
+  "product_status_sources": [
+    "r2-behavior-attention-insight-features"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "predictive_attention",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Model predictions, not newly observed participant gaze.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Instant Reports. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "attention-insight--aoi-recommendations",
+      "name": "AI Recommendations for AOI",
+      "description": "Suggests changes for selected areas.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--api",
+      "name": "Attention Insight API",
+      "description": "Exposes attention metrics to external applications.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--attention-heatmaps",
+      "name": "Attention Heatmaps",
+      "description": "Predicts visual salience across an asset.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--attention-percentage",
+      "name": "Percentage of Attention",
+      "description": "Estimates attention share within selected areas.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--clarity-score",
+      "name": "Clarity score",
+      "description": "Scores predicted visual clarity.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--contrast-map",
+      "name": "Contrast map",
+      "description": "Visualizes contrasting image regions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--design-comparison",
+      "name": "Design comparison",
+      "description": "Compares predictions across candidate designs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--focus-map",
+      "name": "Focus Map",
+      "description": "Predicts regions noticed during initial exposure.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--focus-score",
+      "name": "Focus Score",
+      "description": "Scores predicted attention concentration.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--recommendations",
+      "name": "AI Recommendations",
+      "description": "Generates suggestions using visual analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "feature_id": "attention-insight--reports",
+      "name": "Instant Reports",
+      "description": "Exports analysis and comparison reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-features"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Features page documents AI Recommendations while FAQ says recommendations are unavailable; current plan availability requires confirmation.",
+      "claim_status": "conflicting",
+      "sources": [
+        "r2-behavior-attention-insight-faq",
+        "r2-behavior-attention-insight-features"
+      ]
+    },
+    {
+      "description": "URL capture analyzes above-the-fold screenshots; cookie overlays can alter the captured stimulus.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-faq"
+      ]
+    },
+    {
+      "description": "Vendor discourages right-to-left or downward-reading materials; verify applicability to target audiences.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-faq"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Upload images or capture webpages; researchers should define relevant areas of interest.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-attention-insight-faq"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "attention-insight--logo-5f670636032f",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5f670636032f3c77a7839959a3f9544da7e4b26baa30e0ef4304b66755b941a9",
+    "width": 350,
+    "height": 146,
+    "file": "attention-insight.png",
+    "source_page_url": "https://attentioninsight.com/",
+    "source_url": "https://attentioninsight.com/wp-content/uploads/2019/07/Attention_Insight_logo-300.png"
+  }
+}

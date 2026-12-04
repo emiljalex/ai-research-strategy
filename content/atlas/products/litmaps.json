@@ -1,0 +1,103 @@
+{
+  "tool_id": "litmaps",
+  "name": "Litmaps",
+  "description": "Literature discovery and citation-mapping service with paper monitoring and shared maps.",
+  "scope": "adjacent",
+  "ai_class": "unknown",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Resolve free map quota and current non-education prices.",
+    "Verify AI mechanism, corpus scope, export and security policies.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.litmaps.com",
+  "identity_sources": [
+    "knowledge-litmaps-pricing"
+  ],
+  "description_sources": [
+    "knowledge-litmaps-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-litmaps-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "knowledge_graph",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Citation-network maps, not a general institutional knowledge graph.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-litmaps-pricing"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Seed-based discovery and literature alerts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-litmaps-pricing"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Team sharing of maps.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-litmaps-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Official pricing sections disagree on whether the free tier allows one or two maps.",
+      "claim_status": "conflicting",
+      "sources": [
+        "knowledge-litmaps-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Education price requires an academic email.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-litmaps-pricing"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "litmaps--logo-426712b37006",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "426712b370064a479d6bc0d3cf642a0cc8d9d8838c0f0794d79f6b6dd274c14f",
+    "width": 213,
+    "height": 40,
+    "file": "litmaps.svg",
+    "source_page_url": "https://www.litmaps.com",
+    "source_url": "https://cdn.prod.website-files.com/6343739329c53451d4f4a69a/65d65f56c0703ac196a75c9e_litmaps-black-logo-r.svg"
+  }
+}

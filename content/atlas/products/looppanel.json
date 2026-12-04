@@ -1,0 +1,420 @@
+{
+  "tool_id": "looppanel",
+  "name": "Looppanel",
+  "description": "AI-assisted interview analysis and repository tool that turns recordings into notes, tags, themes, clips and searchable evidence.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify current independent SOC 2 report and region choices.",
+    "Confirm regular billing toggle rates and promotional terms.",
+    "Test transcription/translation quality for intended languages."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.looppanel.com/",
+  "identity_sources": [
+    "core-looppanel-mcp",
+    "core-looppanel-pricing"
+  ],
+  "description_sources": [
+    "core-looppanel-pricing"
+  ],
+  "product_status_sources": [
+    "core-looppanel-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Clips and Pro highlight reels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-looppanel-pricing"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Smart search. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-repository"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Project or global Smart Search by tier.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-looppanel-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Read-only MCP research connector.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-looppanel-mcp"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Notes organized by question or theme.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-looppanel-pricing"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Project summaries. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-assistant"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Repository & Smart Search. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-repository"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Returned evidence points to source research.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-looppanel-mcp"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Auto-analysis generates study themes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-looppanel-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "looppanel--ai-assistant",
+      "name": "AI Research Assistant",
+      "description": "Analyzes interviews, surveys, reviews and research documents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-assistant"
+      ]
+    },
+    {
+      "feature_id": "looppanel--auto-tagging",
+      "parent_feature_id": "looppanel--ai-assistant",
+      "name": "auto-tagging",
+      "description": "Suggests editable themes and subthemes using discussion-guide context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-assistant"
+      ]
+    },
+    {
+      "feature_id": "looppanel--citations",
+      "parent_feature_id": "looppanel--repository",
+      "name": "Citations and sources",
+      "description": "Links findings to originating evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-repository"
+      ]
+    },
+    {
+      "feature_id": "looppanel--clips-reels",
+      "parent_feature_id": "looppanel--repository",
+      "name": "Shareable clips and reels",
+      "description": "Distributes selected recorded evidence to stakeholders.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-repository"
+      ]
+    },
+    {
+      "feature_id": "looppanel--consent-record",
+      "parent_feature_id": "looppanel--panel-management",
+      "name": "Notes and consent on the record",
+      "description": "Stores session notes and signed consent.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-panel"
+      ]
+    },
+    {
+      "feature_id": "looppanel--contact-frequency",
+      "parent_feature_id": "looppanel--panel-management",
+      "name": "Contact frequency you set per person",
+      "description": "Records per-person outreach limits.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-panel"
+      ]
+    },
+    {
+      "feature_id": "looppanel--panel-management",
+      "name": "Panel Management",
+      "description": "Maintains an owned participant database and study history.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-panel"
+      ]
+    },
+    {
+      "feature_id": "looppanel--panel-segments",
+      "parent_feature_id": "looppanel--panel-management",
+      "name": "Create a segment from any selection",
+      "description": "Saves selected participants for later recruitment.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-panel"
+      ]
+    },
+    {
+      "feature_id": "looppanel--project-summaries",
+      "parent_feature_id": "looppanel--ai-assistant",
+      "name": "Project summaries",
+      "description": "Summarizes findings for stakeholder review.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-assistant"
+      ]
+    },
+    {
+      "feature_id": "looppanel--qualification",
+      "parent_feature_id": "looppanel--panel-management",
+      "name": "Automatic or manual qualification",
+      "description": "Applies researcher-defined screening rules.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-panel"
+      ]
+    },
+    {
+      "feature_id": "looppanel--repository",
+      "name": "Repository & Smart Search",
+      "description": "Centralizes searchable customer evidence.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-repository"
+      ]
+    },
+    {
+      "feature_id": "looppanel--smart-search",
+      "parent_feature_id": "looppanel--repository",
+      "name": "Smart search",
+      "description": "Retrieves evidence and generates workspace-wide answer summaries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-repository"
+      ]
+    },
+    {
+      "feature_id": "looppanel--thematic-analysis",
+      "parent_feature_id": "looppanel--ai-assistant",
+      "name": "AI-thematic analysis",
+      "description": "Identifies patterns across research sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-assistant"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-looppanel-integrations"
+      ],
+      "name": "Google Calendar"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-looppanel-integrations"
+      ],
+      "name": "Google Meet"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "export",
+      "scope_notes": "Permission-aware access to chosen projects or workspace.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-looppanel-mcp"
+      ],
+      "name": "MCP-compatible clients"
+    },
+    {
+      "delivery": "file_import",
+      "direction": "import",
+      "scope_notes": "Upload existing recordings for transcription and analysis.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-looppanel-integrations"
+      ],
+      "name": "Recording files"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-looppanel-integrations"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [
+    {
+      "description": "MCP cannot tag, edit, reanalyze or delete research.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-looppanel-mcp"
+      ]
+    },
+    {
+      "description": "Panel Management is a beta for owned contacts, not a recruitment marketplace; general-availability pricing is unannounced.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-looppanel-looppanel-panel"
+      ]
+    },
+    {
+      "description": "Auto-analysis runs are plan-limited; pricing page displays temporary Black Friday discounts separately from regular prices.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-looppanel-pricing"
+      ]
+    },
+    {
+      "description": "Shared clip/report/file links default to anyone-with-link access; an administrator can restrict access to signed-in workspace users.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-looppanel-security"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Create MCP configuration and add it to a compatible AI client.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-looppanel-mcp"
+      ]
+    }
+  ],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "looppanel--logo-c004aaaad441",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "c004aaaad44122eab2c20f840c9a2ad916d7342637798cd9b23486e074b74621",
+    "width": 380,
+    "height": 60,
+    "file": "looppanel.webp",
+    "source_page_url": "https://www.looppanel.com/",
+    "source_url": "https://cdn.prod.website-files.com/66a58912224ea07260d99254/66a6b8b050dc9af6977c25d0_Group%201000008219.webp"
+  }
+}

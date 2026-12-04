@@ -1,0 +1,434 @@
+{
+  "tool_id": "tellet",
+  "name": "Tellet",
+  "description": "AI interviews and transcript analysis with multimodal responses, survey embeds and assistant connectors.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Current ISO 27001 completion status, homepage still says coming soon",
+    "Numeric rates and plan quotas",
+    "Native PowerPoint export beyond earlier coming-soon announcement"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://tellet.ai",
+  "identity_sources": [
+    "ainative-tellet-home",
+    "ainative-tellet-security"
+  ],
+  "description_sources": [
+    "ainative-tellet-home"
+  ],
+  "product_status_sources": [
+    "ainative-tellet-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Multilingual interviews with dynamic probes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-tellet-home"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Key Quotes. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Ask questions of stored transcripts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-tellet-home"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Raw transcript and metadata export as CSV or TXT.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-tellet-analysis"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Verbatim Transcripts. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Design.. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-tellet"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Read research and create/edit study drafts; publication stays in app.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-tellet-mcp"
+      ]
+    },
+    {
+      "capability_id": "pii_redaction",
+      "coverage": "unknown",
+      "delivery": "unknown",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Automatic redaction is unavailable; manual redaction support is unverified.",
+      "claim_status": "unknown",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-tellet-security"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Quantified Responses, Segmentation Filters. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "MCP quotes link to exact transcript messages.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-tellet-mcp"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Automated themes and response clusters.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-tellet-analysis"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Transcribes recorded responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-tellet-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "tellet--ai-search",
+      "name": "AI Search",
+      "description": "Answers questions over interview transcripts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet"
+      ]
+    },
+    {
+      "feature_id": "tellet--csv-export",
+      "name": "CSV Export",
+      "description": "Downloads transcripts and study metadata.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    },
+    {
+      "feature_id": "tellet--design",
+      "name": "Design.",
+      "description": "Configures interview objectives, questions and contextual briefing.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet"
+      ]
+    },
+    {
+      "feature_id": "tellet--embed",
+      "name": "Tellet Embed",
+      "description": "Adds conversational questions inside external surveys.",
+      "name_origin": "vendor_label",
+      "availability": "preview",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-ask"
+      ]
+    },
+    {
+      "feature_id": "tellet--embed-categorisation",
+      "parent_feature_id": "tellet--embed",
+      "name": "Categorisation",
+      "description": "Plans automatic coding, sentiment and code-confidence labels.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-ask"
+      ]
+    },
+    {
+      "feature_id": "tellet--embed-complete-conversation-data",
+      "parent_feature_id": "tellet--embed",
+      "name": "Complete Conversation Data",
+      "description": "Provides recorded responses, transcripts and summaries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-ask"
+      ]
+    },
+    {
+      "feature_id": "tellet--interview",
+      "name": "Interview.",
+      "description": "Conducts interviews with adaptive follow-up questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet"
+      ]
+    },
+    {
+      "feature_id": "tellet--key-quotes",
+      "name": "Key Quotes",
+      "description": "Surfaces selected phrases as reporting cards.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    },
+    {
+      "feature_id": "tellet--powerpoint-exports",
+      "name": "PowerPoint exports",
+      "description": "Plans chart and summary exports into PowerPoint.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    },
+    {
+      "feature_id": "tellet--quantified-responses",
+      "name": "Quantified Responses",
+      "description": "Converts spoken ratings and preferences into charts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    },
+    {
+      "feature_id": "tellet--segmentation-filters",
+      "name": "Segmentation Filters",
+      "description": "Filters results by metadata and audience attributes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    },
+    {
+      "feature_id": "tellet--thematic-insights",
+      "name": "Thematic Insights",
+      "description": "Extracts shared topics and response clusters.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    },
+    {
+      "feature_id": "tellet--verbatim-transcripts",
+      "name": "Verbatim Transcripts",
+      "description": "Provides searchable transcripts of collected responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-tellet-analysis"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "unknown",
+      "direction": "bidirectional",
+      "scope_notes": "HTML iframe embed.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-tellet-embed"
+      ],
+      "name": "Forsta"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-tellet-mcp"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "unknown",
+      "direction": "bidirectional",
+      "scope_notes": "HTML iframe embed, not an assumed API integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-tellet-embed"
+      ],
+      "name": "Qualtrics"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Automatic redaction of participant-mentioned personal details is unavailable; manual support is unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-tellet-security"
+      ]
+    },
+    {
+      "description": "MCP cannot publish/delete studies; stimuli and recruitment require study-builder setup.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-tellet-mcp"
+      ]
+    },
+    {
+      "description": "Published-study deletion and permanent transcript deletion require support.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-tellet-security"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Participant consent is required, with fixed uneditable wording.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-tellet-security"
+      ]
+    },
+    {
+      "requirement": "Supply a participant link or recruit through panels.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-tellet-home"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "tellet--logo-5a950eaf2147",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5a950eaf2147c118733bfe10d9d1de84d5850478572e4201bb98ff4c0535a096",
+    "width": 95,
+    "height": 37,
+    "file": "tellet.svg",
+    "source_page_url": "https://tellet.ai",
+    "source_url": "https://tellet.ai",
+    "dark_background": true
+  }
+}

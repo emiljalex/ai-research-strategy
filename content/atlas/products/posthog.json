@@ -1,0 +1,162 @@
+{
+  "tool_id": "posthog",
+  "name": "PostHog",
+  "description": "Product event analytics with AI-accessible querying and optional self-hosted deployment.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "license": "MIT deployment documented; verify component-specific licenses.",
+  "verification_gaps": [
+    "Confirm residency, AI retention, event schemas and cloud/self-host feature parity by module."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://posthog.com/",
+  "identity_sources": [
+    "root-posthog-pricing",
+    "root-posthog-selfhost"
+  ],
+  "description_sources": [
+    "root-posthog-pricing"
+  ],
+  "product_status_sources": [
+    "root-posthog-pricing"
+  ],
+  "license_sources": [
+    "root-posthog-selfhost"
+  ],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Event paths, lifecycle and correlation analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-posthog-pricing"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Natural-language analytics through compatible AI clients.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-posthog-mcp"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Hosted MCP tools query analytics and perform actions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-posthog-mcp"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Hosted MCP endpoint; permissioned tools.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-posthog-mcp"
+      ],
+      "name": "Claude"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Hosted MCP endpoint; permissioned tools.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-posthog-mcp"
+      ],
+      "name": "Codex"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Hosted MCP endpoint; permissioned tools.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-posthog-mcp"
+      ],
+      "name": "Cursor"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Hosted MCP endpoint; permissioned tools.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-posthog-mcp"
+      ],
+      "name": "VS Code"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Self-hosted instances are officially unsupported; no tagged releases or paid support guarantees.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-posthog-selfhost"
+      ]
+    },
+    {
+      "description": "MCP access itself is free, but tools invoking LLMs can incur AI charges.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-posthog-mcp"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Self-hosting requires infrastructure, upgrades, deployment and scaling expertise.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-posthog-selfhost"
+      ]
+    },
+    {
+      "requirement": "AI-powered MCP tools require AI data processing enabled.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-posthog-mcp"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "posthog--logo-e32a18776082",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "e32a18776082670e433fdef1992d94f73645a813594b7c0dce2e1fee8b5a8037",
+    "width": 160,
+    "height": 28,
+    "file": "posthog.svg",
+    "source_page_url": "https://posthog.com/",
+    "source_url": "https://posthog.com/brand/posthog-logo.svg"
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "tool_id": "mouseflow",
+  "name": "Mouseflow",
+  "description": "Behavior analytics platform with observed session data, feedback tools and Mina AI guidance.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Inspect core capture modules, exact plan quotas, model providers and retention terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://mouseflow.com/",
+  "identity_sources": [
+    "r2-behavior-mouseflow-ai-policy",
+    "r2-behavior-mouseflow-mina"
+  ],
+  "description_sources": [
+    "r2-behavior-mouseflow-mina"
+  ],
+  "product_status_sources": [
+    "r2-behavior-mouseflow-mina"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Understand Trends Across Your Site. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Mina filters and explains captured behavioral data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    },
+    {
+      "capability_id": "form_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Field-level interaction and abandonment metrics.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-mouseflow-forms"
+      ]
+    },
+    {
+      "capability_id": "journey_mapping",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Analyze Funnels, Journeys and Forms. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Mouseflow MCP Server. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-mouseflow-ai"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Six-category survey-response classification.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    },
+    {
+      "capability_id": "session_replay",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Form Analytics with Session Replay. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-mouseflow-forms"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Analyze Feedback Surveys. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "mouseflow--ask-mina-ai",
+      "name": "Ask Mina AI",
+      "description": "Conversational guidance across behavior analytics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid and trial plans",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    },
+    {
+      "feature_id": "mouseflow--feedback-analysis",
+      "parent_feature_id": "mouseflow--ask-mina-ai",
+      "name": "Analyze Feedback Surveys",
+      "description": "Summarizes survey responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    },
+    {
+      "feature_id": "mouseflow--form-analytics",
+      "name": "Form Analytics",
+      "description": "Measures field hesitation, abandonment and blank submissions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-forms"
+      ]
+    },
+    {
+      "feature_id": "mouseflow--form-replay",
+      "parent_feature_id": "mouseflow--form-analytics",
+      "name": "Form Analytics with Session Replay",
+      "description": "Opens recorded sessions associated with abandoned forms.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-forms"
+      ]
+    },
+    {
+      "feature_id": "mouseflow--funnels-journeys-forms",
+      "parent_feature_id": "mouseflow--ask-mina-ai",
+      "name": "Analyze Funnels, Journeys and Forms",
+      "description": "Answers questions about drops, paths and field behavior.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    },
+    {
+      "feature_id": "mouseflow--mcp-server",
+      "name": "Mouseflow MCP Server",
+      "description": "Exposes analytics to compatible AI assistants.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-ai"
+      ]
+    },
+    {
+      "feature_id": "mouseflow--mina-insights",
+      "name": "Mina Insights",
+      "description": "Weekly ranked findings from the preceding 30 days.",
+      "name_origin": "editorial_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-ai"
+      ]
+    },
+    {
+      "feature_id": "mouseflow--natural-language",
+      "parent_feature_id": "mouseflow--ask-mina-ai",
+      "name": "Natural Language Understanding",
+      "description": "Translates questions into filters and results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    },
+    {
+      "feature_id": "mouseflow--sentiment",
+      "parent_feature_id": "mouseflow--ask-mina-ai",
+      "name": "Sentiment analysis",
+      "description": "Classifies text responses into six response categories.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    },
+    {
+      "feature_id": "mouseflow--trends",
+      "parent_feature_id": "mouseflow--ask-mina-ai",
+      "name": "Understand Trends Across Your Site",
+      "description": "Summarizes site trends from captured data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "scope_notes": "Analytics access; exact write permissions unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-ai"
+      ],
+      "name": "MCP-compatible clients"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Core collection and reporting do not rely on AI; assistant explanations require researcher interpretation.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-behavior-mouseflow-ai-policy"
+      ]
+    },
+    {
+      "description": "Daily sentiment processing can lag response totals; edited pre-June-2026 questions lack version history.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-mina"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Install the Mouseflow tracking snippet.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-mouseflow-forms"
+      ]
+    }
+  ],
+  "primary_category": "product_analytics",
+  "mark": {
+    "asset_id": "mouseflow--logo-14c8b5127541",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "14c8b51275414208eb588abda948672b63326c6f005d65916ec1edd27e0d6ee9",
+    "width": 146,
+    "height": 28,
+    "file": "mouseflow.svg",
+    "source_page_url": "https://mouseflow.com/",
+    "source_url": "https://mouseflow.com/wp-content/themes/mouseflow/assets/images/mouseflow-logo.svg"
+  }
+}

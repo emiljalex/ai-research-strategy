@@ -1,0 +1,545 @@
+{
+  "tool_id": "perplexity",
+  "name": "Perplexity",
+  "description": "AI search and research service with public-web analysis, file context and enterprise knowledge connections.",
+  "scope": "general_purpose",
+  "ai_class": "general_purpose",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "ownership_notes": "Spaces are now Projects, with persistent files and context.",
+  "verification_gaps": [
+    "Verify current individual plan prices, exact connector permissions and source labels.",
+    "Inspect organization file-retirement migration terms and detailed privacy contracts.",
+    "Confirm ISO currency for dollar-denominated displayed prices.",
+    "Project Brain documentation includes Pro, while general Brain documentation describes a Max and Enterprise Max Research Preview. The capture preserves these distinct scopes; verify account-level entitlement before selection."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.perplexity.ai",
+  "identity_sources": [
+    "knowledge-perplexity-citations",
+    "knowledge-perplexity-plans",
+    "knowledge-perplexity-projects"
+  ],
+  "description_sources": [
+    "knowledge-perplexity-plans"
+  ],
+  "product_status_sources": [
+    "knowledge-perplexity-plans"
+  ],
+  "license_sources": [],
+  "categories": [
+    "general_ai",
+    "literature_research",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Brain, Skills. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Credential vault. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Session follow-up questions retain previous context.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-perplexity-citations"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Save to Drive. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-artifacts-current"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Files. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Enterprise Projects and centrally governed File Connectors support internal search.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-perplexity-plans"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Multi-step Research search across online sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-perplexity-plans"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Paid Pro Search can run code for analysis and charts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-perplexity-citations"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Research and file creation modes produce reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-perplexity-plans"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Projects, Files, Select version. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-artifacts-current",
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Answers that draw on sources include citations for checking.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-perplexity-citations"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Shared Projects and knowledge hubs.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-perplexity-plans"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "unknown",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Automations, Conditional Triggers. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-automations-current"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "perplexity--artifact-save-drive",
+      "parent_feature_id": "perplexity--artifacts",
+      "name": "Save to Drive",
+      "description": "Converts supported artifacts into Google document formats.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-artifacts-current"
+      ]
+    },
+    {
+      "feature_id": "perplexity--artifact-versions",
+      "parent_feature_id": "perplexity--artifacts",
+      "name": "Select version",
+      "description": "Reopens saved versions of generated artifacts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-artifacts-current"
+      ]
+    },
+    {
+      "feature_id": "perplexity--artifacts",
+      "name": "Artifacts",
+      "description": "Creates editable files and interactive visual outputs from tasks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid Computer access; limited free turns on some accounts.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-artifacts-current"
+      ]
+    },
+    {
+      "feature_id": "perplexity--automations",
+      "name": "Automations",
+      "description": "Runs recurring research, monitoring and briefings in the cloud.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-automations-current"
+      ]
+    },
+    {
+      "feature_id": "perplexity--brain",
+      "name": "Brain",
+      "description": "Maintains source-linked memory across work in Computer.",
+      "name_origin": "vendor_label",
+      "availability": "preview",
+      "plan_scope": "Max and Enterprise Max",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-brain-preview"
+      ]
+    },
+    {
+      "feature_id": "perplexity--brain-skill-improvement",
+      "parent_feature_id": "perplexity--brain",
+      "name": "Skill improvement",
+      "description": "Creates and revises skills from recent sessions.",
+      "name_origin": "vendor_label",
+      "availability": "preview",
+      "plan_scope": "Max subscribers in the United States",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-brain-preview"
+      ]
+    },
+    {
+      "feature_id": "perplexity--computer-deep-research",
+      "name": "Deep Research",
+      "description": "Runs research using Computer tools and creates detailed reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Pro and Max on web",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-research-computer"
+      ]
+    },
+    {
+      "feature_id": "perplexity--conditional-triggers",
+      "parent_feature_id": "perplexity--automations",
+      "name": "Conditional Triggers",
+      "description": "Starts tasks when authorized connected-app events match conditions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-automations-current"
+      ]
+    },
+    {
+      "feature_id": "perplexity--credential-vault",
+      "parent_feature_id": "perplexity--projects",
+      "name": "Credential vault",
+      "description": "Stores shared custom API credentials for a project.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    },
+    {
+      "feature_id": "perplexity--model-council",
+      "name": "Model Council",
+      "description": "Compares answers from several AI models.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Pro and Max on web",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-research-computer"
+      ]
+    },
+    {
+      "feature_id": "perplexity--project-brain",
+      "parent_feature_id": "perplexity--projects",
+      "name": "Brain",
+      "description": "Builds project memory from conversations and files.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Pro and Max updates are included.",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    },
+    {
+      "feature_id": "perplexity--project-files",
+      "parent_feature_id": "perplexity--projects",
+      "name": "Files",
+      "description": "Stores shared files as persistent project context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    },
+    {
+      "feature_id": "perplexity--project-skills",
+      "parent_feature_id": "perplexity--projects",
+      "name": "Skills",
+      "description": "Stores reusable task instructions scoped to a project.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    },
+    {
+      "feature_id": "perplexity--projects",
+      "name": "Projects",
+      "description": "Groups persistent research sessions, files, instructions and connected tools.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Connected Project source; exact tier availability requires checking.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-projects"
+      ],
+      "name": "Databricks"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Connected Project source; exact tier availability requires checking.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-projects"
+      ],
+      "name": "GitHub"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Connected Project source; exact tier availability requires checking.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-projects"
+      ],
+      "name": "Google Drive"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Connected Project source; exact tier availability requires checking.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-projects"
+      ],
+      "name": "Linear"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Connected Project source; exact tier availability requires checking.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-projects"
+      ],
+      "name": "Notion"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Connected Project source; exact tier availability requires checking.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-projects"
+      ],
+      "name": "Slack"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Connected Project source; exact tier availability requires checking.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-projects"
+      ],
+      "name": "Snowflake"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Connected-source files added to Projects are one-time copies. Plugin sign-ins remain individual; project credentials do not share personal app authorization.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-projects-current"
+      ]
+    },
+    {
+      "description": "Organization File Repository retired October 1, 2026; vendor states remaining files would be deleted.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-plans"
+      ]
+    },
+    {
+      "description": "API usage is not included in Enterprise subscriptions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-pricing"
+      ]
+    },
+    {
+      "description": "Pro Search falls back to basic search after the plan allowance is exhausted.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-citations"
+      ]
+    },
+    {
+      "description": "Agreement between model answers does not establish independent corroboration or validate the underlying evidence.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-research-computer"
+      ]
+    },
+    {
+      "description": "Background automation runs normally start without previous conversation context; tasks needing richer tools or prior context use an attended mode.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-automations-current"
+      ]
+    },
+    {
+      "description": "Deep Research uses included usage first; explicit model selection or changed follow-up effort can consume credits instead.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-perplexity-research-computer"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Internal search requires File Connector configuration or project uploads.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-plans"
+      ]
+    },
+    {
+      "requirement": "API usage requires separately purchased credits.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-perplexity-pricing"
+      ]
+    }
+  ],
+  "primary_category": "general_ai",
+  "mark": {
+    "asset_id": "perplexity--favicon-52ec4e92be76",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "52ec4e92be76dca926f4b3a08babf537f9130edbf58d142fc16aebd3d7fbe6f3",
+    "width": 180,
+    "height": 180,
+    "file": "perplexity.png",
+    "source_page_url": "https://www.perplexity.ai",
+    "source_url": "https://www.perplexity.ai/apple-touch-icon.png"
+  }
+}

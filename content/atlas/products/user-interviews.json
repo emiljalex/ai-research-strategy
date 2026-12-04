@@ -1,0 +1,474 @@
+{
+  "tool_id": "user-interviews",
+  "name": "User Interviews",
+  "description": "Recruitment and participant management platform combining a research panel, screening, scheduling, incentives and an owned-participant CRM.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "ownership_notes": "Acquired by UserTesting in January 2026; remains directly purchasable.",
+  "verification_gaps": [
+    "Clarify displayed audience-specific recruitment prices.",
+    "Verify AI analysis tier eligibility, source limits and model-retention terms.",
+    "Confirm Project creation agent launch status; indexed and directly opened product text differ."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.userinterviews.com/",
+  "identity_sources": [
+    "core-user-interviews-acquisition",
+    "core-user-interviews-ai-assistant",
+    "core-user-interviews-analysis-update",
+    "core-user-interviews-pricing",
+    "core-user-interviews-security"
+  ],
+  "description_sources": [
+    "core-user-interviews-pricing"
+  ],
+  "product_status_sources": [
+    "core-user-interviews-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "recruitment",
+    "research_operations"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Recruitment API for custom embedded workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-integrations"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Shareable clips with citations. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "capability_id": "consent_management",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Data consent notice. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-user-interviews-hub"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Queries all participant transcripts within a project.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-analysis-update"
+      ]
+    },
+    {
+      "capability_id": "incentives",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Incentive distribution.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-pricing"
+      ]
+    },
+    {
+      "capability_id": "mixed_methods",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Data grid. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "capability_id": "participant_management",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Research Hub manages opt-in customer panels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-pricing"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "AI ranks likely qualified candidates; researcher reviews selection.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-panel"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Screeners and targeting.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-pricing"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Fraud and response-quality flags assist participant review.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-panel"
+      ]
+    },
+    {
+      "capability_id": "scheduling",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Scheduling automation.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-pricing"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "AI insights link to original transcript evidence.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Themes with transcript citations and participant counts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-user-interviews-analysis-update"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "user-interviews--ai-assistant",
+      "name": "AI Assistant",
+      "description": "Supports recruiting setup and interview analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--ai-chat",
+      "parent_feature_id": "user-interviews--ai-assistant",
+      "name": "AI chat",
+      "description": "Answers session questions with transcript citations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--consent-notice",
+      "parent_feature_id": "user-interviews--research-hub",
+      "name": "Data consent notice",
+      "description": "Collects participant data-consent acknowledgement.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-hub"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--contact-rules",
+      "parent_feature_id": "user-interviews--research-hub",
+      "name": "Contact rules",
+      "description": "Controls repeated outreach to participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-hub"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--data-grid",
+      "name": "Data grid",
+      "description": "Compares participant responses alongside screener and session data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--dynamic-segments",
+      "parent_feature_id": "user-interviews--research-hub",
+      "name": "Dynamic segments",
+      "description": "Maintains groups based on participant attributes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-hub"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--incentives",
+      "parent_feature_id": "user-interviews--research-hub",
+      "name": "Incentive distribution",
+      "description": "Coordinates participant payments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-hub"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--project-agent",
+      "parent_feature_id": "user-interviews--ai-assistant",
+      "name": "Project creation agent",
+      "description": "Drafts projects through guided conversation.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "conflicting",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--prompt-targeting",
+      "parent_feature_id": "user-interviews--ai-assistant",
+      "name": "Prompt-based targeting",
+      "description": "Suggests recruitment criteria from natural-language descriptions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--research-hub",
+      "name": "Research Hub",
+      "description": "Manages owned participant panels and research operations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-hub"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--scheduling",
+      "parent_feature_id": "user-interviews--research-hub",
+      "name": "Scheduling tool",
+      "description": "Coordinates eligible participants and interview availability.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-hub"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--screener-generation",
+      "parent_feature_id": "user-interviews--ai-assistant",
+      "name": "Smart screener generation",
+      "description": "Drafts screening questions and qualification rules.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--session-breakdowns",
+      "parent_feature_id": "user-interviews--ai-assistant",
+      "name": "Auto session breakdowns",
+      "description": "Organizes observations around an uploaded discussion guide.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "feature_id": "user-interviews--shareable-clips",
+      "name": "Shareable clips with citations",
+      "description": "Shares evidence clips linked to originating sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Usability task integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-user-interviews-integrations"
+      ],
+      "name": "Loop11"
+    },
+    {
+      "delivery": "api",
+      "direction": "unknown",
+      "scope_notes": "Platform embedding of the participant network.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-user-interviews-integrations"
+      ],
+      "name": "Recruitment API"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Research task platform integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-user-interviews-integrations"
+      ],
+      "name": "Sprig"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "Research task platform integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-user-interviews-integrations"
+      ],
+      "name": "UserTesting"
+    }
+  ],
+  "limits": [
+    {
+      "description": "AI analysis requires enabled organizational AI settings and 1:1 moderated sessions through Zoom, Google Meet or Microsoft Teams.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-user-interviews-ai-assistant"
+      ]
+    },
+    {
+      "description": "Extracted pricing includes conflicting targeting toggle values and panel sizes; exact B2B charge is not resolved.",
+      "claim_status": "conflicting",
+      "sources": [
+        "core-user-interviews-pricing"
+      ]
+    },
+    {
+      "description": "Standard recruitment covers 34 core markets; others require custom recruitment. Combined panel statistics include UserTesting participants.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-user-interviews-panel"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Set up a separate research collection tool for integrated testing workflows.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-user-interviews-integrations"
+      ]
+    }
+  ],
+  "primary_category": "recruitment",
+  "mark": {
+    "asset_id": "user-interviews--logo-99a74526c452",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "99a74526c4529b41d3c29072af6749aa0311f84a9a91aa5d3b13a881ec9b8146",
+    "width": 566,
+    "height": 148,
+    "file": "user-interviews.png",
+    "source_page_url": "https://www.userinterviews.com/",
+    "source_url": "https://cdn.prod.website-files.com/59ace8427353c50001765cbd/6abbd3cf7110cdc3fb5a6da9_userinterviews_logo.png"
+  }
+}

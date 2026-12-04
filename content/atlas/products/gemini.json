@@ -1,0 +1,366 @@
+{
+  "tool_id": "gemini",
+  "name": "Gemini",
+  "description": "General AI assistant offering web and connected-document research with editable plans and cited reports.",
+  "scope": "general_purpose",
+  "ai_class": "general_purpose",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify local US prices in checkout-independent documentation.",
+    "Inspect managed Workspace terms, regional controls and model-provider dependencies."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://gemini.google.com",
+  "identity_sources": [
+    "knowledge-gemini-research"
+  ],
+  "description_sources": [
+    "knowledge-gemini-research"
+  ],
+  "product_status_sources": [
+    "knowledge-gemini-research"
+  ],
+  "license_sources": [],
+  "categories": [
+    "general_ai",
+    "literature_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Follow-up questions can refine a report.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-gemini-exports"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Export to Docs. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-gemini-deep-research"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Sources, Add files. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-gemini-deep-research",
+        "r2-baseline-knowledge-gemini-files"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Gmail, Drive, uploaded files and notebooks can supplement web sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-gemini-research"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Multi-step Google Search-based secondary research.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-gemini-research"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Spreadsheet chart generation. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-gemini-files"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Research report generation and Google Docs export.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-gemini-workspace"
+      ]
+    },
+    {
+      "capability_id": "research_strategy",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Edit plan. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-gemini-deep-research"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Exported reports retain citations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-gemini-exports"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "gemini--canvas",
+      "name": "Canvas",
+      "description": "Drafts and revises documents, presentations and interactive outputs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-canvas"
+      ]
+    },
+    {
+      "feature_id": "gemini--deep-research",
+      "name": "Deep Research",
+      "description": "Combines selected sources into a research report.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-deep-research"
+      ]
+    },
+    {
+      "feature_id": "gemini--edit-research-plan",
+      "parent_feature_id": "gemini--deep-research",
+      "name": "Edit plan",
+      "description": "Revises the proposed research approach before execution.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-deep-research"
+      ]
+    },
+    {
+      "feature_id": "gemini--file-attachments",
+      "name": "Add files",
+      "description": "Supplies documents, media, spreadsheets or notebooks as context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-files"
+      ]
+    },
+    {
+      "feature_id": "gemini--research-audio-overview",
+      "parent_feature_id": "gemini--deep-research",
+      "name": "Audio Overview",
+      "description": "Turns a completed report into an audio presentation.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-deep-research"
+      ]
+    },
+    {
+      "feature_id": "gemini--research-export-docs",
+      "parent_feature_id": "gemini--deep-research",
+      "name": "Export to Docs",
+      "description": "Copies a research report into Google Docs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-deep-research"
+      ]
+    },
+    {
+      "feature_id": "gemini--research-sources",
+      "parent_feature_id": "gemini--deep-research",
+      "name": "Sources",
+      "description": "Chooses public search, connected Workspace content or supplied files.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-deep-research"
+      ]
+    },
+    {
+      "feature_id": "gemini--spreadsheet-charts",
+      "name": "Spreadsheet chart generation",
+      "description": "Creates editable charts from attached spreadsheet data.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-files"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-gemini-research"
+      ],
+      "name": "Gmail"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Report created as a Google Doc.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-gemini-workspace"
+      ],
+      "name": "Google Docs"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-gemini-research"
+      ],
+      "name": "Google Drive"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Notebook context can be added.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-gemini-research"
+      ],
+      "name": "NotebookLM / Gemini Notebook"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Daily and concurrent Deep Research request limits apply.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-gemini-research"
+      ]
+    },
+    {
+      "description": "Ultra report visuals are unavailable when Workspace services are included as sources.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-deep-research"
+      ]
+    },
+    {
+      "description": "Google AI plan prices were not machine-readable in this retrieval.",
+      "claim_status": "unknown",
+      "sources": [
+        "knowledge-gemini-plans"
+      ]
+    },
+    {
+      "description": "Consumer and managed Workspace privacy terms differ; do not extend consumer controls to business contracts.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-gemini-privacy"
+      ]
+    },
+    {
+      "description": "Large attachments can cause missed details or connections; Drive access also depends on account history and administrator settings.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-gemini-files"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Workspace Deep Research eligibility depends on account plan.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-gemini-workspace"
+      ]
+    },
+    {
+      "requirement": "Deep Research in Gemini Apps requires a signed-in account and age 18 or above.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-gemini-research"
+      ]
+    },
+    {
+      "requirement": "Workspace app connection required for Gmail and Drive sources.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-gemini-research"
+      ]
+    }
+  ],
+  "primary_category": "general_ai",
+  "mark": {
+    "asset_id": "gemini--wordmark-cf3bb151155d",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "cf3bb151155d0715ea20a2252eba9b3f6e228c62b2660c9118d6ae0879d66d92",
+    "width": 288,
+    "height": 65,
+    "file": "gemini.svg",
+    "source_page_url": "https://gemini.google/about/",
+    "source_url": "https://gemini.google/about/"
+  }
+}

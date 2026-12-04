@@ -1,0 +1,157 @@
+{
+  "tool_id": "userlytics",
+  "name": "Userlytics",
+  "description": "Remote testing platform with moderated and unmoderated studies, participant sourcing, AI transcription and UX analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Validate AI analysis traceability and training policy.",
+    "Resolve seat/plan inconsistencies across older and current pricing pages."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.userlytics.com/",
+  "identity_sources": [
+    "core-userlytics-faq",
+    "core-userlytics-pricing"
+  ],
+  "description_sources": [
+    "core-userlytics-pricing"
+  ],
+  "product_status_sources": [
+    "core-userlytics-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "card_sorting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Card sorting studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userlytics-pricing"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Moderated recorded sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userlytics-pricing"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "SUS, task success and time-on-task metrics.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userlytics-pricing"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI estimates sentiment from responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userlytics-pricing"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI transcripts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userlytics-pricing"
+      ]
+    },
+    {
+      "capability_id": "tree_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Tree testing studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userlytics-pricing"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Desktop/mobile website, app and prototype testing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-userlytics-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Same pricing page shows Enterprise as low as $30/session and $34/session in another section; exact contract rate unresolved.",
+      "claim_status": "conflicting",
+      "sources": [
+        "core-userlytics-pricing"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Bring participants or purchase panel sessions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-userlytics-pricing"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "userlytics--logo-036d92b7f470",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "036d92b7f470eadb90c3d7c939b0fda21e73672279f8ba22a6650323a3294bb0",
+    "width": 160,
+    "height": 40,
+    "file": "userlytics.webp",
+    "source_page_url": "https://www.userlytics.com/",
+    "source_url": "https://cdn-gondp.nitrocdn.com/IPaHZHKKvWguZKsbNrZjfBCbFLrYbeBO/assets/images/optimized/rev-341636a/www.userlytics.com/wp-content/uploads/2025/08/userlytics-logo-160x.webp"
+  }
+}

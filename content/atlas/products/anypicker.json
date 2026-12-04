@@ -1,0 +1,118 @@
+{
+  "tool_id": "anypicker",
+  "name": "AnyPicker",
+  "description": "Browser-based extraction tool with saved recipes and tabular exports. Current installation availability needs confirmation.",
+  "scope": "adjacent",
+  "ai_class": "unknown",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://app.anypicker.com/",
+  "identity_sources": [
+    "r2-root-anypicker-pricing"
+  ],
+  "description_sources": [
+    "r2-root-anypicker-pricing"
+  ],
+  "product_status_sources": [
+    "r2-root-anypicker-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_automation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Official pricing lists browser-based extraction and pagination.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-anypicker-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "anypicker--auto-scroll-next-page",
+      "name": "Auto-Scroll & Next Page",
+      "description": "Extract across scrolling or paginated pages.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-anypicker-pricing"
+      ]
+    },
+    {
+      "feature_id": "anypicker--automatic-export",
+      "name": "Automatic Export",
+      "description": "Export collected tabular data.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-anypicker-pricing"
+      ]
+    },
+    {
+      "feature_id": "anypicker--save-load-recipes",
+      "name": "Save & Load Recipes",
+      "description": "Reuse extraction configurations.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-anypicker-pricing"
+      ]
+    },
+    {
+      "feature_id": "anypicker--smart-pattern-recognition",
+      "name": "Smart Pattern Recognition",
+      "description": "Identify extraction patterns.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-anypicker-pricing"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Current installation and service access were not tested; a different XPath extension shares the name.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [],
+  "primary_category": "research_automation",
+  "mark": {
+    "asset_id": "anypicker--logo-5ec157370d76",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "5ec157370d76bcd033a708085b9045efdbbd9223f1a0dbb728bf60660051c98b",
+    "width": 200,
+    "height": 60,
+    "file": "anypicker.png",
+    "source_page_url": "https://app.anypicker.com/",
+    "source_url": "https://app.anypicker.com/images/icons/logo-7c88ac67b70d1a5be33ed4792532f902.png?vsn=d"
+  }
+}

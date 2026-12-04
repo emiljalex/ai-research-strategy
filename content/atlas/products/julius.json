@@ -1,0 +1,123 @@
+{
+  "tool_id": "julius",
+  "name": "Julius AI",
+  "description": "AI workspace for data analysis, research and reports from files and connected data.",
+  "scope": "general_purpose",
+  "ai_class": "general_purpose",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Recheck current credits against older billing notice; establish data retention and reproducibility."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://julius.ai/",
+  "identity_sources": [
+    "root-julius-pricing"
+  ],
+  "description_sources": [
+    "root-julius-pricing"
+  ],
+  "product_status_sources": [
+    "root-julius-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "general_ai"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "File exploration, data analysis and charts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-julius-pricing"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Reports and presentation exports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-julius-pricing"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Business plan data connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-julius-pricing"
+      ],
+      "name": "BigQuery"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Data connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-julius-pricing"
+      ],
+      "name": "Google Drive"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Business plan data connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-julius-pricing"
+      ],
+      "name": "PostgreSQL"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Business plan data connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-julius-pricing"
+      ],
+      "name": "Snowflake"
+    }
+  ],
+  "limits": [],
+  "requirements": [
+    {
+      "requirement": "Check generated code, assumptions and statistical interpretation.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "root-julius-pricing"
+      ]
+    }
+  ],
+  "primary_category": "general_ai",
+  "mark": {
+    "asset_id": "julius--favicon-d3b2b5dd07f6",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "d3b2b5dd07f686947d0354d496a5fe1054fc9935b6ff0b2f37199928d8405b66",
+    "width": 196,
+    "height": 196,
+    "file": "julius.ico",
+    "source_page_url": "https://julius.ai/",
+    "source_url": "https://julius.ai/favicon.ico?23f30d1c0141030b"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "tool_id": "glaut",
+  "name": "Glaut",
+  "description": "Research platform for voice-based AI interviews, quantitative questions, qualitative coding and structured exports.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Public pricing and commercial unit",
+    "API/MCP entitlement",
+    "Transcript-level source anchors",
+    "Consent setup and retention schedule"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.glaut.com",
+  "identity_sources": [
+    "ainative-glaut-home"
+  ],
+  "description_sources": [
+    "ainative-glaut-home"
+  ],
+  "product_status_sources": [
+    "ainative-glaut-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "qualitative_analysis",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Voice-led interviews with adaptive probing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-glaut-home"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Export analyzed responses for external statistical analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-glaut-faq"
+      ]
+    },
+    {
+      "capability_id": "mixed_methods",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Structured questions and coded verbatims in one study.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-glaut-faq"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Codes/subcodes from custom instructions or codebooks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-glaut-faq"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Structured items alongside open questions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-glaut-faq"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-glaut-faq"
+      ],
+      "name": "IBM SPSS"
+    },
+    {
+      "delivery": "unknown",
+      "direction": "bidirectional",
+      "scope_notes": "Embedded AI open ends advertised; named connector scope unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-glaut-home"
+      ],
+      "name": "Survey platforms"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Inferred purchase likelihood or NPS from verbatims is model interpretation, not a directly answered scale.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-glaut-faq"
+      ]
+    },
+    {
+      "description": "Voice interviewer has no avatar or video component.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-glaut-faq"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Researcher writes outline and analysis/codebook instructions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-glaut-faq"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "glaut--logo-00db4a002d8c",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "00db4a002d8c148427a8096c7ad7240b6fce7e632dc178535faef75ef23d7ea1",
+    "width": 1034,
+    "height": 536,
+    "file": "glaut.png",
+    "source_page_url": "https://www.glaut.com",
+    "source_url": "https://cdn.prod.website-files.com/65bd57f97ae819ec48160896/65c3acbd69afb1d16a4f45a5_glaut-def-logo.png"
+  }
+}

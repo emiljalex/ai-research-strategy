@@ -1,0 +1,540 @@
+{
+  "tool_id": "chatgpt",
+  "name": "ChatGPT",
+  "description": "General AI assistant with web research, connected sources, file analysis and report generation.",
+  "scope": "general_purpose",
+  "ai_class": "general_purpose",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify consumer plan prices and exact current usage allowances.",
+    "Audit current MCP/plugin administration separately.",
+    "Validate sensitive participant-data contracts and retention."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://chatgpt.com",
+  "identity_sources": [
+    "knowledge-chatgpt-pricing",
+    "knowledge-chatgpt-research"
+  ],
+  "description_sources": [
+    "knowledge-chatgpt-research"
+  ],
+  "product_status_sources": [
+    "knowledge-chatgpt-research"
+  ],
+  "license_sources": [],
+  "categories": [
+    "general_ai",
+    "literature_research",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Project instructions, Project-only memory, Reference record history. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects",
+        "r2-baseline-knowledge-chatgpt-record"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Follow-up questions over uploaded or connected material.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-chatgpt-research"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Research report downloads. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-deep-research"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Structured files and eligible connected storage.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-chatgpt-analysis"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Searches permissioned connected content.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-chatgpt-apps"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Multi-step public-web research; scholarly database completeness is not established.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-chatgpt-research"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Runs Python calculations and statistical analysis on uploaded files.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-chatgpt-analysis"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Research reports with source links.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-chatgpt-research"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Projects, Add to project sources. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Citations enable source checking; no guarantee every inference is entailed.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-chatgpt-research"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Share a project. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: ChatGPT Record. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-record"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "chatgpt--add-project-sources",
+      "parent_feature_id": "chatgpt--projects",
+      "name": "Add to project sources",
+      "description": "Saves reusable answers in project context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--deep-research",
+      "name": "Deep research",
+      "description": "Synthesizes web, file and eligible app evidence into cited reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-deep-research"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--manage-sites",
+      "parent_feature_id": "chatgpt--deep-research",
+      "name": "Manage sites",
+      "description": "Restricts or prioritizes research domains.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-deep-research"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--meeting-action-items",
+      "parent_feature_id": "chatgpt--meetings-plugin",
+      "name": "Suggested action items",
+      "description": "Turns selected meeting follow-ups into tasks for ChatGPT.",
+      "name_origin": "editorial_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-meetings"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--meetings-plugin",
+      "name": "Meetings",
+      "description": "Creates meeting notes and personalized follow-up suggestions.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "plan_scope": "Pro and Business; limited Enterprise alpha",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-meetings"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--project-instructions",
+      "parent_feature_id": "chatgpt--projects",
+      "name": "Project instructions",
+      "description": "Applies reusable instructions within one project.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--project-memory",
+      "parent_feature_id": "chatgpt--projects",
+      "name": "Project memory",
+      "description": "Reuses project conversations and files as context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--project-only-memory",
+      "parent_feature_id": "chatgpt--projects",
+      "name": "Project-only memory",
+      "description": "Limits memory context to the project.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--project-sharing",
+      "parent_feature_id": "chatgpt--projects",
+      "name": "Share a project",
+      "description": "Grants collaborators chat or edit access.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--projects",
+      "name": "Projects",
+      "description": "Groups related conversations, files and instructions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--record",
+      "name": "ChatGPT Record",
+      "description": "Transcribes conversations and creates editable summaries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Plus, Pro, Business, Enterprise, Edu",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-record"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--reference-record-history",
+      "parent_feature_id": "chatgpt--record",
+      "name": "Reference record history",
+      "description": "Controls reuse of prior recording notes and transcripts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-record"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--research-activity-history",
+      "parent_feature_id": "chatgpt--deep-research",
+      "name": "activity history",
+      "description": "Displays the progression of a research task.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-deep-research"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--research-connected-apps",
+      "parent_feature_id": "chatgpt--deep-research",
+      "name": "Connected apps",
+      "description": "Supplies permitted connected-source content to research.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-deep-research"
+      ]
+    },
+    {
+      "feature_id": "chatgpt--research-report-downloads",
+      "parent_feature_id": "chatgpt--deep-research",
+      "name": "Research report downloads",
+      "description": "Exports completed reports.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-deep-research"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Supported app; plan and workspace availability vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-apps"
+      ],
+      "name": "Box"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Supported app; plan and workspace availability vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-apps"
+      ],
+      "name": "Dropbox"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Supported app; plan and workspace availability vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-apps"
+      ],
+      "name": "GitHub"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Supported app; plan and workspace availability vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-apps"
+      ],
+      "name": "Gmail"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Supported app; plan and workspace availability vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-apps"
+      ],
+      "name": "Google Drive"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Supported app; plan and workspace availability vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-apps"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Supported app; plan and workspace availability vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-apps"
+      ],
+      "name": "SharePoint"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Record audio is deleted after transcription; transcripts and summaries follow chat or workspace retention.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-record"
+      ]
+    },
+    {
+      "description": "Google Drive links added within projects are accessible on demand, but are not pre-synced for retrieval.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-projects"
+      ]
+    },
+    {
+      "description": "Research allowances and available apps vary by plan, region and workspace.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-research"
+      ]
+    },
+    {
+      "description": "Meetings consent reminders do not notify participants or obtain consent; shared pages exclude the transcript.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-chatgpt-meetings"
+      ]
+    },
+    {
+      "description": "Image-based tables and oversized or complex uploads can yield incomplete analysis.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-analysis"
+      ]
+    },
+    {
+      "description": "The data-analysis Python environment cannot itself make external web/API requests.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-analysis"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply well-structured data with named columns for reliable calculations.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-analysis"
+      ]
+    },
+    {
+      "requirement": "Authenticate sources and obtain workspace approval where required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-apps"
+      ]
+    },
+    {
+      "requirement": "Specify statistical methods and inspect generated code and assumptions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-chatgpt-analysis"
+      ]
+    }
+  ],
+  "primary_category": "general_ai",
+  "mark": {
+    "asset_id": "chatgpt--logo-e6816f0de63a",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "e6816f0de63a449040a9dd51da6f4bc2183d366266e5158849498103e573225e",
+    "width": 357,
+    "height": 62,
+    "file": "chatgpt.svg",
+    "source_page_url": "https://chatgpt.com",
+    "source_url": "https://chatgpt.com"
+  }
+}

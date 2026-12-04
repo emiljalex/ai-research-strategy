@@ -1,0 +1,809 @@
+{
+  "tool_id": "qualtrics",
+  "name": "Qualtrics",
+  "description": "Survey and research platform with quantitative methods, qualitative media, analysis and synthetic panel options.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify exact AI entitlements by contract; synthetic population expansion; residency and model subprocessor terms."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.qualtrics.com/",
+  "identity_sources": [
+    "root-qualtrics-pricing"
+  ],
+  "description_sources": [
+    "root-qualtrics-pricing"
+  ],
+  "product_status_sources": [
+    "root-qualtrics-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis",
+    "research_repository",
+    "research_suite",
+    "surveys",
+    "synthetic_research"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "API for external data exchange.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-qualtrics-extensions"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Audio & Video. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "capability_id": "concept_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Guided concept-testing methods.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-qualtrics-pricing"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Summary. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-research-hub"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Data. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Data. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "capability_id": "diary_studies",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Guided video diary studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-qualtrics-pricing"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Search. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-research-hub"
+      ]
+    },
+    {
+      "capability_id": "methodology_selection",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Qualtrics Research Recommendations. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-research-hub"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Text iQ, Hierarchical Topics. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-text-iq",
+        "r2-core-features-qualtrics-sentiment"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Crosstabs, statistical tools, conjoint and MaxDiff.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-qualtrics-pricing"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Dashboards and highlight reels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-qualtrics-pricing"
+      ]
+    },
+    {
+      "capability_id": "research_governance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Study approval and administrative controls.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-qualtrics-security"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Research Hub. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-research-hub"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Text iQ, Sentiment Analysis, Topic Sentiment. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-text-iq",
+        "r2-core-features-qualtrics-sentiment"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Summary. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-research-hub"
+      ]
+    },
+    {
+      "capability_id": "strategic_prioritization",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Product Prioritization (MaxDiff). Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-conjoint"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Research Agent. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-conjoint"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Survey logic and multiple question types.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-qualtrics-pricing"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "US general population synthetic survey responses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-qualtrics-synthetic"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Generative summaries of video feedback.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-qualtrics-pricing"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "qualtrics--audio-video",
+      "parent_feature_id": "qualtrics--data-analysis",
+      "name": "Audio & Video",
+      "description": "Reviews recordings, transcripts, clips and highlight reels.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--crosstabs",
+      "parent_feature_id": "qualtrics--data-analysis",
+      "name": "Crosstabs",
+      "description": "Compares response groups with statistical significance tests.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--data",
+      "parent_feature_id": "qualtrics--data-analysis",
+      "name": "Data",
+      "description": "Filters, edits, imports and exports survey responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--data-analysis",
+      "name": "Data & Analysis",
+      "description": "Organizes response cleaning, text review and statistical analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--describe",
+      "parent_feature_id": "qualtrics--stats-iq",
+      "name": "Describe",
+      "description": "Summarizes selected variables.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--hierarchical-topics",
+      "parent_feature_id": "qualtrics--text-iq",
+      "name": "Hierarchical Topics",
+      "description": "Organizes researcher-defined topics into hierarchies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-text-iq"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--hub-search",
+      "parent_feature_id": "qualtrics--research-hub",
+      "name": "Search",
+      "description": "Retrieves relevant research and explains matching results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-research-hub"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--hub-summary",
+      "parent_feature_id": "qualtrics--research-hub",
+      "name": "AI Summary",
+      "description": "Answers research questions with citations where available.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-research-hub"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--interlocked-weighting",
+      "parent_feature_id": "qualtrics--weighting",
+      "name": "Interlocked Weighting",
+      "description": "Weights combined demographic categories.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--pivottable",
+      "parent_feature_id": "qualtrics--stats-iq",
+      "name": "PivotTable",
+      "description": "Tabulates selected variables.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--product-conjoint",
+      "name": "Product Optimization (Conjoint)",
+      "description": "Measures preferences among combinations of product attributes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Eligible Conjoint license",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-conjoint"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--product-maxdiff",
+      "name": "Product Prioritization (MaxDiff)",
+      "description": "Estimates item preferences from best and worst selections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Eligible MaxDiff license",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-conjoint"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--raked-weighting",
+      "parent_feature_id": "qualtrics--weighting",
+      "name": "Raked Weighting",
+      "description": "Weights multiple variables independently.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--recommended-topics",
+      "parent_feature_id": "qualtrics--text-iq",
+      "name": "Recommended Topics",
+      "description": "Suggests topics for text analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Advanced Text iQ",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-text-iq"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--regression",
+      "parent_feature_id": "qualtrics--stats-iq",
+      "name": "Regression",
+      "description": "Models relationships among selected variables.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--relate",
+      "parent_feature_id": "qualtrics--stats-iq",
+      "name": "Relate",
+      "description": "Examines relationships between selected variables.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--research-agent",
+      "name": "Research Agent",
+      "description": "Suggests attributes and builds Conjoint or MaxDiff projects.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-conjoint"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--research-hub",
+      "name": "Research Hub",
+      "description": "Indexes surveys, dashboards, video evidence and uploaded documents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Eligible simplified plans or participating preview customers",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-research-hub"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--research-recommendations",
+      "parent_feature_id": "qualtrics--research-hub",
+      "name": "Qualtrics Research Recommendations",
+      "description": "Suggests further research when indexed evidence is insufficient.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-research-hub"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--sentiment-analysis",
+      "parent_feature_id": "qualtrics--text-iq",
+      "name": "Sentiment Analysis",
+      "description": "Predicts sentiment using response and question context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Advanced Text iQ",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-sentiment"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--stats-iq",
+      "parent_feature_id": "qualtrics--data-analysis",
+      "name": "Stats iQ",
+      "description": "Runs statistical analyses on survey or imported data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Add-on license",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--synthetic-panels",
+      "name": "Synthetic Panels",
+      "description": "Generates synthetic survey responses for selected demographics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Eligible packaging plus subscription credits",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-synthetic"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--text-iq",
+      "parent_feature_id": "qualtrics--data-analysis",
+      "name": "Text iQ",
+      "description": "Organizes text topics, sentiment and response-level analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-text-iq",
+        "r2-core-features-qualtrics-sentiment"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--topic-sentiment",
+      "parent_feature_id": "qualtrics--sentiment-analysis",
+      "name": "Topic Sentiment",
+      "description": "Scores the sentiment of topic-matching response passages.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-sentiment"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--video-ai-themes",
+      "parent_feature_id": "qualtrics--audio-video",
+      "name": "Video response AI themes",
+      "description": "Identifies themes in video responses.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    },
+    {
+      "feature_id": "qualtrics--weighting",
+      "parent_feature_id": "qualtrics--data-analysis",
+      "name": "Weighting",
+      "description": "Adjusts response weights toward chosen population proportions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-data-analysis"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "License entitlement varies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ],
+      "name": "Adobe Analytics"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "License entitlement varies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ],
+      "name": "ArcGIS"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "License entitlement varies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ],
+      "name": "Freshdesk"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "License entitlement varies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ],
+      "name": "Google Calendar"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "License entitlement varies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ],
+      "name": "Google Sheets"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "License entitlement varies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ],
+      "name": "HubSpot"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "License entitlement varies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ],
+      "name": "Jira"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "License entitlement varies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "api",
+      "direction": "unknown",
+      "scope_notes": "Custom integration and automation.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ],
+      "name": "Qualtrics API"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Synthetic panels do not interpret embedded images, videos, files or hyperlinks; incompatible features include JavaScript and authenticators.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-synthetic"
+      ]
+    },
+    {
+      "description": "Some extensions need paid license upgrades; verify brand entitlement.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-extensions"
+      ]
+    },
+    {
+      "description": "Research Agent documentation covers Conjoint and MaxDiff project setup; researcher selection and additional settings remain required.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-qualtrics-qualtrics-conjoint"
+      ]
+    },
+    {
+      "description": "Synthetic output must be disclosed as generative-AI data.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-synthetic"
+      ]
+    },
+    {
+      "description": "Synthetic responses consume interactions and subscription credits; weaker fit for past-behavior and detailed-recall questions.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-synthetic"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Synthetic panels require eligible packaging, panel permission and purchased subscription credits.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-synthetic"
+      ]
+    },
+    {
+      "requirement": "Synthetic panel documented for US general population in English.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-qualtrics-synthetic"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "qualtrics--logo-790b8722d35a",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "790b8722d35a47ca9497a4d7971b68873a8ab771f2f2130a7cd7864740333c32",
+    "width": 147,
+    "height": 47,
+    "file": "qualtrics.svg",
+    "source_page_url": "https://www.qualtrics.com/",
+    "source_url": "https://www.qualtrics.com/m/qualtrics-xm-long.svg"
+  }
+}

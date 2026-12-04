@@ -1,0 +1,574 @@
+{
+  "tool_id": "elicit",
+  "name": "Elicit",
+  "description": "AI literature search, screening and structured extraction platform with cited evidence reports and systematic review workflows.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Verify monthly prices and overage calculations.",
+    "Inspect search coverage and extraction validity for UX/HCI literature.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://elicit.com",
+  "identity_sources": [
+    "knowledge-elicit-main",
+    "knowledge-elicit-workflow"
+  ],
+  "description_sources": [
+    "knowledge-elicit-workflow"
+  ],
+  "product_status_sources": [
+    "knowledge-elicit-workflow"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_context_preparation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Instructions. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-elicit-columns"
+      ]
+    },
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Search, reports and systematic-review API.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-elicit-api"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "RIS, CSV, BIB, PDF and DOCX on paid tier.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-elicit-pricing"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Gather. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-elicit-systematic-help"
+      ]
+    },
+    {
+      "capability_id": "evidence_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Dual review. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-elicit-systematic-help"
+      ]
+    },
+    {
+      "capability_id": "feature_extraction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Extract from figures, Add Column, Suggested Columns, Premium PDF parsing. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-elicit-column-results",
+        "r2-baseline-knowledge-elicit-columns",
+        "r2-baseline-knowledge-elicit-figure-extraction"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Configurable gathering, screening, extraction and report workflow.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-elicit-workflow"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Semantic and Boolean searches, PDF uploads and multiple databases.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-elicit-workflow"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Official MCP server exposes research endpoints.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-elicit-api"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Dual review. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-elicit-systematic-help"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Cited review reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-elicit-workflow"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Library. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-elicit-feature-home"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Sentence-level citations documented.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-elicit-main"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Routines, Save as Preset. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-elicit-columns",
+        "r2-root-elicit-feature-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "elicit--abstract-screening",
+      "parent_feature_id": "elicit--systematic-literature-review",
+      "name": "Abstract screening",
+      "description": "Applies inclusion criteria to paper abstracts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-systematic-help"
+      ]
+    },
+    {
+      "feature_id": "elicit--add-column",
+      "name": "Add Column",
+      "description": "Extracts requested fields across papers into table columns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-columns"
+      ]
+    },
+    {
+      "feature_id": "elicit--column-instructions",
+      "parent_feature_id": "elicit--add-column",
+      "name": "Instructions",
+      "description": "Defines column-specific extraction rules.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-columns"
+      ]
+    },
+    {
+      "feature_id": "elicit--column-presets",
+      "parent_feature_id": "elicit--add-column",
+      "name": "Save as Preset",
+      "description": "Reuses extraction column definitions across workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-columns"
+      ]
+    },
+    {
+      "feature_id": "elicit--dual-review",
+      "parent_feature_id": "elicit--systematic-literature-review",
+      "name": "Dual review",
+      "description": "Tracks separate human decisions and adjudicates screening conflicts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-systematic-help"
+      ]
+    },
+    {
+      "feature_id": "elicit--extract-figures",
+      "parent_feature_id": "elicit--systematic-literature-review",
+      "name": "Extract from figures",
+      "description": "Uses figures during evidence extraction.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Scale and Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-figure-extraction"
+      ]
+    },
+    {
+      "feature_id": "elicit--full-text-screening",
+      "parent_feature_id": "elicit--systematic-literature-review",
+      "name": "Full-text screening",
+      "description": "Screens available full texts against eligibility criteria.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-systematic-help"
+      ]
+    },
+    {
+      "feature_id": "elicit--has-pdf",
+      "name": "Has PDF",
+      "description": "Filters papers according to available full-text PDFs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-column-results"
+      ]
+    },
+    {
+      "feature_id": "elicit--library",
+      "name": "Library",
+      "description": "Organize research materials.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-elicit-feature-home"
+      ]
+    },
+    {
+      "feature_id": "elicit--premium-pdf-parsing",
+      "name": "Premium PDF parsing",
+      "description": "Processes difficult PDF layouts for extraction.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paid plans",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-column-results"
+      ]
+    },
+    {
+      "feature_id": "elicit--research-agent",
+      "name": "Research agent",
+      "description": "Investigate scientific questions using literature.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-elicit-feature-home"
+      ]
+    },
+    {
+      "feature_id": "elicit--research-reports",
+      "name": "Research reports",
+      "description": "Generate reports linked to papers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-elicit-feature-home"
+      ]
+    },
+    {
+      "feature_id": "elicit--review-gather",
+      "parent_feature_id": "elicit--systematic-literature-review",
+      "name": "Gather",
+      "description": "Combines searches, library papers and uploads.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-systematic-help"
+      ]
+    },
+    {
+      "feature_id": "elicit--review-keyword-search",
+      "parent_feature_id": "elicit--systematic-literature-review",
+      "name": "Keyword search",
+      "description": "Runs Boolean queries during paper gathering.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-review-release"
+      ]
+    },
+    {
+      "feature_id": "elicit--review-semantic-search",
+      "parent_feature_id": "elicit--systematic-literature-review",
+      "name": "Semantic search",
+      "description": "Finds papers using a natural-language research question.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-review-release"
+      ]
+    },
+    {
+      "feature_id": "elicit--routines",
+      "name": "Routines",
+      "description": "Repeat configured research work.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-elicit-feature-home"
+      ]
+    },
+    {
+      "feature_id": "elicit--search",
+      "name": "Search",
+      "description": "Find relevant scholarly work.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-elicit-feature-home"
+      ]
+    },
+    {
+      "feature_id": "elicit--suggested-columns",
+      "parent_feature_id": "elicit--add-column",
+      "name": "Suggested Columns",
+      "description": "Proposes extraction fields from the research context.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-columns"
+      ]
+    },
+    {
+      "feature_id": "elicit--systematic-literature-review",
+      "name": "Systematic literature review",
+      "description": "Support structured review workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-elicit-feature-home"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "api",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-elicit-api"
+      ],
+      "name": "Custom applications"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-elicit-api"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-elicit-pricing"
+      ],
+      "name": "RIS / CSV / BIB / PDF / DOCX"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-elicit-pricing"
+      ],
+      "name": "Zotero"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Gathered or screened paper counts differ from final report inclusion limits.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-elicit-workflow"
+      ]
+    },
+    {
+      "description": "Without a PDF, extraction uses the abstract. Researchers should test and revise columns before extracting an entire collection.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-column-results"
+      ]
+    },
+    {
+      "description": "Reports default to 80 papers; Pro permits 135 and Scale/Enterprise 200, regardless of larger gathering limits.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-systematic-help"
+      ]
+    },
+    {
+      "description": "Usage is pooled across covered workflows, refreshes monthly and does not roll over. Premium parsing also charges usage on PDF imports; Pro and Scale can enable extra usage with a spending limit.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-elicit-usage-current"
+      ]
+    },
+    {
+      "description": "Reported accuracy and time savings are vendor claims, not independent validation in this catalog.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-elicit-main"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply inaccessible full texts where needed.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-elicit-workflow"
+      ]
+    },
+    {
+      "requirement": "Specify focused review question, eligibility criteria and extraction parameters.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-elicit-workflow"
+      ]
+    },
+    {
+      "requirement": "API requires paid eligible plan and API key.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-elicit-api"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "elicit--logo-940eb61adae9",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "940eb61adae9f6427e84d423578f3636c5b5a6ace78583f755ca6227e9f68e39",
+    "width": 66,
+    "height": 18,
+    "file": "elicit.svg",
+    "source_page_url": "https://elicit.com",
+    "source_url": "https://elicit.com"
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "tool_id": "scispace",
+  "name": "SciSpace",
+  "description": "Research assistant combining paper search, PDF conversations, review workflows and configurable research agents.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify current fair-use thresholds, team billing conflict and credit purchase costs.",
+    "Check full-text licensing, data retention, model providers and export methods.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://scispace.com",
+  "identity_sources": [
+    "knowledge-scispace-pricing"
+  ],
+  "description_sources": [
+    "knowledge-scispace-pricing"
+  ],
+  "product_status_sources": [
+    "knowledge-scispace-pricing"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Chat with imported PDFs.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scispace-pricing"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Export in multiple formats. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-scispace-extract-data-current"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Upload PDF. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-scispace-pdf-help"
+      ]
+    },
+    {
+      "capability_id": "feature_extraction",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Data Extractor, Extract & Compare information. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-scispace-extract-data-current"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Agent-assisted review workflows and citation checks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scispace-usage"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Searches scholarly sources including PubMed and arXiv.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scispace-pricing"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Notebook, Save to Notebook, Chat History. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-baseline-knowledge-scispace-deep-review-help",
+        "r2-baseline-knowledge-scispace-pdf-help"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Citation verifier checks generated claims against sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-scispace-usage"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "scispace--chat-history",
+      "parent_feature_id": "scispace--chat-with-pdf",
+      "name": "Chat History",
+      "description": "Reopens prior document conversations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-pdf-help"
+      ]
+    },
+    {
+      "feature_id": "scispace--chat-with-pdf",
+      "name": "Chat with PDF",
+      "description": "Explains and summarizes supplied research documents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-pdf-help"
+      ]
+    },
+    {
+      "feature_id": "scispace--citation-backed-insights",
+      "parent_feature_id": "scispace--data-extractor",
+      "name": "Citation-backed insights",
+      "description": "Links extracted answers to supporting PDF sections.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-extract-data-current"
+      ]
+    },
+    {
+      "feature_id": "scispace--data-extractor",
+      "name": "Data Extractor",
+      "description": "Builds structured comparison tables from research PDFs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-extract-data-current"
+      ]
+    },
+    {
+      "feature_id": "scispace--deep-review",
+      "name": "Deep Review",
+      "description": "Searches and synthesizes literature into a research overview.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-deep-review-help"
+      ]
+    },
+    {
+      "feature_id": "scispace--extract-compare",
+      "parent_feature_id": "scispace--data-extractor",
+      "name": "Extract & Compare information",
+      "description": "Applies requested comparison parameters across selected papers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-extract-data-current"
+      ]
+    },
+    {
+      "feature_id": "scispace--extraction-export",
+      "parent_feature_id": "scispace--data-extractor",
+      "name": "Export in multiple formats",
+      "description": "Downloads extracted comparisons for external reuse.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-extract-data-current"
+      ]
+    },
+    {
+      "feature_id": "scispace--review-chat",
+      "parent_feature_id": "scispace--deep-review",
+      "name": "Chat",
+      "description": "Answers follow-up questions within a literature review.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-deep-review-help"
+      ]
+    },
+    {
+      "feature_id": "scispace--review-filters",
+      "parent_feature_id": "scispace--deep-review",
+      "name": "Filters",
+      "description": "Narrows literature by publication year or research domain.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-deep-review-help"
+      ]
+    },
+    {
+      "feature_id": "scispace--review-notebook",
+      "parent_feature_id": "scispace--deep-review",
+      "name": "Notebook",
+      "description": "Stores selected review insights for reuse.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-deep-review-help"
+      ]
+    },
+    {
+      "feature_id": "scispace--save-to-notebook",
+      "parent_feature_id": "scispace--chat-with-pdf",
+      "name": "Save to Notebook",
+      "description": "Keeps selected answers in the research notebook.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-pdf-help"
+      ]
+    },
+    {
+      "feature_id": "scispace--upload-pdf",
+      "parent_feature_id": "scispace--chat-with-pdf",
+      "name": "Upload PDF",
+      "description": "Adds a document for contextual questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-baseline-knowledge-scispace-pdf-help"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Agent tasks pause when the applicable credit balance is exhausted; unlimited modes remain subject to fair use.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-scispace-credits"
+      ]
+    },
+    {
+      "description": "Credit guide contains mixed-tier shared-wallet wording and a later same-tier seat requirement; team billing needs confirmation.",
+      "claim_status": "conflicting",
+      "sources": [
+        "knowledge-scispace-credits"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "scispace--favicon-fee02038267c",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "fee02038267cb67732982e47550c42bf0aaebfde568c1254c0224ca21e4c3578",
+    "width": 36,
+    "height": 35,
+    "file": "scispace.svg",
+    "source_page_url": "https://scispace.com",
+    "source_url": "https://scispace.com/favicon.ico"
+  }
+}

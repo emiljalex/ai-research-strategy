@@ -1,0 +1,75 @@
+{
+  "tool_id": "klue",
+  "name": "Klue",
+  "description": "Competitive intelligence using external signals, sales calls and win-loss inputs.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Deep-check live product documentation, pricing, integrations, governance and source coverage."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://klue.com/",
+  "identity_sources": [
+    "root-klue-main"
+  ],
+  "description_sources": [
+    "root-klue-main"
+  ],
+  "product_status_sources": [
+    "root-klue-main"
+  ],
+  "license_sources": [],
+  "categories": [
+    "competitive_intelligence"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "competitive_intelligence",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Compete Agent monitors web, reviews and internal signals.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-klue-main"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Sourced questions in Klue, Slack or Salesforce.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-klue-main"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "competitive_intelligence",
+  "mark": {
+    "asset_id": "klue--logo-83245d6d1301",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "83245d6d130151607b54b2c2309597360ed91b2b33079c64a28c285bbefdbde8",
+    "width": 588,
+    "height": 236,
+    "file": "klue.svg",
+    "source_page_url": "https://klue.com/",
+    "source_url": "https://klue.com/wp-content/themes/klue/assets/company-logos/white/Klue.svg?v=0.1",
+    "dark_background": true
+  }
+}

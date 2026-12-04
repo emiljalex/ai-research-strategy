@@ -1,0 +1,261 @@
+{
+  "tool_id": "enjoyhq",
+  "name": "EnjoyHQ",
+  "description": "Research repository within the UserTesting group for aggregating, searching and sharing research and customer feedback.",
+  "scope": "core",
+  "ai_class": "unknown",
+  "product_status": "unknown",
+  "research_level": "profiled",
+  "ownership_notes": "Competitor claims standalone retirement and replacement by Insights Hub; official docs still document EnjoyHQ.",
+  "verification_gaps": [
+    "Obtain official confirmation of new-sales, maintenance and sunset status.",
+    "Verify any current native AI capability; no inferred AI coverage assigned.",
+    "Do not migrate users based solely on competitor retirement claims."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.usertesting.com/login",
+  "identity_sources": [
+    "core-enjoyhq-login",
+    "core-enjoyhq-overview",
+    "core-enjoyhq-status-claim"
+  ],
+  "description_sources": [
+    "core-enjoyhq-overview"
+  ],
+  "product_status_sources": [
+    "core-enjoyhq-login"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "research_repository",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "Aggregates data and research findings.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-enjoyhq-overview"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Shares findings across an organization.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-enjoyhq-overview"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "enjoyhq--categories",
+      "parent_feature_id": "enjoyhq--stories",
+      "name": "Categories",
+      "description": "Saves reusable story-list filters.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-stories"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--connected-stories",
+      "parent_feature_id": "enjoyhq--stories",
+      "name": "Connected Stories",
+      "description": "Links findings and visualizes their relationships.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-stories"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--documents",
+      "parent_feature_id": "enjoyhq--search",
+      "name": "Documents",
+      "description": "Searches stored research documents.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-search"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--highlights",
+      "parent_feature_id": "enjoyhq--search",
+      "name": "Highlights",
+      "description": "Searches selected evidence snippets.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-search"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--metadata",
+      "parent_feature_id": "enjoyhq--search",
+      "name": "Metadata",
+      "description": "Filters associated source metadata.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-search"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--pdf-export",
+      "parent_feature_id": "enjoyhq--stories",
+      "name": "Export to PDF",
+      "description": "Exports individual stories.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-stories"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--people",
+      "parent_feature_id": "enjoyhq--search",
+      "name": "People",
+      "description": "Filters by customer attributes.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-search"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--search",
+      "name": "Search",
+      "description": "Retrieves feedback, projects, people and stories.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-search"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--sentiment-filter",
+      "parent_feature_id": "enjoyhq--search",
+      "name": "Sentiment",
+      "description": "Filters manually or automatically assigned sentiment.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-search"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--stories",
+      "name": "Stories",
+      "description": "Publishes findings with linked evidence and supporting media.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-stories"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--story-editor",
+      "parent_feature_id": "enjoyhq--stories",
+      "name": "Story Editor",
+      "description": "Combines narratives, media and supporting sources.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-stories"
+      ]
+    },
+    {
+      "feature_id": "enjoyhq--story-states",
+      "parent_feature_id": "enjoyhq--stories",
+      "name": "Story States",
+      "description": "Marks content draft, published or archived.",
+      "name_origin": "vendor_label",
+      "availability": "unknown",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-enjoyhq-stories"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-enjoyhq-zoom"
+      ],
+      "name": "Zoom"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Video/audio limit 5GB; documents 100MB; spreadsheets 50MB.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-enjoyhq-formats"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Zoom requires a paid account and admin/owner authorization.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-enjoyhq-zoom"
+      ]
+    }
+  ],
+  "primary_category": "research_repository",
+  "mark": {
+    "asset_id": "enjoyhq--wordmark-50146eddaa8d",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "identity_notes": "Official named-product wordmark includes 'by auros' co-branding. The image does not independently establish legal ownership or current standalone availability.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "50146eddaa8def844cedd4fb28369a3cb0f9484774757f5638f06234e6a6cbec",
+    "width": 90,
+    "height": 40,
+    "file": "enjoyhq.webp",
+    "source_page_url": "https://www.usertesting.com/platform/userzoom",
+    "source_url": "https://www.usertesting.com/sites/default/files/usertestingv3/styles/logo_slide/public/2026-10/EHQ%20by%20auros.png.webp?itok=ZkDsjJP7"
+  }
+}

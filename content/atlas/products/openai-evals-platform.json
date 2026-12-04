@@ -1,0 +1,56 @@
+{
+  "tool_id": "openai-evals-platform",
+  "name": "OpenAI Evals hosted platform",
+  "description": "Hosted Evals dashboard and API in a read-only retirement period, distinct from the MIT open-source framework.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "winding_down",
+  "research_level": "discovered",
+  "ownership_notes": "Read-only from 2026-10-31; scheduled shutdown 2026-11-30. Official deprecations recommends migration to Promptfoo.",
+  "verification_gaps": [],
+  "last_verified_date": "2026-11-25",
+  "website": "https://developers.openai.com/api/docs/guides/evals",
+  "identity_sources": [
+    "knowledge-openai-evals-platform-deprecations",
+    "knowledge-openai-evals-platform-guide"
+  ],
+  "description_sources": [
+    "knowledge-openai-evals-platform-deprecations"
+  ],
+  "product_status_sources": [
+    "knowledge-openai-evals-platform-deprecations"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Not an active new procurement option; shutdown is scheduled after the dataset verification date.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-openai-evals-platform-deprecations"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "openai-evals-platform--logo-d5cc890ab11d",
+    "asset_type": "wordmark",
+    "branding_scope": "product_family",
+    "identity_notes": "OpenAI Developers service-family branding; no Evals-specific mark asserted.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "d5cc890ab11d5402efc37131624ae0cef1013643155c0ae9bf9aee67de21cd4f",
+    "width": 211,
+    "height": 22,
+    "file": "openai-evals-platform.svg",
+    "source_page_url": "https://developers.openai.com/api/docs/guides/evals",
+    "source_url": "https://developers.openai.com/OpenAI_Developers.svg"
+  }
+}

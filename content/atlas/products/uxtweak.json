@@ -1,0 +1,107 @@
+{
+  "tool_id": "uxtweak",
+  "name": "UXtweak",
+  "description": "Usability research platform with documented exports to research repositories and AI-assisted analysis through connected tools.",
+  "scope": "core",
+  "ai_class": "unknown",
+  "product_status": "active",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Homepage robot-check blocked text retrieval.",
+    "Verify native AI, pricing, methods and security."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.uxtweak.com/",
+  "identity_sources": [
+    "core-uxtweak-integrations"
+  ],
+  "description_sources": [
+    "core-uxtweak-integrations"
+  ],
+  "product_status_sources": [
+    "core-uxtweak-integrations"
+  ],
+  "license_sources": [],
+  "categories": [
+    "usability_testing"
+  ],
+  "capabilities": [],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "scope_notes": "Recordings and embedded PDF reports.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-uxtweak-integrations"
+      ],
+      "name": "Condens"
+    },
+    {
+      "delivery": "file_export",
+      "direction": "export",
+      "scope_notes": "Reports can be analyzed and stored in repository.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-uxtweak-integrations"
+      ],
+      "name": "Dovetail"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Imports prototypes.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-uxtweak-integrations"
+      ],
+      "name": "Figma"
+    },
+    {
+      "delivery": "native",
+      "direction": "export",
+      "scope_notes": "Exports files and recordings.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-uxtweak-integrations"
+      ],
+      "name": "Google Drive"
+    },
+    {
+      "delivery": "unknown",
+      "direction": "export",
+      "scope_notes": "AI report-analysis workflow documented; exact transport unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-uxtweak-integrations"
+      ],
+      "name": "Marvin"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Repository interoperability does not establish native AI analysis in UXtweak.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-uxtweak-integrations"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "uxtweak--icon-f216873105c7",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "f216873105c70c39c636e149991437d5cf77bfcd6be121442f46b8362db30c16",
+    "width": 240,
+    "height": 240,
+    "file": "uxtweak.png",
+    "source_page_url": "https://play.google.com/store/apps/details?id=com.uxtweak.android&hl=en_US",
+    "source_url": "https://play-lh.googleusercontent.com/pA7A2gknSK1OkP63Mgjn4Dg_by8mPy6IKLSkKRtxmLsZKjSz3eIJvCkiLTQxN58aV2ep_DWXbxLwJ_W7gF0WBzw=w240-h480"
+  }
+}

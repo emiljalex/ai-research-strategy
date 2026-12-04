@@ -1,0 +1,99 @@
+{
+  "tool_id": "quirkos",
+  "name": "Quirkos",
+  "description": "Visual qualitative coding software with cloud transcription and offline analysis options; vendor explicitly excludes AI coding and interpretation.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Confirm current licenses, transcription prices and self-hosted/offline feature differences."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.quirkos.com/",
+  "identity_sources": [
+    "core-quirkos-home",
+    "core-quirkos-transcription-model"
+  ],
+  "description_sources": [
+    "core-quirkos-home"
+  ],
+  "product_status_sources": [
+    "core-quirkos-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Manual visual thematic coding.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-quirkos-home"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Automated transcription service.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-quirkos-updates"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Vendor explicitly states it will not add AI coding or analysis.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-quirkos-updates"
+      ]
+    },
+    {
+      "description": "Transcription is cloud-only; a file is rejected if remaining minutes cannot cover its full duration. Uncollected transcripts delete after one week.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-quirkos-transcription-manual"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Human researchers code and interpret qualitative data.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-quirkos-updates"
+      ]
+    }
+  ],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "quirkos--logo-8af1befe15b0",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "8af1befe15b08af49ce08120a27dc5b1b197fbeae4ed2bc65b95c6e9f12913ad",
+    "width": 180,
+    "height": 54,
+    "file": "quirkos.png",
+    "source_page_url": "https://www.quirkos.com/",
+    "source_url": "https://www.quirkos.com/img/quirkos_white_trans_sm.png",
+    "dark_background": true
+  }
+}

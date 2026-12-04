@@ -1,0 +1,295 @@
+{
+  "tool_id": "omniconvert-commander",
+  "name": "Omniconvert Commander",
+  "description": "Shopify-focused customer intelligence and opportunity prioritization product formerly called Reveal and Nexus.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Reveal became Nexus in 2026; Nexus became Omniconvert Commander in October 2026, preserving product, data and features.",
+  "verification_gaps": [
+    "Confirm legacy Reveal NLP API-key workflow under current Commander packaging.",
+    "Older Nexus pages imply autonomy; current Commander page explicitly places autonomous launch on roadmap."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.omniconvert.com/commander/",
+  "identity_sources": [
+    "r2-behavior-omniconvert-commander-commander"
+  ],
+  "description_sources": [
+    "r2-behavior-omniconvert-commander-commander"
+  ],
+  "product_status_sources": [
+    "r2-behavior-omniconvert-commander-commander"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics",
+    "product_discovery",
+    "surveys",
+    "voice_of_customer"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "Purchase-based segmentation and cohort value analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-commander-customer-intelligence"
+      ]
+    },
+    {
+      "capability_id": "decision_support",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: True Profit. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-commander-commander"
+      ]
+    },
+    {
+      "capability_id": "opportunity_identification",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Prioritize. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-commander-commander"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Customer Lifetime Value. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-commander-customer-intelligence"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: NLP Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-commander-nlp"
+      ]
+    },
+    {
+      "capability_id": "strategic_prioritization",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Prioritize. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-commander-commander"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: NPS Intelligence. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-commander-customer-intelligence"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: NLP Analysis. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-omniconvert-commander-nlp"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "omniconvert-commander--approve-launch",
+      "name": "Approve & Launch",
+      "description": "Submits approved work to connected execution channels.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-commander"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-commander--audience-builder",
+      "parent_feature_id": "omniconvert-commander--customer-intelligence",
+      "name": "Audience Builder",
+      "description": "Builds audiences from customer data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-customer-intelligence"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-commander--clv",
+      "parent_feature_id": "omniconvert-commander--customer-intelligence",
+      "name": "Customer Lifetime Value",
+      "description": "Tracks value by cohort, segment and channel.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-customer-intelligence"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-commander--customer-intelligence",
+      "name": "Customer Intelligence",
+      "description": "Retains the Reveal customer analysis functions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-customer-intelligence"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-commander--nlp",
+      "name": "NLP Analysis",
+      "description": "Analyzes survey sentiments and selected or extracted topics.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Paying customers; legacy Reveal documentation",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-nlp"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-commander--nps",
+      "parent_feature_id": "omniconvert-commander--customer-intelligence",
+      "name": "NPS Intelligence",
+      "description": "Compares satisfaction signals across customer segments.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-customer-intelligence"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-commander--prioritize",
+      "name": "Prioritize",
+      "description": "Ranks growth opportunities using evidence and projected profit.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-commander"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-commander--rfm",
+      "parent_feature_id": "omniconvert-commander--customer-intelligence",
+      "name": "RFM Segmentation",
+      "description": "Segments customers by recency, frequency and monetary value.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-customer-intelligence"
+      ]
+    },
+    {
+      "feature_id": "omniconvert-commander--true-profit",
+      "name": "True Profit",
+      "description": "Calculates revenue after documented commerce and acquisition costs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-commander"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Commander supports Shopify only; autonomous launch remains on the roadmap.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-commander"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Connect commerce, analytics and marketing data for integrated analysis.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-commander"
+      ]
+    },
+    {
+      "requirement": "NLP documentation requires an OpenAI API key and selected or extracted topics.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-omniconvert-commander-nlp"
+      ]
+    }
+  ],
+  "primary_category": "voice_of_customer",
+  "mark": {
+    "asset_id": "omniconvert-commander--logo-1d481d864a12",
+    "asset_type": "wordmark",
+    "branding_scope": "product_family",
+    "identity_notes": "Shared Omniconvert platform branding; no Commander-specific mark asserted.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "1d481d864a128212f0b395b74daaffc41f493f53ee15d8f044773ee0258fc5c8",
+    "width": 380,
+    "height": 70,
+    "file": "omniconvert-commander.webp",
+    "source_page_url": "https://www.omniconvert.com/commander/",
+    "source_url": "https://www.omniconvert.com/_astro/logo.CQ2uThhz_2e2Mhw.webp"
+  }
+}

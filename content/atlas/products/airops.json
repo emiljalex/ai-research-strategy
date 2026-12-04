@@ -1,0 +1,265 @@
+{
+  "tool_id": "airops",
+  "name": "AirOps",
+  "description": "AI discovery and growth platform combining audience intelligence, research workflows and measurement.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.airops.com/",
+  "identity_sources": [
+    "r2-root-airops-detail",
+    "r2-root-airops-home"
+  ],
+  "description_sources": [
+    "r2-root-airops-detail",
+    "r2-root-airops-home"
+  ],
+  "product_status_sources": [
+    "r2-root-airops-detail",
+    "r2-root-airops-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "market_intelligence",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Agent tool library. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "capability_id": "decision_support",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Measurement. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "capability_id": "market_intelligence",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Investigate AI-mediated audience and category visibility.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Official platform advertises MCP connections.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Artifacts. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Repeat research and growth workflows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "airops--action",
+      "name": "Action",
+      "description": "Execute configured research and content workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "feature_id": "airops--agent-tool-library",
+      "name": "Agent tool library",
+      "description": "Equip agents with task tools.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "feature_id": "airops--artifacts",
+      "name": "Artifacts",
+      "description": "Retain produced outputs for reuse.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "feature_id": "airops--grids",
+      "name": "Grids",
+      "description": "Operate workflows across structured rows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "feature_id": "airops--intelligence",
+      "name": "Intelligence",
+      "description": "Investigate audience and competitor positions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "feature_id": "airops--mcp-connector-support",
+      "name": "MCP connector support",
+      "description": "Connect agent workflows through MCP.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "feature_id": "airops--measurement",
+      "name": "Measurement",
+      "description": "Track outputs and downstream outcomes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "feature_id": "airops--multi-model-selection",
+      "name": "Multi-model selection",
+      "description": "Choose models for workflow tasks.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "feature_id": "airops--playbooks",
+      "name": "Playbooks",
+      "description": "Define reusable multi-step programs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    },
+    {
+      "feature_id": "airops--workflows",
+      "name": "Workflows",
+      "description": "Coordinate tools and processing steps.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-airops-detail"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Current positioning centers marketing growth. Broader UX research methodology support is not established.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Define audience, decision criteria and suitable data sources.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "primary_category": "market_intelligence",
+  "mark": {
+    "asset_id": "airops--logo-c7544de1defa",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "c7544de1defa04070cfee7bab653484aa5c5640bbc22e5228277574e983c4fdc",
+    "width": 139,
+    "height": 49,
+    "file": "airops.svg",
+    "source_page_url": "https://www.airops.com/",
+    "source_url": "https://www.airops.com/"
+  }
+}

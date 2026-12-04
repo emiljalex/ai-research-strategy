@@ -1,0 +1,124 @@
+{
+  "tool_id": "webhound",
+  "name": "Webhound",
+  "description": "Budget-controlled web research engine producing cited reports or structured datasets with research trails.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "discontinued",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify privacy, data retention, API availability, export formats and high-stakes source handling.",
+    "Confirm ISO currency for dollar-denominated displayed prices."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.webhound.ai",
+  "identity_sources": [
+    "knowledge-webhound-pricing",
+    "r2-root-webhound-status"
+  ],
+  "description_sources": [
+    "knowledge-webhound-pricing"
+  ],
+  "product_status_sources": [
+    "r2-root-webhound-status"
+  ],
+  "license_sources": [],
+  "categories": [
+    "market_intelligence"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "data_export",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Publications retain datasets and schema; specific file formats not verified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-webhound-publications"
+      ]
+    },
+    {
+      "capability_id": "market_intelligence",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Builds market maps, company lists and product datasets from a research task.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-webhound-guide"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Cited investigations and versioned publications.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-webhound-publications"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Publication includes visited-source lists, claim traces and research trail.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-webhound-publications"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Publish and fork artifacts according to publication license.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-webhound-publications"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "The time-per-dollar estimate is approximate and depends on task complexity, token use and source availability.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-webhound-pricing"
+      ]
+    },
+    {
+      "description": "Citations and traces facilitate checking but do not independently establish factual completeness.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-webhound-publications"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Set a research task and effort budget; default new run budget is $5.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-webhound-guide"
+      ]
+    }
+  ],
+  "primary_category": "market_intelligence"
+}

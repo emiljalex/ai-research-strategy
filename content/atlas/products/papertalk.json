@@ -1,0 +1,73 @@
+{
+  "tool_id": "papertalk",
+  "name": "PaperTalk.io",
+  "description": "Historical research-paper search and question-answering venture described in its cofounder portfolio; current service availability unverified.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "unknown",
+  "research_level": "discovered",
+  "ownership_notes": "Cofounder portfolio lists April 2023 through January 2024.",
+  "verification_gaps": [
+    "Official homepage returned HTTP 503. A dated founder tenure is not proof of a shutdown date.",
+    "Do not conflate this identity with papertalk.org, papertalk.ai or paper-talk.com.",
+    "Current pricing, model providers, security and service access remain unverified."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://papertalk.io/",
+  "identity_sources": [
+    "r2-knowledge-papertalk-founder-retrospective"
+  ],
+  "description_sources": [
+    "r2-knowledge-papertalk-founder-retrospective"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-papertalk-founder-retrospective"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research"
+  ],
+  "capabilities": [],
+  "features": [
+    {
+      "feature_id": "papertalk--apply-research",
+      "name": "Apply the research",
+      "description": "Suggested applications of research findings.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-papertalk-founder-retrospective"
+      ]
+    },
+    {
+      "feature_id": "papertalk--ask-the-paper",
+      "name": "Ask the paper",
+      "description": "Answered document questions with supporting citations.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-papertalk-founder-retrospective"
+      ]
+    },
+    {
+      "feature_id": "papertalk--search",
+      "name": "Search",
+      "description": "Retrieved research papers relevant to a question.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-papertalk-founder-retrospective"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "literature_research"
+}

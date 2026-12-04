@@ -1,0 +1,192 @@
+{
+  "tool_id": "promptfoo",
+  "name": "Promptfoo",
+  "description": "Local-first LLM evaluation and red-teaming software with configurable assertions, model adapters and enterprise services.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Inspect exact license, security report scope and remote red-team service data handling."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.promptfoo.dev",
+  "identity_sources": [
+    "knowledge-promptfoo-faq",
+    "knowledge-promptfoo-pricing"
+  ],
+  "description_sources": [
+    "knowledge-promptfoo-faq"
+  ],
+  "product_status_sources": [
+    "knowledge-promptfoo-faq"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Tests via API, browser or direct model access.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-promptfoo-setup"
+      ]
+    },
+    {
+      "capability_id": "model_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Compare prompts and outputs across configured providers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-promptfoo-faq"
+      ]
+    },
+    {
+      "capability_id": "red_teaming",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Application-specific adversarial probes and vulnerability checks.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-promptfoo-setup"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Evaluation runs in CI pipelines.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-promptfoo-faq"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Configured provider adapter, not subscription integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-promptfoo-faq"
+      ],
+      "name": "Amazon Bedrock"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Configured provider adapter, not subscription integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-promptfoo-faq"
+      ],
+      "name": "Anthropic API"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Configured provider adapter, not subscription integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-promptfoo-faq"
+      ],
+      "name": "Azure OpenAI"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Configured provider adapter, not subscription integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-promptfoo-faq"
+      ],
+      "name": "Google Gemini API"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Configured provider adapter, not subscription integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-promptfoo-faq"
+      ],
+      "name": "Hugging Face"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Configured provider adapter, not subscription integration.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-promptfoo-faq"
+      ],
+      "name": "OpenAI API"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Passing generated tests is not evidence of complete safety or real-world usability.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "knowledge-promptfoo-setup"
+      ]
+    },
+    {
+      "description": "Local eval runner normally calls model providers directly; provider terms still apply.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-promptfoo-faq"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Install Node.js at documented supported version and configure target/model access.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-promptfoo-setup"
+      ]
+    },
+    {
+      "requirement": "Describe application purpose and choose relevant tests and attack strategies.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-promptfoo-setup"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "promptfoo--logo-e8e3ad52c4ea",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "e8e3ad52c4ea4431c169a97ad158f5211915f831e273fa83571d40c212431b32",
+    "width": 200,
+    "height": 200,
+    "file": "promptfoo.svg",
+    "source_page_url": "https://www.promptfoo.dev",
+    "source_url": "https://www.promptfoo.dev/img/logo-panda.svg"
+  }
+}

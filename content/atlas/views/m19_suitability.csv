@@ -1,0 +1,246 @@
+tool_id,name,product_status,scope,research_level,intended_users,best_fit_teams,organization_sizes,editorial_use_case_assessments
+aaru,Aaru,active,core,profiled,unknown,unknown,unknown,conditional: Modeled scenarios can generate hypotheses; predictive fitness for the target market requires validation.
+affectiva,Affectiva,active,adjacent,profiled,unknown,unknown,unknown,unknown
+aha-discovery,Aha! Discovery,active,core,profiled,unknown,unknown,unknown,conditional: Conditional fit for research and product teams managing their own participants and maintaining evidence links into planning.
+airops,AirOps,active,adjacent,profiled,unknown,unknown,unknown,unknown
+airparser,Airparser,active,adjacent,profiled,unknown,unknown,unknown,unknown
+alchemer,Alchemer,active,core,profiled,unknown,unknown,unknown,conditional: Conditional fit when respondents supply relevant material and researchers validate the AI action; separate survey and Pulse entitlements.
+alphasense,AlphaSense,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit for strategy teams whose questions match licensed content; verify cited passages and API consumption.
+amplitude,Amplitude,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit for product teams with a trustworthy event taxonomy. Observed events require qualitative context to explain intent.
+answerthis,AnswerThis,active,adjacent,profiled,unknown,unknown,unknown,conditional: Use retrieved-source modes and inspect originals; paid tier entitlements conflict.
+anypicker,AnyPicker,unknown,adjacent,discovered,unknown,unknown,unknown,unknown
+applitools,Applitools,active,adjacent,profiled,"Developers, QA engineers, digital leaders and designers.",unknown,unknown,conditional: Visual comparisons can detect presentation changes; they do not provide human usability or task-comprehension evidence. | conditional: Use automated findings to prioritize review; combine with manual and assistive-technology evaluation.
+argilla,Argilla,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Define annotation questions, reviewer roles and agreement checks."
+arize-phoenix,Arize Phoenix,active,adjacent,profiled,unknown,unknown,unknown,strong: Fits technical teams willing to operate the evaluation service.
+ask-rally,Ask Rally,active,core,profiled,unknown,unknown,unknown,conditional: Treat responses as hypotheses and resolve commercial license wording before business deployment.
+askable,Askable,active,core,in_depth,unknown,Research teams; Participant recruitment teams,unknown,conditional: Method choice and participant suitability remain researcher responsibilities.
+atlas-ti,ATLAS.ti,active,core,profiled,unknown,unknown,unknown,strong: Coding suggestions remain subject to researcher interpretation.
+atlassian-rovo,Atlassian Rovo,active,adjacent,profiled,unknown,unknown,unknown,conditional: Requires eligible plans and accessible sources; researcher judges decision relevance.
+attention-insight,Attention Insight,active,adjacent,profiled,unknown,unknown,unknown,conditional: Use predicted salience for preliminary comparison; validate important assumptions with the intended human audience. | conditional: Predictions can prioritize hypotheses; they cannot establish task success or observed user attention.
+aurelius,Aurelius,active,core,in_depth,unknown,unknown,unknown,"poor: Azure security certifications do not establish a vendor audit. | strong: Notes, tags, evidence-linked insights and reports support curated reuse."
+axe-devtools,axe DevTools,active,adjacent,profiled,unknown,unknown,unknown,conditional: Manual and assistive-technology review can complement automated findings; scans alone do not establish compliance. | conditional: Use automated findings to prioritize review; combine with manual and assistive-technology evaluation.
+baseplate,Baseplate (LLM backend),unknown,adjacent,discovered,unknown,unknown,unknown,unknown
+behavly,Behavly,active,adjacent,profiled,unknown,unknown,unknown,unknown
+blok,Blok,unknown,core,discovered,unknown,unknown,unknown,unknown
+bolt-intelligence,Bolt Intelligence,active,core,profiled,unknown,unknown,unknown,"conditional: Documented interviews, quantitative work and synthesis support recurring studies; independent quality comparison is unverified."
+boltchatai,BoltChatAI,discontinued,core,discovered,unknown,unknown,unknown,unknown
+braintrust,Braintrust,active,adjacent,in_depth,AI application developers and human evaluation reviewers.,unknown,unknown,strong: Human-defined outcomes and versioned datasets make regression checks interpretable.
+browse-ai,Browse AI,active,adjacent,profiled,unknown,unknown,unknown,unknown
+canny,Canny,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit for teams already collecting feedback; submission frequency is not a representative estimate of demand.
+cbinsights,CB Insights,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit for strategic discovery within the service coverage; company intelligence does not replace customer research.
+chatgpt,ChatGPT,active,general_purpose,in_depth,Business teams and Enterprise workspace members.,unknown,unknown,"conditional: Useful when a researcher specifies methods and validates transformations. | conditional: Supports cited web synthesis, with source selection and quality checks still necessary."
+chattermill,Chattermill,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit for teams with sufficient multichannel feedback and an owner who reviews themes against original comments.
+chattydocs,ChattyDocs,active,adjacent,profiled,unknown,unknown,unknown,conditional: Suitable for retrieval when researchers check page references and source completeness.
+claude,Claude,active,general_purpose,in_depth,"Individual users, teams and large organizations.",unknown,unknown,conditional: Requires connector configuration and desktop/web start for internal sources.
+clickup,ClickUp,active,adjacent,profiled,unknown,unknown,unknown,unknown
+coefficient,Coefficient,active,adjacent,profiled,unknown,unknown,unknown,unknown
+coframe,Coframe,active,adjacent,profiled,unknown,unknown,unknown,unknown
+coloop,CoLoop,active,core,profiled,Internal research and insight teams; Agencies; Consultancies; Independent researchers,unknown,unknown,conditional: Useful for researcher-led synthesis with consistent questions and source review.
+condens,Condens,active,core,in_depth,unknown,unknown,unknown,"strong: Evidence anchors, coding and permission controls fit reviewed research repositories. | poor: Raw-data access through MCP needs contributor permissions."
+confident-ai,Confident AI,active,adjacent,profiled,unknown,unknown,unknown,conditional: Confirm plan quotas and calibrate automated judges against human review.
+connected-papers,Connected Papers,active,adjacent,profiled,unknown,unknown,unknown,conditional: Useful for supplementary discovery; verify coverage and original studies.
+consensus,Consensus,active,core,in_depth,unknown,unknown,unknown,strong: Good for locating studies and examining citations; literature coverage still needs appraisal.
+contentsquare,Contentsquare,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Instrumentation supplies behavioral evidence; researchers must validate causal explanations. | conditional: Use instrumented sessions to locate friction, then interpret it with task and audience context. | conditional: Review wording, order, response options, sampling and delivery before collecting responses."
+conveo,Conveo,active,core,in_depth,unknown,Qualitative researchers; Research agencies,unknown,strong: Research library and export formats support longitudinal reuse and delivery.
+cookiy,Cookiy AI,active,core,profiled,unknown,unknown,unknown,conditional: Researcher oversight and participant suitability remain necessary; pricing and trust verification are incomplete.
+crayon,Crayon,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit for competitive intelligence teams with defined competitors and a review process for external signals.
+crazy-egg,Crazy Egg,active,adjacent,profiled,"Marketers, growth teams and website owners.",unknown,unknown,"conditional: Observed clicks guide hypotheses; they do not measure gaze or explain intent. | conditional: Use instrumented sessions to locate friction, then interpret it with task and audience context."
+deepeval,DeepEval,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Maintain representative cases, evaluation budgets and reviewed pass criteria."
+defog,Defog,active,adjacent,profiled,unknown,unknown,unknown,unknown
+delve,Delve,active,core,profiled,unknown,unknown,unknown,strong: AI coding plus human review and team comparison fits structured analysis. | poor: Code application does not establish a defensible interpretation on its own.
+descript,Descript,active,adjacent,profiled,unknown,unknown,unknown,unknown
+dify,Dify,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Technical teams must supply content, permission rules, evaluations and research methods."
+dig-one,Dig One,active,core,profiled,unknown,unknown,unknown,conditional: Research-team interpretation remains necessary when combining study and social signals.
+discuss,Discuss,active,core,profiled,unknown,unknown,unknown,strong: Cross-study querying returns linked quotes and clips.
+dovetail,Dovetail,active,core,in_depth,unknown,unknown,unknown,"strong: Cited conversational access makes a plausible repository layer; retrieval quality needs evaluation. | strong: Evidence citations, workspace permissions and ongoing feedback analysis support reuse. | poor: Replicas depend on existing data; use real-participant evidence for new demand claims."
+dscout,Dscout,active,core,in_depth,Researchers; Designers; Product teams,unknown,unknown,"strong: Supports asynchronous recorded tasks with researcher-configured probing. | poor: Researcher review remains needed to connect recordings, reported reasons and context."
+dualo,Dualo,active,core,discovered,unknown,unknown,unknown,unknown
+electric-twin,Electric Twin,active,core,profiled,unknown,unknown,unknown,conditional: Requires relevant customer or real-world data and a human benchmark.
+elicit,Elicit,active,core,in_depth,Researchers and organizations conducting literature reviews.,unknown,unknown,strong: Structured screening and source citations can support a review with explicit eligibility criteria.
+enjoyhq,EnjoyHQ,unknown,core,profiled,unknown,unknown,unknown,"strong: Current help documents describe imports, search and retention. | poor: Standalone sales and migration status remain unresolved."
+enterpret,Enterpret,active,adjacent,profiled,unknown,unknown,unknown,conditional: Requires reliable matching and a maintained taxonomy.
+essense,Essense.io,acquired,adjacent,discovered,unknown,unknown,unknown,unknown
+ethos,EthOS,active,core,profiled,unknown,unknown,unknown,strong: AI reports retain links to underlying entries for review.
+evidenza,Evidenza,active,core,profiled,unknown,unknown,unknown,conditional: Suitable for teams accepting a managed service and validating decision-relevant predictions independently.
+eyequant,EyeQuant,active,adjacent,profiled,unknown,unknown,unknown,conditional: Use predicted salience for preliminary comparison; validate important assumptions with the intended human audience. | conditional: Predictions supply a preliminary signal; downstream task and business outcomes need separate evidence.
+fastuna,Fastuna,active,core,profiled,unknown,unknown,unknown,conditional: Template and sample constraints must match the research question.
+fibery,Fibery,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit when a team can design and maintain the workspace data model and workflow.
+figjam,FigJam,active,adjacent,profiled,unknown,unknown,unknown,unknown
+fillout,Fillout,active,core,profiled,unknown,unknown,unknown,"conditional: Review wording, order, response options, sampling and delivery before collecting responses."
+fireflies,Fireflies.ai,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Conditional fit when recording access, consent, retention and assistant connections are configured for research use."
+flowise,Flowise,discontinued,adjacent,discovered,unknown,unknown,unknown,unknown
+flowpoint,Flowpoint,active,adjacent,profiled,unknown,unknown,unknown,conditional: Requires event design and validation of generated dashboard logic.
+forsta,Forsta Research HX,active,core,profiled,unknown,unknown,unknown,strong: AI summaries and reporting assist structured study workflows.
+fuel-cycle,Fuel Cycle,active,core,profiled,unknown,unknown,unknown,strong: Editable summaries can support reviewed community research outputs.
+fullstory,Fullstory,active,adjacent,profiled,unknown,unknown,unknown,conditional: AI suggestions prioritize review; they do not prove root causes.
+gemini,Gemini,active,general_purpose,profiled,unknown,unknown,unknown,conditional: Combines web and approved internal sources; analyst must verify source relevance.
+notebooklm,Gemini Notebook (formerly NotebookLM),active,adjacent,in_depth,Individual notebook users and managed Workspace users.,unknown,unknown,conditional: Useful for bounded source interrogation; codebooks and sampling validity need a separate method.
+genagents,genagents,active,adjacent,profiled,unknown,unknown,unknown,conditional: Requires Python and model access; research framework availability does not establish behavioral validity.
+genei,Genei,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Define extraction fields and validate outputs against the original documents. | conditional: Useful for initial synthesis, with manual checking of references and omitted context."
+getwhy,GetWhy,active,core,profiled,unknown,unknown,unknown,strong: Documented service includes human design and synthesis validation.
+giskard,Giskard,active,adjacent,profiled,unknown,unknown,unknown,conditional: Findings need triage and validation; automated scanning is not a safety guarantee.
+glaut,Glaut,active,core,profiled,unknown,unknown,unknown,conditional: Select voice-compatible participants and review coding; inferred scores need interpretation.
+glean,Glean,active,adjacent,profiled,unknown,unknown,unknown,conditional: Useful where evidence is scattered and source permissions are maintained.
+glimpse-trends,Glimpse (trend discovery),active,adjacent,profiled,unknown,unknown,unknown,unknown
+google-analytics,Google Analytics,active,adjacent,profiled,unknown,unknown,unknown,conditional: Use adequately instrumented properties; predictions are not causal findings.
+google-cloud-automl,Google Cloud AutoML,active,adjacent,profiled,unknown,unknown,unknown,unknown
+google-forms,Google Forms,active,core,profiled,unknown,unknown,unknown,"conditional: Review wording, order, response options, sampling and delivery before collecting responses."
+grain,Grain,active,adjacent,profiled,unknown,unknown,unknown,conditional: Useful for traceable clips and meeting retrieval after human-led interviews.
+granola,Granola,active,adjacent,profiled,unknown,unknown,unknown,conditional: Useful for searchable notes; the researcher still runs the conversation.
+great-question,Great Question,active,core,profiled,unknown,unknown,unknown,"strong: CRM, incentives and scheduling support research operations. | poor: AI moderation, focus groups, IA methods and MCP require Enterprise."
+gummysearch,GummySearch,winding_down,adjacent,profiled,unknown,unknown,unknown,poor: Unavailable to new users.
+guru,Guru,active,adjacent,profiled,unknown,unknown,unknown,conditional: Verification workflows require accountable owners and meaningful review rules.
+heap,Heap,acquired,adjacent,profiled,unknown,unknown,unknown,unknown
+hex,Hex,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit for teams with data access and analytical review capacity; inspect generated SQL and notebooks.
+hotjar,Hotjar,renamed,adjacent,profiled,unknown,unknown,unknown,"conditional: Use instrumented sessions to locate friction, then interpret it with task and audience context."
+humanish,humanish,active,adjacent,profiled,unknown,unknown,unknown,conditional: Requires technical setup and inspectable run evidence; human validity is unestablished.
+humanloop,Humanloop,winding_down,adjacent,discovered,unknown,unknown,unknown,unknown
+inca,inca,active,core,profiled,unknown,Survey researchers; Market research teams,unknown,"conditional: Researchers must configure survey logic and review probes, coding and exclusions."
+incling,incling,active,core,profiled,unknown,unknown,unknown,strong: Native asynchronous and synchronous collection can support longitudinal interpretation.
+indeemo,Indeemo,active,core,profiled,unknown,unknown,unknown,poor: Participants decide what and when to capture; researcher interpretation is essential. | strong: Mobile diaries and multimedia entries preserve contextual evidence.
+inquisight,InquiSight,active,core,discovered,unknown,unknown,unknown,unknown
+insight7,Insight7,active,core,discovered,unknown,unknown,unknown,unknown
+inspect-ai,Inspect AI,active,adjacent,profiled,unknown,unknown,unknown,strong: Suitable for technically supported research with controlled tasks and scoring criteria.
+intellibase,Intellibase,unknown,adjacent,discovered,Product managers and strategists,unknown,unknown,unknown
+involve-me,involve.me,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Review wording, order, response options, sampling and delivery before collecting responses."
+iris-ai,Iris.ai RSpace,active,adjacent,profiled,unknown,unknown,unknown,conditional: Useful with a defined problem and accessible source collections.
+itracks,itracks,active,core,profiled,unknown,unknown,unknown,strong: Offline-capable diary collection can preserve entries between connections.
+jira-product-discovery,Jira Product Discovery,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit for teams using Jira delivery and maintaining explicit decision criteria; imported feedback does not itself establish priority.
+jotform,Jotform,active,core,profiled,unknown,unknown,unknown,"conditional: Review wording, order, response options, sampling and delivery before collecting responses."
+julius,Julius AI,active,general_purpose,profiled,unknown,unknown,unknown,conditional: Conditional fit for file-based exploratory analysis with a reviewer able to check statistical assumptions and generated outputs.
+kameleoon,Kameleoon,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Researchers retain responsibility for hypotheses, target populations and valid stopping rules."
+kapiche,Kapiche,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit where analysts can inspect and refine the theme framework; source quality remains a prerequisite.
+kardsort,kardSort,active,core,profiled,unknown,unknown,unknown,unknown
+keenious,Keenious,active,adjacent,profiled,unknown,unknown,unknown,conditional: Inspect recommended papers and cite originals; verify data handling for sensitive drafts.
+klue,Klue,active,adjacent,profiled,unknown,unknown,unknown,conditional: Conditional fit for product strategy or competitive teams that can distinguish sales narratives from representative market evidence.
+knit,Knit,active,core,profiled,unknown,unknown,unknown,strong: Mixed-method service is explicitly documented.
+kraftful,Kraftful,acquired,adjacent,discovered,Product teams,unknown,unknown,unknown
+label-studio,Label Studio,active,adjacent,profiled,unknown,unknown,unknown,conditional: Qualified reviewers and a tested rubric are necessary; this is not participant research recruitment.
+langfuse,Langfuse,active,adjacent,in_depth,Developers operating instrumented AI applications.,unknown,unknown,"strong: Combines human ratings, traces and repeated test sets; technical ownership required."
+langsmith,LangSmith,active,adjacent,in_depth,Developers and teams building AI applications.,unknown,unknown,strong: Pairs repeatable tests and human annotation with real traces.
+lateral,Lateral,discontinued,adjacent,discovered,unknown,unknown,unknown,unknown
+lexalytics,Lexalytics,active,adjacent,profiled,Data scientists; Data architects; Application developers,unknown,unknown,conditional: Useful when a technical team can configure taxonomies and validate category assignments. | conditional: Define extraction fields and validate outputs against the original documents.
+lifedata,LifeData,active,core,profiled,unknown,unknown,unknown,conditional: Design a protocol and participant schedule; assess missingness and contextual interpretation.
+listen-labs,Listen Labs,acquired,core,in_depth,Product teams; Marketing teams; Strategy teams; Leadership,unknown,unknown,strong: Research Library explicitly supports cross-study queries with evidence citations.
+litmaps,Litmaps,active,adjacent,profiled,unknown,unknown,unknown,conditional: Maps and alerts support ongoing discovery; they do not establish exhaustive search.
+livesession,LiveSession,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Use instrumented sessions to locate friction, then interpret it with task and audience context."
+lookback,Lookback,active,core,in_depth,Researchers; Product managers; Designers,unknown,unknown,"strong: Video collection, observers and participant sourcing support live research. | poor: Trial exports are explicitly excluded."
+loom,Loom AI,active,adjacent,profiled,unknown,unknown,unknown,conditional: Suitable for explaining findings in video and preparing accompanying documents; analysis remains researcher-led.
+loop11,Loop11,active,core,profiled,unknown,unknown,unknown,"conditional: Agent behavior is a distinct evaluation target and cannot substitute for human evidence. | conditional: Use instrumented sessions to locate friction, then interpret it with task and audience context."
+looppanel,Looppanel,active,core,in_depth,unknown,unknown,unknown,"poor: MCP is documented as read-only. | strong: Notes, analysis and clips support interview-centered workflows."
+lyssna,Lyssna,active,core,in_depth,unknown,unknown,unknown,"poor: AI policy documents a first-1,000-response limit. | strong: IA tasks, surveys and prototype evaluation address focused product questions."
+magai,Magai,active,general_purpose,profiled,unknown,unknown,unknown,conditional: Useful with explicit source-checking; model variety does not establish independent corroboration.
+marvin,Marvin,active,core,in_depth,unknown,unknown,unknown,strong: Interviews flow into Knowledge Hub and permissioned assistant workflows. | poor: Stimulus tests and summaries still need methodological and evidence review.
+maxqda,MAXQDA,active,core,profiled,unknown,unknown,unknown,"poor: Free/Premium capacity and local hardware constraints matter. | strong: Premium Local AI can avoid cloud transfer, subject to setup and model validation."
+maze,Maze,active,core,in_depth,unknown,unknown,unknown,"poor: AI documentation limits model inputs to text and speech. | strong: Combines task metrics, surveys and participant access."
+mem,Mem,winding_down,adjacent,profiled,unknown,unknown,unknown,conditional: Relevant to existing users exporting knowledge before closure.
+microsoft-365-copilot,Microsoft 365 Copilot,active,general_purpose,profiled,unknown,unknown,unknown,"conditional: Grounding depends on authorized, current organizational content and applicable licenses."
+miro,Miro,active,adjacent,profiled,unknown,unknown,unknown,unknown
+mixpanel,Mixpanel,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Conditional fit when instrumentation, event definitions and experiment design are maintained; counts alone do not explain user motives."
+monkeylearn,MonkeyLearn,acquired,adjacent,discovered,unknown,unknown,unknown,unknown
+mouseflow,Mouseflow,active,adjacent,profiled,unknown,unknown,unknown,conditional: Session evidence can guide further investigation; inferred intent requires validation.
+n8n,n8n,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Teams must configure authentication, transformations, failure handling and consent boundaries."
+narrative-bi,Narrative BI,acquired,adjacent,discovered,unknown,unknown,unknown,unknown
+neurons-ai,Neurons AI,active,adjacent,profiled,unknown,unknown,unknown,conditional: Use predicted salience for preliminary comparison; validate important assumptions with the intended human audience. | conditional: Reference model scores require validation against audience-specific behavioral outcomes.
+notably,Notably,unknown,core,discovered,UX researchers,unknown,unknown,unknown
+notion-ai,Notion AI,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Fit depends on accessible workspace material, connector scope and current AI allowance."
+nvivo,NVivo,active,core,profiled,Academic researchers; Market researchers; Government evaluators,unknown,unknown,strong: AI Cloud supports code suggestions and researcher approval.
+odaptos,Odaptos,active,core,profiled,unknown,unknown,unknown,conditional: Expression and sentiment outputs need contextual corroboration; they are not direct measurements of internal feelings.
+omniconvert-commander,Omniconvert Commander,active,adjacent,profiled,"Shopify growth, performance, CRO, retention teams and marketing leaders.",unknown,unknown,conditional: Behavioral segments can contextualize feedback; they do not establish why customers act.
+omniconvert-explore,Omniconvert Explore,active,adjacent,profiled,unknown,unknown,unknown,unknown
+onyx,Onyx,active,adjacent,in_depth,Teams using company knowledge and enterprise administrators.,unknown,unknown,"conditional: Fit depends on source permissions, connector coverage, model choice and operating capacity."
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,adjacent,discovered,unknown,unknown,unknown,unknown
+openai-evals,OpenAI Evals open-source framework,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Requires suitable data rights, task-specific examples and maintained dependencies."
+opinly,Opinly,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Relevant to positioning and discovery-channel strategy, with channel-specific limits."
+optimal-workshop,Optimal,active,core,profiled,unknown,unknown,unknown,strong: Transcript chat and timestamped clips support evidence review.
+otter,Otter.ai,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Conditional fit when participant notice, consent and transcript review are addressed; meeting summaries are not a complete qualitative analysis."
+outset,Outset,active,core,in_depth,unknown,Qualitative researchers; Product research teams,unknown,"strong: Documented interviews, panel access and synthesis support this workflow; moderation quality needs piloting."
+overheard,Overheard,active,core,discovered,unknown,unknown,unknown,unknown
+panoplai,Panoplai,active,core,profiled,unknown,unknown,unknown,"conditional: Keep generated responses labeled and validate consequential findings with appropriate empirical research. | conditional: Review wording, order, response options, sampling and delivery before collecting responses."
+paperform,Paperform,active,core,profiled,unknown,unknown,unknown,"conditional: Review wording, order, response options, sampling and delivery before collecting responses."
+papertalk,PaperTalk.io,unknown,adjacent,discovered,unknown,unknown,unknown,unknown
+parse,Parse.dev,unknown,adjacent,discovered,unknown,unknown,unknown,unknown
+pendo,Pendo,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Conditional fit for teams able to connect observed behavior, survey context and product decisions."
+perplexity,Perplexity,active,general_purpose,in_depth,Individuals and enterprise teams with different plan allowances.,unknown,unknown,conditional: Appropriate for exploratory secondary research with independent citation checking.
+personadeck,Personadeck,unknown,adjacent,discovered,unknown,unknown,unknown,unknown
+perspective-ai,Perspective AI,active,adjacent,in_depth,unknown,Customer researchers; Product teams,unknown,conditional: Useful when the team can configure the agent and review evidence before interpretation.
+posthog,PostHog,active,adjacent,in_depth,unknown,unknown,unknown,conditional: Useful for instrumented products; event definitions and causal interpretation remain research responsibilities.
+poth-labs,Poth Labs,active,core,profiled,unknown,unknown,unknown,conditional: Requires relevant connected evidence; connector scope and organizational governance remain unverified.
+productboard,Productboard,active,adjacent,in_depth,product managers; product leaders; product teams,unknown,unknown,conditional: Promising when customer evidence and decision context already live in connected systems.
+prolific,Prolific,active,core,in_depth,Corporate researchers; Academic researchers; Nonprofit researchers,unknown,unknown,"strong: Targeting and API workflows support research teams with defined protocols. | poor: Coverage, quotas and sampling method must match the population of interest."
+promptfoo,Promptfoo,active,adjacent,in_depth,Developers and enterprise teams evaluating LLM applications.,unknown,unknown,strong: Supports repeatable adversarial cases; human review must interpret failure relevance.
+qoqo,QoQo,active,core,profiled,unknown,unknown,unknown,"conditional: Review wording, order, response options, sampling and delivery before collecting responses."
+quals-ai,Quals.ai,active,core,profiled,unknown,unknown,unknown,"conditional: Review guide, source evidence and unresolved video availability before selecting the method."
+qualtrics,Qualtrics,active,core,in_depth,unknown,unknown,unknown,conditional: Useful when survey methods and interaction-based budgets fit the research program.
+quantilope,quantilope,active,core,profiled,unknown,Consumer insights teams; Quantitative researchers,unknown,conditional: Advanced methods and API access depend on the contracted tier.
+questionpro,QuestionPro,active,core,profiled,unknown,unknown,unknown,"conditional: Conditional fit for structured research programs that can own sampling, method design and interpretation."
+quirkos,Quirkos,active,core,profiled,unknown,unknown,unknown,poor: Vendor explicitly excludes AI coding and analysis. | strong: Visual coding and optional transcription support researcher-led analysis.
+artificial-societies,Radiant by Artificial Societies,active,core,profiled,unknown,Audience researchers; Strategy teams,unknown,"conditional: Models support scenario exploration, with population validity and individual inference needing careful review."
+ragas,Ragas,active,adjacent,profiled,unknown,unknown,unknown,conditional: Calibrate automated metrics against expert judgments; user-study outcomes remain separate.
+read-ai,Read AI,active,adjacent,profiled,unknown,unknown,unknown,conditional: Useful with controlled access and researcher review of cited passages.
+recollective,Recollective,active,core,in_depth,Brand insight teams; Research agencies; Academic researchers,unknown,unknown,poor: Connect and Live Only explicitly omit some methods. | strong: Study activities and AI analysis share participant context.
+remesh,Remesh,active,core,in_depth,unknown,Research moderators; Insights teams,unknown,"strong: Live conversation, opinion voting and researcher-directed probes are documented."
+researchrabbit,ResearchRabbit,active,adjacent,profiled,unknown,unknown,unknown,conditional: Useful for supplementary snowballing after defining the research question.
+respondent,Respondent,active,core,profiled,unknown,unknown,unknown,poor: Incentive and plan-specific terms remain unverified. | strong: Audience-based session pricing can suit specialized B2B sampling.
+roast-my-web,Roast My Web,active,adjacent,profiled,unknown,unknown,unknown,unknown
+rows,Rows,acquired,adjacent,profiled,unknown,unknown,unknown,unknown
+sana-agents,Sana Agents,acquired,adjacent,profiled,unknown,unknown,unknown,conditional: Current Workday entitlements and standalone Sana availability require confirmation.
+academicid,SapienAI (AcademicID),active,adjacent,profiled,Researchers; Labs; Universities; Research organizations,unknown,unknown,conditional: Useful for technically supported teams that validate paper grounding and configure model/data routing.
+scholarcy,Scholarcy,active,adjacent,profiled,unknown,unknown,unknown,conditional: Requires accessible article text and manual critical appraisal.
+scispace,SciSpace,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Review generated claims, access rights and credit limits before relying on outputs."
+scite,Scite,active,adjacent,profiled,unknown,unknown,unknown,conditional: Citation context can guide appraisal; study quality still requires critical reading.
+sensible,Sensible,active,adjacent,profiled,unknown,unknown,unknown,unknown
+sheetai,SheetAI,active,adjacent,profiled,unknown,unknown,unknown,unknown
+shrota-ai,Shrota AI,active,core,discovered,unknown,unknown,unknown,unknown
+simile,Simile,active,core,profiled,unknown,unknown,unknown,conditional: Relevant grounding and independent human validation are prerequisites for consequential predictions.
+smartlook,Smartlook,winding_down,adjacent,profiled,unknown,unknown,unknown,"conditional: Use instrumented sessions to locate friction, then interpret it with task and audience context."
+speak-ai,Speak AI,active,core,profiled,Researchers; People working with recorded content,unknown,unknown,conditional: Useful when the team already has consented recordings and reviews extracted themes. | conditional: Define extraction fields and validate outputs against the original documents.
+sprig,Sprig,active,core,profiled,unknown,unknown,unknown,conditional: Requires suitable channel access and review of automated analysis.
+statista,Statista,active,adjacent,profiled,unknown,unknown,unknown,unknown
+strella,Strella,active,core,in_depth,unknown,Qualitative researchers; Product research teams,unknown,"strong: Repository, imported interviews and multi-project explorer support reuse. | conditional: Documented moderator constraints require guide restructuring."
+surveylegend,SurveyLegend,active,core,profiled,unknown,unknown,unknown,"conditional: Review wording, order, response options, sampling and delivery before collecting responses."
+surveymonkey,SurveyMonkey,active,core,in_depth,unknown,unknown,unknown,"conditional: Suitable for recurring survey programs where distribution, response caps and paid AI features fit."
+survicate,Survicate,active,core,profiled,unknown,unknown,unknown,conditional: Conditional fit when project context contains the evidence required by the question; the assistant is not a general web research tool.
+synthetic-humans,Synthetic Humans,active,core,discovered,unknown,unknown,unknown,unknown
+synthetic-users,Synthetic Users,active,core,in_depth,unknown,Researchers exploring hypotheses; Product strategy teams,unknown,conditional: Simulated responses can generate hypotheses; consequential conclusions require validation.
+syntheticusers-io,Synthetic Users (.io developer tool),active,adjacent,profiled,unknown,unknown,unknown,conditional: Requires a reachable staging site; generated findings need real-user validation.
+tableau,Tableau,active,adjacent,profiled,unknown,unknown,unknown,unknown
+tavily,Tavily,acquired,adjacent,profiled,unknown,unknown,unknown,"conditional: Useful for developers who manage search scope, provenance and report validation."
+tellet,Tellet,active,core,in_depth,unknown,Qualitative researchers; Survey research teams,unknown,strong: Iframe embedding supports compatible survey tools.
+testbirds,Testbirds,active,core,profiled,unknown,unknown,unknown,conditional: Human task evidence complements model benchmarks; study design and target-group matching remain essential.
+tetra-insights,Tetra Insights,active,core,discovered,unknown,unknown,unknown,unknown
+thematic,Thematic,active,adjacent,in_depth,unknown,unknown,unknown,conditional: Best evaluated on representative customer comments and existing CX metrics.
+tldr-this,TLDR This,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Define extraction fields and validate outputs against the original documents. | conditional: Suitable for deciding what to read fully, with source review before citing conclusions."
+tomat,Tomat,active,adjacent,profiled,unknown,unknown,unknown,unknown
+trymata,Trymata,active,core,profiled,unknown,unknown,unknown,strong: Video summaries can accompany task metrics and researcher review.
+typeform,Typeform,active,core,profiled,unknown,unknown,unknown,conditional: Conditional fit when a usable respondent sample and sufficient open-text answers are available; inspect the minimum response rule.
+unbounce,Unbounce,active,adjacent,profiled,unknown,unknown,unknown,conditional: Live conversions can test offers; adaptive optimization requires different interpretation from randomized fixed-allocation tests.
+undermind,Undermind,active,adjacent,profiled,unknown,unknown,unknown,conditional: Adaptive search can produce leads; check full texts and inclusion criteria.
+upsiide,Upsiide,unknown,core,discovered,unknown,unknown,unknown,unknown
+useberry,Useberry,active,core,profiled,"Designers, researchers and product teams.",unknown,unknown,"conditional: Keep generated responses labeled and validate consequential findings with appropriate empirical research. | conditional: Use instrumented sessions to locate friction, then interpret it with task and audience context."
+user-evaluation,User Evaluation,active,core,profiled,unknown,unknown,unknown,"conditional: Conditional on appropriate sampling, guide review and inspection of original clips."
+user-interviews,User Interviews,active,core,in_depth,Researchers conducting recruitment and analysis,unknown,unknown,"strong: Screening, scheduling and incentives address repeated recruitment work. | poor: Integrations provide collection workflows; universal native collection is not established."
+userbrain,Userbrain,active,core,profiled,unknown,unknown,unknown,strong: Panel access and video exports support repeated evaluations.
+userdoc,Userdoc,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Supply research and product context, then review assumptions, priorities and acceptance criteria."
+userlytics,Userlytics,active,core,profiled,unknown,unknown,unknown,strong: Recorded tasks and task metrics support usability studies.
+userninjas,UserNinjas,active,core,profiled,unknown,UX researchers; Product research teams,unknown,conditional: Budget for interview limits and participant rewards; validate moderator behavior.
+userology,Userology,active,core,profiled,unknown,unknown,unknown,conditional: Account for session charges and the additional unpriced access fee.
+userpeek,UserPeek,unknown,core,discovered,unknown,unknown,unknown,unknown
+usertest-pro,UserTest Pro,active,core,discovered,unknown,unknown,unknown,unknown
+usertesting,UserTesting,active,core,in_depth,Enterprise research teams,unknown,unknown,"strong: Participant access, test methods and analysis form a coordinated workflow. | poor: Documented suite coverage does not establish appropriate field access or sensitive-study methods."
+userzoom,UserZoom,acquired,core,discovered,unknown,unknown,unknown,unknown
+uxia,Uxia,active,core,in_depth,unknown,UX researchers; Product designers,unknown,conditional: Keep synthetic findings distinguishable from observed human behavior.
+uxsniff,UXsniff,active,adjacent,profiled,unknown,unknown,unknown,"conditional: Use instrumented sessions to locate friction, then interpret it with task and audience context."
+uxtweak,UXtweak,active,core,discovered,unknown,unknown,unknown,unknown
+versive,Versive,active,core,in_depth,unknown,UX researchers; Product research teams,unknown,"conditional: Select a suitable method and review recruitment, sample and analysis quality."
+viable,Viable (Ask Viable),unknown,adjacent,discovered,unknown,unknown,unknown,unknown
+visualeyes,VisualEyes,discontinued,adjacent,profiled,unknown,unknown,unknown,unknown
+voicepanel,Voicepanel,active,core,in_depth,unknown,AI product evaluation teams,unknown,"strong: Explicit support for rubrics, side-by-side preferences and judge-calibration data."
+wave,WAVE,active,adjacent,profiled,unknown,unknown,unknown,conditional: A useful triage input alongside disabled-user and assistive-technology evaluation. | conditional: Use automated findings to prioritize review; combine with manual and assistive-technology evaluation.
+webhound,Webhound,discontinued,adjacent,profiled,unknown,unknown,unknown,"conditional: Define the question, schema and budget; verify source quality and missing coverage."
+ween-ai,Ween.ai,unknown,core,discovered,Product managers and UX researchers,unknown,unknown,unknown
+weave,Weights & Biases Weave,active,adjacent,profiled,unknown,unknown,unknown,conditional: Developers define representative cases and meaningful scorers.
+vwo,Wingify (formerly VWO),renamed,adjacent,profiled,unknown,unknown,unknown,"conditional: Use instrumented sessions to locate friction, then interpret it with task and audience context."
+yasna,Yasna,active,core,profiled,unknown,unknown,unknown,"conditional: Check available recruitment, language support and the required analysis workflow."
+yazi,Yazi,active,core,profiled,unknown,unknown,unknown,strong: Diary studies and local messaging-channel recruitment fit this scenario; sample coverage must still be checked.
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,core,profiled,unknown,unknown,unknown,conditional: Current limits require 10-100 respondents and interviews of no more than 40 minutes.

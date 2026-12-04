@@ -1,0 +1,129 @@
+{
+  "tool_id": "delve",
+  "name": "Delve",
+  "description": "Qualitative coding application with AI transcript chat, codebook application, code suggestions and team coding workflows.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Inspect privacy/retention, AI provider, export formats and AI usage limits."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://delvetool.com/",
+  "identity_sources": [
+    "core-delve-ai"
+  ],
+  "description_sources": [
+    "core-delve-ai"
+  ],
+  "product_status_sources": [
+    "core-delve-ai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Chat with transcripts and codes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-delve-ai"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI applies researcher-defined codebook.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-delve-ai"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Compare independent team coding.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-delve-home"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Assign transcripts and track coding progress.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-delve-home"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Brainstorms/refines codes and themes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-delve-ai"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Interpretation and final themes remain researcher responsibilities.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-delve-ai"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Develop code names/descriptions and review AI coding.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-delve-ai"
+      ]
+    }
+  ],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "delve--favicon-c7f2df7ba2d3",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "c7f2df7ba2d384e0a37efc571eda27a211e37246e323e1ac2514d9b4318cc24e",
+    "width": 180,
+    "height": 180,
+    "file": "delve.png",
+    "source_page_url": "https://delvetool.com/",
+    "source_url": "https://delvetool.com/apple-touch-icon.png"
+  }
+}

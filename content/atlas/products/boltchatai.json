@@ -1,0 +1,60 @@
+{
+  "tool_id": "boltchatai",
+  "name": "BoltChatAI",
+  "description": "Former name of Bolt Insight's AI-moderated research platform, superseded by Bolt Intelligence in May 2026.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "discontinued",
+  "research_level": "discovered",
+  "ownership_notes": "Legacy product name superseded May 2026; vendor remains active.",
+  "verification_gaps": [],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.boltinsight.com",
+  "identity_sources": [
+    "ainative-boltchatai-rebrand"
+  ],
+  "description_sources": [
+    "ainative-boltchatai-rebrand"
+  ],
+  "product_status_sources": [
+    "ainative-boltchatai-rebrand"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation"
+  ],
+  "capabilities": [],
+  "features": [
+    {
+      "feature_id": "boltchatai--ai-moderated-research-legacy",
+      "name": "AI-moderated qualitative research",
+      "description": "Original interview platform preceding Bolt Intelligence.",
+      "name_origin": "vendor_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-bolt-llms"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "boltchatai--favicon-dcd6f0deff76",
+    "asset_type": "favicon",
+    "branding_scope": "successor_brand",
+    "identity_notes": "Bolt Insight favicon at the current official destination; historical BoltChatAI wordmark unresolved.",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "dcd6f0deff76e945e2e25b5e5ae39769a5dfe37f5518ff7378bf794bd3d4250f",
+    "width": 32,
+    "height": 32,
+    "file": "boltchatai.png",
+    "source_page_url": "https://www.boltinsight.com",
+    "source_url": "https://www.boltinsight.com/favicon.ico"
+  }
+}

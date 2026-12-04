@@ -1,0 +1,537 @@
+{
+  "tool_id": "usertesting",
+  "name": "UserTesting",
+  "description": "Experience research suite with participant recruitment, moderated and unmoderated testing, AI test drafting and evidence analysis.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Inspect trust reports rather than relying on plan-page compliance badges.",
+    "Confirm precise usage units, incentive charges and plan-specific limits.",
+    "Verify current AI moderation availability separately."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.usertesting.com/",
+  "identity_sources": [
+    "core-usertesting-ai",
+    "core-usertesting-plans"
+  ],
+  "description_sources": [
+    "core-usertesting-plans"
+  ],
+  "product_status_sources": [
+    "core-usertesting-plans"
+  ],
+  "license_sources": [],
+  "categories": [
+    "product_analytics",
+    "qualitative_analysis",
+    "recruitment",
+    "research_repository",
+    "research_suite",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "behavioral_analytics",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Intent Path, Interactive Path Flows. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "capability_id": "card_sorting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Available in Ultimate and higher.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-plans"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Insights Discovery. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-usertesting-usertesting-hub"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI-Enriched Video Upload. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "capability_id": "human_interviews",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Live Conversation moderated sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-plans"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Configure access, preserve source context and inspect linked evidence.",
+      "scope_notes": "MCP exposes recruiting, test creation and results.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-releases"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Global opt-in panel.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-plans"
+      ]
+    },
+    {
+      "capability_id": "participant_screening",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Demographic filters and custom screeners.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-plans"
+      ]
+    },
+    {
+      "capability_id": "qualitative_coding",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI and ML tagging assistance.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-ai"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI summaries of research sessions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-ai"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Insights Hub. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-usertesting-usertesting-hub"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Sentiment Path. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Generates editable test drafts.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-test-creation"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Themes from research data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-ai"
+      ]
+    },
+    {
+      "capability_id": "transcription",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI-Enriched Video Upload. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "capability_id": "tree_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Available in Ultimate and higher.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-plans"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher configures and conducts the research activity.",
+      "scope_notes": "Unmoderated tests and interactive path analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-usertesting-plans"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "usertesting--ai-moderation",
+      "name": "AI Moderation",
+      "description": "Adds adaptive verbal follow-ups to New Think Out Loud.",
+      "name_origin": "vendor_label",
+      "availability": "preview",
+      "plan_scope": "Limited early access",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-moderation"
+      ]
+    },
+    {
+      "feature_id": "usertesting--friction",
+      "name": "Friction Detection",
+      "description": "Flags potentially difficult interface interactions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "feature_id": "usertesting--insights-discovery",
+      "parent_feature_id": "usertesting--insights-hub",
+      "name": "Insights Discovery",
+      "description": "Finds themes across eligible studies using AI.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-usertesting-hub"
+      ]
+    },
+    {
+      "feature_id": "usertesting--insights-hub",
+      "name": "Insights Hub",
+      "description": "Centralizes research findings and external experience data.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-usertesting-hub"
+      ]
+    },
+    {
+      "feature_id": "usertesting--insights-reports",
+      "parent_feature_id": "usertesting--insights-hub",
+      "name": "insights reports",
+      "description": "Combines findings in collaboratively edited reports.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-usertesting-hub"
+      ]
+    },
+    {
+      "feature_id": "usertesting--intent-path",
+      "parent_feature_id": "usertesting--path-flows",
+      "name": "Intent Path",
+      "description": "Groups observed actions into inferred intent categories.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "feature_id": "usertesting--path-flows",
+      "name": "Interactive Path Flows",
+      "description": "Visualizes observed navigation through task flows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "feature_id": "usertesting--sentiment-path",
+      "parent_feature_id": "usertesting--path-flows",
+      "name": "Sentiment Path",
+      "description": "Adds sentiment classifications to participant paths.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "feature_id": "usertesting--smart-tags",
+      "name": "Smart Tags",
+      "description": "Labels notable themes in participant responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "feature_id": "usertesting--survey-themes",
+      "name": "AI Survey Themes",
+      "description": "Groups written responses and counts theme mentions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "feature_id": "usertesting--task-summaries",
+      "name": "AI Task-Level Summaries",
+      "description": "Summarizes task evidence on demand.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "feature_id": "usertesting--test-creation",
+      "name": "AI-powered Test Creation",
+      "description": "Drafts editable studies from customer inputs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "feature_id": "usertesting--test-summaries",
+      "name": "AI Test-Level Summaries",
+      "description": "Summarizes findings across a completed study.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    },
+    {
+      "feature_id": "usertesting--video-upload",
+      "name": "AI-Enriched Video Upload",
+      "description": "Transcribes and summarizes eligible uploaded recordings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-docs"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-usertesting-plans"
+      ],
+      "name": "Figma"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-usertesting-plans"
+      ],
+      "name": "Jira"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-usertesting-releases"
+      ],
+      "name": "MCP-compatible clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-usertesting-plans"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-usertesting-plans"
+      ],
+      "name": "Miro"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-usertesting-plans"
+      ],
+      "name": "Slack"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Region selection for session data does not imply all account data is hosted in that region.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-usertesting-trust-faq"
+      ]
+    },
+    {
+      "description": "Plan grid repeats AI analysis with conflicting Advanced availability; verify exact AI entitlements.",
+      "claim_status": "conflicting",
+      "sources": [
+        "core-usertesting-plans"
+      ]
+    },
+    {
+      "description": "AI Moderation is limited early access and applies to verbal-response tasks in New Think Out Loud.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-usertesting-ai-moderation"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Review AI-generated test drafts before launch.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "core-usertesting-test-creation"
+      ]
+    }
+  ],
+  "primary_category": "research_suite",
+  "mark": {
+    "asset_id": "usertesting--logo-cac6a4379568",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "cac6a43795682604b3c22ea48696d403e1aef79b4ccce15a0da018a6ed0b255f",
+    "width": 391,
+    "height": 114,
+    "file": "usertesting.png",
+    "source_page_url": "https://www.usertesting.com/",
+    "source_url": "https://www.usertesting.com/themes/custom/usertesting/assets/images/UT-logo-full-wht-by-auros.png",
+    "dark_background": true
+  }
+}

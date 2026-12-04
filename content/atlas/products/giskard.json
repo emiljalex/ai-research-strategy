@@ -1,0 +1,118 @@
+{
+  "tool_id": "giskard",
+  "name": "Giskard",
+  "description": "AI agent evaluation and red-teaming platform, with a basic open-source Python library and enterprise Hub.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Verify enterprise deployment options and exact security certifications.",
+    "Confirm updated free-library capabilities against product pricing wording."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.giskard.ai",
+  "identity_sources": [
+    "knowledge-giskard-docs"
+  ],
+  "description_sources": [
+    "knowledge-giskard-docs"
+  ],
+  "product_status_sources": [
+    "knowledge-giskard-docs"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_evaluation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_product_evaluation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Scenario-based behavioral checks and RAG quality scans.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-giskard-docs"
+      ]
+    },
+    {
+      "capability_id": "red_teaming",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Vulnerability scanning and continuous enterprise audits.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-giskard-docs"
+      ]
+    },
+    {
+      "capability_id": "stakeholder_collaboration",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Researcher defines scope and reviews outputs.",
+      "scope_notes": "Hub annotation workspaces for domain experts and developers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "knowledge-giskard-docs"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Free library has basic capabilities; advanced collaborative Hub is separate.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-giskard-docs"
+      ]
+    },
+    {
+      "description": "Documentation explicitly says scan results are not a safety or compliance guarantee.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-giskard-docs"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure scenarios and business checks to reflect intended behavior.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-giskard-docs"
+      ]
+    },
+    {
+      "requirement": "Open-source use requires Python; scan extra must be installed.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "knowledge-giskard-docs"
+      ]
+    }
+  ],
+  "primary_category": "ai_evaluation",
+  "mark": {
+    "asset_id": "giskard--logo-fbda4e3af3b7",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "fbda4e3af3b723ae268185ba76a69db2336d8d8340dbae86ed13a1fb6a36e033",
+    "width": 145,
+    "height": 33,
+    "file": "giskard.svg",
+    "source_page_url": "https://www.giskard.ai",
+    "source_url": "https://cdn.prod.website-files.com/601d6f7d0b9c984f07bf10bc/68cfcafa84e7184a92f88b6e_logo-giskard-inline-v2.svg"
+  }
+}

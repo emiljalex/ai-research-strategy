@@ -1,0 +1,233 @@
+{
+  "tool_id": "uxia",
+  "name": "Uxia",
+  "description": "Research platform combining synthetic usability tests with human testing and AI-moderated interviews.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "ISO certification evidence",
+    "Custom-plan fair-use and recruitment costs",
+    "Source traceability from summary to specific original human evidence",
+    "Retention and deletion schedules"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.uxia.app",
+  "identity_sources": [
+    "ainative-uxia-home"
+  ],
+  "description_sources": [
+    "ainative-uxia-home"
+  ],
+  "product_status_sources": [
+    "ainative-uxia-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "synthetic_research",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Human interviews with guides and adaptive probes.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-uxia-home"
+      ]
+    },
+    {
+      "capability_id": "card_sorting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Card-sort tasks supported in combined study flows.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-uxia-home"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Query study evidence in chat.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-uxia-pricing"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "MCP clients create studies and access results.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-uxia-integrations"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "unknown",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Human participants supplied through partner panels; connector mechanism unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-uxia-security"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Unified report can combine synthetic and human results.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-uxia-home"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Demographic and psychological personas enriched with customer data.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-uxia-home"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Tasks on prototypes and websites with human or synthetic testers.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-uxia-home"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "import",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-uxia-integrations"
+      ],
+      "name": "Figma"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Task and issue sync claimed; detailed scopes not reviewed.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-uxia-integrations"
+      ],
+      "name": "Jira"
+    },
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-uxia-integrations"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "unknown",
+      "direction": "unknown",
+      "scope_notes": "Named recruitment partner; connector mechanism unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-uxia-security"
+      ],
+      "name": "Norstat"
+    },
+    {
+      "delivery": "unknown",
+      "direction": "unknown",
+      "scope_notes": "Named recruitment partner; connector mechanism unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-uxia-security"
+      ],
+      "name": "Prolific"
+    },
+    {
+      "delivery": "unknown",
+      "direction": "unknown",
+      "scope_notes": "Named recruitment partner; connector mechanism unverified.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-uxia-security"
+      ],
+      "name": "TestingTime"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Synthetic usability output requires validation against intended human audiences; vendor parity claims are not independent product testing.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-uxia-home"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Provide a prototype/site and define tasks and audience.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-uxia-home"
+      ]
+    }
+  ],
+  "primary_category": "usability_testing",
+  "mark": {
+    "asset_id": "uxia--logo-a178f79c2e32",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "a178f79c2e32633b115b35842ed15ea868eeddbb4aaeb650e088d83752ee6f44",
+    "width": 264,
+    "height": 96,
+    "file": "uxia.svg",
+    "source_page_url": "https://www.uxia.app",
+    "source_url": "https://platform.uxia.app/uxia-new-logo-bimi.svg"
+  }
+}

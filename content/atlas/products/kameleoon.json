@@ -1,0 +1,328 @@
+{
+  "tool_id": "kameleoon",
+  "name": "Kameleoon",
+  "description": "Experimentation platform with AI-assisted hypothesis generation, configuration, variants and result interpretation.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Exact plan quotas, MCP write permissions, pricing and independent experiment-impact validation remain open."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.kameleoon.com/",
+  "identity_sources": [
+    "r2-behavior-kameleoon-pbx"
+  ],
+  "description_sources": [
+    "r2-behavior-kameleoon-pbx"
+  ],
+  "product_status_sources": [
+    "r2-behavior-kameleoon-pbx"
+  ],
+  "license_sources": [],
+  "categories": [
+    "experimentation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "experimentation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: PBX Build, Contextual Bandit testing. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kameleoon-pbx",
+        "r2-behavior-kameleoon-platform"
+      ]
+    },
+    {
+      "capability_id": "heuristic_evaluation",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: PBX Ideate. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    },
+    {
+      "capability_id": "hypothesis_development",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review scope and evidence.",
+      "scope_notes": "PBX Ideate suggests scored test hypotheses.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Kameleoon MCP Server. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kameleoon-pbx2"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Sample Ratio Mismatch (SRM). Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kameleoon-platform"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: PBX Analyze, Custom Attribution Window. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kameleoon-pbx",
+        "r2-behavior-kameleoon-platform"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Real-time reporting. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kameleoon-platform"
+      ]
+    },
+    {
+      "capability_id": "research_prioritization",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Predictive Impact Scoring. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kameleoon-platform"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: PBX Configure. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "kameleoon--attribution-window",
+      "name": "Custom Attribution Window",
+      "description": "Configures the conversion attribution interval.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-platform"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--bandit",
+      "name": "Contextual Bandit testing",
+      "description": "Adapts traffic allocation using contextual performance.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-platform"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--impact-scoring",
+      "name": "Predictive Impact Scoring",
+      "description": "Ranks proposed tests using historical experiment patterns.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-platform"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--mcp-server",
+      "name": "Kameleoon MCP Server",
+      "description": "Connects coding assistants to experiment and variation workflows.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-pbx2"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--pbx",
+      "name": "Prompt-based experimentation",
+      "description": "Uses prompts across experiment setup and interpretation.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--pbx-analyze",
+      "parent_feature_id": "kameleoon--pbx",
+      "name": "PBX Analyze",
+      "description": "Interprets experiment metrics on the Takeaways page.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--pbx-build",
+      "parent_feature_id": "kameleoon--pbx",
+      "name": "PBX Build",
+      "description": "Creates measurable test variations from prompts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--pbx-configure",
+      "parent_feature_id": "kameleoon--pbx",
+      "name": "PBX Configure",
+      "description": "Supports experiment targeting and launch configuration.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--pbx-ideate",
+      "parent_feature_id": "kameleoon--pbx",
+      "name": "PBX Ideate",
+      "description": "Generates hypotheses from website friction review.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--reporting",
+      "name": "Real-time reporting",
+      "description": "Reports ongoing experiment metrics.",
+      "name_origin": "editorial_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-platform"
+      ]
+    },
+    {
+      "feature_id": "kameleoon--srm",
+      "name": "Sample Ratio Mismatch (SRM)",
+      "description": "Detects deviation from intended traffic allocation.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-platform"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Iframes and shadow DOM can limit AI context; visible confidential page content may reach the model.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "PBX requires a Chrome-compatible extension; live execution requires the site script and compatible CSP/cookie settings.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-behavior-kameleoon-pbx"
+      ]
+    },
+    {
+      "requirement": "Live tests require visitor traffic and defined conversion outcomes.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-behavior-kameleoon-platform"
+      ]
+    }
+  ],
+  "primary_category": "experimentation",
+  "mark": {
+    "asset_id": "kameleoon--logo-30b36c1babc4",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "30b36c1babc4aca23630ad2e8975176e49369ae970733770210364bac691cad7",
+    "width": 165,
+    "height": 23,
+    "file": "kameleoon.svg",
+    "source_page_url": "https://www.kameleoon.com/",
+    "source_url": "https://cdn.prod.website-files.com/685945d76d7a305336412a93/686bcac753076d6555ec57b9_Logo%20Kameleoon%20White.svg",
+    "dark_background": true
+  }
+}

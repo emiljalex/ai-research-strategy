@@ -1,0 +1,531 @@
+{
+  "tool_id": "surveymonkey",
+  "name": "SurveyMonkey",
+  "description": "Survey creation and response analysis with AI drafting, thematic analysis, quality checks and assistant connectors.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Retrieve detailed audit scope, source traceability behavior and regional AI availability."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.surveymonkey.com/",
+  "identity_sources": [
+    "root-surveymonkey-ai"
+  ],
+  "description_sources": [
+    "root-surveymonkey-ai"
+  ],
+  "product_status_sources": [
+    "root-surveymonkey-ai"
+  ],
+  "license_sources": [],
+  "categories": [
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "concept_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Product Concept Testing, Idea Screening, Packaging Testing, Message Testing. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Ask questions of survey results on eligible plans.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-surveymonkey-ai"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Data export on paid plans.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-surveymonkey-individual"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Flags rushed responses, gibberish and survey-design issues.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-surveymonkey-ai"
+      ]
+    },
+    {
+      "capability_id": "quantitative_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Statistical significance and higher-tier crosstabs.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-surveymonkey-individual"
+      ]
+    },
+    {
+      "capability_id": "sentiment_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Positive, neutral and negative text labels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-surveymonkey-ai"
+      ]
+    },
+    {
+      "capability_id": "strategic_prioritization",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Feature Prioritization. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "capability_id": "survey_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Prompt-based survey drafting on all plans.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-surveymonkey-ai"
+      ]
+    },
+    {
+      "capability_id": "surveys",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Web-link and embedded survey collection.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-surveymonkey-individual"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Open-text theme extraction on eligible paid plans.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-surveymonkey-ai"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: AI Connectors. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "surveymonkey--ai-analysis-suite",
+      "name": "AI Analysis Suite",
+      "description": "Groups conversational analysis and response classifications.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-analysis"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--ai-connectors",
+      "name": "AI Connectors",
+      "description": "Connects survey workflows to external AI assistants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "All plans",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--ai-survey-generator",
+      "name": "AI Survey Generator",
+      "description": "Creates draft surveys from research prompts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-generator"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--analyze-ai",
+      "parent_feature_id": "surveymonkey--ai-analysis-suite",
+      "name": "Analyze with AI",
+      "description": "Answers survey-data questions with charts and summaries.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Advantage, Premier, Team and Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--answer-genius",
+      "parent_feature_id": "surveymonkey--ai-survey-generator",
+      "name": "Answer Genius recommendations",
+      "description": "Suggests relevant response options.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--build-ai",
+      "parent_feature_id": "surveymonkey--ai-survey-generator",
+      "name": "Build with AI",
+      "description": "Drafts questions from study goals.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--feature-prioritization",
+      "parent_feature_id": "surveymonkey--launchpad",
+      "name": "Feature Prioritization",
+      "description": "Measures feature preference using MaxDiff.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--idea-screening",
+      "parent_feature_id": "surveymonkey--launchpad",
+      "name": "Idea Screening",
+      "description": "Compares early ideas through sequential monadic testing.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--launchpad",
+      "name": "LaunchPad",
+      "description": "Packages study methods, recruitment options and automated analysis.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Per-study purchase; panel responses separate",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--launchpad-ai-insights",
+      "parent_feature_id": "surveymonkey--launchpad",
+      "name": "AI-powered insights",
+      "description": "Surfaces patterns and demographic preference differences.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai",
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--message-testing",
+      "parent_feature_id": "surveymonkey--launchpad",
+      "name": "Message Testing",
+      "description": "Collects consumer evaluations of written propositions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--packaging-testing",
+      "parent_feature_id": "surveymonkey--launchpad",
+      "name": "Packaging Testing",
+      "description": "Collects consumer evaluations of packaging images.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--price-optimization",
+      "parent_feature_id": "surveymonkey--launchpad",
+      "name": "Price Optimization",
+      "description": "Estimates acceptable pricing with Van Westendorp questions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--product-concept",
+      "parent_feature_id": "surveymonkey--launchpad",
+      "name": "Product Concept Testing",
+      "description": "Compares concepts using monadic research designs.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-launchpad"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--question-prediction",
+      "parent_feature_id": "surveymonkey--ai-survey-generator",
+      "name": "Question type prediction",
+      "description": "Suggests suitable question formats.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--response-quality",
+      "parent_feature_id": "surveymonkey--ai-analysis-suite",
+      "name": "Response quality detection",
+      "description": "Flags low-quality responses for filtering.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Advantage, Premier, Team and Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--sentiment-analysis",
+      "parent_feature_id": "surveymonkey--ai-analysis-suite",
+      "name": "Sentiment analysis",
+      "description": "Classifies response sentiment.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Advantage, Premier, Team and Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai",
+        "r2-core-features-surveymonkey-surveymonkey-analysis"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--survey-import",
+      "parent_feature_id": "surveymonkey--ai-survey-generator",
+      "name": "AI-powered survey import",
+      "description": "Structures pasted survey drafts.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--survey-tips",
+      "parent_feature_id": "surveymonkey--ai-survey-generator",
+      "name": "Survey tips",
+      "description": "Flags potential wording, bias and structural issues.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-generator"
+      ]
+    },
+    {
+      "feature_id": "surveymonkey--thematic-analysis",
+      "parent_feature_id": "surveymonkey--ai-analysis-suite",
+      "name": "Thematic analysis",
+      "description": "Groups open-text feedback into themes.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "plan_scope": "Advantage, Premier, Team and Enterprise",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-core-features-surveymonkey-surveymonkey-ai",
+        "r2-core-features-surveymonkey-surveymonkey-analysis"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "OAuth AI connector; not independently tested.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-surveymonkey-integrations"
+      ],
+      "name": "ChatGPT"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "OAuth AI connector; not independently tested.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-surveymonkey-integrations"
+      ],
+      "name": "Claude"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "App-directory connection; tier may vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-surveymonkey-integrations"
+      ],
+      "name": "Microsoft Teams"
+    },
+    {
+      "delivery": "native",
+      "direction": "unknown",
+      "scope_notes": "App-directory connection; tier may vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-surveymonkey-integrations"
+      ],
+      "name": "Salesforce"
+    },
+    {
+      "delivery": "api",
+      "direction": "unknown",
+      "scope_notes": "Developer-built private/public app connections.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-surveymonkey-integrations"
+      ],
+      "name": "SurveyMonkey API"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Basic response visibility is limited; downgrade retention rules apply.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-surveymonkey-individual"
+      ]
+    },
+    {
+      "description": "AI feature availability varies by plan and region.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-surveymonkey-ai"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Provide a distribution audience or purchase Audience responses separately.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-surveymonkey-individual"
+      ]
+    }
+  ],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "surveymonkey--logo-d1d5b638b170",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "d1d5b638b17027e1eb1607d3755153a395b04d086378088d5609eeca7adfba31",
+    "width": 200,
+    "height": 40,
+    "file": "surveymonkey.svg",
+    "source_page_url": "https://www.surveymonkey.com/",
+    "source_url": "https://www.surveymonkey.com/"
+  }
+}

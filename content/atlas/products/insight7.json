@@ -1,0 +1,83 @@
+{
+  "tool_id": "insight7",
+  "name": "Insight7",
+  "description": "Conversation analysis tool extracting themes, quotes and reports from audio, video, documents and survey data.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "discovered",
+  "verification_gaps": [
+    "Check current product focus, prices, model policies and source verification."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://insight7.io/",
+  "identity_sources": [
+    "core-insight7-product"
+  ],
+  "description_sources": [
+    "core-insight7-product"
+  ],
+  "product_status_sources": [
+    "core-insight7-product"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "Reports, dashboards and journey-map outputs.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-insight7-product"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher defines scope, reviews evidence and interprets results.",
+      "scope_notes": "AI extracts themes from conversations.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "core-insight7-product"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Marketing says no hallucinations; no independent validation was retrieved.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "core-insight7-product"
+      ]
+    }
+  ],
+  "requirements": [],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "insight7--logo-2852612bb0a1",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "2852612bb0a1776daee208841e0e131586ee6fd75bab911eefb32cdcce041b9c",
+    "width": 1485,
+    "height": 370,
+    "file": "insight7.svg",
+    "source_page_url": "https://insight7.io/",
+    "source_url": "https://insight7.io/wp-content/uploads/2026/03/Insight7-Full-logo.svg",
+    "dark_background": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "tool_id": "syntheticusers-io",
+  "name": "Synthetic Users (.io developer tool)",
+  "description": "Developer-oriented hosted service where synthetic personas navigate a staging website and produce usability evidence.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Legal identity and possible affiliation with similarly named brands",
+    "Pricing and enterprise controls",
+    "API authentication and export limits",
+    "Human validation of persona behavior"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://docs.syntheticusers.io",
+  "identity_sources": [
+    "ainative-syntheticusers-io-docs"
+  ],
+  "description_sources": [
+    "ainative-syntheticusers-io-docs"
+  ],
+  "product_status_sources": [
+    "ainative-syntheticusers-io-docs"
+  ],
+  "license_sources": [],
+  "categories": [
+    "synthetic_research",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Screenshots and session artifacts support inspecting agent actions.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-syntheticusers-io-docs"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "AI personas use Chromium against a staging URL.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-syntheticusers-io-docs"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Simulated task exploration yields confusion reports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-syntheticusers-io-docs"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Documentation explicitly excludes assertion-based testing, model evaluation and monitoring.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-syntheticusers-io-docs"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Supply an accessible staging URL.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-syntheticusers-io-docs"
+      ]
+    }
+  ],
+  "primary_category": "synthetic_research",
+  "mark": {
+    "asset_id": "syntheticusers-io--favicon-fc5cd5b73df7",
+    "asset_type": "favicon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "fc5cd5b73df77baf214eaf64d5db5553277f12474c8d76d3fb032f1b1a366e13",
+    "width": 80,
+    "height": 80,
+    "file": "syntheticusers-io.svg",
+    "source_page_url": "https://docs.syntheticusers.io",
+    "source_url": "https://docs.syntheticusers.io/favicon.svg"
+  }
+}

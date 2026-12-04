@@ -1,0 +1,659 @@
+{
+  "tool_id": "outset",
+  "name": "Outset",
+  "description": "Platform for AI-moderated human interviews, recruitment, synthesis and research querying, with a separately promoted human-grounded digital-twin offering.",
+  "scope": "core",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "in_depth",
+  "verification_gaps": [
+    "Plan-level entitlements and minimum commitments",
+    "Specific retention periods and residency contract scope",
+    "Independent validation of Digital Twins",
+    "Model provider and BYOK terms"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://outset.ai",
+  "identity_sources": [
+    "ainative-outset-mcp",
+    "ainative-outset-platform",
+    "ainative-outset-twins"
+  ],
+  "description_sources": [
+    "ainative-outset-platform"
+  ],
+  "product_status_sources": [
+    "ainative-outset-platform"
+  ],
+  "license_sources": [],
+  "categories": [
+    "ai_moderation",
+    "recruitment",
+    "synthetic_research",
+    "usability_testing"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "access_control",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Data Segregated Workspaces. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "capability_id": "ai_moderation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Adaptive interviews with text, audio and video options.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-platform"
+      ]
+    },
+    {
+      "capability_id": "clips_highlights",
+      "coverage": "partial",
+      "delivery": "native",
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Highlight Reels. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Query findings across studies.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-platform"
+      ]
+    },
+    {
+      "capability_id": "cross_study_synthesis",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Explore study collections through research chat.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-platform"
+      ]
+    },
+    {
+      "capability_id": "data_export",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Exports of transcripts, reports, CSVs and media highlights.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-faq"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Upload your own guide. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-outset-guide"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Chat With Your Data. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "capability_id": "guide_creation",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Generate a guide from objectives or upload an existing guide.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-guide"
+      ]
+    },
+    {
+      "capability_id": "mcp_support",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "MCP supports study creation, recruitment, skip logic and publishing.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-mcp"
+      ]
+    },
+    {
+      "capability_id": "participant_fraud_detection",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Fraud Detection. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "capability_id": "participant_recruitment",
+      "coverage": "full",
+      "delivery": "integration",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Connected participant panels or customer-supplied recruits.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-faq"
+      ]
+    },
+    {
+      "capability_id": "quality_assurance",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Every twin answer has a confidence score. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-outset-twins"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Custom reports and highlight reels.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-platform"
+      ]
+    },
+    {
+      "capability_id": "simulated_research",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Test With Synthetic Users, Digital Twins. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-outset-platform",
+        "r2-moderation-outset-twins"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Digital-twin answers expose supporting human quotes and confidence bands.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-twins"
+      ]
+    },
+    {
+      "capability_id": "study_design",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Monadic, Sequential Monadic. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-outset-guide"
+      ]
+    },
+    {
+      "capability_id": "synthetic_participants",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Digital Twins derive from individual human interviews and are updated through follow-up interviews.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-twins"
+      ]
+    },
+    {
+      "capability_id": "thematic_analysis",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Automated themes and transcript analysis.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-pricing"
+      ]
+    },
+    {
+      "capability_id": "usability_testing",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Define study; review outputs.",
+      "scope_notes": "Desktop/mobile site and prototype tests; mobile-app testing requires participant app setup.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "ainative-outset-guide"
+      ]
+    },
+    {
+      "capability_id": "workflow_automation",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Agentic Workflows. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "outset--agentic-workflows",
+      "name": "Agentic Workflows",
+      "description": "Exposes research operations to MCP-compatible assistants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--ai-driven-interview-synthesis",
+      "name": "AI-Driven Interview Synthesis",
+      "description": "Organizes interview findings around research objectives.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--ai-generated-guide",
+      "parent_feature_id": "outset--guide-set-up",
+      "name": "AI-generated guide",
+      "description": "Configures generated guides by purpose and question mix.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-guide"
+      ]
+    },
+    {
+      "feature_id": "outset--ai-moderated-interviews",
+      "name": "AI-Moderated Interviews",
+      "description": "Conducts adaptive voice, video or text interviews.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset"
+      ]
+    },
+    {
+      "feature_id": "outset--chat-with-your-data",
+      "parent_feature_id": "outset--ai-driven-interview-synthesis",
+      "name": "Chat With Your Data",
+      "description": "Queries findings across studies.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--custom-reports",
+      "parent_feature_id": "outset--ai-driven-interview-synthesis",
+      "name": "Custom Reports",
+      "description": "Develops custom reports from generated findings.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--data-segregated-workspaces",
+      "name": "Data Segregated Workspaces",
+      "description": "Separates studies and teams into distinct workspaces.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--digital-twins",
+      "name": "Digital Twins",
+      "description": "Simulates individual respondents grounded in interviews.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-twins"
+      ]
+    },
+    {
+      "feature_id": "outset--fraud-detection",
+      "name": "Fraud Detection",
+      "description": "Flags inconsistent or suspected fraudulent participant responses.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--guide-set-up",
+      "name": "Guide Set Up",
+      "description": "Drafts interview guides from research objectives.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset"
+      ]
+    },
+    {
+      "feature_id": "outset--highlight-reels",
+      "parent_feature_id": "outset--ai-driven-interview-synthesis",
+      "name": "Highlight Reels",
+      "description": "Packages interview clips for sharing.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--mobile-app",
+      "parent_feature_id": "outset--usability-testing",
+      "name": "Mobile App",
+      "description": "Captures app testing through the Outset participant app.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-guide"
+      ]
+    },
+    {
+      "feature_id": "outset--monadic",
+      "parent_feature_id": "outset--guide-set-up",
+      "name": "Monadic",
+      "description": "Randomly assigns selected guide sections to participants.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-guide"
+      ]
+    },
+    {
+      "feature_id": "outset--recruit-on-your-own",
+      "name": "Recruit on Your Own",
+      "description": "Invites supplied participants through a study link.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--recruit-via-outset",
+      "name": "Recruit via Outset",
+      "description": "Recruits through integrated research panels.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "integration",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--sequential-monadic",
+      "parent_feature_id": "outset--guide-set-up",
+      "name": "Sequential Monadic",
+      "description": "Randomizes selected sections while showing every selected section.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-guide"
+      ]
+    },
+    {
+      "feature_id": "outset--test-with-synthetic-users",
+      "name": "Test With Synthetic Users",
+      "description": "Pretests interview guides using simulated respondents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-platform"
+      ]
+    },
+    {
+      "feature_id": "outset--twin-confidence",
+      "parent_feature_id": "outset--digital-twins",
+      "name": "Every twin answer has a confidence score",
+      "description": "Displays confidence labels and supporting human quotations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-twins"
+      ]
+    },
+    {
+      "feature_id": "outset--upload-guide",
+      "parent_feature_id": "outset--guide-set-up",
+      "name": "Upload your own guide",
+      "description": "Imports an existing discussion guide.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-guide"
+      ]
+    },
+    {
+      "feature_id": "outset--usability-testing",
+      "parent_feature_id": "outset--ai-moderated-interviews",
+      "name": "Usability Testing",
+      "description": "Runs desktop, mobile-web and mobile-app research sessions.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-guide"
+      ]
+    },
+    {
+      "feature_id": "outset--voice-to-voice",
+      "parent_feature_id": "outset--ai-moderated-interviews",
+      "name": "Voice-to-voice (beta)",
+      "description": "Supports spoken moderator and participant exchanges.",
+      "name_origin": "vendor_label",
+      "availability": "beta",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-moderation-outset-guide"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "mcp",
+      "direction": "bidirectional",
+      "scope_notes": "US and EU endpoints; EU requires custom connector.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-outset-mcp"
+      ],
+      "name": "MCP clients"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-outset-faq"
+      ],
+      "name": "Prolific"
+    },
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-outset-faq"
+      ],
+      "name": "User Interviews"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Twin predictions are directional outputs grounded in an earlier human interview; their validity outside tested domains remains unverified.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "ainative-outset-twins"
+      ]
+    },
+    {
+      "description": "EU organizations must use a custom MCP connector; directory connectors currently use the US deployment.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-outset-mcp"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Mobile-app testing participants must install the Outset app and start via code.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-outset-guide"
+      ]
+    },
+    {
+      "requirement": "Define objectives, guide and moderator behavior before fielding.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-outset-guide"
+      ]
+    },
+    {
+      "requirement": "Recruit real participants through partners or bring a participant list.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "ainative-outset-faq"
+      ]
+    }
+  ],
+  "primary_category": "ai_moderation",
+  "mark": {
+    "asset_id": "outset--logo-e4423fae098a",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "e4423fae098a6f39f67cb8895d38e7716698ea2f239a1dab0b5b6da16d69b687",
+    "width": 156,
+    "height": 38,
+    "file": "outset.svg",
+    "source_page_url": "https://outset.ai",
+    "source_url": "https://framerusercontent.com/images/sQnK2MpqHSe8i0AW0I2ZsuloYU.svg"
+  }
+}

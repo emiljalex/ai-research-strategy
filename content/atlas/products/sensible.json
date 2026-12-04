@@ -1,0 +1,142 @@
+{
+  "tool_id": "sensible",
+  "name": "Sensible",
+  "description": "Document extraction platform combining language-model methods and deterministic rules to produce structured data.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Review current plan entitlements and usage economics",
+    "Verify governance controls and contractual details",
+    "Complete deeper help-center feature inventory"
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://www.sensible.so/",
+  "identity_sources": [
+    "r2-root-sensible-docs",
+    "r2-root-sensible-home"
+  ],
+  "description_sources": [
+    "r2-root-sensible-docs",
+    "r2-root-sensible-home"
+  ],
+  "product_status_sources": [
+    "r2-root-sensible-docs",
+    "r2-root-sensible-home"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_automation"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "api_extensibility",
+      "coverage": "partial",
+      "delivery": "api",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "REST interface for extraction.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-sensible-home"
+      ]
+    },
+    {
+      "capability_id": "data_import",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Define the research question, check inputs and review the output.",
+      "scope_notes": "Extract validated structured fields from documents.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-root-sensible-home"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "sensible--library-configurations",
+      "name": "Library configurations",
+      "description": "Reuse predefined document extraction configurations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sensible-home"
+      ]
+    },
+    {
+      "feature_id": "sensible--managed-services",
+      "name": "Managed Services",
+      "description": "Delegate extraction workflow operations.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sensible-home"
+      ]
+    },
+    {
+      "feature_id": "sensible--rest-api",
+      "name": "REST API",
+      "description": "Return typed structured extraction results.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sensible-home"
+      ]
+    },
+    {
+      "feature_id": "sensible--senseml",
+      "name": "SenseML",
+      "description": "Configure document extraction rules.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sensible-home"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Field extraction needs source-level validation before research synthesis.",
+      "claim_status": "editorial_assessment",
+      "sources": []
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Configure extraction logic for source document layouts and desired fields.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-root-sensible-docs"
+      ]
+    }
+  ],
+  "primary_category": "research_automation",
+  "mark": {
+    "asset_id": "sensible--logo-acbd9065b65e",
+    "asset_type": "wordmark",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "acbd9065b65e64e96f218e39a222b73759f03c7da433e8a6d50ae2b08b91f854",
+    "width": 446,
+    "height": 86,
+    "file": "sensible.svg",
+    "source_page_url": "https://www.sensible.so/",
+    "source_url": "https://cdn.prod.website-files.com/6033da353ede9143c0c56ff8/603523db465026cb1e88e905_LogoDefault.svg"
+  }
+}

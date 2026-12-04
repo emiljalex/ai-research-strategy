@@ -1,0 +1,123 @@
+{
+  "tool_id": "monkeylearn",
+  "name": "MonkeyLearn",
+  "description": "Historical text analytics platform acquired by Medallia; its company profile is archived and standalone availability is unverified.",
+  "scope": "adjacent",
+  "ai_class": "ai_native",
+  "product_status": "acquired",
+  "research_level": "discovered",
+  "ownership_notes": "Acquired by Medallia in February 2022.",
+  "verification_gaps": [
+    "The archived company page verifies historical functions, not current subscription availability.",
+    "Homepage web retrieval redirected to Medallia. Current Medallia functionality was not attributed to MonkeyLearn."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://monkeylearn.com/",
+  "identity_sources": [
+    "r2-knowledge-monkeylearn-archived-company"
+  ],
+  "description_sources": [
+    "r2-knowledge-monkeylearn-archived-company"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-monkeylearn-archived-company"
+  ],
+  "license_sources": [],
+  "categories": [
+    "qualitative_analysis"
+  ],
+  "capabilities": [],
+  "features": [
+    {
+      "feature_id": "monkeylearn--custom-classification",
+      "name": "customized text classification",
+      "description": "Trained classifiers through a graphical interface.",
+      "name_origin": "editorial_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-monkeylearn-archived-company"
+      ]
+    },
+    {
+      "feature_id": "monkeylearn--extraction-analysis",
+      "name": "extraction analysis",
+      "description": "Configured text extraction through a graphical interface.",
+      "name_origin": "editorial_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-monkeylearn-archived-company"
+      ]
+    },
+    {
+      "feature_id": "monkeylearn--keyword-extraction",
+      "name": "keyword extraction",
+      "description": "Extracted keywords from supplied text.",
+      "name_origin": "editorial_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-monkeylearn-archived-company"
+      ]
+    },
+    {
+      "feature_id": "monkeylearn--open-api",
+      "name": "open API",
+      "description": "Connected applications to the text analysis service.",
+      "name_origin": "editorial_label",
+      "availability": "legacy",
+      "delivery": "api",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-monkeylearn-archived-company"
+      ]
+    },
+    {
+      "feature_id": "monkeylearn--sentiment-analysis",
+      "name": "sentiment analysis",
+      "description": "Classified sentiment in supplied text.",
+      "name_origin": "editorial_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-monkeylearn-archived-company"
+      ]
+    },
+    {
+      "feature_id": "monkeylearn--topic-detection",
+      "name": "topic detection",
+      "description": "Identified topics in supplied text.",
+      "name_origin": "editorial_label",
+      "availability": "legacy",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-monkeylearn-archived-company"
+      ]
+    }
+  ],
+  "integrations": [],
+  "limits": [],
+  "requirements": [],
+  "primary_category": "qualitative_analysis",
+  "mark": {
+    "asset_id": "monkeylearn--icon-05ca1d756d3f",
+    "asset_type": "icon",
+    "branding_scope": "historical_product",
+    "identity_notes": "MonkeyLearn organization mark from its official GitHub organization; historical identity only.",
+    "provenance": "official_repository",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "05ca1d756d3f7217d4d5654006e3a50ac05f5657a92d075840fc1345fdf4124b",
+    "width": 200,
+    "height": 200,
+    "file": "monkeylearn.png",
+    "source_page_url": "https://github.com/monkeylearn",
+    "source_url": "https://avatars.githubusercontent.com/u/8461612?s=200&v=4"
+  }
+}

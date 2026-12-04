@@ -1,0 +1,320 @@
+{
+  "tool_id": "academicid",
+  "name": "SapienAI (AcademicID)",
+  "description": "Self-hosted academic AI workspace for document search, paper-grounded chat, writing and literature-review outputs; a broader agentic version is advertised as forthcoming.",
+  "scope": "adjacent",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "verification_gaps": [
+    "Inspect repository license before labeling licensing as open source.",
+    "Confirm historical Minerva naming relationship.",
+    "Do not present upcoming agents, graphs or browser computation as released features."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://academicid.io/",
+  "identity_sources": [
+    "r2-knowledge-academicid-home",
+    "r2-knowledge-academicid-repository"
+  ],
+  "description_sources": [
+    "r2-knowledge-academicid-repository"
+  ],
+  "product_status_sources": [
+    "r2-knowledge-academicid-repository"
+  ],
+  "license_sources": [],
+  "categories": [
+    "literature_research",
+    "research_repository"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Sapien Chat.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ]
+    },
+    {
+      "capability_id": "evidence_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Semantic search of supplied sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ]
+    },
+    {
+      "capability_id": "literature_review",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Source-based review exports.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-academicid-repository"
+      ]
+    },
+    {
+      "capability_id": "literature_search",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Researcher supplies source material and checks the output.",
+      "scope_notes": "Academic-paper grounding.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ]
+    },
+    {
+      "capability_id": "reporting",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Integrated Editor. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-academicid-repository"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Research Spaces. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ]
+    },
+    {
+      "capability_id": "source_traceability",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
+      "scope_notes": "Narrow feature inventory evidence: Academic Grounding. Broader task coverage remains unverified.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "r2-knowledge-academicid-repository"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "academicid--academic-grounding",
+      "parent_feature_id": "academicid--sapien-chat",
+      "name": "Academic Grounding",
+      "description": "Searches academic papers to ground answers.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-repository"
+      ]
+    },
+    {
+      "feature_id": "academicid--agentic-ai",
+      "name": "Agentic AI",
+      "description": "Advertises agents for research, writing and critique.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-home"
+      ]
+    },
+    {
+      "feature_id": "academicid--evidence-native-wiki",
+      "name": "Evidence-native wiki",
+      "description": "Maintains linked, versioned research synthesis pages.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-home"
+      ]
+    },
+    {
+      "feature_id": "academicid--integrated-editor",
+      "parent_feature_id": "academicid--research-spaces",
+      "name": "Integrated Editor",
+      "description": "Edits Markdown, Typst and LaTeX documents.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-repository"
+      ]
+    },
+    {
+      "feature_id": "academicid--knowledge-explorer",
+      "name": "Knowledge Explorer",
+      "description": "Connects entities, claims and source segments.",
+      "name_origin": "vendor_label",
+      "availability": "roadmap",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-home"
+      ]
+    },
+    {
+      "feature_id": "academicid--literature-reviews",
+      "parent_feature_id": "academicid--research-spaces",
+      "name": "AI-Powered Literature Reviews",
+      "description": "Generates review exports from supplied sources.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-repository"
+      ]
+    },
+    {
+      "feature_id": "academicid--realtime-audio-chat",
+      "parent_feature_id": "academicid--sapien-chat",
+      "name": "Realtime audio chat",
+      "description": "Supports spoken conversations with AI.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ]
+    },
+    {
+      "feature_id": "academicid--research-spaces",
+      "name": "Research Spaces",
+      "description": "Groups sources, documents and writing for a project.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ]
+    },
+    {
+      "feature_id": "academicid--sapien-chat",
+      "name": "Sapien Chat",
+      "description": "Chats with configured commercial or local models.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ]
+    },
+    {
+      "feature_id": "academicid--semantic-search",
+      "name": "Semantic search",
+      "description": "Finds passages in uploaded documents and connected Zotero.",
+      "name_origin": "vendor_label",
+      "availability": "current",
+      "delivery": "native",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "delivery": "native",
+      "direction": "bidirectional",
+      "scope_notes": "Configurable local inference.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-configuration"
+      ],
+      "name": "Ollama"
+    },
+    {
+      "delivery": "native",
+      "direction": "import",
+      "scope_notes": "Semantic retrieval from connected library.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ],
+      "name": "Zotero"
+    }
+  ],
+  "limits": [
+    {
+      "description": "Configuration was primarily optimized for OpenAI; other model results may vary.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-configuration"
+      ]
+    },
+    {
+      "description": "Local storage does not imply local inference when a remote model provider is configured.",
+      "claim_status": "editorial_assessment",
+      "sources": [
+        "r2-knowledge-academicid-configuration"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Install Docker and Docker Compose; configure at least one model provider.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-configuration",
+        "r2-knowledge-academicid-repository"
+      ]
+    },
+    {
+      "requirement": "Supply project documents; optional Zotero connection expands the search corpus.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "r2-knowledge-academicid-docs"
+      ]
+    }
+  ],
+  "primary_category": "literature_research",
+  "mark": {
+    "asset_id": "academicid--logo-0c377083519a",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "0c377083519afd666a26f57c8f26eeb7c4f4b1747e0d53e9927b782acfed9e61",
+    "width": 512,
+    "height": 512,
+    "file": "academicid.png",
+    "source_page_url": "https://academicid.io/",
+    "source_url": "https://academicid.io/public/android-chrome-512x512.png"
+  }
+}

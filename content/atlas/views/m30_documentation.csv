@@ -1,0 +1,246 @@
+tool_id,name,product_status,opened_pages,indexed_extracts,unreviewed_links,failed_pages,candidate_labels
+aaru,Aaru,active,1,1,3,0,0
+affectiva,Affectiva,active,2,0,9,0,6
+aha-discovery,Aha! Discovery,active,1,1,23,0,6
+airops,AirOps,active,2,0,4,0,0
+airparser,Airparser,active,2,0,18,0,0
+alchemer,Alchemer,active,1,3,7,0,0
+alphasense,AlphaSense,active,1,3,13,0,0
+amplitude,Amplitude,active,1,2,23,0,0
+answerthis,AnswerThis,active,1,3,3,0,0
+anypicker,AnyPicker,unknown,1,1,1,0,0
+applitools,Applitools,active,6,0,0,0,0
+argilla,Argilla,active,2,1,4,0,0
+arize-phoenix,Arize Phoenix,active,2,2,23,0,4
+ask-rally,Ask Rally,active,2,1,1,0,0
+askable,Askable,active,9,1,6,0,2
+atlas-ti,ATLAS.ti,active,1,5,7,0,0
+atlassian-rovo,Atlassian Rovo,active,1,1,9,0,1
+attention-insight,Attention Insight,active,3,0,6,0,2
+aurelius,Aurelius,active,7,0,1,0,0
+axe-devtools,axe DevTools,active,4,0,5,0,0
+baseplate,Baseplate (LLM backend),unknown,0,2,0,0,0
+behavly,Behavly,active,1,0,3,0,0
+blok,Blok,unknown,1,1,7,0,9
+bolt-intelligence,Bolt Intelligence,active,6,1,8,0,7
+boltchatai,BoltChatAI,discontinued,2,0,12,0,7
+braintrust,Braintrust,active,3,3,26,0,9
+browse-ai,Browse AI,active,2,0,12,0,0
+canny,Canny,active,1,2,46,0,9
+cbinsights,CB Insights,active,1,1,0,0,0
+chatgpt,ChatGPT,active,7,2,5,0,0
+chattermill,Chattermill,active,2,3,11,0,0
+chattydocs,ChattyDocs,active,3,0,3,0,0
+claude,Claude,active,7,1,24,0,11
+clickup,ClickUp,active,2,0,23,0,15
+coefficient,Coefficient,active,1,0,36,0,2
+coframe,Coframe,active,1,0,2,0,0
+coloop,CoLoop,active,4,0,8,0,0
+condens,Condens,active,5,2,4,0,1
+confident-ai,Confident AI,active,2,1,27,0,10
+connected-papers,Connected Papers,active,1,1,0,0,0
+consensus,Consensus,active,9,0,0,0,0
+contentsquare,Contentsquare,active,2,1,13,0,1
+conveo,Conveo,active,6,1,6,0,0
+cookiy,Cookiy AI,active,1,1,5,0,3
+crayon,Crayon,active,1,1,13,0,11
+crazy-egg,Crazy Egg,active,3,0,7,0,0
+deepeval,DeepEval,active,1,2,28,0,0
+defog,Defog,active,3,0,4,0,0
+delve,Delve,active,1,2,8,0,0
+descript,Descript,active,1,0,11,0,0
+dify,Dify,active,1,3,5,0,0
+dig-one,Dig One,active,3,2,1,0,0
+discuss,Discuss,active,1,2,9,0,18
+dovetail,Dovetail,active,5,4,16,0,15
+dscout,Dscout,active,5,3,5,0,0
+dualo,Dualo,active,1,1,3,0,0
+electric-twin,Electric Twin,active,2,1,4,0,0
+elicit,Elicit,active,10,0,4,0,0
+enjoyhq,EnjoyHQ,unknown,4,5,18,0,0
+enterpret,Enterpret,active,3,2,10,0,0
+essense,Essense.io,acquired,1,0,0,0,0
+ethos,EthOS,active,1,2,4,0,0
+evidenza,Evidenza,active,2,0,1,0,0
+eyequant,EyeQuant,active,4,0,3,0,0
+fastuna,Fastuna,active,1,2,2,0,0
+fibery,Fibery,active,1,1,11,0,2
+figjam,FigJam,active,2,3,8,0,0
+fillout,Fillout,active,2,0,4,0,0
+fireflies,Fireflies.ai,active,4,3,16,0,2
+flowise,Flowise,discontinued,1,2,5,0,0
+flowpoint,Flowpoint,active,2,0,3,0,0
+forsta,Forsta Research HX,active,1,2,2,0,0
+fuel-cycle,Fuel Cycle,active,1,1,2,0,0
+fullstory,Fullstory,active,3,0,11,0,0
+gemini,Gemini,active,6,3,0,0,0
+notebooklm,Gemini Notebook (formerly NotebookLM),active,8,1,0,0,0
+genagents,genagents,active,1,0,21,0,6
+genei,Genei,active,3,0,3,0,0
+getwhy,GetWhy,active,7,3,5,0,0
+giskard,Giskard,active,2,1,11,0,8
+glaut,Glaut,active,2,1,7,0,0
+glean,Glean,active,4,0,10,0,0
+glimpse-trends,Glimpse (trend discovery),active,1,0,6,0,1
+google-analytics,Google Analytics,active,3,0,7,0,5
+google-cloud-automl,Google Cloud AutoML,active,0,3,0,0,0
+google-forms,Google Forms,active,3,0,114,0,102
+grain,Grain,active,4,0,8,0,1
+granola,Granola,active,4,0,7,0,0
+great-question,Great Question,active,3,8,29,0,35
+gummysearch,GummySearch,winding_down,2,0,1,0,2
+guru,Guru,active,1,2,11,0,4
+heap,Heap,acquired,2,2,8,0,0
+hex,Hex,active,1,1,32,0,29
+hotjar,Hotjar,renamed,1,0,13,0,1
+humanish,humanish,active,2,0,51,0,7
+humanloop,Humanloop,winding_down,1,0,1,0,0
+inca,inca,active,3,0,5,0,0
+incling,incling,active,6,1,2,0,0
+indeemo,Indeemo,active,1,2,3,0,0
+inquisight,InquiSight,active,1,0,5,0,0
+insight7,Insight7,active,1,1,11,0,8
+inspect-ai,Inspect AI,active,1,3,5,0,0
+intellibase,Intellibase,unknown,1,0,0,0,0
+involve-me,involve.me,active,2,0,13,0,4
+iris-ai,Iris.ai RSpace,active,1,2,5,0,3
+itracks,itracks,active,3,2,2,0,0
+jira-product-discovery,Jira Product Discovery,active,1,2,12,0,1
+jotform,Jotform,active,3,0,58,0,31
+julius,Julius AI,active,1,1,2,0,2
+kameleoon,Kameleoon,active,3,0,12,0,0
+kapiche,Kapiche,active,1,2,33,0,0
+kardsort,kardSort,active,2,0,3,0,0
+keenious,Keenious,active,1,0,7,0,1
+klue,Klue,active,1,1,4,0,4
+knit,Knit,active,4,1,2,0,0
+kraftful,Kraftful,acquired,2,0,0,0,0
+label-studio,Label Studio,active,1,1,5,0,0
+langfuse,Langfuse,active,6,0,95,0,22
+langsmith,LangSmith,active,3,3,14,0,0
+lateral,Lateral,discontinued,1,1,2,0,0
+lexalytics,Lexalytics,active,3,0,7,0,2
+lifedata,LifeData,active,3,0,3,0,3
+listen-labs,Listen Labs,acquired,11,6,5,0,0
+litmaps,Litmaps,active,2,0,3,0,0
+livesession,LiveSession,active,3,0,24,0,0
+lookback,Lookback,active,6,4,5,0,0
+loom,Loom AI,active,1,1,2,0,0
+loop11,Loop11,active,2,1,21,0,9
+looppanel,Looppanel,active,7,1,6,0,0
+lyssna,Lyssna,active,5,2,41,0,30
+magai,Magai,active,4,0,10,0,3
+marvin,Marvin,active,7,2,20,0,30
+maxqda,MAXQDA,active,1,4,11,0,6
+maze,Maze,active,4,3,21,0,1
+mem,Mem,winding_down,4,0,12,0,8
+microsoft-365-copilot,Microsoft 365 Copilot,active,1,3,17,0,14
+miro,Miro,active,1,0,26,0,12
+mixpanel,Mixpanel,active,2,0,12,0,0
+monkeylearn,MonkeyLearn,acquired,3,0,14,0,8
+mouseflow,Mouseflow,active,2,3,13,0,1
+n8n,n8n,active,1,3,5,0,0
+narrative-bi,Narrative BI,acquired,1,0,0,0,0
+neurons-ai,Neurons AI,active,4,0,2,0,0
+notably,Notably,unknown,1,0,0,0,0
+notion-ai,Notion AI,active,8,2,19,0,8
+nvivo,NVivo,active,2,1,14,0,20
+odaptos,Odaptos,active,3,1,0,0,0
+omniconvert-commander,Omniconvert Commander,active,3,0,4,0,0
+omniconvert-explore,Omniconvert Explore,active,4,0,6,0,1
+onyx,Onyx,active,6,0,3,0,0
+openai-evals-platform,OpenAI Evals hosted platform,winding_down,1,1,288,0,3
+openai-evals,OpenAI Evals open-source framework,active,1,2,32,0,6
+opinly,Opinly,active,3,0,11,0,5
+optimal-workshop,Optimal,active,1,3,19,0,27
+otter,Otter.ai,active,5,1,7,0,0
+outset,Outset,active,7,1,3,0,0
+overheard,Overheard,active,2,0,4,0,0
+panoplai,Panoplai,active,1,1,4,0,0
+paperform,Paperform,active,2,0,19,0,1
+papertalk,PaperTalk.io,unknown,1,0,0,0,0
+parse,Parse.dev,unknown,0,1,0,0,0
+pendo,Pendo,active,2,0,33,0,18
+perplexity,Perplexity,active,10,0,0,0,0
+personadeck,Personadeck,unknown,1,0,0,0,0
+perspective-ai,Perspective AI,active,4,1,8,0,1
+posthog,PostHog,active,5,0,20,0,0
+poth-labs,Poth Labs,active,1,1,6,0,0
+productboard,Productboard,active,6,0,17,0,2
+prolific,Prolific,active,3,3,7,0,0
+promptfoo,Promptfoo,active,4,1,18,0,0
+qoqo,QoQo,active,1,0,3,0,0
+quals-ai,Quals.ai,active,3,2,0,1,0
+qualtrics,Qualtrics,active,10,0,2,0,0
+quantilope,quantilope,active,2,3,4,0,0
+questionpro,QuestionPro,active,1,2,15,0,9
+quirkos,Quirkos,active,1,3,3,0,0
+artificial-societies,Radiant by Artificial Societies,active,3,1,1,0,0
+ragas,Ragas,active,1,4,103,0,0
+read-ai,Read AI,active,2,1,16,0,0
+recollective,Recollective,active,3,3,4,0,0
+remesh,Remesh,active,3,2,7,0,0
+researchrabbit,ResearchRabbit,active,5,0,4,0,0
+respondent,Respondent,active,7,2,8,0,1
+roast-my-web,Roast My Web,active,1,0,9,0,1
+rows,Rows,acquired,4,0,7,0,0
+sana-agents,Sana Agents,acquired,1,2,0,0,0
+academicid,SapienAI (AcademicID),active,4,0,3,0,0
+scholarcy,Scholarcy,active,1,2,6,0,0
+scispace,SciSpace,active,4,3,0,0,0
+scite,Scite,active,7,1,6,0,0
+sensible,Sensible,active,2,0,9,0,1
+sheetai,SheetAI,active,1,0,7,0,0
+shrota-ai,Shrota AI,active,1,1,2,0,0
+simile,Simile,active,1,2,0,0,0
+smartlook,Smartlook,winding_down,2,0,7,0,0
+speak-ai,Speak AI,active,4,0,22,0,0
+sprig,Sprig,active,3,0,1,0,0
+statista,Statista,active,0,1,0,0,0
+strella,Strella,active,6,2,4,0,0
+surveylegend,SurveyLegend,active,2,0,10,0,8
+surveymonkey,SurveyMonkey,active,9,0,12,0,16
+survicate,Survicate,active,1,3,29,0,3
+synthetic-humans,Synthetic Humans,active,1,0,1,0,0
+synthetic-users,Synthetic Users,active,4,1,4,0,0
+syntheticusers-io,Synthetic Users (.io developer tool),active,2,0,4,0,0
+tableau,Tableau,active,1,2,23,0,23
+tavily,Tavily,acquired,7,0,11,0,0
+tellet,Tellet,active,5,1,3,0,0
+testbirds,Testbirds,active,6,0,1,0,0
+tetra-insights,Tetra Insights,active,1,0,14,0,12
+thematic,Thematic,active,4,1,21,0,22
+tldr-this,TLDR This,active,2,0,4,0,0
+tomat,Tomat,active,1,1,0,0,0
+trymata,Trymata,active,1,1,0,0,0
+typeform,Typeform,active,1,2,7,0,0
+unbounce,Unbounce,active,3,0,13,0,19
+undermind,Undermind,active,1,2,4,0,0
+upsiide,Upsiide,unknown,1,2,6,0,0
+useberry,Useberry,active,3,1,8,0,0
+user-evaluation,User Evaluation,active,5,0,7,0,0
+user-interviews,User Interviews,active,5,4,11,0,0
+userbrain,Userbrain,active,2,1,12,0,14
+userdoc,Userdoc,active,1,0,4,0,0
+userlytics,Userlytics,active,2,1,22,0,0
+userninjas,UserNinjas,active,1,2,11,0,0
+userology,Userology,active,2,0,6,0,0
+userpeek,UserPeek,unknown,0,1,0,0,0
+usertest-pro,UserTest Pro,active,1,0,5,0,1
+usertesting,UserTesting,active,5,3,17,0,0
+userzoom,UserZoom,acquired,2,2,18,0,0
+uxia,Uxia,active,3,1,8,0,3
+uxsniff,UXsniff,active,1,0,4,0,0
+uxtweak,UXtweak,active,2,1,0,0,0
+versive,Versive,active,3,3,12,0,12
+viable,Viable (Ask Viable),unknown,1,0,0,0,0
+visualeyes,VisualEyes,discontinued,2,0,2,0,0
+voicepanel,Voicepanel,active,7,0,4,0,0
+wave,WAVE,active,3,0,1,0,0
+webhound,Webhound,discontinued,0,4,0,0,0
+ween-ai,Ween.ai,unknown,1,0,0,0,0
+weave,Weights & Biases Weave,active,2,1,10,0,0
+vwo,Wingify (formerly VWO),renamed,4,0,13,0,1
+yasna,Yasna,active,2,1,3,0,0
+yazi,Yazi,active,3,1,7,0,9
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,1,1,6,0,0

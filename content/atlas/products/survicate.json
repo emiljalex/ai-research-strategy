@@ -1,0 +1,93 @@
+{
+  "tool_id": "survicate",
+  "name": "Survicate",
+  "description": "Survey collection with Research Hub feedback analysis and a contextual AI assistant.",
+  "scope": "core",
+  "ai_class": "ai_augmented",
+  "product_status": "active",
+  "research_level": "profiled",
+  "ownership_notes": "Research Hub replaces and expands Insights Hub.",
+  "verification_gaps": [
+    "Verify live pricing calculator, source-level citations, AI Agent versus Research Assistant and governance."
+  ],
+  "last_verified_date": "2026-11-25",
+  "website": "https://survicate.com/",
+  "identity_sources": [
+    "root-survicate-hub",
+    "root-survicate-release"
+  ],
+  "description_sources": [
+    "root-survicate-hub"
+  ],
+  "product_status_sources": [
+    "root-survicate-hub"
+  ],
+  "license_sources": [],
+  "categories": [
+    "research_repository",
+    "surveys"
+  ],
+  "capabilities": [
+    {
+      "capability_id": "conversational_query",
+      "coverage": "full",
+      "delivery": "native",
+      "ai_powered": true,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Assistant uses project goals, source data and filters.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-survicate-release"
+      ]
+    },
+    {
+      "capability_id": "research_repository",
+      "coverage": "partial",
+      "delivery": "native",
+      "ai_powered": false,
+      "human_involvement": "Review source evidence and interpretation.",
+      "scope_notes": "Research projects consolidate multiple feedback sources.",
+      "claim_status": "vendor_reported",
+      "verification_date": "2026-11-25",
+      "sources": [
+        "root-survicate-release"
+      ]
+    }
+  ],
+  "features": [],
+  "integrations": [],
+  "limits": [
+    {
+      "description": "Assistant answers are based on project data rather than open-web research.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-survicate-release"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Import or collect feedback into Research Hub before project querying.",
+      "claim_status": "vendor_reported",
+      "sources": [
+        "root-survicate-release"
+      ]
+    }
+  ],
+  "primary_category": "surveys",
+  "mark": {
+    "asset_id": "survicate--logo-c75d46a36ae6",
+    "asset_type": "icon",
+    "branding_scope": "product",
+    "provenance": "official_vendor",
+    "rights_status": "unverified",
+    "retrieved_date": "2026-11-25",
+    "sha256": "c75d46a36ae6843dbf2822ee381ca94e00ffb6724a80e058f96b354ac446ce4d",
+    "width": 512,
+    "height": 512,
+    "file": "survicate.png",
+    "source_page_url": "https://survicate.com/",
+    "source_url": "https://assets.survicate.com/images/survicate-logo-square.png"
+  }
+}
