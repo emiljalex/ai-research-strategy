@@ -1,0 +1,134 @@
+EEFEEFFFFEEEF
+======================================================================
+ERROR: test_bound_absence_survives_pause_and_allows_exact_retry (test_advanced_enterprise.EnterpriseMethodRegressions.test_bound_absence_survives_pause_and_allows_exact_retry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 128, in test_bound_absence_survives_pause_and_allows_exact_retry
+    self.assertEqual(result["checkpoint"]["absence_readbacks"], {})
+                     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'absence_readbacks'
+
+======================================================================
+ERROR: test_bound_readback_can_resolve_unknown_state (test_advanced_enterprise.EnterpriseMethodRegressions.test_bound_readback_can_resolve_unknown_state)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 100, in test_bound_readback_can_resolve_unknown_state
+    self.assertEqual(result["checkpoint"]["completed"]["notice"]["readback_ref"], "Test state index A")
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'readback_ref'
+
+======================================================================
+ERROR: test_closed_graph_does_not_establish_feedback (test_advanced_enterprise.EnterpriseMethodRegressions.test_closed_graph_does_not_establish_feedback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 54, in test_closed_graph_does_not_establish_feedback
+    loop = sociotechnical(data)["feedback_loops"][0]
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'feedback_loops'
+
+======================================================================
+ERROR: test_distinct_unsynchronized_clocks_do_not_resolve_precedence (test_advanced_enterprise.EnterpriseMethodRegressions.test_distinct_unsynchronized_clocks_do_not_resolve_precedence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 46, in test_distinct_unsynchronized_clocks_do_not_resolve_precedence
+    self.assertEqual(reconstruction(data)["workflow_edges"][0]["timing_status"], "unlinked_clocks")
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+KeyError: 'timing_status'
+
+======================================================================
+ERROR: test_strict_report_shows_missing_baseline_arm (test_advanced_enterprise.EnterpriseMethodRegressions.test_strict_report_shows_missing_baseline_arm)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 134, in test_strict_report_shows_missing_baseline_arm
+    comparison = product_evaluation(data)["comparison"][0]
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+======================================================================
+ERROR: test_temporal_conflict_is_not_given_an_observed_order (test_advanced_enterprise.EnterpriseMethodRegressions.test_temporal_conflict_is_not_given_an_observed_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 38, in test_temporal_conflict_is_not_given_an_observed_order
+    self.assertEqual(result["workflow_edges"][0]["sequence_status"], "contested")
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'sequence_status'
+
+======================================================================
+ERROR: test_unverified_positive_readback_excluded_from_a_matched_pair (test_advanced_enterprise.EnterpriseMethodRegressions.test_unverified_positive_readback_excluded_from_a_matched_pair)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 168, in test_unverified_positive_readback_excluded_from_a_matched_pair
+    self.assertEqual(comparison["matched_pairs"], 0)
+                     ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+KeyError: 'matched_pairs'
+
+======================================================================
+FAIL: test_checkpoint_cannot_omit_bound_absence_evidence (test_advanced_enterprise.EnterpriseMethodRegressions.test_checkpoint_cannot_omit_bound_absence_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 109, in test_checkpoint_cannot_omit_bound_absence_evidence
+    with self.assertRaisesRegex(ValueError, "lacks bound absence readback"):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_foreign_present_readback_leaves_the_original_pending (test_advanced_enterprise.EnterpriseMethodRegressions.test_foreign_present_readback_leaves_the_original_pending)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 84, in test_foreign_present_readback_leaves_the_original_pending
+    self.assertEqual(result["status"], "state_inspection_needed")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'completed' != 'state_inspection_needed'
+- completed
++ state_inspection_needed
+
+
+======================================================================
+FAIL: test_operational_review_tail_and_queue_override_median (test_advanced_enterprise.EnterpriseMethodRegressions.test_operational_review_tail_and_queue_override_median)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 72, in test_operational_review_tail_and_queue_override_median
+    self.assertFalse(row["approval_timely"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_opportunity_stage_does_not_recommend_unmatched_scope (test_advanced_enterprise.EnterpriseMethodRegressions.test_opportunity_stage_does_not_recommend_unmatched_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 64, in test_opportunity_stage_does_not_recommend_unmatched_scope
+    self.assertEqual(result["next_action"], "align_comparison_measurement")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'compare_rules_first' != 'align_comparison_measurement'
+- compare_rules_first
++ align_comparison_measurement
+
+
+======================================================================
+FAIL: test_product_pairs_require_identical_starting_state_and_readback (test_advanced_enterprise.EnterpriseMethodRegressions.test_product_pairs_require_identical_starting_state_and_readback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 149, in test_product_pairs_require_identical_starting_state_and_readback
+    self.assertEqual(result["case_results"][1]["execution_status"], "readback_unverified")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'execution_pass' != 'readback_unverified'
+- execution_pass
++ readback_unverified
+
+
+======================================================================
+FAIL: test_visible_actions_do_not_support_inferred_cues (test_advanced_enterprise.EnterpriseMethodRegressions.test_visible_actions_do_not_support_inferred_cues)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/privateevals/test_advanced_enterprise.py", line 28, in test_visible_actions_do_not_support_inferred_cues
+    self.assertEqual(result["support_opportunities"][0]["mode"], "elicit_and_validate")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'test_decision_support' != 'elicit_and_validate'
+- test_decision_support
++ elicit_and_validate
+
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.005s
+
+FAILED (failures=6, errors=7)

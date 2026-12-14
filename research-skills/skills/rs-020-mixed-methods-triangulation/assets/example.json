@@ -1,0 +1,29 @@
+{
+  "question": "Why does an easy task show recovery activity?",
+  "strands": [
+    {
+      "id": "survey",
+      "method": "quantitative",
+      "construct": "perceived ease",
+      "population": "staff",
+      "window": "Q2",
+      "unit": "individual",
+      "locator": "survey p. 1",
+      "finding": "18 of 20 people rated the flow easy",
+      "direction": "positive",
+      "numerator": 18,
+      "denominator": 20
+    },
+    {
+      "id": "recordings",
+      "method": "behavioral",
+      "construct": "observable recovery",
+      "population": "staff",
+      "window": "Q2",
+      "unit": "individual",
+      "locator": "recordings p. 1",
+      "finding": "Recordings show repeated undo and retry",
+      "direction": "negative"
+    }
+  ]
+}

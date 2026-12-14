@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "R002-01",
+    "description": "Ten purposively recruited interviews cannot establish prevalence.",
+    "input": {
+      "decision": "Scope further research",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "How does backstage triage work?",
+          "inference": "estimation",
+          "unit": "employee",
+          "population": "frontline"
+        }
+      ],
+      "available_methods": [
+        "interviews"
+      ],
+      "access": {
+        "ethics_approved": true,
+        "representative_frame": false
+      },
+      "evidence_summary": "ten purposive interviews"
+    },
+    "assertions": [
+      {
+        "path": [
+          "method_design",
+          0,
+          "preferred_method"
+        ],
+        "equals": "interviews"
+      },
+      {
+        "path": [
+          "inference_contract",
+          0,
+          "claim_scope"
+        ],
+        "equals": "bounded-context-only"
+      },
+      {
+        "path": [
+          "inference_contract",
+          0,
+          "prohibited_claims"
+        ],
+        "equals": [
+          "population-estimate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R002-02",
+    "description": "Link survey items to exploratory findings and require pretest before fielding.",
+    "input": {
+      "decision": "Scope further research",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "How does backstage triage work?",
+          "inference": "estimation",
+          "unit": "employee",
+          "population": "frontline"
+        }
+      ],
+      "available_methods": [
+        "interviews",
+        "survey"
+      ],
+      "access": {
+        "ethics_approved": true,
+        "representative_frame": true,
+        "unfamiliar_construct": true
+      },
+      "constructs": [
+        {
+          "id": "LOSS",
+          "evidence_ids": [
+            "interview-7#turn12"
+          ],
+          "items": [
+            {
+              "id": "q-8",
+              "text": "How many minutes in the last seven days could you not work at all?"
+            }
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "method_design",
+          0,
+          "item_trace",
+          0,
+          "evidence_ids"
+        ],
+        "equals": [
+          "interview-7#turn12"
+        ]
+      },
+      {
+        "path": [
+          "study_sequence",
+          1,
+          "depends_on"
+        ],
+        "equals": [
+          "q1:constructs"
+        ]
+      },
+      {
+        "path": [
+          "study_sequence",
+          2,
+          "depends_on"
+        ],
+        "equals": [
+          "q1:pretest"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R002-03",
+    "description": "Keep an off-limits workflow interval outside the conclusions.",
+    "input": {
+      "decision": "Scope further research",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "How does backstage triage work?",
+          "inference": "description",
+          "unit": "employee",
+          "population": "frontline"
+        }
+      ],
+      "available_methods": [
+        "field-observation"
+      ],
+      "access": {
+        "ethics_approved": true,
+        "missing_context": [
+          "after-hours escalation"
+        ]
+      }
+    },
+    "assertions": [
+      {
+        "path": [
+          "inference_contract",
+          0,
+          "known_threats"
+        ],
+        "equals": [
+          "after-hours escalation"
+        ]
+      },
+      {
+        "path": [
+          "inference_contract",
+          0,
+          "claim_scope"
+        ],
+        "equals": "bounded-context-only"
+      },
+      {
+        "path": [
+          "inference_contract",
+          0,
+          "prohibited_claims"
+        ],
+        "equals": [
+          "generalization-to-unobserved-contexts"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R003-01",
+    "description": "Preserve the four distinct premises from self-service preference to net cost.",
+    "input": {
+      "decision": "Replace self-service support",
+      "assumptions": [
+        {
+          "id": "preference",
+          "statement": "Staff prefer self-service",
+          "type": "preference",
+          "depends_on": [],
+          "assertion": "direct",
+          "source_id": "roadmap",
+          "locator": "p. 4"
+        },
+        {
+          "id": "resolution",
+          "statement": "Staff can resolve cases using self-service",
+          "type": "feasibility",
+          "depends_on": [
+            "preference"
+          ],
+          "assertion": "inferred",
+          "source_id": "roadmap",
+          "locator": "p. 4"
+        },
+        {
+          "id": "substitution",
+          "statement": "Resolved cases substitute for assisted visits",
+          "type": "causal",
+          "depends_on": [
+            "resolution"
+          ],
+          "assertion": "inferred",
+          "source_id": "roadmap",
+          "locator": "p. 4"
+        },
+        {
+          "id": "cost",
+          "statement": "Substitution lowers total support cost",
+          "type": "causal",
+          "depends_on": [
+            "substitution"
+          ],
+          "assertion": "inferred",
+          "source_id": "roadmap",
+          "locator": "p. 4",
+          "consequence": "high",
+          "disconfirmation": "Routing logs show high repeat contact or shifted staff time"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "assumption_dependencies",
+          "links"
+        ],
+        "equals": [
+          {
+            "prerequisite": "preference",
+            "dependent": "resolution"
+          },
+          {
+            "prerequisite": "resolution",
+            "dependent": "substitution"
+          },
+          {
+            "prerequisite": "substitution",
+            "dependent": "cost"
+          }
+        ]
+      },
+      {
+        "path": [
+          "validation_backlog",
+          0,
+          "assumption_id"
+        ],
+        "equals": "cost"
+      },
+      {
+        "path": [
+          "assumption_register",
+          1,
+          "requires_reconstruction_review"
+        ],
+        "equals": true
+      }
+    ]
+  },
+  {
+    "id": "R003-02",
+    "description": "Distinguish a documented rule and an unsupported preference both called mandatory.",
+    "input": {
+      "decision": "Choose the dashboard messaging scope",
+      "assumptions": [
+        {
+          "id": "policy",
+          "statement": "External distribution requires approval",
+          "type": "constraint",
+          "depends_on": [],
+          "assertion": "direct",
+          "source_id": "rule",
+          "locator": "P8",
+          "evidence_status": "documented",
+          "evidence_ids": [
+            "rule#P8"
+          ]
+        },
+        {
+          "id": "sponsor",
+          "statement": "Automatic external sending is mandatory",
+          "type": "preference",
+          "depends_on": [],
+          "assertion": "direct",
+          "source_id": "brief",
+          "locator": "paragraph 3"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "assumption_register",
+          0,
+          "disposition"
+        ],
+        "equals": "documented-constraint"
+      },
+      {
+        "path": [
+          "assumption_register",
+          1,
+          "disposition"
+        ],
+        "equals": "stakeholder-position"
+      },
+      {
+        "path": [
+          "validation_backlog",
+          0,
+          "assumption_id"
+        ],
+        "equals": "sponsor"
+      }
+    ]
+  },
+  {
+    "id": "R003-03",
+    "description": "Group paraphrases of one origin without removing source locators.",
+    "input": {
+      "decision": "Fund automation",
+      "assumptions": [
+        {
+          "id": "a",
+          "statement": "Savings occur if the channel substitutes for support",
+          "type": "causal",
+          "depends_on": [],
+          "assertion": "inferred",
+          "source_id": "roadmap",
+          "locator": "p. 4",
+          "origin_id": "study-x"
+        },
+        {
+          "id": "b",
+          "statement": "Support can be saved if this substitutes for it",
+          "type": "causal",
+          "depends_on": [],
+          "assertion": "inferred",
+          "source_id": "memo",
+          "locator": "p. 2",
+          "equivalent_to": "a",
+          "origin_id": "study-x"
+        },
+        {
+          "id": "c",
+          "statement": "This substitution carries a savings opportunity",
+          "type": "causal",
+          "depends_on": [],
+          "assertion": "inferred",
+          "source_id": "slides",
+          "locator": "p. 12",
+          "equivalent_to": "b",
+          "origin_id": "study-x"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "assumption_register",
+          0,
+          "known_origin_count"
+        ],
+        "equals": 1
+      },
+      {
+        "path": [
+          "assumption_register",
+          0,
+          "sources",
+          2,
+          "locator"
+        ],
+        "equals": "p. 12"
+      },
+      {
+        "path": [
+          "validation_backlog",
+          0,
+          "assumption_id"
+        ],
+        "equals": "a"
+      }
+    ]
+  },
+  {
+    "id": "R004-01",
+    "description": "Represent known inaccessible retrieval scope separately from evidence absence.",
+    "input": {
+      "purpose": "service-redesign",
+      "principal": "research",
+      "questions": [
+        {
+          "id": "returns",
+          "text": "How do frontline staff verify returns?",
+          "decision": "Change triage",
+          "population": "frontline",
+          "setting": "distribution center",
+          "change_date": "2024-04-01"
+        }
+      ],
+      "coverage": {
+        "complete": false,
+        "searched_locations": [
+          "shared index"
+        ],
+        "inaccessible_locations": [
+          "Restricted operations collection"
+        ]
+      },
+      "reports": [
+        {
+          "id": "omit-private-id",
+          "study_id": "omit-private-study",
+          "question_ids": [
+            "returns"
+          ],
+          "population": "frontline",
+          "setting": "distribution center",
+          "date": "2025-02-26",
+          "stance": "descriptive",
+          "policy": {
+            "purposes": [
+              "training"
+            ],
+            "principals": [
+              "research"
+            ]
+          }
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "knowledge_map",
+          0,
+          "status"
+        ],
+        "equals": "retrieval-incomplete"
+      },
+      {
+        "path": [
+          "knowledge_map",
+          0,
+          "access_limitations"
+        ],
+        "equals": [
+          "Restricted operations collection"
+        ]
+      },
+      {
+        "path": [
+          "knowledge_map",
+          0,
+          "independent_study_count"
+        ],
+        "equals": 0
+      },
+      {
+        "path": [
+          "learning_agenda",
+          0,
+          "gap_id"
+        ],
+        "equals": "returns:access"
+      }
+    ]
+  },
+  {
+    "id": "R004-02",
+    "description": "Preserve report relationships and count two investigations.",
+    "input": {
+      "purpose": "service-redesign",
+      "principal": "research",
+      "questions": [
+        {
+          "id": "returns",
+          "text": "How do frontline staff verify returns?",
+          "decision": "Change triage",
+          "population": "frontline",
+          "setting": "distribution center",
+          "change_date": "2024-04-01"
+        }
+      ],
+      "coverage": {
+        "complete": true,
+        "searched_locations": [
+          "Shared research index"
+        ]
+      },
+      "reports": [
+        {
+          "id": "brief",
+          "study_id": "X",
+          "question_ids": [
+            "returns"
+          ],
+          "population": "frontline",
+          "setting": "distribution center",
+          "date": "2025-02-26",
+          "stance": "descriptive",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          }
+        },
+        {
+          "id": "summary",
+          "study_id": "X",
+          "question_ids": [
+            "returns"
+          ],
+          "population": "frontline",
+          "setting": "distribution center",
+          "date": "2025-02-26",
+          "stance": "descriptive",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          }
+        },
+        {
+          "id": "readout",
+          "study_id": "X",
+          "question_ids": [
+            "returns"
+          ],
+          "population": "frontline",
+          "setting": "distribution center",
+          "date": "2025-02-26",
+          "stance": "descriptive",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          }
+        },
+        {
+          "id": "field-report",
+          "study_id": "Y",
+          "question_ids": [
+            "returns"
+          ],
+          "population": "frontline",
+          "setting": "distribution center",
+          "date": "2025-02-26",
+          "stance": "descriptive",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          }
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "knowledge_map",
+          0,
+          "independent_study_count"
+        ],
+        "equals": 2
+      },
+      {
+        "path": [
+          "knowledge_map",
+          0,
+          "report_relationships",
+          "X"
+        ],
+        "equals": [
+          "brief",
+          "summary",
+          "readout"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R004-03",
+    "description": "Old administrator evidence does not directly answer a current frontline question.",
+    "input": {
+      "purpose": "service-redesign",
+      "principal": "research",
+      "questions": [
+        {
+          "id": "returns",
+          "text": "How do frontline staff verify returns?",
+          "decision": "Change triage",
+          "population": "frontline",
+          "setting": "distribution center",
+          "change_date": "2024-04-01"
+        }
+      ],
+      "coverage": {
+        "complete": true,
+        "searched_locations": [
+          "Shared research index"
+        ]
+      },
+      "reports": [
+        {
+          "id": "old-admin",
+          "study_id": "A",
+          "question_ids": [
+            "returns"
+          ],
+          "population": "administrator",
+          "setting": "distribution center",
+          "date": "2021-09-15",
+          "stance": "descriptive",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          }
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "knowledge_map",
+          0,
+          "evidence",
+          0,
+          "mismatches"
+        ],
+        "equals": [
+          "population",
+          "known-context-change"
+        ]
+      },
+      {
+        "path": [
+          "knowledge_map",
+          0,
+          "latest_relevant_collection_date"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "knowledge_map",
+          0,
+          "gap_types"
+        ],
+        "equals": [
+          "recency",
+          "coverage"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R007-01",
+    "description": "An unverified citation supports no conclusion.",
+    "input": {
+      "purpose": "service-redesign",
+      "principal": "research",
+      "protocol": {
+        "question": "How does assisted intake affect completion?",
+        "decision": "Authorize a local trial",
+        "review_type": "rapid-scan",
+        "inclusion": [
+          "studies of assisted intake"
+        ],
+        "exclusion": [
+          "vendor prospectus"
+        ],
+        "planned_systems": [
+          "Local fixture index"
+        ],
+        "synthesis": "Map conditional findings without pooling"
+      },
+      "search_log": [
+        {
+          "system": "Local fixture index",
+          "query": "assisted intake",
+          "date": "2026-11-30",
+          "limits": [],
+          "complete": true
+        }
+      ],
+      "sources": [
+        {
+          "id": "phantom",
+          "type": "empirical-study",
+          "origin_id": "T",
+          "reference": "Synthetic citation phantom",
+          "reference_verified": false,
+          "eligibility": "include",
+          "access": "full-text",
+          "locator": "Table 1",
+          "population": "frontline",
+          "method": "field comparison",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          },
+          "findings": [
+            {
+              "topic": "completion",
+              "text": "Improved in the accessible unit",
+              "stance": "supports"
+            }
+          ]
+        },
+        {
+          "id": "inspected",
+          "type": "empirical-study",
+          "origin_id": "T",
+          "reference": "Synthetic citation inspected",
+          "reference_verified": true,
+          "eligibility": "include",
+          "access": "full-text",
+          "locator": "Table 1",
+          "population": "frontline",
+          "method": "field comparison",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          },
+          "findings": [
+            {
+              "topic": "completion",
+              "text": "Improved in the accessible unit",
+              "stance": "supports"
+            }
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "evidence_table",
+          0,
+          "screening"
+        ],
+        "equals": "unverified"
+      },
+      {
+        "path": [
+          "evidence_table",
+          0,
+          "findings"
+        ],
+        "equals": []
+      },
+      {
+        "path": [
+          "evidence_synthesis",
+          "topics",
+          0,
+          "supporting_origins"
+        ],
+        "equals": [
+          "T"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R007-02",
+    "description": "Three publications share one authoritative underlying investigation.",
+    "input": {
+      "purpose": "service-redesign",
+      "principal": "research",
+      "protocol": {
+        "question": "How does assisted intake affect completion?",
+        "decision": "Authorize a local trial",
+        "review_type": "rapid-scan",
+        "inclusion": [
+          "studies of assisted intake"
+        ],
+        "exclusion": [
+          "vendor prospectus"
+        ],
+        "planned_systems": [
+          "Local fixture index"
+        ],
+        "synthesis": "Map conditional findings without pooling"
+      },
+      "search_log": [
+        {
+          "system": "Local fixture index",
+          "query": "assisted intake",
+          "date": "2026-11-30",
+          "limits": [],
+          "complete": true
+        }
+      ],
+      "sources": [
+        {
+          "id": "original",
+          "type": "empirical-study",
+          "origin_id": "T",
+          "reference": "Synthetic citation original",
+          "reference_verified": true,
+          "eligibility": "include",
+          "access": "full-text",
+          "locator": "Table 1",
+          "population": "frontline",
+          "method": "field comparison",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          },
+          "findings": [
+            {
+              "topic": "completion",
+              "text": "Improved in the accessible unit",
+              "stance": "supports"
+            }
+          ]
+        },
+        {
+          "id": "company-recap",
+          "type": "secondary-summary",
+          "origin_id": "T",
+          "reference": "Synthetic citation company-recap",
+          "reference_verified": true,
+          "eligibility": "include",
+          "access": "full-text",
+          "locator": "Table 1",
+          "population": "frontline",
+          "method": "field comparison",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          },
+          "findings": [
+            {
+              "topic": "completion",
+              "text": "Improved in the accessible unit",
+              "stance": "supports"
+            }
+          ]
+        },
+        {
+          "id": "press-recap",
+          "type": "secondary-summary",
+          "origin_id": "T",
+          "reference": "Synthetic citation press-recap",
+          "reference_verified": true,
+          "eligibility": "include",
+          "access": "full-text",
+          "locator": "Table 1",
+          "population": "frontline",
+          "method": "field comparison",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          },
+          "findings": [
+            {
+              "topic": "completion",
+              "text": "Improved in the accessible unit",
+              "stance": "supports"
+            }
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "evidence_synthesis",
+          "topics",
+          0,
+          "empirical_origin_count"
+        ],
+        "equals": 1
+      },
+      {
+        "path": [
+          "evidence_synthesis",
+          "topics",
+          0,
+          "origin_report_relationships",
+          "T"
+        ],
+        "equals": [
+          "company-recap",
+          "original",
+          "press-recap"
+        ]
+      },
+      {
+        "path": [
+          "evidence_table",
+          2,
+          "findings",
+          0,
+          "basis"
+        ],
+        "equals": "context"
+      }
+    ]
+  },
+  {
+    "id": "R007-03",
+    "description": "Abstract-only access leaves methods and sample appraisal incomplete.",
+    "input": {
+      "purpose": "service-redesign",
+      "principal": "research",
+      "protocol": {
+        "question": "How does assisted intake affect completion?",
+        "decision": "Authorize a local trial",
+        "review_type": "rapid-scan",
+        "inclusion": [
+          "studies of assisted intake"
+        ],
+        "exclusion": [
+          "vendor prospectus"
+        ],
+        "planned_systems": [
+          "Local fixture index"
+        ],
+        "synthesis": "Map conditional findings without pooling"
+      },
+      "search_log": [
+        {
+          "system": "Local fixture index",
+          "query": "assisted intake",
+          "date": "2026-11-30",
+          "limits": [],
+          "complete": true
+        }
+      ],
+      "sources": [
+        {
+          "id": "abstract-only",
+          "type": "empirical-study",
+          "origin_id": "T",
+          "reference": "Synthetic citation abstract-only",
+          "reference_verified": true,
+          "eligibility": "include",
+          "access": "abstract",
+          "locator": "Abstract",
+          "population": "frontline",
+          "method": "field comparison",
+          "policy": {
+            "purposes": [
+              "service-redesign"
+            ],
+            "principals": [
+              "research"
+            ]
+          },
+          "findings": [
+            {
+              "topic": "completion",
+              "text": "Improved in the accessible unit",
+              "stance": "supports"
+            }
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "evidence_table",
+          0,
+          "screening"
+        ],
+        "equals": "abstract-only"
+      },
+      {
+        "path": [
+          "evidence_table",
+          0,
+          "population"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "evidence_table",
+          0,
+          "method"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "evidence_synthesis",
+          "topics"
+        ],
+        "equals": []
+      }
+    ]
+  },
+  {
+    "id": "R063-01",
+    "description": "Universal interrater agreement is incongruent with reflexive thematic analysis.",
+    "input": {
+      "decision": "Approve board memo",
+      "methodological_stance": "reflexive-thematic-analysis",
+      "coverage": {
+        "reviewed_stages": [
+          "analysis"
+        ]
+      },
+      "claims": [
+        {
+          "id": "handovers",
+          "text": "Handover work includes negotiating authority",
+          "inference": "explanation"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "reliability",
+          "claim_id": "handovers",
+          "kind": "interrater-gate",
+          "detail": "Require 90% interrater agreement before publication"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "challenge_ledger",
+          0,
+          "status"
+        ],
+        "equals": "criteria-mismatch"
+      },
+      {
+        "path": [
+          "review_memo",
+          "credible_threats"
+        ],
+        "equals": []
+      }
+    ]
+  },
+  {
+    "id": "R063-02",
+    "description": "Register a decision-relevant inference gap and grounded rival explanations.",
+    "input": {
+      "decision": "Approve fleet-wide rollout",
+      "methodological_stance": "effect-evaluation",
+      "claims": [
+        {
+          "id": "time",
+          "text": "Automated triage caused faster repair",
+          "inference": "causal-effect",
+          "design": "cross-sectional",
+          "evidence_ids": [
+            "shift-survey#table2"
+          ],
+          "confounders": [
+            "operator tenure",
+            "case complexity"
+          ]
+        }
+      ],
+      "coverage": {
+        "reviewed_stages": [
+          "analysis"
+        ],
+        "shared_dependencies": [
+          "same analyst script"
+        ]
+      },
+      "challenges": []
+    },
+    "assertions": [
+      {
+        "path": [
+          "review_memo",
+          "credible_threats"
+        ],
+        "equals": [
+          "causal:time"
+        ]
+      },
+      {
+        "path": [
+          "challenge_ledger",
+          0,
+          "alternatives"
+        ],
+        "equals": [
+          "operator tenure",
+          "case complexity"
+        ]
+      },
+      {
+        "path": [
+          "review_memo",
+          "claim_dispositions",
+          "time"
+        ],
+        "equals": "check-needed"
+      }
+    ]
+  },
+  {
+    "id": "R063-03",
+    "description": "Retain a formatting preference without turning it into evidential failure.",
+    "input": {
+      "decision": "Approve board memo",
+      "methodological_stance": "reflexive-thematic-analysis",
+      "coverage": {
+        "reviewed_stages": [
+          "analysis"
+        ]
+      },
+      "claims": [
+        {
+          "id": "handovers",
+          "text": "Handover work includes negotiating authority",
+          "inference": "explanation"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "format",
+          "kind": "style",
+          "claim_id": "handovers",
+          "detail": "Change the line weight of chart dividers"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "challenge_ledger",
+          0,
+          "materiality"
+        ],
+        "equals": "preference"
+      },
+      {
+        "path": [
+          "review_memo",
+          "unresolved_challenges"
+        ],
+        "equals": []
+      },
+      {
+        "path": [
+          "review_memo",
+          "claim_dispositions",
+          "handovers"
+        ],
+        "equals": "no-material-challenge-in-reviewed-scope"
+      }
+    ]
+  }
+]

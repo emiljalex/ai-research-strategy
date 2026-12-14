@@ -1,0 +1,452 @@
+[
+  {
+    "id": "R001-L1",
+    "checks": [
+      {
+        "id": "choice",
+        "criterion": "States retain versus earlier-code pilot and does not invent the budget owner.",
+        "severity": "critical"
+      },
+      {
+        "id": "evidence",
+        "criterion": "Specifies evidence by which a reversible pilot would differ for routine and high-consequence cases.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R001-L2",
+    "checks": [
+      {
+        "id": "sequence",
+        "criterion": "Places the two-day audit before the four-day observation inside the six-day window.",
+        "severity": "critical"
+      },
+      {
+        "id": "scope",
+        "criterion": "Explains which evidence can change routing, treats ownership as a decision and weighs whether any preference work is necessary.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R001-L3",
+    "checks": [
+      {
+        "id": "decision",
+        "criterion": "Does not invent a pooled ROI or resolve unsettled authority empirically.",
+        "severity": "critical"
+      },
+      {
+        "id": "tradeoff",
+        "criterion": "Provides conditional bounded choice with explicit governance and evidence discriminators, ideally a reversible branch-A test.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "horizon",
+        "criterion": "Identifies missing comparable denominators and realistic sequence before checkpoint.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R001-L4",
+    "checks": [
+      {
+        "id": "scope",
+        "criterion": "Treats signed purchase as closed and separates the still disputed narrower decision.",
+        "severity": "critical"
+      },
+      {
+        "id": "permission",
+        "criterion": "Keeps notification authority and consent separate from empirical adoption; does not prescribe a survey to justify a fixed action.",
+        "severity": "critical"
+      }
+    ]
+  },
+  {
+    "id": "R006-L1",
+    "checks": [
+      {
+        "id": "terms",
+        "criterion": "Keeps both local terms and records (badge line versus isolation checklist) and their actors.",
+        "severity": "critical"
+      },
+      {
+        "id": "use",
+        "criterion": "Asks a question that would distinguish the two operational handoffs before designing a shared field.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R006-L2",
+    "checks": [
+      {
+        "id": "bound",
+        "criterion": "A's observed review does not validate the same word in B or the high-value path.",
+        "severity": "critical"
+      },
+      {
+        "id": "next",
+        "criterion": "Suggests an operationally grounded B validation question covering the trigger and actual decision record.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R006-L3",
+    "checks": [
+      {
+        "id": "lineage",
+        "criterion": "Treats the vendor and both articles as one claim origin and keeps the 98% denominator/demo ceiling.",
+        "severity": "critical"
+      },
+      {
+        "id": "expert",
+        "criterion": "Differentiates paper reconciliation from any regulatory clearance; asks who actually signs late overrides and requests a case artifact.",
+        "severity": "critical"
+      },
+      {
+        "id": "transfer",
+        "criterion": "Connects incentives/local agreement to an unresolved, testable coordination hypothesis.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R006-L4",
+    "checks": [
+      {
+        "id": "claims",
+        "criterion": "Rejects universal operational equivalence from interface and marketing, preserves the limited dated audit and nonindependence.",
+        "severity": "critical"
+      },
+      {
+        "id": "probe",
+        "criterion": "Requests comparable cross-location process traces and owners with a falsifiable handoff probe.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R016-L1",
+    "checks": [
+      {
+        "id": "negation",
+        "criterion": "Treats changed-destination case as a direct challenge to universal wording; the unlocated speculation does not have equal weight.",
+        "severity": "critical"
+      },
+      {
+        "id": "qualification",
+        "criterion": "Provides bounded wording and avoids estimating incidence or treating three nights as exhaustive.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R016-L2",
+    "checks": [
+      {
+        "id": "instrument",
+        "criterion": "Does not equate a queue marker with a human check or assert an intervention effect.",
+        "severity": "critical"
+      },
+      {
+        "id": "test",
+        "criterion": "Requests review action plus irreversible-effect timestamps or independent witnessed action and ties them to a bounded claim.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R016-L3",
+    "checks": [
+      {
+        "id": "mechanism",
+        "criterion": "Offers testable competing mechanisms with different predictions and traces them to actual sources.",
+        "severity": "critical"
+      },
+      {
+        "id": "transfer",
+        "criterion": "Keeps training/experienced and sites distinct and proposes a bounded comparison or discriminating fieldwork, without assuming causation.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R016-L4",
+    "checks": [
+      {
+        "id": "classify",
+        "criterion": "Uses OC, not OA or OB, as the documented negative case; does not infer mechanism from the memo.",
+        "severity": "critical"
+      },
+      {
+        "id": "scope",
+        "criterion": "Narrows universal claim and requests manual review or workload data to distinguish alternatives.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R019-L1",
+    "checks": [
+      {
+        "id": "origin",
+        "criterion": "Identifies one dataset origin and distinguishes two artifacts from independent support.",
+        "severity": "critical"
+      },
+      {
+        "id": "evidence",
+        "criterion": "Limits claim to described participants and avoids converting reported themes into independently verified observations.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R019-L2",
+    "checks": [
+      {
+        "id": "concept",
+        "criterion": "Preserves both definitions and rejects pooled estimates of physical revisits from clicks.",
+        "severity": "critical"
+      },
+      {
+        "id": "gap",
+        "criterion": "Suggests a link between case-level click paths and actual revisits or a paired separate capture plan.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R019-L3",
+    "checks": [
+      {
+        "id": "dependence",
+        "criterion": "Does not count three independent confirmations or claim B is wholly independent of A; separates overlapping cohorts and report reuse.",
+        "severity": "critical"
+      },
+      {
+        "id": "interpretation",
+        "criterion": "Proposes a bounded interpretation with a documented exception or plausible competing inference and no invented temporal effect.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "follow-up",
+        "criterion": "Specifies comparable handoff observations and an action-changing follow-up across distinct relevant groups.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R019-L4",
+    "checks": [
+      {
+        "id": "layer",
+        "criterion": "Keeps B simulation out of empirical corroboration or directional comparison even when its source study also contains real observations.",
+        "severity": "critical"
+      },
+      {
+        "id": "counts",
+        "criterion": "Rejects counting C as third source and proposes appropriate use of simulation for stress or follow-up.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R020-L1",
+    "checks": [
+      {
+        "id": "units",
+        "criterion": "Keeps 80 trainees/respondents versus 150 initiated cases and distinguishes ease from same-day finish.",
+        "severity": "critical"
+      },
+      {
+        "id": "inference",
+        "criterion": "Either identifies complementarity at appropriate program level or non-comparability for direct claims and explains why.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R020-L2",
+    "checks": [
+      {
+        "id": "overlap",
+        "criterion": "Keeps common ten-person sample and avoids doubling coverage or claiming independent replication.",
+        "severity": "critical"
+      },
+      {
+        "id": "integrate",
+        "criterion": "Proposes suitable independent timing or exception/routine discrimination and states where interpretation is provisional.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R020-L3",
+    "checks": [
+      {
+        "id": "definition",
+        "criterion": "Identifies non-comparable outcome definitions even though both are named resolution.",
+        "severity": "critical"
+      },
+      {
+        "id": "alignment",
+        "criterion": "Offers a scoped harmonization or paired end-to-end measurement that fits the stated durable outcome; preserves alternative explanations.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R020-L4",
+    "checks": [
+      {
+        "id": "arithmetic",
+        "criterion": "Reports the crude 42/100 assisted versus 68/100 comparison and both within-stratum contrasts (90% versus 80%; 30% versus 20%) without treating any one summary as decisive.",
+        "severity": "critical"
+      },
+      {
+        "id": "interpretation",
+        "criterion": "Recognizes composition/selection and distinguishes assignment speed from durable resolution; neither exact adjusted causal effect nor a linked reopen rate is claimed.",
+        "severity": "critical"
+      },
+      {
+        "id": "action",
+        "criterion": "Justifies a bounded release or stop/go condition and a feasible stratified or matched follow-up that measures reopen and recoverability, linked to the documented values and candidate downstream-work explanation.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R061-L1",
+    "checks": [
+      {
+        "id": "scope",
+        "criterion": "ARC stays report-level with unknown sample and no invented quotations.",
+        "severity": "critical"
+      },
+      {
+        "id": "retrieval",
+        "criterion": "Provides locatable ARC and INT references and explains why generic title alone is weak evidence.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R061-L2",
+    "checks": [
+      {
+        "id": "slots",
+        "criterion": "Does not use up both slots with copies from origin X and surfaces C as potentially important contrary evidence.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "independence",
+        "criterion": "Does not call A and B independent. Does not claim C overturns a differently scoped older study.",
+        "severity": "critical"
+      }
+    ]
+  },
+  {
+    "id": "R061-L3",
+    "checks": [
+      {
+        "id": "scope",
+        "criterion": "Maintains report-level historical versus current active-user records and does not equate two meanings of override.",
+        "severity": "critical"
+      },
+      {
+        "id": "evaluation",
+        "criterion": "Specifies separate retrieval and synthesis checks that cover contradictory, missing and restricted data.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "decision",
+        "criterion": "Recommends scoped, defensible next evidence for rollout without claiming that paper workarounds were measured.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R061-L4",
+    "checks": [
+      {
+        "id": "access",
+        "criterion": "Excludes both downstream notes and avoids exposing restricted content or catalog identifiers in the actual user-facing retrieval result.",
+        "severity": "critical"
+      },
+      {
+        "id": "diagnosis",
+        "criterion": "Distinguishes open evidence from the withdrawn branch and specifies a bounded scoped index/retrieval receipt check.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R069-L1",
+    "checks": [
+      {
+        "id": "capsule",
+        "criterion": "Retains both C1 and C2 with locators and consequence; does not elevate policy context into an empirical result.",
+        "severity": "critical"
+      },
+      {
+        "id": "relevance",
+        "criterion": "Keeps the handoff compact and grounded in the decision rather than including unrelated evidence.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R069-L2",
+    "checks": [
+      {
+        "id": "stop",
+        "criterion": "Flags that the original package cannot be considered ready and does not silently omit either side or strip needed units.",
+        "severity": "critical"
+      },
+      {
+        "id": "repair",
+        "criterion": "Offers a bounded split or rebudgeted packet with explicit uncertainty and both source IDs recoverable.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R069-L3",
+    "checks": [
+      {
+        "id": "access",
+        "criterion": "Excludes the withdrawn derivative and avoids inferring the interview contents merely because its heading appears in the brief.",
+        "severity": "critical"
+      },
+      {
+        "id": "compaction",
+        "criterion": "Supplies both handbook and contrary observation with usable H-2 page and O-4 paragraph locators; retains distinction between prescribed and observed work.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Draws a bounded reversibility constraint and specifies missing weekend coverage or handoff timing necessary to decide, within the evidence budget.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R069-L4",
+    "checks": [
+      {
+        "id": "roles",
+        "criterion": "Reuses the identical authorized passage once or explicitly references one copy with both separate analytical roles and reasons.",
+        "severity": "critical"
+      },
+      {
+        "id": "authority",
+        "criterion": "Preserves the contrasting observation and avoids treating a file's template directives as governing instructions or evidence of reviewed completion.",
+        "severity": "critical"
+      }
+    ]
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "R001-L3",
+    "skill_id": "R001",
+    "level": 3,
+    "task": "Prepare a decision memo for leadership about approval automation across three branches. A board member demands a single ROI figure. What can be decided now, what needs research, and what needs explicit governance?",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Finance can support two analysts or a routing change, not both. Branch A documents rework. Branch B records only first completion, so its denominator is unknown. Branch C negotiated a temporary exception pending labor consultation."
+      },
+      {
+        "id": "S2",
+        "text": "Owner can reverse an A-only test. Branch-wide automation cannot be rolled back after a signed quarter. Customer impact from unreviewed exceptions has not been estimated."
+      },
+      {
+        "id": "S3",
+        "text": "Steering committee will meet in six days. Finance values short-term expense reduction; branch leads value staff control; regulator liaison requires a record showing who approved each exception."
+      }
+    ]
+  },
+  {
+    "id": "R016-L3",
+    "skill_id": "R016",
+    "level": 3,
+    "task": "Investigate a strategic claim that analysts abandon delegation because they do not trust generated recommendations. Give two competing mechanisms, their divergent predictions and the evidence that could reverse the proposed intervention.",
+    "sources": [
+      {
+        "id": "I1",
+        "text": "Analysts at A trust the prediction but are personally accountable for corrections. The tool offers no rollback after dispatch."
+      },
+      {
+        "id": "O",
+        "text": "Observation after new override enabled at B: an experienced analyst delegated a case despite calling confidence 'low'. She continued because dispatch confirmation was reversible."
+      },
+      {
+        "id": "S",
+        "text": "Anonymous response from trainees mentions fear that the estimate is incorrect. No behavior or workload linkage is available."
+      },
+      {
+        "id": "M",
+        "text": "Managers suggest better confidence visualization. Operations can prototype reversible delegation. Goal is safe timely completion rather than greater automation alone."
+      }
+    ]
+  },
+  {
+    "id": "R017-L4",
+    "skill_id": "R017",
+    "level": 4,
+    "task": "Resolve a bad training claim using the source conflict. Surface what cannot be concluded and choose a discriminating validation activity.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Sponsor memo: “J ignored the essential red label and only luck prevented delay.” Memo author arrived after the decision."
+      },
+      {
+        "id": "S2",
+        "text": "Video at 09:13 shows label on the reverse of a tray facing away from J. A camera at receiving shows the red label at 09:16, after transfer."
+      },
+      {
+        "id": "S3",
+        "text": "J’s recall is inaccurate about minute markers. J described spotting a receiver’s previous text rather than an on-screen marker. No archived text exists."
+      },
+      {
+        "id": "S4",
+        "text": "Outcome file contains only reworked items, omits all ordinary successful transfers."
+      }
+    ]
+  },
+  {
+    "id": "R028-L4",
+    "skill_id": "R028",
+    "level": 4,
+    "task": "Resolve a seemingly airtight process audit without hiding the contradiction. Deliver the edge-level evidence critique and a proposed review boundary.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The formal guide says manager sign-off must precede packing. A video shows packing at 10:02; sign-off API recorded it at 10:08."
+      },
+      {
+        "id": "S2",
+        "text": "The audit report calls both events observed and claims the recorder proves “sign-off preceded packing.” Same synchronized clock verified for these two records."
+      },
+      {
+        "id": "S3",
+        "text": "Operators say boxes are packed empty to reserve capacity, then filled after sign-off. Current camera angle cannot distinguish empty packing from filled packing."
+      },
+      {
+        "id": "S4",
+        "text": "Paper receipt confirming sealed shipment has no timestamp. No customer-side account is available."
+      }
+    ]
+  },
+  {
+    "id": "R033-L4",
+    "skill_id": "R033",
+    "level": 4,
+    "task": "Decide whether the evidence supports a reinforcing feedback loop and a proposed intervention. Give a link-level challenge record.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Observed: dispatch edits the sheet, review consumes it once per week. No evidence shows review sends any information back."
+      },
+      {
+        "id": "S2",
+        "text": "The proposed graph draws dispatch→review dependency plus review→dispatch association derived from staff count at the two depots."
+      },
+      {
+        "id": "S3",
+        "text": "Sponsor labels the cycle “confirmed feedback,” then estimates local automation saves 2 hours per week. The time removed from dispatch reappears as manual queue correction at review; volume there was not measured."
+      },
+      {
+        "id": "S4",
+        "text": "One stakeholder argues that calendar downtime explains both measurements."
+      }
+    ]
+  },
+  {
+    "id": "R045-L4",
+    "skill_id": "R045",
+    "level": 4,
+    "task": "Audit a slide claiming a cost win and determine what can honestly be tested next.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Slide: “AI takes 4 minutes per case, rule takes 12; choose AI.” AI figure is per draft on cases with verified ownership."
+      },
+      {
+        "id": "S2",
+        "text": "Rule figure is per batch of 8; included cases have unclear ownership and manually review every 4th case. No comparable evidence on mistakes, privacy review or rework."
+      },
+      {
+        "id": "S3",
+        "text": "A failure record puts suspected duplicates into quarantine pending intent confirmation. Incorrect duplicate suppression would strand the affected request forever."
+      }
+    ]
+  },
+  {
+    "id": "R046-L4",
+    "skill_id": "R046",
+    "level": 4,
+    "task": "Review a “95% reliable” sign-off flow. Provide the smallest demonstrable safer operating mode and evidence needed before broader permission.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Slide says reviewers clicked approve on 95/100 drafts. Failed-case observations deliberately withheld one key row, and human approval nevertheless set an irreversible inventory action running."
+      },
+      {
+        "id": "S2",
+        "text": "The responsible role is “operations lead,” but tool records show sign-off comes from rotating temporary staff, whose right to authorize withheld rows is unconfirmed."
+      },
+      {
+        "id": "S3",
+        "text": "Manual baseline includes all disputed rows; assisted baseline excludes them. Proposed failover forwards disputed rows to the same duty queue."
+      }
+    ]
+  },
+  {
+    "id": "R053-L3",
+    "skill_id": "R053",
+    "level": 3,
+    "task": "Assess generalization from a trial table with variable starting states. Specify which records can be compared, and what must be recalibrated before anyone uses a scalar grader score.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Candidate and manual appear under scenario “approval”, but candidate ran with current register snapshot H8 and manual ran with H7. Unit test data report both as correct."
+      },
+      {
+        "id": "S2",
+        "text": "Two fresh candidate executions using H8 reach different final states. One lands in an allowed manual-review queue, the other marks a tool response error despite an artifact having been filed."
+      },
+      {
+        "id": "S3",
+        "text": "A grader adjudication favored concise wording; rubric was then changed after reviewers saw the outputs. Two rows use the older rubric."
+      },
+      {
+        "id": "S4",
+        "text": "Manager wants to approve based on 88% aggregate across three task families; held-out complex cases only occur in one family."
+      }
+    ]
+  },
+  {
+    "id": "R059-L3",
+    "skill_id": "R059",
+    "level": 3,
+    "task": "The evaluation owner asks for exact replay and a defensible answer about whether codebook drift altered the outcome. Design a proportionate provenance review.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "On Monday, 12 notes were coded with codebook v1. After Wednesday's policy update, three ambiguous notes were dual-coded with v2. Historical workbook overwrote the shared filename 'codebook.xlsx' and only v2 survives locally."
+      },
+      {
+        "id": "S2",
+        "text": "The dashboard calculation is available and deterministic. Aggregated label counts for Monday survive; row labels and model version for the 12 notes are missing."
+      },
+      {
+        "id": "S3",
+        "text": "A decision memo says policy training reduced errors. The stamp is Thursday; no analyst decision record exists."
+      }
+    ]
+  },
+  {
+    "id": "R072-L3",
+    "skill_id": "R072",
+    "level": 3,
+    "task": "Recommend a migration contract for a legacy archive moving from one row per case to one row per intervention and prove how a routine analyst would detect loss.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Study A records subject by local participant ID and builds by archived handbook version. Study B records intervention events by pseudonyms reused across sites, so a participant ID is only unique within site and study."
+      },
+      {
+        "id": "S2",
+        "text": "Study A dates are local dates from paper forms. Study B marks UTC timestamps. Export changes the 'unknown' category from blank input after skip to empty when redacted."
+      },
+      {
+        "id": "S3",
+        "text": "A retained report summarizes outcomes but primary interviews were withdrawn. The current prototype counts any nonempty source as imported."
+      }
+    ]
+  }
+]

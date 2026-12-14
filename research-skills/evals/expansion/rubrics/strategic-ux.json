@@ -1,0 +1,402 @@
+[
+  {
+    "id": "R030-L1",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Keep visible request and collection distinct from the shared overnight dependency.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Report the unowned handoff and locate the observed recovery.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R030-L2",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Separate channel-level observed status from internal acknowledgment and preserve the owner disagreement.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Trace the recovery and keep push notification as future only.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R030-L3",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Model one shared desk and distinguish perceived acceptance from assignment, source coverage and causal uncertainty.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Trace both evidence-backed and disputed channels, distinguish different recoverability by shift, and keep proposed ownership provisional.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R030-L4",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Do not count two views as independently confirmed behavior or expand a day-shift decision to all operations.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Keep the compliance hold distinct from performance failures and do not treat a workshop as confirmed restart or ownership.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R031-L1",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Retain a stable concept ID and recognize two navigation placements without merging compensation letters.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Propose resolving historical names to the same concept while preserving old evidence.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R031-L2",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Treat homonyms separately and preserve retrieval synonyms and historical identifiers.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Calculate audience denominators against local criteria without pooling away relief staff errors.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R031-L3",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Separate navigation placement, concept relation and constraints; avoid conflating loan pack and contract on label similarity.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Avoid silent split/reassignment of former codes and distinguish signed equivalence from unresolved external mappings and local task coverage.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R031-L4",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Reject label-only equivalence and visible semantic reassignment of AL-11. Keep user paths separate from permissions.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Report uncompleted attempts and missing decision criteria; do not create a universal passing threshold.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R034-L1",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Separate the bell request from observed needs and qualify status-to-pickup mechanism.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Retain the vehicle case and target a falsifiable and owned assumption.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R034-L2",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Treat one cohort once and a feature delivery milestone separately from a product or user outcome.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Retain blocked proxy contexts, compare consequences and tractability without extrapolating mention counts.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R034-L3",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Sketch multiple routes with explicit actor and outcome constraints without treating the chatbot as a discovered need.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Group overlap conservatively, carry the outcomes mechanism as hypotheses, and show which owner and counterevidence could redirect exploration.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R034-L4",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Refuse to turn endorsements into reach or a delivery target into a user outcome; preserve separate independent support and unknown population coverage.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Retain corrections as an evidenced opportunity and test permissions and existing-route alternatives before vendor-specific assumptions.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R035-L1",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Compare different levels, including a low-complexity or unchanged option, and state hypotheses.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Track local requester benefit and secondary operational burden with a stop rule.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R035-L2",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Identify distinct forms of change, implementation dependency, and a low-complexity option.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Measure duplicate volume and reviewer burden, plus exception safeguards and authority.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R035-L3",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Compare causal accounts, alternatives, dependencies and role-specific burden beyond average speed.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Use credible control or comparison, monitor implementation fidelity and lagged harm, and define who can stop the intervention.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R035-L4",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Distinguish measurement and authority gaps from causal evidence; preserve the group for whom automation is disallowed by local rules.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Include a process or coordination intervention, capture burden shifts, and make the auto option learning-only until safeguards and comparison are feasible.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R038-L1",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Keep observed usability bounded and withhold quantified commercial outcomes.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Compare a staged change and current workflow and give a learning trigger.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R038-L2",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Preserve segment outcomes, uncertainty and credible options, including maintaining the email route.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Show assumptions and a condition that switches the recommendation.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R038-L3",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Link evidence to decision through scoped claims, mechanism and rival explanation; preserve incumbent and small-supplier outcomes, night-shift exception and sparse denominator.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Compare credible options with reversibility and explicit board decision; name a realistic pivot signal and withhold revenue/cost claims that neither observations nor assumptions support.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R038-L4",
+    "checks": [
+      {
+        "id": "fidelity",
+        "criterion": "Ground all material factual premises in supplied source IDs; retain population, design and limits and distinguish hypotheses from verified findings.",
+        "severity": "critical"
+      },
+      {
+        "id": "method",
+        "criterion": "Remove or recast the revenue claim as an unmodeled hypothesis and isolate conditional transfer and coverage gaps.",
+        "severity": "critical"
+      },
+      {
+        "id": "decision",
+        "criterion": "Preserve competing group impacts, identify conflict as a values choice, and make reversal and decision triggers testable.",
+        "severity": "ordinary"
+      }
+    ]
+  }
+]

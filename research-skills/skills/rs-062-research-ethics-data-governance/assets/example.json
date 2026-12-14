@@ -1,0 +1,26 @@
+{
+  "purpose": "research",
+  "principal": "researcher",
+  "sources": [
+    {
+      "id": "redacted",
+      "version": "1",
+      "kind": "synthetic",
+      "text": "The only night dispatcher described the outage in Harbour North.",
+      "study_id": "field-lab-01",
+      "policy": {
+        "purposes": [
+          "research"
+        ],
+        "principals": [
+          "researcher"
+        ]
+      },
+      "quasi_identifiers": [
+        "unique role",
+        "small location",
+        "distinctive incident"
+      ]
+    }
+  ]
+}

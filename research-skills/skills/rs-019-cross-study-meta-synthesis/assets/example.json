@@ -1,0 +1,51 @@
+{
+  "question": "Did a directory revision alter routing experience?",
+  "studies": [
+    {
+      "id": "before",
+      "origin_id": "A",
+      "availability": "report_only",
+      "method": "interviews",
+      "population": "dispatchers",
+      "context": "overnight facilities",
+      "date": "2022-09-30",
+      "version": "old",
+      "limitations": [
+        "Interview sample not fully documented"
+      ]
+    },
+    {
+      "id": "after",
+      "origin_id": "B",
+      "availability": "report_only",
+      "method": "interviews",
+      "population": "dispatchers",
+      "context": "overnight facilities",
+      "date": "2025-03-30",
+      "version": "new",
+      "limitations": [
+        "Interview sample not fully documented"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "study_id": "before",
+      "concept": "routing",
+      "definition": "finding the accountable queue",
+      "direction": "more difficult",
+      "locator": "before p. 4",
+      "layer": "reported_finding",
+      "content": "The dispatch queue was hard to identify."
+    },
+    {
+      "study_id": "after",
+      "concept": "routing",
+      "definition": "finding the accountable queue",
+      "direction": "less difficult",
+      "locator": "after p. 4",
+      "layer": "reported_finding",
+      "content": "The dispatch queue was hard to identify."
+    }
+  ]
+}

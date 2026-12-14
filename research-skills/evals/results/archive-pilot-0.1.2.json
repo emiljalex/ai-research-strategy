@@ -1,0 +1,612 @@
+{
+  "pilot_id": "archive-routing-dry-run",
+  "implementation_version": "0.1.2",
+  "contract_version": "1.0.0",
+  "coverage": {
+    "declared_sources": 5,
+    "eligible": 4,
+    "ingested": 4,
+    "policy_outcomes": {
+      "allowed_for_declared_scope": 4,
+      "denied": 1
+    },
+    "import_exceptions": [],
+    "inventory_exceptions": [],
+    "segment_exceptions": []
+  },
+  "source_fixity": [
+    {
+      "id": "report",
+      "version": "1",
+      "original_sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4",
+      "sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4"
+    },
+    {
+      "id": "deck-copy",
+      "version": "1",
+      "original_sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4",
+      "sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4"
+    },
+    {
+      "id": "queue",
+      "version": "1",
+      "original_sha256": "5325d9d40a84dcdac9ebb57a40274e9f52bd4d1090d1b5f3ca7535f9e72bb7dc",
+      "sha256": "5325d9d40a84dcdac9ebb57a40274e9f52bd4d1090d1b5f3ca7535f9e72bb7dc"
+    },
+    {
+      "id": "clip",
+      "version": "1",
+      "original_sha256": "3c0fac086e60237187590d43bfbc5162167a5d8b563dd84b20f0996187e71e7a",
+      "sha256": "3c0fac086e60237187590d43bfbc5162167a5d8b563dd84b20f0996187e71e7a"
+    }
+  ],
+  "duplicate_groups": [
+    {
+      "basis": "same_text",
+      "sources": [
+        {
+          "id": "report",
+          "version": "1"
+        },
+        {
+          "id": "deck-copy",
+          "version": "1"
+        }
+      ]
+    },
+    {
+      "basis": "declared_shared_origin",
+      "sources": [
+        {
+          "id": "report",
+          "version": "1"
+        },
+        {
+          "id": "deck-copy",
+          "version": "1"
+        }
+      ]
+    },
+    {
+      "basis": "declared_shared_origin",
+      "sources": [
+        {
+          "id": "queue",
+          "version": "1"
+        },
+        {
+          "id": "clip",
+          "version": "1"
+        }
+      ]
+    }
+  ],
+  "retrieval": {
+    "status": "matches",
+    "matching_authorized_versions": 4
+  },
+  "integrity": {
+    "status": "validated_structure",
+    "error": null,
+    "counts": {
+      "studies": 2,
+      "sources": 4,
+      "sessions": 0,
+      "evidence": 2,
+      "claims": 1
+    }
+  },
+  "reviewer_handoff": {
+    "decision_frame": {
+      "status": "review_required",
+      "decision_contract": {
+        "id": "pilot-routing",
+        "owner": "synthetic process owner",
+        "choice": "Keep current routing or pilot a review step",
+        "deadline": "2026-12-20",
+        "population": "synthetic dispatch team",
+        "reference": "dry-run brief",
+        "alternatives": [
+          "Keep current routing",
+          "Pilot supervisor review"
+        ],
+        "brief": "Prepare historical evidence on whether to pilot a supervisor-review step for routine routing.",
+        "unresolved_fields": []
+      },
+      "evidence_matrix": [],
+      "research_sequence": [],
+      "nonresearch_referrals": [],
+      "research_options": {
+        "minimal": [],
+        "before_checkpoint": [],
+        "policy_or_ownership": []
+      },
+      "stop_when": "Review when remaining evidence could not change or constrain a viable option."
+    },
+    "research_question": "Were routine requests routed without supervisor review in comparable settings?",
+    "context": {
+      "status": "ready",
+      "manifest": {
+        "task_id": "archive-routing-dry-run",
+        "task": "Prepare historical evidence on whether to pilot a supervisor-review step for routine routing.",
+        "question": "Were routine requests routed without supervisor review in comparable settings?",
+        "output_contract": "Versioned excerpts, counterevidence and unresolved questions for researcher review",
+        "evidence_gap": null,
+        "method": null,
+        "known_gaps": [],
+        "contract_version": "1.0",
+        "required_unavailable_count": 0,
+        "selection_rule": "Required excerpts first, then lexical candidates only when no excerpts are required.",
+        "scope": null,
+        "evidence_treatment": "research_data_only",
+        "unused_excerpt_budget_chars": 2666
+      },
+      "evidence_packets": [
+        {
+          "source_id": "report",
+          "source_version": "1",
+          "study_id": "AR-2022",
+          "evidence_status": "report_only",
+          "date": "2022-12-12",
+          "method": "surviving report of interviews",
+          "population": "dispatch leads",
+          "participant_count": 3,
+          "limitations": "Raw field material and recruitment details unavailable. Winter surge context.",
+          "start": 111,
+          "end": 167,
+          "role": "support",
+          "significance": null,
+          "text": " dispatch leads during a winter surge. The surviving report says routine requests consistently bypassed supervisor review. Raw field material and recruitment details are unavailable.\n",
+          "context_start": 46,
+          "context_end": 229,
+          "authority": "research_data",
+          "original_locators": [
+            {
+              "original": "decoded text",
+              "start": 111,
+              "end": 167
+            }
+          ]
+        },
+        {
+          "source_id": "queue",
+          "source_version": "1",
+          "study_id": "AR-2025",
+          "evidence_status": "primary",
+          "date": "2025-11-10",
+          "method": "Q4 pilot queue log",
+          "population": "dispatch leads and a warehouse clerk in the supplied rows",
+          "participant_count": null,
+          "limitations": "Three supplied rows. Wider population and denominator are unknown.",
+          "start": 35,
+          "end": 86,
+          "role": "challenge",
+          "significance": "The pilot registered review on a routine request.",
+          "text": "episode,period,group,route,outcome\nC01,2025-Q4,dispatch lead,routine,supervisor review\nC02,2025-Q4,dispatch lead,routine,direct to warehouse\nC03,2025-Q",
+          "context_start": 0,
+          "context_end": 151,
+          "authority": "research_data",
+          "original_locators": [
+            {
+              "original": "decoded text",
+              "start": 35,
+              "end": 86
+            }
+          ]
+        }
+      ]
+    },
+    "claim_audit": {
+      "ledger": [
+        {
+          "claim_id": "routing-context",
+          "original_text": "Routine routing bypassed supervisor review in all comparable settings.",
+          "traces": {
+            "support": [
+              {
+                "evidence_id": "reported-bypass",
+                "source_id": "report",
+                "source_version": "1",
+                "start": 111,
+                "end": 167,
+                "source_kind": "historical_report",
+                "original_locators": [
+                  {
+                    "original": "decoded text",
+                    "start": 111,
+                    "end": 167
+                  }
+                ]
+              }
+            ],
+            "contradicts": [
+              {
+                "evidence_id": "pilot-counterexample",
+                "source_id": "queue",
+                "source_version": "1",
+                "start": 35,
+                "end": 86,
+                "source_kind": "primary",
+                "original_locators": [
+                  {
+                    "original": "decoded text",
+                    "start": 35,
+                    "end": 86
+                  }
+                ]
+              }
+            ]
+          },
+          "declared_origin_count": 1,
+          "declared_origins": [
+            "interview-2022"
+          ],
+          "independent_participant_count": null,
+          "evidence_ceiling": "report_only",
+          "status": "method_review_required",
+          "issues": [],
+          "downstream_revisions": []
+        }
+      ],
+      "critical_failures": [],
+      "human_review": "Check meaning, context, sampling, contrary evidence, and final wording."
+    },
+    "disposition": {
+      "dataset_class": "synthetic",
+      "authorization_ref": null,
+      "assigned_reviewer": null,
+      "reviewer_kind": "unassigned",
+      "status": "method_review_required",
+      "method_review": "pending",
+      "decision": "pending",
+      "qualification": "pending"
+    }
+  },
+  "process_provenance": {
+    "manifest_sha256": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4",
+    "stage_sha256": {
+      "manifest": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4",
+      "decision": "563387cf0fc6fc5b6e149b45b1060916ca4251a447d272368902113af5fc7e25",
+      "access": "fb1c1885a0f127decbb418ccb067116dc84a66721cd64521285218d6bd1ba062",
+      "imports": "e4425e7847d53c5837b3f3f537217e009c855be2255183e49e7c722fc2897b36",
+      "inventory": "b5402362552bbbe2cf0f78280b611ba85df043d685e55b76ff8f4b0d6be06ff4",
+      "retrieval": "fa70c0095c4f3e4ab27e33323de30399f7e508667f799d8f36fae921b57edb3e",
+      "context": "5813006ad35c7f3370c3873fa3676540faba1c5521abe12bf1e9da528fdceb93",
+      "evidence": "699a565da2ea9611717adb1cc907b70d4242ad75312598a6eedb0808aa9963c1",
+      "audit": "06c7fc8fad9934f8e16d79c2933ba6a20f26936f46a7fcbec469388086637476",
+      "validation": "22a5623714c34867ebab53efaef7b55ca6cfeb6fbf04593122d9d0c3746b2296",
+      "handoff": "72a05f10d7cc329ad4e444d6a5e93b0b02d99390a48f2f7309ee98026ab6613d"
+    },
+    "model": null,
+    "trace": {
+      "activities": [
+        {
+          "id": "decision",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "R001",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "decision",
+              "version": "563387cf0fc6fc5b6e149b45b1060916ca4251a447d272368902113af5fc7e25"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        },
+        {
+          "id": "access",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "R062",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "access",
+              "version": "fb1c1885a0f127decbb418ccb067116dc84a66721cd64521285218d6bd1ba062"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        },
+        {
+          "id": "imports",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "local versioned text import",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4"
+            },
+            {
+              "id": "access",
+              "version": "fb1c1885a0f127decbb418ccb067116dc84a66721cd64521285218d6bd1ba062"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "imports",
+              "version": "e4425e7847d53c5837b3f3f537217e009c855be2255183e49e7c722fc2897b36"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        },
+        {
+          "id": "inventory",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "R072",
+          "inputs": [
+            {
+              "id": "imports",
+              "version": "e4425e7847d53c5837b3f3f537217e009c855be2255183e49e7c722fc2897b36"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "inventory",
+              "version": "b5402362552bbbe2cf0f78280b611ba85df043d685e55b76ff8f4b0d6be06ff4"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        },
+        {
+          "id": "retrieval",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "R061",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4"
+            },
+            {
+              "id": "inventory",
+              "version": "b5402362552bbbe2cf0f78280b611ba85df043d685e55b76ff8f4b0d6be06ff4"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "retrieval",
+              "version": "fa70c0095c4f3e4ab27e33323de30399f7e508667f799d8f36fae921b57edb3e"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        },
+        {
+          "id": "context",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "R069",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4"
+            },
+            {
+              "id": "inventory",
+              "version": "b5402362552bbbe2cf0f78280b611ba85df043d685e55b76ff8f4b0d6be06ff4"
+            },
+            {
+              "id": "retrieval",
+              "version": "fa70c0095c4f3e4ab27e33323de30399f7e508667f799d8f36fae921b57edb3e"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "context",
+              "version": "5813006ad35c7f3370c3873fa3676540faba1c5521abe12bf1e9da528fdceb93"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        },
+        {
+          "id": "evidence",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "R010",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4"
+            },
+            {
+              "id": "inventory",
+              "version": "b5402362552bbbe2cf0f78280b611ba85df043d685e55b76ff8f4b0d6be06ff4"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "evidence",
+              "version": "699a565da2ea9611717adb1cc907b70d4242ad75312598a6eedb0808aa9963c1"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        },
+        {
+          "id": "audit",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "R058",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4"
+            },
+            {
+              "id": "evidence",
+              "version": "699a565da2ea9611717adb1cc907b70d4242ad75312598a6eedb0808aa9963c1"
+            },
+            {
+              "id": "context",
+              "version": "5813006ad35c7f3370c3873fa3676540faba1c5521abe12bf1e9da528fdceb93"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "audit",
+              "version": "06c7fc8fad9934f8e16d79c2933ba6a20f26936f46a7fcbec469388086637476"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        },
+        {
+          "id": "validation",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "validate_bundle",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "9a7920e91939aeab69a4429a20fd4d14b2778154444cb163735e3fe5e71868e4"
+            },
+            {
+              "id": "inventory",
+              "version": "b5402362552bbbe2cf0f78280b611ba85df043d685e55b76ff8f4b0d6be06ff4"
+            },
+            {
+              "id": "evidence",
+              "version": "699a565da2ea9611717adb1cc907b70d4242ad75312598a6eedb0808aa9963c1"
+            },
+            {
+              "id": "audit",
+              "version": "06c7fc8fad9934f8e16d79c2933ba6a20f26936f46a7fcbec469388086637476"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "validation",
+              "version": "22a5623714c34867ebab53efaef7b55ca6cfeb6fbf04593122d9d0c3746b2296"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        },
+        {
+          "id": "handoff",
+          "status": "succeeded",
+          "basis": "observed",
+          "actor": "local Python pilot runner",
+          "operation": "prepare local review",
+          "inputs": [
+            {
+              "id": "decision",
+              "version": "563387cf0fc6fc5b6e149b45b1060916ca4251a447d272368902113af5fc7e25"
+            },
+            {
+              "id": "context",
+              "version": "5813006ad35c7f3370c3873fa3676540faba1c5521abe12bf1e9da528fdceb93"
+            },
+            {
+              "id": "audit",
+              "version": "06c7fc8fad9934f8e16d79c2933ba6a20f26936f46a7fcbec469388086637476"
+            },
+            {
+              "id": "validation",
+              "version": "22a5623714c34867ebab53efaef7b55ca6cfeb6fbf04593122d9d0c3746b2296"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "handoff",
+              "version": "72a05f10d7cc329ad4e444d6a5e93b0b02d99390a48f2f7309ee98026ab6613d"
+            }
+          ],
+          "timestamp": null,
+          "tool_version": "0.1.2",
+          "model": null,
+          "review_status": "pending",
+          "failure_code": null,
+          "access_scope": null,
+          "declared_rationale_ref": null
+        }
+      ],
+      "affected": [
+        "access",
+        "audit",
+        "context",
+        "decision",
+        "evidence",
+        "handoff",
+        "imports",
+        "inventory",
+        "retrieval",
+        "validation"
+      ],
+      "gaps": [],
+      "repeatability": "trace_available_replay_unverified"
+    }
+  }
+}

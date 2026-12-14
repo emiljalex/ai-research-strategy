@@ -1,0 +1,150 @@
+{
+  "wave": 7,
+  "version": "0.3.0",
+  "method": "Same five synthetic package inputs through clean Release 0.2.0 and candidate CLI, plus simplified deterministic checks on the same five named handbook cases.",
+  "limits": "The archived release has no implementation for these five skills. Comparator operations are intentionally simple structural controls, not estimates of model performance. Analyst-authored JSON inputs do not validate generative research decisions.",
+  "archive_sha256": "63f373832f41fe1f71f764b30531c1a7b84b12265a3c14a6f802eca60e703a82",
+  "examples": [
+    {
+      "release": "0.2.0",
+      "skill_id": "R030",
+      "exit_code": 2,
+      "observation": "research-skills: R030 is outside the implementation scope"
+    },
+    {
+      "release": "0.3.0",
+      "skill_id": "R030",
+      "exit_code": 0,
+      "observation": "candidate example produced JSON"
+    },
+    {
+      "release": "0.2.0",
+      "skill_id": "R031",
+      "exit_code": 2,
+      "observation": "research-skills: R031 is outside the implementation scope"
+    },
+    {
+      "release": "0.3.0",
+      "skill_id": "R031",
+      "exit_code": 0,
+      "observation": "candidate example produced JSON"
+    },
+    {
+      "release": "0.2.0",
+      "skill_id": "R034",
+      "exit_code": 2,
+      "observation": "research-skills: R034 is outside the implementation scope"
+    },
+    {
+      "release": "0.3.0",
+      "skill_id": "R034",
+      "exit_code": 0,
+      "observation": "candidate example produced JSON"
+    },
+    {
+      "release": "0.2.0",
+      "skill_id": "R035",
+      "exit_code": 2,
+      "observation": "research-skills: R035 is outside the implementation scope"
+    },
+    {
+      "release": "0.3.0",
+      "skill_id": "R035",
+      "exit_code": 0,
+      "observation": "candidate example produced JSON"
+    },
+    {
+      "release": "0.2.0",
+      "skill_id": "R038",
+      "exit_code": 2,
+      "observation": "research-skills: R038 is outside the implementation scope"
+    },
+    {
+      "release": "0.3.0",
+      "skill_id": "R038",
+      "exit_code": 0,
+      "observation": "candidate example produced JSON"
+    }
+  ],
+  "acceptance": {
+    "pass_count": 15,
+    "fail_count": 0,
+    "review_pending": 5,
+    "case_ids": [
+      "R030-01",
+      "R030-02",
+      "R030-03",
+      "R031-01",
+      "R031-02",
+      "R031-03",
+      "R034-01",
+      "R034-02",
+      "R034-03",
+      "R035-01",
+      "R035-02",
+      "R035-03",
+      "R038-01",
+      "R038-02",
+      "R038-03"
+    ]
+  },
+  "simplified_comparators": {
+    "R030-01": {
+      "baseline_operation": "Expand one shared dependency into a new operation each time a downstream touchpoint uses it",
+      "baseline_observed": 3,
+      "candidate_observed": 1,
+      "interpretation": "The expanded view would represent the same register as three instances. The candidate keeps one instance with three downstream step IDs."
+    },
+    "R031-03": {
+      "baseline_operation": "Pool completion across audiences and compare against 0.75",
+      "baseline_observed": {
+        "rate": 0.75,
+        "passes": true
+      },
+      "candidate_observed": {
+        "Finance": {
+          "rate": 0.5,
+          "status": "below_local_criteria"
+        },
+        "Operators": {
+          "rate": 1.0,
+          "status": "meets_local_criteria"
+        }
+      },
+      "interpretation": "The pooled gate passes. The labeled subgroup gate retains Finance failures and the abandoned path."
+    },
+    "R034-02": {
+      "baseline_operation": "Treat each distinct evidence record as independent",
+      "baseline_observed": 4,
+      "candidate_observed": {
+        "known_overlap_groups": 2,
+        "independence_established": false
+      },
+      "interpretation": "Transitive shared participants reduce four distinct records to two known overlap groups. The grouping does not establish independence."
+    },
+    "R035-02": {
+      "baseline_operation": "Check only the explicitly targeted group for effects",
+      "baseline_observed": [
+        "Contractors"
+      ],
+      "candidate_observed": {
+        "group_effect_gap": "Reviewers",
+        "missing_evidence": "Review time including the night shift"
+      },
+      "interpretation": "Reviewers receive additional work even though contractors drive the intervention objective."
+    },
+    "R038-01": {
+      "baseline_operation": "Copy the proposed revenue field into the executive summary as observed",
+      "baseline_observed": {
+        "amount": 9,
+        "unit": "%"
+      },
+      "candidate_observed": "amount_withheld_for_review",
+      "interpretation": "Usability observation alone does not ground the numeric revenue field. The value remains withheld for review."
+    }
+  },
+  "benchmark_freeze": {
+    "evals/expansion/tasks/strategic-ux.json": "4ccff1ecfa78b3793cc0c65ce3a6d66b784b21ba23d878346e42f588be09a89e",
+    "evals/expansion/rubrics/strategic-ux.json": "46ba846bd198cb2586057ef44d5330e8350f21dac61ac555911f135d873489fd"
+  }
+}

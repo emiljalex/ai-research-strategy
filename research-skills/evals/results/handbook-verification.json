@@ -1,0 +1,8 @@
+{
+  "tool": "research_skills.imports._extract using pypdf",
+  "python": "3.13.2",
+  "pdf_pages": 191,
+  "ids_in_both": 76,
+  "word_acceptance_criteria": 228,
+  "original_byte_parity": true
+}

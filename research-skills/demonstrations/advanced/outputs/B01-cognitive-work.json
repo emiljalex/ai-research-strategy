@@ -1,0 +1,160 @@
+{
+  "cognitive_demands": [
+    {
+      "basis": "reported",
+      "cognitive_evidence_status": "reported_reasoning",
+      "context": "after-shift account",
+      "cues": [
+        "absent reference"
+      ],
+      "decision": "whether to escalate",
+      "elicitation_probes": [
+        "What, if anything, was unclear to you at that point?",
+        "What could a new colleague fail to know at the time?",
+        "Where would a new practitioner first get stuck?",
+        "What early sign would reveal a plausible mistake?"
+      ],
+      "knowledge": null,
+      "novice_difficulty": null,
+      "phase": "shift handoff",
+      "potential_error": null,
+      "source_ids": [
+        "field-log.txt F4"
+      ],
+      "source_incident": "F4-coordinator",
+      "strategy": "check alternate ledger",
+      "uncertainty": null
+    },
+    {
+      "basis": "reported",
+      "cognitive_evidence_status": "reported_reasoning",
+      "context": "after-shift account",
+      "cues": [
+        "unusual damage code"
+      ],
+      "decision": "whether to escalate",
+      "elicitation_probes": [
+        "What, if anything, was unclear to you at that point?",
+        "What could a new colleague fail to know at the time?",
+        "Where would a new practitioner first get stuck?",
+        "What early sign would reveal a plausible mistake?"
+      ],
+      "knowledge": null,
+      "novice_difficulty": null,
+      "phase": "shift handoff",
+      "potential_error": null,
+      "source_ids": [
+        "field-log.txt F4"
+      ],
+      "source_incident": "F4-supervisor",
+      "strategy": "consult quality authority",
+      "uncertainty": null
+    },
+    {
+      "basis": "observed_behavior",
+      "cognitive_evidence_status": "reasoning_unverified",
+      "context": "caller asks for vendor readback",
+      "cues": [
+        "unresolved name"
+      ],
+      "decision": "whether to confirm receipt",
+      "elicitation_probes": [
+        "What, if anything, was unclear to you at that point?",
+        "What could a new colleague fail to know at the time?",
+        "Where would a new practitioner first get stuck?",
+        "What early sign would reveal a plausible mistake?"
+      ],
+      "knowledge": null,
+      "novice_difficulty": null,
+      "phase": "receipt reconciliation",
+      "potential_error": null,
+      "source_ids": [
+        "field-log.txt F3"
+      ],
+      "source_incident": "F3",
+      "strategy": "check a separate record",
+      "uncertainty": null
+    }
+  ],
+  "contextual_variants": {
+    "whether to escalate": [
+      "F4-coordinator",
+      "F4-supervisor"
+    ]
+  },
+  "critical_incidents": [
+    {
+      "action": null,
+      "alternatives": null,
+      "available_information": null,
+      "basis": "reported",
+      "incident_id": "F4-coordinator",
+      "outcome": null,
+      "retrospective_limits": null,
+      "source_ids": [
+        "field-log.txt F4"
+      ],
+      "timeline": null,
+      "turning_point": null
+    },
+    {
+      "action": null,
+      "alternatives": null,
+      "available_information": null,
+      "basis": "reported",
+      "incident_id": "F4-supervisor",
+      "outcome": null,
+      "retrospective_limits": null,
+      "source_ids": [
+        "field-log.txt F4"
+      ],
+      "timeline": null,
+      "turning_point": null
+    },
+    {
+      "action": null,
+      "alternatives": null,
+      "available_information": null,
+      "basis": "observed_behavior",
+      "incident_id": "F3",
+      "outcome": null,
+      "retrospective_limits": null,
+      "source_ids": [
+        "field-log.txt F3"
+      ],
+      "timeline": null,
+      "turning_point": null
+    }
+  ],
+  "gaps": [
+    "F3: verify what was available and noticed at the time with incident-linked recall."
+  ],
+  "review_required": "Practitioners validate the cues, context and alternatives.",
+  "setting": "Alder synthetic service desk with delayed and disjoint information",
+  "support_opportunities": [
+    {
+      "agent_unavailable_knowledge": [
+        "local knowledge of after-hours ledger use"
+      ],
+      "autonomous_execution_supported": false,
+      "incident_id": "F4-coordinator",
+      "mode": "human_judgment_dependency",
+      "test": "Compare cue recognition and downstream errors with an unaided case."
+    },
+    {
+      "agent_unavailable_knowledge": [],
+      "autonomous_execution_supported": false,
+      "incident_id": "F4-supervisor",
+      "mode": "test_decision_support",
+      "test": "Compare cue recognition and downstream errors with an unaided case."
+    },
+    {
+      "agent_unavailable_knowledge": [],
+      "autonomous_execution_supported": false,
+      "incident_id": "F3",
+      "mode": "elicit_and_validate",
+      "test": "Compare cue recognition and downstream errors with an unaided case."
+    }
+  ],
+  "task": "Decide when an apparently routed ticket requires a manual receiving check"
+}

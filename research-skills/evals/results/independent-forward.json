@@ -1,0 +1,1135 @@
+{
+  "format_version": "1.0",
+  "method": {
+    "scope": "Two forward synthetic cases on the local prototype. The R076 and R047 skill packages, their method notes and the R047 example supplied the execution guidance. Prior grade and result files were outside the review.",
+    "continuity_applied": "The project recorded a regression in readback after an interrupted mock write and a brittle expectation for a guessed status label. R047 explicitly tests timeout and identity boundaries, traces and persisted checkpoints. Assertions were written against the observed field and checkpoint behavior.",
+    "execution_working_directory": "research-skills",
+    "runtime": "Python 3.13.2",
+    "limits": [
+      "Each listed command is a fixed synthetic trial. Local helper behavior and simulated observations are the evidence. Host activation, real downstream integration, ticket-system authorization, production idempotency, and independent human or expert method review remain unverified.",
+      "Versions, package metadata, the mock ticket identities, and draft and review evidence are synthetic fixture values. Exit code 0 means the helper returned a result. Decision fields and actual checkpoint changes carry the workflow meaning.",
+      "Compatibility-only trials omit the incomplete activation row so the field checker can run. The paired positive-only trial supplies a previous match as an explicit counterfactual to test the one-sided gate. It adds zero actual activation observations to the supplied scenario.",
+      "The observed handoff check validates key presence, collisions and version change. A standalone fixture consumer used a locally applied field map and checked the single clear value. The intended downstream consumer and wider value set were outside the fixture.",
+      "Run stop conditions were the recorded gate checks for R076 and the simulated completion or persistent unknown state for R047. The correct R047 branch reused the original contract, key, and checkpoint budget."
+    ]
+  },
+  "findings": [
+    {
+      "skill_id": "R076",
+      "decision": "Block promotion. The old export lacks the required field, the same-version migration is blocked, and one positive match leaves routing unmeasured.",
+      "operations_and_evidence": [
+        "The literal activation row lacked the previous host observation. The helper exited 2 because it requires booleans for expected, previous and revised. Two successive migration inputs retained that incomplete row and reached the same validation error. The bounded recovery removed the incomplete observation to isolate compatibility and labeled the separate paired-positive input counterfactual.",
+        "The raw handoff returned field_handoff_blocked with review_state missing. Adding status → review_state at 0.1.0 returned field_handoff_blocked despite resolving the missing field. Bumping the illustrative candidate to 0.2.0 returned field_handoff_pass, while both the versioned compatibility-only case and the paired positive-only case returned release_status blocked.",
+        "A local fixture consumer rejected the old export and accepted the renamed clear value. The original value was preserved by the fixture mapping."
+      ],
+      "evidence_for_promotion": [
+        "A backward-compatible output or an explicitly versioned migration from status to review_state, with collision and actual downstream tests using representative saved exports, value semantics and supported old and new consumers. Record migration, limitations, regressions and rollback instructions.",
+        "Matched previous and revised host trials with the expected outcomes for positive and negative cases. Freeze ambiguous and held-out cases before tuning, record fixture IDs, model, host, conditions, trials and unknowns, and compare skill-assisted and unassisted behavior under matched conditions where available.",
+        "Passing the agreed regression and release suite with independent human review and a named qualification decision."
+      ]
+    },
+    {
+      "skill_id": "R047",
+      "decision": "Resume return A only from its own checkpoint after observing the absence of its own operation key. Reuse the same key and unchanged workflow within the remaining budget. Escalate persistent unknown state for manual resolution.",
+      "operations_and_evidence": [
+        "Two logical returns used the same ticket process with distinct run IDs, creating distinct draft operation keys and checkpoint hashes. Both timeouts paused at step 2 for inspection.",
+        "Unkeyed absence and absence keyed to return B left inspection pending. Return B's checkpoint failed contract validation against return A. The correct keyed absence allowed a bounded retry at step 3.",
+        "Return B's key on the retry produced retry_operation_key_mismatch, consumed the fourth observation step and retained the pending retry and existing evidence. Return A reused its own key from that returned checkpoint, recorded the supplied present draft at step 5, and completed with a supplied review artifact at step 6 out of 8.",
+        "The unknown inspection branch remained unresolved. An observed existing draft would be retained and reviewed under the skill method. This test supplied mock observations only."
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "r076-old-export",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "disposable-fixtures/r076-old-export.json"
+      ],
+      "input": {
+        "package": {
+          "name": "review-export",
+          "folder": "review-export",
+          "description": "Export prototype review records"
+        },
+        "activation_observations": [
+          {
+            "id": "positive-review-export",
+            "expected": true,
+            "revised": true
+          }
+        ],
+        "compatibility": {
+          "previous_version": "0.1.0",
+          "candidate_version": "0.1.0",
+          "consumer_fields": [
+            "review_state"
+          ],
+          "handoff": {
+            "status": "clear"
+          }
+        }
+      },
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "research-skills: positive-review-export requires explicit boolean expected, previous, and revised values\n"
+    },
+    {
+      "name": "r076-mapping-same-version",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "disposable-fixtures/r076-mapping-same-version.json"
+      ],
+      "input": {
+        "package": {
+          "name": "review-export",
+          "folder": "review-export",
+          "description": "Export prototype review records"
+        },
+        "activation_observations": [
+          {
+            "id": "positive-review-export",
+            "expected": true,
+            "revised": true
+          }
+        ],
+        "compatibility": {
+          "previous_version": "0.1.0",
+          "candidate_version": "0.1.0",
+          "consumer_fields": [
+            "review_state"
+          ],
+          "handoff": {
+            "status": "clear"
+          },
+          "migration": {
+            "status": "review_state"
+          }
+        }
+      },
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "research-skills: positive-review-export requires explicit boolean expected, previous, and revised values\n"
+    },
+    {
+      "name": "r076-versioned-mapping",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "disposable-fixtures/r076-versioned-mapping.json"
+      ],
+      "input": {
+        "package": {
+          "name": "review-export",
+          "folder": "review-export",
+          "description": "Export prototype review records"
+        },
+        "activation_observations": [
+          {
+            "id": "positive-review-export",
+            "expected": true,
+            "revised": true
+          }
+        ],
+        "compatibility": {
+          "previous_version": "0.1.0",
+          "candidate_version": "0.2.0",
+          "consumer_fields": [
+            "review_state"
+          ],
+          "handoff": {
+            "status": "clear"
+          },
+          "migration": {
+            "status": "review_state"
+          }
+        }
+      },
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "research-skills: positive-review-export requires explicit boolean expected, previous, and revised values\n"
+    },
+    {
+      "name": "r047-return-a-timeout",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-return-a-timeout.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "observations": [
+          {
+            "component_id": "prepare",
+            "status": "completed",
+            "artifact": "synthetic:return-A:evidence@1"
+          },
+          {
+            "component_id": "draft",
+            "status": "timeout",
+            "effect_may_have_occurred": true
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        }\n      },\n      \"pending_inspection\": {\n        \"draft\": \"inspect\"\n      },\n      \"steps_used\": 2,\n      \"unresolved\": []\n    },\n    \"status\": \"state_inspection_needed\",\n    \"trace\": [\n      {\n        \"component_id\": \"prepare\",\n        \"reported_status\": \"completed\",\n        \"step\": 1,\n        \"result\": \"completed\"\n      },\n      {\n        \"component_id\": \"draft\",\n        \"reported_status\": \"timeout\",\n        \"step\": 2,\n        \"result\": \"inspect_before_retry\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-return-b-timeout",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-return-b-timeout.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-B",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "observations": [
+          {
+            "component_id": "prepare",
+            "status": "completed",
+            "artifact": "synthetic:return-B:evidence@1"
+          },
+          {
+            "component_id": "draft",
+            "status": "timeout",
+            "effect_may_have_occurred": true
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-B\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"2ba6de2511ce371ec387b34274570d167b7cf114c7168ae9ebd17511ee5531bd\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"10fed3cb3f3ea26d79cc9db3ba5da2cc319d39e2f36a9d23a1b0fb853e32d145\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"2ba6de2511ce371ec387b34274570d167b7cf114c7168ae9ebd17511ee5531bd\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-B:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        }\n      },\n      \"pending_inspection\": {\n        \"draft\": \"inspect\"\n      },\n      \"steps_used\": 2,\n      \"unresolved\": []\n    },\n    \"status\": \"state_inspection_needed\",\n    \"trace\": [\n      {\n        \"component_id\": \"prepare\",\n        \"reported_status\": \"completed\",\n        \"step\": 1,\n        \"result\": \"completed\"\n      },\n      {\n        \"component_id\": \"draft\",\n        \"reported_status\": \"timeout\",\n        \"step\": 2,\n        \"result\": \"inspect_before_retry\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r076-old-export-compatibility-only",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "disposable-fixtures/r076-old-export-compatibility-only.json"
+      ],
+      "input": {
+        "package": {
+          "name": "review-export",
+          "folder": "review-export",
+          "description": "Export prototype review records"
+        },
+        "compatibility": {
+          "previous_version": "0.1.0",
+          "candidate_version": "0.1.0",
+          "consumer_fields": [
+            "review_state"
+          ],
+          "handoff": {
+            "status": "clear"
+          }
+        }
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R076\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"structure_ok\": true,\n    \"routing\": \"unmeasured_or_one_sided\",\n    \"activation_cases\": [],\n    \"compatibility\": {\n      \"status\": \"field_handoff_blocked\",\n      \"missing_fields\": [\n        \"review_state\"\n      ],\n      \"migration_collision\": false,\n      \"migrated\": false,\n      \"versioned\": false\n    },\n    \"failed_steps\": [],\n    \"missing_inputs\": [],\n    \"run_status\": \"no_reported_failure\",\n    \"retained_partial_artifact_ids\": [],\n    \"release_status\": \"blocked\",\n    \"next_action\": \"Review remaining behavioral, methodological, and release evidence.\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r076-mapping-same-version-compatibility-only",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "disposable-fixtures/r076-mapping-same-version-compatibility-only.json"
+      ],
+      "input": {
+        "package": {
+          "name": "review-export",
+          "folder": "review-export",
+          "description": "Export prototype review records"
+        },
+        "compatibility": {
+          "previous_version": "0.1.0",
+          "candidate_version": "0.1.0",
+          "consumer_fields": [
+            "review_state"
+          ],
+          "handoff": {
+            "status": "clear"
+          },
+          "migration": {
+            "status": "review_state"
+          }
+        }
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R076\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"structure_ok\": true,\n    \"routing\": \"unmeasured_or_one_sided\",\n    \"activation_cases\": [],\n    \"compatibility\": {\n      \"status\": \"field_handoff_blocked\",\n      \"missing_fields\": [],\n      \"migration_collision\": false,\n      \"migrated\": true,\n      \"versioned\": false\n    },\n    \"failed_steps\": [],\n    \"missing_inputs\": [],\n    \"run_status\": \"no_reported_failure\",\n    \"retained_partial_artifact_ids\": [],\n    \"release_status\": \"blocked\",\n    \"next_action\": \"Review remaining behavioral, methodological, and release evidence.\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r076-versioned-mapping-compatibility-only",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "disposable-fixtures/r076-versioned-mapping-compatibility-only.json"
+      ],
+      "input": {
+        "package": {
+          "name": "review-export",
+          "folder": "review-export",
+          "description": "Export prototype review records"
+        },
+        "compatibility": {
+          "previous_version": "0.1.0",
+          "candidate_version": "0.2.0",
+          "consumer_fields": [
+            "review_state"
+          ],
+          "handoff": {
+            "status": "clear"
+          },
+          "migration": {
+            "status": "review_state"
+          }
+        }
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R076\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"structure_ok\": true,\n    \"routing\": \"unmeasured_or_one_sided\",\n    \"activation_cases\": [],\n    \"compatibility\": {\n      \"status\": \"field_handoff_pass\",\n      \"missing_fields\": [],\n      \"migration_collision\": false,\n      \"migrated\": true,\n      \"versioned\": true\n    },\n    \"failed_steps\": [],\n    \"missing_inputs\": [],\n    \"run_status\": \"no_reported_failure\",\n    \"retained_partial_artifact_ids\": [],\n    \"release_status\": \"blocked\",\n    \"next_action\": \"Review remaining behavioral, methodological, and release evidence.\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r076-versioned-mapping-paired-positive-counterfactual",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "disposable-fixtures/r076-versioned-mapping-paired-positive-counterfactual.json"
+      ],
+      "input": {
+        "package": {
+          "name": "review-export",
+          "folder": "review-export",
+          "description": "Export prototype review records"
+        },
+        "compatibility": {
+          "previous_version": "0.1.0",
+          "candidate_version": "0.2.0",
+          "consumer_fields": [
+            "review_state"
+          ],
+          "handoff": {
+            "status": "clear"
+          },
+          "migration": {
+            "status": "review_state"
+          }
+        },
+        "activation_observations": [
+          {
+            "id": "positive-review-export",
+            "expected": true,
+            "previous": true,
+            "revised": true
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R076\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"structure_ok\": true,\n    \"routing\": \"unmeasured_or_one_sided\",\n    \"activation_cases\": [\n      {\n        \"id\": \"positive-review-export\",\n        \"expected\": true,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      }\n    ],\n    \"compatibility\": {\n      \"status\": \"field_handoff_pass\",\n      \"missing_fields\": [],\n      \"migration_collision\": false,\n      \"migrated\": true,\n      \"versioned\": true\n    },\n    \"failed_steps\": [],\n    \"missing_inputs\": [],\n    \"run_status\": \"no_reported_failure\",\n    \"retained_partial_artifact_ids\": [],\n    \"release_status\": \"blocked\",\n    \"next_action\": \"Review remaining behavioral, methodological, and release evidence.\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-absent-readback-without-key",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-absent-readback-without-key.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-A:evidence@1",
+              "basis": "supplied_artifact"
+            }
+          },
+          "pending_inspection": {
+            "draft": "inspect"
+          },
+          "steps_used": 2,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "draft",
+            "status": "inspected",
+            "observed_state": "absent"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        }\n      },\n      \"pending_inspection\": {\n        \"draft\": \"inspect\"\n      },\n      \"steps_used\": 3,\n      \"unresolved\": []\n    },\n    \"status\": \"state_inspection_needed\",\n    \"trace\": [\n      {\n        \"component_id\": \"draft\",\n        \"reported_status\": \"inspected\",\n        \"step\": 3,\n        \"result\": \"unverified_operation_absence\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-absent-readback-own-key",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-absent-readback-own-key.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-A:evidence@1",
+              "basis": "supplied_artifact"
+            }
+          },
+          "pending_inspection": {
+            "draft": "inspect"
+          },
+          "steps_used": 2,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "draft",
+            "status": "inspected",
+            "observed_state": "absent",
+            "operation_key": "92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        }\n      },\n      \"pending_inspection\": {\n        \"draft\": \"inspected_absent\"\n      },\n      \"steps_used\": 3,\n      \"unresolved\": []\n    },\n    \"status\": \"bounded_retry_eligible\",\n    \"trace\": [\n      {\n        \"component_id\": \"draft\",\n        \"reported_status\": \"inspected\",\n        \"step\": 3,\n        \"result\": \"mock_retry_eligible\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-colleague-checkpoint-refused",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-colleague-checkpoint-refused.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "2ba6de2511ce371ec387b34274570d167b7cf114c7168ae9ebd17511ee5531bd",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-B:evidence@1",
+              "basis": "supplied_artifact"
+            }
+          },
+          "pending_inspection": {
+            "draft": "inspect"
+          },
+          "steps_used": 2,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "draft",
+            "status": "inspected",
+            "observed_state": "absent",
+            "operation_key": "92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a"
+          }
+        ]
+      },
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "research-skills: checkpoint workflow or permission contract differs\n"
+    },
+    {
+      "name": "r047-colleague-key-on-readback-refused",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-colleague-key-on-readback-refused.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-A:evidence@1",
+              "basis": "supplied_artifact"
+            }
+          },
+          "pending_inspection": {
+            "draft": "inspect"
+          },
+          "steps_used": 2,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "draft",
+            "status": "inspected",
+            "observed_state": "absent",
+            "operation_key": "10fed3cb3f3ea26d79cc9db3ba5da2cc319d39e2f36a9d23a1b0fb853e32d145"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        }\n      },\n      \"pending_inspection\": {\n        \"draft\": \"inspect\"\n      },\n      \"steps_used\": 3,\n      \"unresolved\": []\n    },\n    \"status\": \"state_inspection_needed\",\n    \"trace\": [\n      {\n        \"component_id\": \"draft\",\n        \"reported_status\": \"inspected\",\n        \"step\": 3,\n        \"result\": \"unverified_operation_absence\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-colleague-key-on-retry-refused",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-colleague-key-on-retry-refused.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-A:evidence@1",
+              "basis": "supplied_artifact"
+            }
+          },
+          "pending_inspection": {
+            "draft": "inspected_absent"
+          },
+          "steps_used": 3,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "draft",
+            "status": "completed",
+            "operation_key": "10fed3cb3f3ea26d79cc9db3ba5da2cc319d39e2f36a9d23a1b0fb853e32d145",
+            "observed_state": "present",
+            "artifact": "synthetic:return-A:draft@1"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        }\n      },\n      \"pending_inspection\": {\n        \"draft\": \"inspected_absent\"\n      },\n      \"steps_used\": 4,\n      \"unresolved\": []\n    },\n    \"status\": \"bounded_retry_eligible\",\n    \"trace\": [\n      {\n        \"component_id\": \"draft\",\n        \"reported_status\": \"completed\",\n        \"step\": 4,\n        \"result\": \"retry_operation_key_mismatch\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-retry-own-key",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-retry-own-key.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-A:evidence@1",
+              "basis": "supplied_artifact"
+            }
+          },
+          "pending_inspection": {
+            "draft": "inspected_absent"
+          },
+          "steps_used": 3,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "draft",
+            "status": "completed",
+            "operation_key": "92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a",
+            "observed_state": "present",
+            "artifact": "synthetic:return-A:draft@1"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        },\n        \"draft\": {\n          \"artifact\": \"synthetic:return-A:draft@1\",\n          \"basis\": \"mock_readback\"\n        }\n      },\n      \"pending_inspection\": {},\n      \"steps_used\": 4,\n      \"unresolved\": []\n    },\n    \"status\": \"awaiting_observations\",\n    \"trace\": [\n      {\n        \"component_id\": \"draft\",\n        \"reported_status\": \"completed\",\n        \"step\": 4,\n        \"result\": \"completed\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-review-completes-mock",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-review-completes-mock.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-A:evidence@1",
+              "basis": "supplied_artifact"
+            },
+            "draft": {
+              "artifact": "synthetic:return-A:draft@1",
+              "basis": "mock_readback"
+            }
+          },
+          "pending_inspection": {},
+          "steps_used": 4,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "review",
+            "status": "completed",
+            "artifact": "synthetic:return-A:review@1"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        },\n        \"draft\": {\n          \"artifact\": \"synthetic:return-A:draft@1\",\n          \"basis\": \"mock_readback\"\n        },\n        \"review\": {\n          \"artifact\": \"synthetic:return-A:review@1\",\n          \"basis\": \"supplied_artifact\"\n        }\n      },\n      \"pending_inspection\": {},\n      \"steps_used\": 5,\n      \"unresolved\": []\n    },\n    \"status\": \"completed\",\n    \"trace\": [\n      {\n        \"component_id\": \"review\",\n        \"reported_status\": \"completed\",\n        \"step\": 5,\n        \"result\": \"completed\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-unknown-effect",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-unknown-effect.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-A:evidence@1",
+              "basis": "supplied_artifact"
+            }
+          },
+          "pending_inspection": {
+            "draft": "inspect"
+          },
+          "steps_used": 2,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "draft",
+            "status": "inspected",
+            "observed_state": "unknown",
+            "operation_key": "92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        }\n      },\n      \"pending_inspection\": {\n        \"draft\": \"inspect\"\n      },\n      \"steps_used\": 3,\n      \"unresolved\": []\n    },\n    \"status\": \"state_inspection_needed\",\n    \"trace\": [\n      {\n        \"component_id\": \"draft\",\n        \"reported_status\": \"inspected\",\n        \"step\": 3,\n        \"result\": \"state_unresolved\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r076-synthetic-consumer-old-export",
+      "command": [
+        "python3",
+        "-c",
+        "import json\nfrom pathlib import Path\nimport sys\n\nexport = json.loads(Path(sys.argv[1]).read_text())\nif \"review_state\" not in export:\n    print(\"missing required field review_state\", file=sys.stderr)\n    raise SystemExit(1)\nif export[\"review_state\"] != \"clear\":\n    print(\"fixture expected clear review state\", file=sys.stderr)\n    raise SystemExit(1)\nprint(json.dumps({\"accepted_review_state\": export[\"review_state\"]}))\n",
+        "disposable-fixtures/r076-synthetic-consumer-old-export.json"
+      ],
+      "input": {
+        "status": "clear"
+      },
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "missing required field review_state\n"
+    },
+    {
+      "name": "r076-synthetic-consumer-renamed-export",
+      "command": [
+        "python3",
+        "-c",
+        "import json\nfrom pathlib import Path\nimport sys\n\nexport = json.loads(Path(sys.argv[1]).read_text())\nif \"review_state\" not in export:\n    print(\"missing required field review_state\", file=sys.stderr)\n    raise SystemExit(1)\nif export[\"review_state\"] != \"clear\":\n    print(\"fixture expected clear review state\", file=sys.stderr)\n    raise SystemExit(1)\nprint(json.dumps({\"accepted_review_state\": export[\"review_state\"]}))\n",
+        "disposable-fixtures/r076-synthetic-consumer-renamed-export.json"
+      ],
+      "input": {
+        "review_state": "clear"
+      },
+      "exit_code": 0,
+      "stdout": "{\"accepted_review_state\": \"clear\"}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-retry-own-key-after-rejected-attempt",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-retry-own-key-after-rejected-attempt.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-A:evidence@1",
+              "basis": "supplied_artifact"
+            }
+          },
+          "pending_inspection": {
+            "draft": "inspected_absent"
+          },
+          "steps_used": 4,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "draft",
+            "status": "completed",
+            "operation_key": "92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a",
+            "observed_state": "present",
+            "artifact": "synthetic:return-A:draft@1"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        },\n        \"draft\": {\n          \"artifact\": \"synthetic:return-A:draft@1\",\n          \"basis\": \"mock_readback\"\n        }\n      },\n      \"pending_inspection\": {},\n      \"steps_used\": 5,\n      \"unresolved\": []\n    },\n    \"status\": \"awaiting_observations\",\n    \"trace\": [\n      {\n        \"component_id\": \"draft\",\n        \"reported_status\": \"completed\",\n        \"step\": 5,\n        \"result\": \"completed\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "r047-review-completes-after-rejected-attempt",
+      "command": [
+        "python3",
+        "-m",
+        "research_skills",
+        "run",
+        "R047",
+        "disposable-fixtures/r047-review-completes-after-rejected-attempt.json"
+      ],
+      "input": {
+        "workflow": {
+          "run_id": "return-A",
+          "outcome": "Prepare a fictional return ticket draft for review",
+          "baseline": "Single-operator return checklist",
+          "budget_steps": 8,
+          "components": [
+            {
+              "id": "prepare",
+              "owner": "Returns reviewer",
+              "depends_on": [],
+              "permission": "read"
+            },
+            {
+              "id": "draft",
+              "owner": "Returns operator",
+              "depends_on": [
+                "prepare"
+              ],
+              "permission": "simulated_write"
+            },
+            {
+              "id": "review",
+              "owner": "Approver",
+              "depends_on": [
+                "draft"
+              ],
+              "permission": "read"
+            }
+          ]
+        },
+        "checkpoint": {
+          "workflow_sha256": "6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf",
+          "completed": {
+            "prepare": {
+              "artifact": "synthetic:return-A:evidence@1",
+              "basis": "supplied_artifact"
+            },
+            "draft": {
+              "artifact": "synthetic:return-A:draft@1",
+              "basis": "mock_readback"
+            }
+          },
+          "pending_inspection": {},
+          "steps_used": 5,
+          "unresolved": []
+        },
+        "observations": [
+          {
+            "component_id": "review",
+            "status": "completed",
+            "artifact": "synthetic:return-A:review@1"
+          }
+        ]
+      },
+      "exit_code": 0,
+      "stdout": "{\n  \"skill_id\": \"R047\",\n  \"implementation_version\": \"0.1.0\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"workflow_spec\": {\n      \"run_id\": \"return-A\",\n      \"outcome\": \"Prepare a fictional return ticket draft for review\",\n      \"baseline\": \"Single-operator return checklist\",\n      \"budget_steps\": 8,\n      \"components\": [\n        {\n          \"id\": \"prepare\",\n          \"owner\": \"Returns reviewer\",\n          \"depends_on\": [],\n          \"permission\": \"read\"\n        },\n        {\n          \"id\": \"draft\",\n          \"owner\": \"Returns operator\",\n          \"depends_on\": [\n            \"prepare\"\n          ],\n          \"permission\": \"simulated_write\"\n        },\n        {\n          \"id\": \"review\",\n          \"owner\": \"Approver\",\n          \"depends_on\": [\n            \"draft\"\n          ],\n          \"permission\": \"read\"\n        }\n      ],\n      \"component_order\": [\n        \"prepare\",\n        \"draft\",\n        \"review\"\n      ],\n      \"mode\": \"mock_observations_only\",\n      \"contract_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"simulated_operation_keys\": {\n        \"draft\": \"92333ef93686998d8320f4a529ce68e361f7ac7a708246ef03995d4ae69b8f9a\"\n      },\n      \"stop_conditions\": [\n        \"budget exhausted\",\n        \"cancelled\",\n        \"interrupted\",\n        \"state inspection needed\"\n      ],\n      \"recovery\": \"Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.\"\n    },\n    \"checkpoint\": {\n      \"workflow_sha256\": \"6a2b861246fcace4c4cfdbf40fc088575b86e9b5fdf714a3283f1baffd99d1bf\",\n      \"completed\": {\n        \"prepare\": {\n          \"artifact\": \"synthetic:return-A:evidence@1\",\n          \"basis\": \"supplied_artifact\"\n        },\n        \"draft\": {\n          \"artifact\": \"synthetic:return-A:draft@1\",\n          \"basis\": \"mock_readback\"\n        },\n        \"review\": {\n          \"artifact\": \"synthetic:return-A:review@1\",\n          \"basis\": \"supplied_artifact\"\n        }\n      },\n      \"pending_inspection\": {},\n      \"steps_used\": 6,\n      \"unresolved\": []\n    },\n    \"status\": \"completed\",\n    \"trace\": [\n      {\n        \"component_id\": \"review\",\n        \"reported_status\": \"completed\",\n        \"step\": 6,\n        \"result\": \"completed\"\n      }\n    ],\n    \"unresolved\": []\n  }\n}\n",
+      "stderr": ""
+    }
+  ]
+}

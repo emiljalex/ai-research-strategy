@@ -1,0 +1,127 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "work_outcome": "Route a return and confirm the warehouse received the disposition",
+    "opportunity_cards": [
+      {
+        "representative_cases": [
+          "routine",
+          "uncertain-write",
+          "bad-recommendation",
+          "cancelled"
+        ],
+        "failure_consequence": "A return can be released without valid approval or known custody.",
+        "measure": "Case disposition, approval integrity, rework and time spent by role.",
+        "verification": "Match each scenario under both modes and check independent receiver confirmation.",
+        "id": "current",
+        "kind": "current",
+        "description": "Manual triage and approval.",
+        "minutes": {
+          "work": 7,
+          "review": 3,
+          "rework": 3
+        },
+        "meets_need": true,
+        "value_mechanism": "Existing manual judgment and fallback.",
+        "problem_event_ids": [
+          "timeout",
+          "phone"
+        ],
+        "effort_minutes": {
+          "work": 7,
+          "review": 3,
+          "rework": 3
+        },
+        "total_minutes": 13,
+        "gaps": [],
+        "status": "ready_to_compare"
+      },
+      {
+        "representative_cases": [
+          "routine",
+          "uncertain-write",
+          "bad-recommendation",
+          "cancelled"
+        ],
+        "failure_consequence": "A return can be released without valid approval or known custody.",
+        "measure": "Case disposition, approval integrity, rework and time spent by role.",
+        "verification": "Match each scenario under both modes and check independent receiver confirmation.",
+        "id": "receipt-rules",
+        "kind": "rules",
+        "description": "Clear receipt state with fixed retry rules.",
+        "minutes": {
+          "work": 5,
+          "review": 3,
+          "rework": 2
+        },
+        "meets_need": true,
+        "value_mechanism": "Reduces ambiguity with deterministic inspection and acknowledgment.",
+        "problem_event_ids": [
+          "timeout",
+          "phone"
+        ],
+        "effort_minutes": {
+          "work": 5,
+          "review": 3,
+          "rework": 2
+        },
+        "total_minutes": 10,
+        "gaps": [],
+        "status": "ready_to_compare"
+      },
+      {
+        "representative_cases": [
+          "routine",
+          "uncertain-write",
+          "bad-recommendation",
+          "cancelled"
+        ],
+        "failure_consequence": "A return can be released without valid approval or known custody.",
+        "measure": "Case disposition, approval integrity, rework and time spent by role.",
+        "verification": "Match each scenario under both modes and check independent receiver confirmation.",
+        "id": "assist",
+        "kind": "ai",
+        "description": "Draft proposed exception resolution for a supervisor.",
+        "minutes": {
+          "work": 4,
+          "review": 4,
+          "rework": 4
+        },
+        "meets_need": false,
+        "value_mechanism": "May preassemble case fragments for a complete handoff.",
+        "problem_event_ids": [
+          "timeout",
+          "phone"
+        ],
+        "effort_minutes": {
+          "work": 4,
+          "review": 4,
+          "rework": 4
+        },
+        "total_minutes": 12,
+        "gaps": [],
+        "status": "ready_to_compare"
+      }
+    ],
+    "proof_of_value": {
+      "conventional_comparators": [
+        "current",
+        "receipt-rules"
+      ],
+      "viable_rules": [
+        "receipt-rules"
+      ],
+      "next_action": "compare_rules_first",
+      "metrics": [
+        "task_quality",
+        "total_effort",
+        "review_effort",
+        "rework",
+        "latency",
+        "burden_by_role"
+      ],
+      "stop": "Stop on unverified consequential errors or inadequate oversight."
+    },
+    "review_required": "Check case representativeness, organizational permission and practical value."
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "classification": "synthetic_attribution_controlled_cpu_comparison",
+  "retrieval": [
+    {
+      "case": "controlled_alias_and_governed_link",
+      "records": 100,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": 0.0,
+      "false_hits": 0,
+      "median_ms": 0.3554
+    },
+    {
+      "case": "controlled_alias_and_governed_link",
+      "records": 100,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "relevant_hits": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 0.4931
+    },
+    {
+      "case": "distinctive_exact_terms",
+      "records": 100,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [
+        "b"
+      ],
+      "expected": [
+        "b"
+      ],
+      "relevant_hits": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 0.3386
+    },
+    {
+      "case": "distinctive_exact_terms",
+      "records": 100,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [
+        "b"
+      ],
+      "expected": [
+        "b"
+      ],
+      "relevant_hits": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 0.4748
+    },
+    {
+      "case": "no_answer",
+      "records": 100,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 0.3926
+    },
+    {
+      "case": "no_answer",
+      "records": 100,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 0.4476
+    },
+    {
+      "case": "unrelated_match_distractor",
+      "records": 100,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [
+        "a"
+      ],
+      "expected": [
+        "a"
+      ],
+      "relevant_hits": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 0.3389
+    },
+    {
+      "case": "unrelated_match_distractor",
+      "records": 100,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a"
+      ],
+      "relevant_hits": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "false_hits": 1,
+      "median_ms": 0.4833
+    },
+    {
+      "case": "closed_derivative_with_withdrawal",
+      "records": 100,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 0.3275
+    },
+    {
+      "case": "closed_derivative_with_withdrawal",
+      "records": 100,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 0.4308
+    },
+    {
+      "case": "controlled_alias_and_governed_link",
+      "records": 1000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": 0.0,
+      "false_hits": 0,
+      "median_ms": 3.5568
+    },
+    {
+      "case": "controlled_alias_and_governed_link",
+      "records": 1000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "relevant_hits": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 4.2325
+    },
+    {
+      "case": "distinctive_exact_terms",
+      "records": 1000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [
+        "b"
+      ],
+      "expected": [
+        "b"
+      ],
+      "relevant_hits": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 3.2741
+    },
+    {
+      "case": "distinctive_exact_terms",
+      "records": 1000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [
+        "b"
+      ],
+      "expected": [
+        "b"
+      ],
+      "relevant_hits": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 4.1872
+    },
+    {
+      "case": "no_answer",
+      "records": 1000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 3.3608
+    },
+    {
+      "case": "no_answer",
+      "records": 1000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 4.0996
+    },
+    {
+      "case": "unrelated_match_distractor",
+      "records": 1000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [
+        "a"
+      ],
+      "expected": [
+        "a"
+      ],
+      "relevant_hits": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 3.2204
+    },
+    {
+      "case": "unrelated_match_distractor",
+      "records": 1000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a"
+      ],
+      "relevant_hits": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "false_hits": 1,
+      "median_ms": 4.5287
+    },
+    {
+      "case": "closed_derivative_with_withdrawal",
+      "records": 1000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 3.2714
+    },
+    {
+      "case": "closed_derivative_with_withdrawal",
+      "records": 1000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 3.937
+    },
+    {
+      "case": "controlled_alias_and_governed_link",
+      "records": 5000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": 0.0,
+      "false_hits": 0,
+      "median_ms": 17.6268
+    },
+    {
+      "case": "controlled_alias_and_governed_link",
+      "records": 5000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "relevant_hits": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 21.3813
+    },
+    {
+      "case": "distinctive_exact_terms",
+      "records": 5000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [
+        "b"
+      ],
+      "expected": [
+        "b"
+      ],
+      "relevant_hits": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 17.9103
+    },
+    {
+      "case": "distinctive_exact_terms",
+      "records": 5000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [
+        "b"
+      ],
+      "expected": [
+        "b"
+      ],
+      "relevant_hits": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 23.7272
+    },
+    {
+      "case": "no_answer",
+      "records": 5000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 18.4129
+    },
+    {
+      "case": "no_answer",
+      "records": 5000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 21.9626
+    },
+    {
+      "case": "unrelated_match_distractor",
+      "records": 5000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [
+        "a"
+      ],
+      "expected": [
+        "a"
+      ],
+      "relevant_hits": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_hits": 0,
+      "median_ms": 17.8884
+    },
+    {
+      "case": "unrelated_match_distractor",
+      "records": 5000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [
+        "a",
+        "b"
+      ],
+      "expected": [
+        "a"
+      ],
+      "relevant_hits": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "false_hits": 1,
+      "median_ms": 23.0944
+    },
+    {
+      "case": "closed_derivative_with_withdrawal",
+      "records": 5000,
+      "mode": "lexical",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 18.9287
+    },
+    {
+      "case": "closed_derivative_with_withdrawal",
+      "records": 5000,
+      "mode": "hybrid",
+      "repetitions": 5,
+      "top_two": [],
+      "expected": [],
+      "relevant_hits": 0,
+      "precision": null,
+      "recall": null,
+      "false_hits": 0,
+      "median_ms": 21.3175
+    }
+  ],
+  "orchestration": [
+    {
+      "mode": "lightweight",
+      "shape": "search",
+      "repetitions": 25,
+      "median_ms": 0.1642,
+      "dispatches": 1,
+      "context_bytes": 351,
+      "status": "complete"
+    },
+    {
+      "mode": "standard",
+      "shape": "search",
+      "repetitions": 25,
+      "median_ms": 0.169,
+      "dispatches": 1,
+      "context_bytes": 351,
+      "status": "complete"
+    },
+    {
+      "mode": "high-rigor",
+      "shape": "search_then_challenge_and_review",
+      "repetitions": 25,
+      "median_ms": 0.8681,
+      "dispatches": 3,
+      "context_bytes": 3774,
+      "status": "complete"
+    }
+  ]
+}

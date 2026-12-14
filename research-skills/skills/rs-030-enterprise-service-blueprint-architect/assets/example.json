@@ -1,0 +1,141 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "journal",
+      "source_version": "1",
+      "locator": "page 2",
+      "kind": "observation"
+    },
+    {
+      "id": "E2",
+      "source_id": "handoff-log",
+      "source_version": "1",
+      "locator": "line 12",
+      "kind": "observation"
+    },
+    {
+      "id": "E3",
+      "source_id": "workshop",
+      "source_version": "1",
+      "locator": "wall note 7",
+      "kind": "workshop_hypothesis"
+    }
+  ],
+  "journey": {
+    "actor": "Contractor",
+    "scenario": "Arrive onsite for a weekday maintenance visit",
+    "outcome": "Badge issued",
+    "boundary": "Sponsor request to temporary badge issued"
+  },
+  "steps": [
+    {
+      "id": "request",
+      "user_action": "Request access",
+      "visible_action": "Status received",
+      "channel": "portal",
+      "evidence_ids": [
+        "E1"
+      ],
+      "dependency_ids": [
+        "register"
+      ],
+      "perceived_state": "accepted",
+      "operational_state": "pending verification"
+    },
+    {
+      "id": "confirm",
+      "user_action": "Check request",
+      "visible_action": "Sponsor approved",
+      "channel": "email",
+      "evidence_ids": [
+        "E1"
+      ],
+      "dependency_ids": [
+        "verify"
+      ]
+    },
+    {
+      "id": "collect",
+      "user_action": "Show photo ID",
+      "visible_action": "Collect badge",
+      "channel": "desk",
+      "evidence_ids": [
+        "E1"
+      ],
+      "dependency_ids": [
+        "issue"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "register",
+      "lane": "information_exchange",
+      "action": "Shared request register publishes status",
+      "status": "observed",
+      "owner_role": "Facilities",
+      "owner_status": "confirmed",
+      "evidence_ids": [
+        "E2"
+      ]
+    },
+    {
+      "id": "verify",
+      "lane": "backstage",
+      "action": "Sponsor validates the site and dates",
+      "status": "reported",
+      "prerequisites": [
+        "register"
+      ],
+      "evidence_ids": [
+        "E2"
+      ],
+      "handoff_condition": "sponsor verifies employer and dates"
+    },
+    {
+      "id": "issue",
+      "lane": "support",
+      "action": "Desk prints badge and activates it",
+      "status": "reported",
+      "prerequisites": [
+        "verify"
+      ],
+      "evidence_ids": [
+        "E2"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": "F1",
+      "dependency_id": "register",
+      "symptom": "Receipt status reaches user but verifier sees no request",
+      "status": "observed",
+      "evidence_ids": [
+        "E2"
+      ],
+      "recovery": "Desk opens a manual review case",
+      "recovery_owner": "Desk lead",
+      "recovery_condition": "lead on duty"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "P1",
+      "change": "Expose verification state alongside receipt",
+      "dependency_ids": [
+        "verify"
+      ],
+      "step_ids": [
+        "request"
+      ],
+      "agreements_needed": [
+        "Sponsor validates common status semantics"
+      ],
+      "owner_role": "Facilities",
+      "pilot_boundary": "weekday maintenance only",
+      "success_measure": "status interpretation errors per attempt"
+    }
+  ]
+}

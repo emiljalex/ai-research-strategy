@@ -1,41 +1,46 @@
 # AI Research Strategy
 
-The editable source for [airesearchstrategy.com](https://airesearchstrategy.com/), an independent field guide to UX and product research in the age of AI. The [Tools atlas](https://airesearchstrategy.com/tools/) is part of the same static site.
+The source for [airesearchstrategy.com](https://airesearchstrategy.com/), an independent field guide organized around Craft, Systems and Influence. The current edition comes from the approved RC03 source package.
 
-## Build and check
+## Local build and checks
 
-Python 3.9+ builds the site using the standard library. The two existing Lab models use Node 18+ for their tests. The deployed site needs no backend, API keys, database or external JavaScript.
+Use Python 3.9+ for the site build and Node 18+ for JavaScript tests. The build uses the Python standard library. The browser smoke test uses a local Chrome or Chromium executable.
 
 ```sh
-python3 -m unittest discover -s tests -v
-node --test tests/*.test.js
 python3 scripts/build.py --production
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
+python3 -m unittest discover -s tests -v
+node --test tests/*.test.js
+node tests/rc03-browser.mjs
 ```
 
-The build validates every local route, fragment, image reference, page heading and main landmark. It stages output before replacing a recognized build directory. Use `python3 scripts/build.py` for a preview with no indexing. The production build includes canonical URLs and a sitemap.
+Use `python3 scripts/build.py` for a preview with search indexing disabled. The production build emits canonical URLs, social metadata, a sitemap, HTTP headers and static route aliases. It keeps the original published articles, Labs, tool profile routes, comparison deep links and CSV downloads available. RC03 navigation supports browser back/forward and reload via address fragments. The earlier production build remains recoverable by Git commit and Pages deployment. [Cutover and rollback record](docs/rc03-production.md)
 
-For browser checks, install Playwright in a development environment and run `playwright install chromium`, followed by `python3 scripts/check_browser.py`. Pass `--chromium /absolute/path/to/chromium` to use an existing Chromium binary or `--url https://airesearchstrategy.com` to exercise a deployment. The checks cover 320, 390, 768 and 1440 pixel layouts, original logo decoding, comparison data, navigation, filters, the synthetic evidence exercise, keyboard access and reduced motion.
-
-## Edit the site
+## Maintain the source
 
 | Path | Contents |
 | --- | --- |
-| `content/perspectives/`, `content/methods/`, `content/field-notes/` | Public essays, worksheets and reproducible studies in Markdown. The filename is the route slug. |
-| `scripts/editorial.py`, `assets/figures/` | Three Fronts home, source notes, editorial diagrams and the connected-evidence exercise. |
-| `content/examples/onboarding.json`, `assets/evidence.js` | Four invented records with sampling and join limits, plus the exercise rules. |
-| `content/atlas/products/`, `sources.json`, `taxonomy.json` | One record per product, public citations and task definitions. Snapshot dated 25 November 2026. |
-| `content/atlas/views/`, `content/atlas/views.json` | Published comparison rows and their column definitions. |
-| `assets/brands/` | Selected official artwork. Source URL, identity scope, retrieval date, rights status and SHA-256 live in the product record. |
-| `scripts/atlas.py`, `assets/atlas.js`, `assets/compare.js` | Product and browse pages, task filtering and pairwise comparisons. |
-| `scripts/pages.py`, `scripts/build.py`, `scripts/content.py` | Shared navigation, existing journal and Lab, Markdown rendering and static publication. |
-| `assets/field.css`, `assets/site.css`, `assets/fonts/` | Field guide styling, original components and locally served fonts with their licences. |
+| `site/rc03/shell.html`, `site/rc03/site.css` | RC03 document structure and stylesheet |
+| `site/rc03/parts/`, `site/rc03/scripts.json` | Ordered illustrations, editorial rendering, application, Skills, Tools, and Research Data Management |
+| `site/rc03/data/` | Reviewed RC03 tool snapshot, logos, workflows and the synthetic RDM example |
+| `scripts/rc03_site.py` | Page aliases, static resources, metadata and publication controls |
+| `scripts/rc03_skills.py` | Validated build-time join to the library’s canonical release manifest |
+| `research-skills/` | Public library, versioned manifest tooling, methods, and evidence |
+| `content/`, `assets/` | Established public articles, Labs, catalogue source, brand provenance and assets |
 
-Published Markdown accepts `title`, `description`, `kind`, `status`, `order` and optional `series` in the existing front-matter format. Use `published` for editorial work and `example` for teaching scenarios. Drafts stay outside the public checkout. To preview drafts, run `python3 scripts/build.py --review-dir ../drafts`. Only `dist/` is a deployment output.
+The original RC03 package independently rebuilt to the same 2,265,440 bytes as the supplied standalone. The production source separates the reviewed template, styles, data and application sections. The build omits private study routes, externalizes local asset bytes, and pulls skill links from the pinned library manifest. The approved original remains in the owner's intake custody.
 
-The atlas imports a small public projection from an extracted, independently maintained catalogue. A normal build reads the committed projection and never needs the original archive. To refresh from a reviewed export of the same schema, run `python3 scripts/import_atlas.py /path/to/extracted-catalogue` and inspect the diff. Include only reviewed public fields and brand files. Confirm published lifecycle status, source retrieval method, unsupported or unknown capability entries, and asset scope. Compare source digests before promoting a refresh.
+### Skills Library
 
-The snapshot covers 245 products, 91 research tasks and 1,423 task assessments. The public citation index contains 1,082 URL-backed records. None of the tools received independent effectiveness testing. The 30 comparison views preserve missing values and their original qualifications. The reference-category comparison contains the published article subset. For inline vendor SVGs missing a namespace, the build adds the SVG namespace to the served copy. The archived source bytes and digest remain inspectable. The catalogue records unverified brand usage rights. Product or organization marks identify their documented entities.
+The current manifest at `research-skills/catalog/website-integration.json` and its sibling `distribution.json` are the published 0.3.0 artifacts. The builder verifies per-package SHA-256, identifiers, release paths and status against those artifacts. Visitors can browse the library without a live GitHub request. Individual downloads go to the published release.
+
+For a subsequent approved library release, generate its manifest with `research-skills/tools/build_website_manifest.py`, publish the matching release assets and checksums, update both catalog files from the same reviewed release, then rebuild and run the browser check. If the registry's scope or schema changes, update the integration expectations as part of that release. Keep earlier version tags and assets.
+
+### Tools and public content
+
+The RC03 interactive Tools view uses the reviewed November 25 snapshot under `site/rc03/data/`. It distinguishes full, partial, unsupported, unknown and unassessed states. For a reviewed refresh, regenerate the RC03 tool projection from the same approved catalogue that feeds the permanent profiles and comparison routes, preserving tool IDs, task definitions, evidence URLs and brand provenance. Use `python3 scripts/import_atlas.py /path/to/extracted-catalogue` to refresh the established public records and inspect the impact before changing the interactive snapshot.
+
+For a new journal entry, put the reviewed Markdown in the appropriate public content directory with its existing `title`, `description`, `kind`, `status` and `order` fields. The site build accepts `published` and fictional `example` entries. Maintain the RC03 navigation and short view summaries in the matching source fragment.
 
 ## Cloudflare Pages
 

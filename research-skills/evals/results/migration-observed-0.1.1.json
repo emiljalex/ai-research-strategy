@@ -1,0 +1,58 @@
+{
+  "previous_version": "research-evidence/findings-v1",
+  "candidate_version": "1.0.0",
+  "consumer": "research_skills.evidence.validate_bundle",
+  "validated_counts": {
+    "studies": 1,
+    "sources": 1,
+    "sessions": 0,
+    "evidence": 1,
+    "claims": 1
+  },
+  "bundle": {
+    "schema_version": "1.0.0",
+    "studies": [
+      {
+        "id": "synthetic-migration-study"
+      }
+    ],
+    "sources": [
+      {
+        "id": "dispatch-note",
+        "version": "1",
+        "study_id": "synthetic-migration-study",
+        "kind": "synthetic",
+        "text": "Two dispatchers delayed the return.",
+        "policy": {
+          "purposes": [
+            "compatibility-testing"
+          ],
+          "principals": [
+            "reviewer"
+          ]
+        }
+      }
+    ],
+    "evidence": [
+      {
+        "id": "e-01",
+        "source_id": "dispatch-note",
+        "source_version": "1",
+        "start": 0,
+        "end": 15,
+        "kind": "quote",
+        "text": "Two dispatchers"
+      }
+    ],
+    "claims": [
+      {
+        "id": "f-01",
+        "text": "Two dispatchers delayed the return in the synthetic note.",
+        "support": [
+          "e-01"
+        ],
+        "contradicts": []
+      }
+    ]
+  }
+}

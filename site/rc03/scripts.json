@@ -1,0 +1,19 @@
+[
+  "parts/header.js",
+  "data/skill-atlas.js",
+  "data/workflows.js",
+  "data/tools.js",
+  "data/tool-logos.js",
+  "data/skill-packages.js",
+  "data/host-logos.js",
+  "data/rdm.js",
+  "parts/atlas-illustrations.js",
+  "parts/site-illustrations.js",
+  "parts/site.js",
+  "parts/tools.js",
+  "parts/skills.js",
+  "parts/rdm-illustrations.js",
+  "parts/rdm.js",
+  "parts/editorial.js",
+  "parts/rc03.js"
+]

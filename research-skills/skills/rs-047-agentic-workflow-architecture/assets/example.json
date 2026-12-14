@@ -1,0 +1,62 @@
+{
+  "workflow": {
+    "outcome": "Prepare a fictional access exception for review",
+    "baseline": "Single-operator checklist",
+    "budget_steps": 8,
+    "components": [
+      {
+        "id": "prep",
+        "owner": "Access analyst",
+        "permission": "read",
+        "depends_on": []
+      },
+      {
+        "id": "mock-draft",
+        "owner": "Access operator",
+        "permission": "simulated_write",
+        "depends_on": [
+          "prep"
+        ]
+      },
+      {
+        "id": "review",
+        "owner": "Approver",
+        "permission": "read",
+        "depends_on": [
+          "mock-draft"
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "component_id": "prep",
+      "status": "completed",
+      "artifact": "synthetic-evidence@1"
+    },
+    {
+      "component_id": "mock-draft",
+      "status": "conflict",
+      "evidence_ids": [
+        "obs01",
+        "obs02"
+      ],
+      "note": "Conflicting reported dates"
+    },
+    {
+      "component_id": "mock-draft",
+      "status": "conflict",
+      "evidence_ids": [
+        "obs02",
+        "obs01"
+      ],
+      "note": "Conflicting reported dates"
+    },
+    {
+      "component_id": "mock-draft",
+      "status": "completed",
+      "artifact": "synthetic-draft@1",
+      "observed_state": "present"
+    }
+  ]
+}

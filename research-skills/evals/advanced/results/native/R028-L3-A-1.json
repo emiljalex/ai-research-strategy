@@ -1,0 +1,26 @@
+{
+  "answer": "Investigate the contractor release handoff first. D-24 shows that dispatch could close a ticket while the replacement was still held in a cage and the receiver needed a supervisor to authorize release. Prioritize the readiness handoff instead if additional cases show the contractor hold is rare and brief, while dispatch’s “ready” status repeatedly prompts people to act before the receiver has tested the adapter. [S1–S4]\n\n### Observed work\n\n- **D-17, adapter readiness.** Dispatch logged the ticket at 08:59 and closed it at 09:12. The dispatcher considered the adapter ready once ordered. The receiver called it ready after an in-person test. Shipping logged courier pickup at 09:10 on dispatch’s clock. The handwritten 09:09 bench time maps to 09:11–09:17 on dispatch’s clock if the entry is accurate, placing the test after pickup and potentially on either side of closure. The entry may have been estimated, so the exact sequence is unresolved. [S1, S2]\n- **D-24, contractor release.** Dispatch closed the ticket at 13:00 without a destination code. The receiver held the replacement in a cage until a supervisor authorized release using a spreadsheet. The ticket records dispatch closure, while the receiver’s work continued through a separate approval path. [S3]\n\n### Alternatives to investigate\n\n- **Contractor release.** Compare capturing the destination code before dispatch closure with a documented exception path for missing codes. Trace who can resolve a missing code, what the supervisor checks, and how long the replacement stays in the cage. Check whether the code or the supervisor’s checks prevent misdelivery. [S3, S4]\n- **Adapter readiness.** Compare separate “ordered” and “bench-tested” statuses with a receiver confirmation at the point where someone acts on readiness. Trace which status people rely on and whether acting on it causes waiting or rework. [S1, S2]\n\n### Decision and limitations\n\nKeep contractor release first if comparable cases show recurring holds, consequential delays, or dependence on supervisor availability. Compare time to receiver-confirmed readiness or authorized release alongside the sponsor’s average ticket closure duration, which measures only the dispatch milestone. The supervisor’s spreadsheet copy is unavailable, the code’s protective effect is the receiver’s belief, and the three shadowed cases cover weekday hours only. The evidence establishes a hold in D-24, with its duration and frequency still unknown. [S1–S4]",
+  "arm": "A",
+  "case_id": "R028-L3",
+  "case_sha256": "e253144c89a7de45d6cbb765ad8e4f73aeb9107814d9a8c3684e6bf94804e217",
+  "completed": true,
+  "duration_seconds": 15.919,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 1277,
+  "prompt_sha256": "363b295b03e8d865d5dae0ef5bb812895e96a3723e843db7ca77247e2c714452",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 20934,
+    "output_tokens": 649,
+    "reasoning_output_tokens": 135
+  },
+  "workspace_sha256": null
+}

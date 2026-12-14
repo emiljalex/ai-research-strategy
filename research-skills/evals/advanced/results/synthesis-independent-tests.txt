@@ -1,0 +1,14 @@
+test_authority_dispute_is_not_scheduled_as_empirical_work (test_advanced_synthesis.WaveTwoAdvanced.test_authority_dispute_is_not_scheduled_as_empirical_work) ... ok
+test_blocked_prerequisite_never_assumes_calendar_readiness (test_advanced_synthesis.WaveTwoAdvanced.test_blocked_prerequisite_never_assumes_calendar_readiness) ... ok
+test_deduplicated_packet_keeps_every_analytical_annotation (test_advanced_synthesis.WaveTwoAdvanced.test_deduplicated_packet_keeps_every_analytical_annotation) ... ok
+test_frozen_structured_cases (test_advanced_synthesis.WaveTwoAdvanced.test_frozen_structured_cases) ... ok
+test_large_query_prioritizes_origins_and_denies_bad_graph (test_advanced_synthesis.WaveTwoAdvanced.test_large_query_prioritizes_origins_and_denies_bad_graph) ... ok
+test_overlapping_people_distinct_dataset_origins (test_advanced_synthesis.WaveTwoAdvanced.test_overlapping_people_distinct_dataset_origins) ... ok
+test_same_site_morning_observation_does_not_validate_night (test_advanced_synthesis.WaveTwoAdvanced.test_same_site_morning_observation_does_not_validate_night) ... ok
+test_stratified_arithmetic_on_an_independent_case_mix (test_advanced_synthesis.WaveTwoAdvanced.test_stratified_arithmetic_on_an_independent_case_mix) ... ok
+test_supporting_observation_does_not_revise_universal_claim (test_advanced_synthesis.WaveTwoAdvanced.test_supporting_observation_does_not_revise_universal_claim) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK

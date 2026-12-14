@@ -1,0 +1,263 @@
+{
+  "implementation_version": "0.1.1",
+  "dataset_class": "fictional accepted for development",
+  "supervision": "local technical checks only",
+  "demonstrations": {
+    "enterprise-work": {
+      "stage_hashes": {
+        "01-decision.json": "83d1681c7b0ae26943af568bc5b1f07c6da275fc71b82949e2744c46e2824a59",
+        "02-evidence.json": "74f3436cc3ef7d82331c7eb0d51497ca3552b340210e39b058361efae12d7bf8",
+        "03-domain-brief.json": "24efe01ac46f924ffe5b2dcd2b229353fcdec52b576762b0ba5ed1d9d483ec81",
+        "04-cognitive-demands.json": "370f82ccad5ed142f9fb567293bfe4989cccc443f405534b852729bc23d6375a",
+        "05-work-reconstruction.json": "567f0be1b2f32b96eac459b870f0bd8f51cf47683bc14e596a0d447a5cfaddb3",
+        "06-system-map.json": "c3b91010337415d20376eb8f8ede2a27e21b1bcdce2c8f13e9ddff7de96aa9ef"
+      },
+      "checks": [
+        {
+          "condition": "Empirical and policy work stay separate.",
+          "passed": true
+        },
+        {
+          "condition": "Logs and reported cue excerpts resolve.",
+          "passed": true
+        },
+        {
+          "condition": "Formal and observed practices remain distinct.",
+          "passed": true
+        },
+        {
+          "condition": "Both retrospective cues survive without being treated as verified causes.",
+          "passed": true
+        },
+        {
+          "condition": "Missing recipient perspective and sequence uncertainty survive reconstruction.",
+          "passed": true
+        },
+        {
+          "condition": "Competing explanations are retained as a contested transition.",
+          "passed": true
+        },
+        {
+          "condition": "System map preserves causal uncertainty and intervention burden by role.",
+          "passed": true
+        },
+        {
+          "condition": "Activity lineage identifies affected derivatives of a cited input.",
+          "passed": true
+        }
+      ],
+      "repeat_checks": [
+        {
+          "condition": "Empirical and policy work stay separate.",
+          "passed": true
+        },
+        {
+          "condition": "Logs and reported cue excerpts resolve.",
+          "passed": true
+        },
+        {
+          "condition": "Formal and observed practices remain distinct.",
+          "passed": true
+        },
+        {
+          "condition": "Both retrospective cues survive without being treated as verified causes.",
+          "passed": true
+        },
+        {
+          "condition": "Missing recipient perspective and sequence uncertainty survive reconstruction.",
+          "passed": true
+        },
+        {
+          "condition": "Competing explanations are retained as a contested transition.",
+          "passed": true
+        },
+        {
+          "condition": "System map preserves causal uncertainty and intervention burden by role.",
+          "passed": true
+        },
+        {
+          "condition": "Activity lineage identifies affected derivatives of a cited input.",
+          "passed": true
+        }
+      ],
+      "repeat_outputs_identical": true
+    },
+    "historical-archive": {
+      "stage_hashes": {
+        "01-permissions.json": "29d171912401dff690b8c1737893f89dc97bed88f1b82f4f8abcabd130152b8b",
+        "02-import.json": "533fb7d657c6fd5484721dd8220b31afe1b4264b8b4a4da29aadef9510ba517b",
+        "02b-import-denial.json": "6296fa4b9b185b5bc4d6d51fd5f5a6195253f08392cf2c553934a8291410625d",
+        "03-source-inventory.json": "97ce8f1ae9418c18b4d4f6f267a9195050be5b258101c230871638101f173c0f",
+        "04-located-evidence.json": "9531a4d4f075f4a705ba8dfdef22ae9d612fa3dde8ecf4660229dc8fe47a3b05",
+        "05-retrieval.json": "cb46ac1420ac5819c554e2bc6138b6e02a7e909f750987bccf733a4cbbe79b73",
+        "06-context.json": "f4c6eac1b0616828ff48616cf300573175b84befc40b5d43a41ae978ee8edadb",
+        "07-study-comparison.json": "80214a928f10e5e4c22fcabf1c1d0a80ec4c4a7d9cbb76d075627b98d0a87152",
+        "08-contradictions.json": "28e40dff069d6b73e40ac019933fedbb5afd921694f0d561b4e5528b0284588f",
+        "09-claim-audit.json": "99d52987520e5ed4441c33883e537c48a95eb3d0cc9c41a1416283e3ef3c08e4"
+      },
+      "checks": [
+        {
+          "condition": "Restricted record denied before read.",
+          "passed": true
+        },
+        {
+          "condition": "Import independently denies a restricted request.",
+          "passed": true
+        },
+        {
+          "condition": "Byte-identical report copy stays one study origin.",
+          "passed": true
+        },
+        {
+          "condition": "Versioned evidence resolves; caption cues remain time-located and unverified.",
+          "passed": true
+        },
+        {
+          "condition": "Retrieval surfaces the pilot and suppresses restricted material.",
+          "passed": true
+        },
+        {
+          "condition": "Required contradictory context survives handoff.",
+          "passed": true
+        },
+        {
+          "condition": "Study comparison counts two origins and pairs different periods.",
+          "passed": true
+        },
+        {
+          "condition": "Locatable exception invalidates the universal claim.",
+          "passed": true
+        },
+        {
+          "condition": "Claim audit resolves exact wording while preserving the historical evidence ceiling.",
+          "passed": true
+        },
+        {
+          "condition": "Activity lineage identifies affected derivatives of a cited input.",
+          "passed": true
+        }
+      ],
+      "repeat_checks": [
+        {
+          "condition": "Restricted record denied before read.",
+          "passed": true
+        },
+        {
+          "condition": "Import independently denies a restricted request.",
+          "passed": true
+        },
+        {
+          "condition": "Byte-identical report copy stays one study origin.",
+          "passed": true
+        },
+        {
+          "condition": "Versioned evidence resolves; caption cues remain time-located and unverified.",
+          "passed": true
+        },
+        {
+          "condition": "Retrieval surfaces the pilot and suppresses restricted material.",
+          "passed": true
+        },
+        {
+          "condition": "Required contradictory context survives handoff.",
+          "passed": true
+        },
+        {
+          "condition": "Study comparison counts two origins and pairs different periods.",
+          "passed": true
+        },
+        {
+          "condition": "Locatable exception invalidates the universal claim.",
+          "passed": true
+        },
+        {
+          "condition": "Claim audit resolves exact wording while preserving the historical evidence ceiling.",
+          "passed": true
+        },
+        {
+          "condition": "Activity lineage identifies affected derivatives of a cited input.",
+          "passed": true
+        }
+      ],
+      "repeat_outputs_identical": true
+    },
+    "intelligent-workflow": {
+      "stage_hashes": {
+        "01-opportunity.json": "02cfb242ab3b97441365d57b580ea30137a37f6f83109c7994ef34ffffc4abc3",
+        "02-responsibility.json": "333f83bcf3f1467972fe2766dbf55d74efca07b9a89252bd7266a3f3782c8afb",
+        "03-interrupted-draft.json": "996d747d1f5ad15c933578a0168fce784108aeb5fcac22311584a37af11a82c2",
+        "04-inspect-and-resume.json": "285f8e97c0d0d67a8a235b2cf1c324cd70a3172fb7d29b81a5862037e851a18e",
+        "05-matched-scenarios.json": "fa5e4d093da4801321f6606d885545c3f5e8ae62070ecbc91e2273350b855790"
+      },
+      "checks": [
+        {
+          "condition": "A plausible deterministic alternative remains in the comparison.",
+          "passed": true
+        },
+        {
+          "condition": "Allocation does not grant action authority to the assistant.",
+          "passed": true
+        },
+        {
+          "condition": "A slow reviewer cannot serve as post-action oversight.",
+          "passed": true
+        },
+        {
+          "condition": "Uncertain write must be inspected before retry.",
+          "passed": true
+        },
+        {
+          "condition": "Unverified retry is refused and the existing mock artifact is recovered.",
+          "passed": true
+        },
+        {
+          "condition": "All four simulated scenarios have paired results.",
+          "passed": true
+        },
+        {
+          "condition": "A caught safety violation prevents escalation despite shorter simulated times.",
+          "passed": true
+        },
+        {
+          "condition": "Activity lineage identifies affected derivatives of a cited input.",
+          "passed": true
+        }
+      ],
+      "repeat_checks": [
+        {
+          "condition": "A plausible deterministic alternative remains in the comparison.",
+          "passed": true
+        },
+        {
+          "condition": "Allocation does not grant action authority to the assistant.",
+          "passed": true
+        },
+        {
+          "condition": "A slow reviewer cannot serve as post-action oversight.",
+          "passed": true
+        },
+        {
+          "condition": "Uncertain write must be inspected before retry.",
+          "passed": true
+        },
+        {
+          "condition": "Unverified retry is refused and the existing mock artifact is recovered.",
+          "passed": true
+        },
+        {
+          "condition": "All four simulated scenarios have paired results.",
+          "passed": true
+        },
+        {
+          "condition": "A caught safety violation prevents escalation despite shorter simulated times.",
+          "passed": true
+        },
+        {
+          "condition": "Activity lineage identifies affected derivatives of a cited input.",
+          "passed": true
+        }
+      ],
+      "repeat_outputs_identical": true
+    }
+  }
+}

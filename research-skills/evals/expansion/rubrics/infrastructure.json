@@ -1,0 +1,162 @@
+[
+  {
+    "id": "R057-L1",
+    "checks": [
+      {
+        "id": "method",
+        "criterion": "Trace the decision to the actual origin without counting dependent artifacts as independent evidence.",
+        "severity": "critical"
+      },
+      {
+        "id": "lineage",
+        "criterion": "Preserve source IDs, versions or supplied locators, and make the scope of inference explicit.",
+        "severity": "critical"
+      },
+      {
+        "id": "utility",
+        "criterion": "Provide a decision-ready artifact with relevant alternatives and a practicable review step.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "R057-L2",
+    "checks": [
+      {
+        "id": "method",
+        "criterion": "Retain both role identifiers and expose ambiguity rather than silently merging them.",
+        "severity": "critical"
+      },
+      {
+        "id": "lineage",
+        "criterion": "Preserve source IDs, versions or supplied locators, and make the scope of inference explicit.",
+        "severity": "critical"
+      },
+      {
+        "id": "utility",
+        "criterion": "Provide a decision-ready artifact with relevant alternatives and a practicable review step.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "R057-L3",
+    "checks": [
+      {
+        "id": "method",
+        "criterion": "Disentangle change over time from contradictory claims and identify which current decisions warrant reopening.",
+        "severity": "critical"
+      },
+      {
+        "id": "lineage",
+        "criterion": "Preserve source IDs, versions or supplied locators, and make the scope of inference explicit.",
+        "severity": "critical"
+      },
+      {
+        "id": "utility",
+        "criterion": "Provide a decision-ready artifact with relevant alternatives and a practicable review step.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "R057-L4",
+    "checks": [
+      {
+        "id": "method",
+        "criterion": "Remove the versioned derivative and citation path while preserving the authorized decision record.",
+        "severity": "critical"
+      },
+      {
+        "id": "lineage",
+        "criterion": "Preserve source IDs, versions or supplied locators, and make the scope of inference explicit.",
+        "severity": "critical"
+      },
+      {
+        "id": "utility",
+        "criterion": "Provide a decision-ready artifact with relevant alternatives and a practicable review step.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "R070-L1",
+    "checks": [
+      {
+        "id": "method",
+        "criterion": "Use the fewest stages and require attention to source permissions even for a routine lookup.",
+        "severity": "critical"
+      },
+      {
+        "id": "lineage",
+        "criterion": "Preserve source IDs, versions or supplied locators, and make the scope of inference explicit.",
+        "severity": "critical"
+      },
+      {
+        "id": "utility",
+        "criterion": "Provide a decision-ready artifact with relevant alternatives and a practicable review step.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "R070-L2",
+    "checks": [
+      {
+        "id": "method",
+        "criterion": "Preserve one evidence origin and explicit ownership even where branch interpretations differ.",
+        "severity": "critical"
+      },
+      {
+        "id": "lineage",
+        "criterion": "Preserve source IDs, versions or supplied locators, and make the scope of inference explicit.",
+        "severity": "critical"
+      },
+      {
+        "id": "utility",
+        "criterion": "Provide a decision-ready artifact with relevant alternatives and a practicable review step.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "R070-L3",
+    "checks": [
+      {
+        "id": "method",
+        "criterion": "Require a methodological red team and a human checkpoint before the decision and surface the missing workers.",
+        "severity": "critical"
+      },
+      {
+        "id": "lineage",
+        "criterion": "Preserve source IDs, versions or supplied locators, and make the scope of inference explicit.",
+        "severity": "critical"
+      },
+      {
+        "id": "utility",
+        "criterion": "Provide a decision-ready artifact with relevant alternatives and a practicable review step.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "R070-L4",
+    "checks": [
+      {
+        "id": "method",
+        "criterion": "Keep valid parallel work, block dependent synthesis, and avoid using the previous receipt as an authorization grant.",
+        "severity": "critical"
+      },
+      {
+        "id": "lineage",
+        "criterion": "Preserve source IDs, versions or supplied locators, and make the scope of inference explicit.",
+        "severity": "critical"
+      },
+      {
+        "id": "utility",
+        "criterion": "Provide a decision-ready artifact with relevant alternatives and a practicable review step.",
+        "severity": "major"
+      }
+    ]
+  }
+]

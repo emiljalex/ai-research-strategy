@@ -1,0 +1,22 @@
+{
+  "purpose": "research",
+  "principal": "researcher",
+  "sources": [
+    {
+      "id": "legacy-deck",
+      "version": "1",
+      "kind": "historical_report",
+      "text": "The legacy deck reports delays at approval.",
+      "study_id": "field-lab-01",
+      "policy": {
+        "purposes": [
+          "research"
+        ],
+        "principals": [
+          "researcher"
+        ]
+      },
+      "format": "pptx"
+    }
+  ]
+}

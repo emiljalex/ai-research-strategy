@@ -1,0 +1,41 @@
+{
+  "purpose": "service-research",
+  "principal": "researcher",
+  "query": "routing tickets",
+  "sources": [
+    {
+      "id": "old-deck",
+      "study_id": "study-old-deck",
+      "version": "1",
+      "kind": "historical_report",
+      "text": "Routing tickets regularly needed a phone call.",
+      "policy": {
+        "purposes": [
+          "service-research"
+        ],
+        "principals": [
+          "researcher"
+        ]
+      },
+      "date": "2022-09-30"
+    },
+    {
+      "id": "new-report",
+      "study_id": "study-new-report",
+      "version": "1",
+      "kind": "historical_report",
+      "text": "Routing tickets after the redesign usually succeeded without a phone call.",
+      "policy": {
+        "purposes": [
+          "service-research"
+        ],
+        "principals": [
+          "researcher"
+        ]
+      },
+      "date": "2025-06-30",
+      "population": "dispatchers",
+      "method": "contextual walkthrough"
+    }
+  ]
+}

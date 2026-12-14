@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Research evidence bundle 1.0.0",
+  "type": "object",
+  "required": ["schema_version"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "studies": {"type": "array", "items": {"$ref": "#/$defs/identified"}},
+    "sessions": {"type": "array", "items": {"$ref": "#/$defs/session"}},
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+    "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence"}},
+    "claims": {"type": "array", "items": {"$ref": "#/$defs/claim"}},
+    "concepts": {"type": "array", "items": {"$ref": "#/$defs/identified"}},
+    "decisions": {"type": "array", "items": {"$ref": "#/$defs/identified"}},
+    "workflows": {"type": "array", "items": {"$ref": "#/$defs/identified"}},
+    "opportunities": {"type": "array", "items": {"$ref": "#/$defs/identified"}}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "\\S"},
+    "ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "identified": {
+      "type": "object", "required": ["id"],
+      "properties": {"id": {"$ref": "#/$defs/id"}}
+    },
+    "session": {
+      "type": "object", "required": ["id", "study_id"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "study_id": {"$ref": "#/$defs/id"},
+        "pseudonym": {"type": ["string", "null"]},
+        "role": {"type": ["string", "null"]},
+        "stratum": {"type": ["string", "null"]}
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "study_id", "version", "kind", "text", "policy"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "study_id": {"$ref": "#/$defs/id"},
+        "version": {"$ref": "#/$defs/id"}, "supersedes_version": {"$ref": "#/$defs/id"},
+        "origin_id": {"type": ["string", "null"]},
+        "kind": {"enum": ["primary", "historical_report", "synthetic"]},
+        "text": {"type": "string"},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "policy": {
+          "type": "object", "required": ["purposes", "principals"],
+          "properties": {
+            "purposes": {"$ref": "#/$defs/ids"},
+            "principals": {"$ref": "#/$defs/ids"},
+            "withdrawn": {"type": "boolean"},
+            "retention": {"type": ["string", "null"]}
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["id", "source_id", "source_version", "kind", "text", "start", "end"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "source_id": {"$ref": "#/$defs/id"},
+        "source_version": {"$ref": "#/$defs/id"}, "session_id": {"type": ["string", "null"]},
+        "kind": {"enum": ["quote", "observation", "paraphrase", "interpretation", "reported_action"]},
+        "text": {"$ref": "#/$defs/id"},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 1}
+      }
+    },
+    "claim": {
+      "type": "object", "required": ["id", "text", "support", "contradicts"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "text": {"$ref": "#/$defs/id"},
+        "support": {"$ref": "#/$defs/ids"}, "contradicts": {"$ref": "#/$defs/ids"}
+      }
+    }
+  }
+}

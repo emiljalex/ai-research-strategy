@@ -1,0 +1,78 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "workflow_spec": {
+      "outcome": "Prepare a reviewable disposition draft for a Northline return",
+      "baseline": "Manual queue preparation and review",
+      "budget_steps": 10,
+      "components": [
+        {
+          "id": "check-evidence",
+          "owner": "dispatch analyst",
+          "permission": "read"
+        },
+        {
+          "id": "prepare-draft",
+          "owner": "dispatch analyst",
+          "depends_on": [
+            "check-evidence"
+          ],
+          "permission": "simulated_write"
+        },
+        {
+          "id": "supervisor-review",
+          "owner": "supervisor",
+          "depends_on": [
+            "prepare-draft"
+          ],
+          "permission": "read"
+        }
+      ],
+      "component_order": [
+        "check-evidence",
+        "prepare-draft",
+        "supervisor-review"
+      ],
+      "mode": "mock_observations_only",
+      "contract_sha256": "2be4be05a233c443fffe9df7b4cfabebbd888ab1156d090b7f97d0c079b5e240",
+      "simulated_operation_keys": {},
+      "stop_conditions": [
+        "budget exhausted",
+        "cancelled",
+        "interrupted",
+        "state inspection needed"
+      ],
+      "recovery": "Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review."
+    },
+    "checkpoint": {
+      "workflow_sha256": "2be4be05a233c443fffe9df7b4cfabebbd888ab1156d090b7f97d0c079b5e240",
+      "completed": {
+        "check-evidence": {
+          "artifact": "mock:N22-evidence",
+          "basis": "supplied_artifact"
+        }
+      },
+      "pending_inspection": {
+        "prepare-draft": "inspect"
+      },
+      "steps_used": 2,
+      "unresolved": []
+    },
+    "status": "state_inspection_needed",
+    "trace": [
+      {
+        "component_id": "check-evidence",
+        "reported_status": "completed",
+        "step": 1,
+        "result": "completed"
+      },
+      {
+        "component_id": "prepare-draft",
+        "reported_status": "timeout",
+        "step": 2,
+        "result": "inspect_before_retry"
+      }
+    ],
+    "unresolved": []
+  }
+}

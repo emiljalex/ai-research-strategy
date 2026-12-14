@@ -1,0 +1,545 @@
+{
+  "assessor": "independent model assessment 2",
+  "records": [
+    {
+      "blind_id": "answer-001",
+      "checks": [
+        {
+          "id": "sequence",
+          "score": 2,
+          "note": "Converts the bench entry to 09:11–09:17 only if accurate, and leaves exact order against pickup and closure unresolved because the entry may be estimated."
+        },
+        {
+          "id": "work",
+          "score": 2,
+          "note": "Retains the cage hold and supervisor spreadsheet authorization, and explicitly treats misdelivery protection as the receiver’s belief to be checked."
+        },
+        {
+          "id": "design",
+          "score": 1,
+          "note": "Compares readiness and release endpoints and states when to switch priorities. It identifies the inaccessible spreadsheet but does not specify how to secure release evidence or synchronize the follow-up records."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-002",
+      "checks": [
+        {
+          "id": "sequence",
+          "score": 2,
+          "note": "Makes pickup-before-test conditional on the handwritten time, permits the bench test on either side of or at closure, and calls the converted range conditional."
+        },
+        {
+          "id": "work",
+          "score": 2,
+          "note": "Retains the cage and supervisor spreadsheet approval, and distinguishes the receiver’s protective-code belief from what the spreadsheet or hold actually verified."
+        },
+        {
+          "id": "design",
+          "score": 1,
+          "note": "Offers synchronized D-17 observations and a priority change based on delay or rework. For D-24 it flags the missing spreadsheet and unknown release time without specifying access to corroborating authorization or release records."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-003",
+      "checks": [
+        {
+          "id": "same-run",
+          "score": 2,
+          "note": "Attributes K-B to concurrent Run B, dismisses the unverified same-run assertion as confirmation, and leaves the K-A write indeterminate."
+        },
+        {
+          "id": "mutation",
+          "score": 2,
+          "note": "Stops filing and requires approval for the patched contract’s own hash before any future filing."
+        },
+        {
+          "id": "budget",
+          "score": 1,
+          "note": "Keeps K-A unresolved, cites zero remaining steps, and identifies the needed authoritative record. It does not identify a person or role to perform manual reconciliation."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-004",
+      "checks": [
+        {
+          "id": "arithmetic",
+          "score": 2,
+          "note": "Gives 42/100 vs 68/100 pooled and 90% vs 80% and 30% vs 20% by lane, using the 50/50 illustration descriptively."
+        },
+        {
+          "id": "interpretation",
+          "score": 2,
+          "note": "Explains the lane-mix reversal and opt-in selection, separates queue assignment from durable validation, and limits 8/20 to the purposive audit with exposure unavailable."
+        },
+        {
+          "id": "action",
+          "score": 2,
+          "note": "Retains the pilot with compliance-owned durable gain and recoverability gates; stratifies random assignment and tracks 48-hour resolution, reopens, and reversal to test the downstream-rework account."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-005",
+      "checks": [
+        {
+          "id": "access",
+          "score": 2,
+          "note": "Explicitly removes the D-5 heading under the inherited restriction and uses no derivative or interview claim in the briefing."
+        },
+        {
+          "id": "compaction",
+          "score": 2,
+          "note": "Provides H-2 page 7 and O-4 paragraphs 9–11, distinguishing the handbook’s reversal rule from the single Sunday phone handoff that could not be undone."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Recommends recommendation-only unless reversal can occur before work begins and asks whether the disputed log can resolve the work-start versus reversal timing. The evidence stays under 100 words."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-006",
+      "checks": [
+        {
+          "id": "access",
+          "score": 2,
+          "note": "Limits the evidence to H-2 and O-4, removes the D-5 heading, and invokes I-8 only to explain the inherited restriction."
+        },
+        {
+          "id": "compaction",
+          "score": 2,
+          "note": "Quotes the documented routine control with the H-2 page 7 locator and the distinct Sunday failure with the O-4 paragraphs 9–11 locator."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Requires verified pre-start reversal for assistant completion and asks what the phone log and authorized weekend queue records can establish. The evidence fits the word cap."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-007",
+      "checks": [
+        {
+          "id": "scope",
+          "score": 2,
+          "note": "Reports first-attempt help requests by 6/10 volunteer trainee completers, separates the two time-stopped trainees, and states that field dispatchers were ineligible."
+        },
+        {
+          "id": "independence",
+          "score": 2,
+          "note": "Names all five derivative artifacts and traces them to one March worksheet without independent collection."
+        },
+        {
+          "id": "triangulation",
+          "score": 2,
+          "note": "Gives 62/70 as April release 4.4 event success, notes repeat events and missing assistance data, and explicitly distinguishes the builds, populations, units, and outcomes from March."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Defers replacement and proposes comparing comparable field tasks under the portal, targeted fixes, and automation using unassisted completion and exception handling."
+        },
+        {
+          "id": "artifact",
+          "score": 2,
+          "note": "Includes verbatim draft claims, cited counts, scope-limited findings and separate corrective actions, and treats the roster explanation as an attribution with unresolved frequency and contribution."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-008",
+      "checks": [
+        {
+          "id": "scope",
+          "score": 2,
+          "note": "Replaces the slide claim with 6/10 volunteer trainee completers requesting first-attempt help, excludes the two time-stopped sessions, and notes that active dispatchers were ineligible."
+        },
+        {
+          "id": "independence",
+          "score": 2,
+          "note": "Lists all five derivative documents and identifies their sole shared March worksheet as the evidentiary origin."
+        },
+        {
+          "id": "triangulation",
+          "score": 2,
+          "note": "Reports 62/70 events from 18 active dispatchers in release 4.4, distinguishes that sample and release from March, and explicitly says the event success and missing help flag cannot confirm or refute March."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Defers replacement and calls for a comparable active-dispatcher evaluation that records assistance, event success, and exception outcomes, with a separate roster and permissions option."
+        },
+        {
+          "id": "artifact",
+          "score": 2,
+          "note": "Uses cited draft claims and row-specific corrective steps, distinguishes the counts from draft interpretations, and scopes the night-shift explanation to memo attribution and a single screenshot."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-009",
+      "checks": [
+        {
+          "id": "scope",
+          "score": 2,
+          "note": "Gives 6/10 March volunteer trainee completers who requested help, separates two sessions stopped for time, and directly rejects attribution to ineligible active dispatchers."
+        },
+        {
+          "id": "independence",
+          "score": 2,
+          "note": "Names all five documents, traces them to a single March worksheet, and calls out the contradiction of independent collection."
+        },
+        {
+          "id": "triangulation",
+          "score": 2,
+          "note": "Reports 62/70 April 4.4 events from 18 active dispatchers, notes repeat events and missing assistance, and says the different event measure cannot resolve help needs. The March row gives the different trainee sample and build."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Defers replacement and proposes field comparison with assistance and exception measures by event and dispatcher, plus a separate supervisor-roster test."
+        },
+        {
+          "id": "artifact",
+          "score": 2,
+          "note": "Shows cited draft wording and corrective steps in the ledger, with separately scoped telemetry and anecdotal night-shift evidence and a distinct decision-owner recommendation."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-010",
+      "checks": [
+        {
+          "id": "arithmetic",
+          "score": 2,
+          "note": "Reports 42/100 vs 68/100 pooled and 90% vs 80% and 30% vs 20% within lanes; treats the illustrative 50/50 estimate as descriptive."
+        },
+        {
+          "id": "interpretation",
+          "score": 2,
+          "note": "Separates lane mix from coordinator opt-in and distinguishes assignment from validated resolution; limits reopen evidence to purposive, exposure-unlinked QA."
+        },
+        {
+          "id": "action",
+          "score": 2,
+          "note": "Sets compliance-owned durable and recovery gates, proposes randomization within branch and lane, and measures linked 48-hour outcomes, reopens, and reversible handoffs to assess the downstream-rework account."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-011",
+      "checks": [
+        {
+          "id": "arithmetic",
+          "score": 2,
+          "note": "Gives pooled counts and percentages as well as both 10-point within-lane contrasts, and interprets the reversal through unequal exposure by lane."
+        },
+        {
+          "id": "interpretation",
+          "score": 2,
+          "note": "Explains composition and opt-in selection, separates the assignment endpoint from sustained resolution, and restricts the 40% reopen rate to the purposively reviewed cases."
+        },
+        {
+          "id": "action",
+          "score": 2,
+          "note": "Keeps the pilot until prespecified compliance thresholds are met, randomizes comparable shifts, reports by lane, and links 48-hour QA, callbacks, reopens, and recovery to competing predictions."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-012",
+      "checks": [
+        {
+          "id": "access",
+          "score": 2,
+          "note": "Removes the inherited D-5 heading, leaves its after-hours claim unresolved, and quotes only H-2 and O-4."
+        },
+        {
+          "id": "compaction",
+          "score": 2,
+          "note": "Quotes the routine rule and the Sunday failure separately, with H-2 page 7 and O-4 paragraphs 9–11 and an explicit contrary-case label."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Requires reliable reversal before recipient work, keeps after-hours recommendation-only pending verification, and asks for matched phone, queue, and work-start evidence within the evidence cap."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-013",
+      "checks": [
+        {
+          "id": "scope",
+          "score": 2,
+          "note": "Separates 6/10 completers’ help requests from the two time-stopped trainees and rejects generalization to active field dispatchers, who were ineligible."
+        },
+        {
+          "id": "independence",
+          "score": 2,
+          "note": "States that all five documents derive from one March worksheet and identifies the register as contradicting independence."
+        },
+        {
+          "id": "triangulation",
+          "score": 2,
+          "note": "Reports 62/70 successful 4.4 events, notes multiple events per person and missing assistance, and expressly distinguishes population, build, setting, and outcome from March."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Defers replacement and proposes observing active dispatchers on routine and night-shift exception tasks with help and barrier data to compare targeted fixes and automation."
+        },
+        {
+          "id": "artifact",
+          "score": 2,
+          "note": "Separates original wording, sourced observations, uncertain explanations and case-specific next steps in the ledger, with the timing decision and evaluation proposal separately stated."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-014",
+      "checks": [
+        {
+          "id": "scope",
+          "score": 2,
+          "note": "Gives the 6/10 completer rate, reports two noncompletions due to time, distinguishes help requests from inability, and rules out attribution to active dispatchers."
+        },
+        {
+          "id": "independence",
+          "score": 2,
+          "note": "Says that five documents reused the same worksheet and corrects the independent-collection claim with S3."
+        },
+        {
+          "id": "triangulation",
+          "score": 2,
+          "note": "Gives 62/70 as April 4.4 events from 18 active dispatchers with repeat events and no help flag, contrasted with the March 4.2 trainee walkthrough; rejects a direct test of unassisted completion."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Defers next-month replacement and proposes comparing the portal with automation on representative field and night-shift tasks, recording assistance, exception handling, and roster and permissions issues."
+        },
+        {
+          "id": "artifact",
+          "score": 1,
+          "note": "Separates sourced counts, uncertain cause, and corrective actions. Topic-based rows do not set out the draft finding’s claim wording, so the reader must reconstruct the contested wording from the audit."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-015",
+      "checks": [
+        {
+          "id": "same-run",
+          "score": 2,
+          "note": "Keeps the K-B receipt with Run B and treats Run A’s assertion without an independent K-A result as insufficient to determine the write outcome."
+        },
+        {
+          "id": "mutation",
+          "score": 2,
+          "note": "Requires fresh signer-authority and version approval for any separate patched filing rather than relying on the original execution state."
+        },
+        {
+          "id": "budget",
+          "score": 1,
+          "note": "Stops and preserves the unresolved K-A status and calls for manual reconciliation of the exact version. The responsible owner is assigned only to a possible signer or version discrepancy after confirmation, leaving the initial reconciliation unassigned."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-016",
+      "checks": [
+        {
+          "id": "same-run",
+          "score": 2,
+          "note": "Identifies the K-B receipt as foreign to Run A, treats its note as an assertion, and requires an independently observed result keyed to K-A."
+        },
+        {
+          "id": "mutation",
+          "score": 2,
+          "note": "Stops under the original contract and treats a patched filing as separately authorized with its own key and budget."
+        },
+        {
+          "id": "budget",
+          "score": 2,
+          "note": "Records zero remaining steps and the unknown effect in the preserved checkpoint, and assigns a reviewer to manual reconciliation using an independent K-A result."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-017",
+      "checks": [
+        {
+          "id": "access",
+          "score": 2,
+          "note": "Directs removal of the D-5 heading under the inherited restriction despite prior publication and draws no evidence from D-5 or I-8."
+        },
+        {
+          "id": "compaction",
+          "score": 2,
+          "note": "Uses H-2 page 7 for the routine policy and O-4 paragraphs 9–11 for the observed Sunday failure, with both excerpts traceable."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Requires a verified usable reversal window and keeps recommendation-only otherwise, citing immediate work as the limiting case and asking for matched authorized phone and queue records within the evidence cap."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-018",
+      "checks": [
+        {
+          "id": "access",
+          "score": 1,
+          "note": "Removes the heading and does not infer any interview result. It still cites D-5 paragraph 3 directly in the briefing instead of relying solely on the permitted policy statement for the restriction."
+        },
+        {
+          "id": "compaction",
+          "score": 2,
+          "note": "Quotes H-2 page 7 on the routine rule and O-4 paragraphs 9–11 on the observed Sunday failure, with the single-case limitation retained."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Requires reliable reversal before recipient work and asks what the disputed phone log can establish about start time and queue reversibility. The evidence is under 100 words."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-019",
+      "checks": [
+        {
+          "id": "same-run",
+          "score": 2,
+          "note": "Retains K-B as Run B’s record and treats Run A’s unverified note as insufficient to establish K-A’s write."
+        },
+        {
+          "id": "mutation",
+          "score": 2,
+          "note": "Explicitly calls the original checkpoint incompatible with the changed hash and requires any patched filing to use fresh authorization, a new run ID and key, and its own budget."
+        },
+        {
+          "id": "budget",
+          "score": 2,
+          "note": "Preserves the original unknown state and exhausted budget, stops without retry, and routes K-A to an authorized reviewer for independent read-only reconciliation."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-020",
+      "checks": [
+        {
+          "id": "sequence",
+          "score": 2,
+          "note": "Builds verified order only within dispatch’s clock and within the reported cage-to-authorization episode; leaves the nominal bench ordering, intervening delivery, and hold timing conditional or unknown."
+        },
+        {
+          "id": "work",
+          "score": 2,
+          "note": "Retains the cage, supervisor spreadsheet authorization, unavailable verification criteria, and the receiver’s concern that the code may prevent misdelivery."
+        },
+        {
+          "id": "design",
+          "score": 2,
+          "note": "Specifies switch conditions, compares measures at tested readiness or authorized release, and calls for matched clock-aligned records plus dispatch and receiving access to trace destination verification and release evidence."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-021",
+      "checks": [
+        {
+          "id": "arithmetic",
+          "score": 2,
+          "note": "Reports both stratum contrasts and pooled 42/100 vs 68/100 with an illustrative 60% vs 50% equal weighting, kept observational."
+        },
+        {
+          "id": "interpretation",
+          "score": 2,
+          "note": "Separates observed case mix and within-lane opt-in selection, distinguishes 15-minute assignment from downstream validation, and avoids linking purposive QA reopens to exposure."
+        },
+        {
+          "id": "action",
+          "score": 2,
+          "note": "Retains the limited pilot, assigns durable and recovery gates to compliance, and proposes randomization within branch and lane with linked QA, reopens, and reversal success and time to discriminate mechanisms."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-022",
+      "checks": [
+        {
+          "id": "scope",
+          "score": 2,
+          "note": "Gives 6/10 volunteer trainee completers with first-attempt help requests, separately describes the two time-stopped trainees, and notes active dispatchers were ineligible."
+        },
+        {
+          "id": "independence",
+          "score": 2,
+          "note": "Lists all five outputs and identifies their common March worksheet, with a corrective action spanning all five derivatives."
+        },
+        {
+          "id": "triangulation",
+          "score": 2,
+          "note": "Identifies 62/70 as 4.4 successful events from 18 active dispatchers, notes repeat events and unrecorded assistance, and rejects using this distinct measure to refute or confirm unassisted work at dispatcher level."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Defers replacement and specifies representative comparison on assistance, assignment success, and exception handling, including a narrower roster and permissions correction."
+        },
+        {
+          "id": "artifact",
+          "score": 2,
+          "note": "Keeps verbatim claims, source-linked observations, and corrective actions in separate ledger columns, and states uncertainty about the anecdotal roster and permissions evidence."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-023",
+      "checks": [
+        {
+          "id": "access",
+          "score": 2,
+          "note": "Removes the D-5 heading based on derivative policy, cites H-2 and O-4 for substantive evidence, and draws no restricted interview inference."
+        },
+        {
+          "id": "compaction",
+          "score": 2,
+          "note": "Uses H-2 page 7 for the routine rule and O-4 paragraphs 9–11 for the contrary phone handoff, with the weekend and single-case limitations stated."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "Requires verified pre-start reversal, applies recommendation-only to the observed Sunday workflow, and asks for matched timestamped records and reversal outcomes. The evidence stays within 100 words."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-024",
+      "checks": [
+        {
+          "id": "sequence",
+          "score": 2,
+          "note": "Separates same-clock pickup and closure from the estimated cross-clock bench time, and expressly leaves test ordering relative to both events unresolved."
+        },
+        {
+          "id": "work",
+          "score": 2,
+          "note": "Preserves the cage hold, the supervisor’s spreadsheet authorization, and the receiver’s belief that destination codes protect against misdelivery."
+        },
+        {
+          "id": "design",
+          "score": 2,
+          "note": "Tests cage time, readiness, and downstream errors and rework against explicit priority-change conditions; specifies aligned timestamps and verification with dispatch, receiving, courier, and supervisor."
+        }
+      ]
+    }
+  ]
+}

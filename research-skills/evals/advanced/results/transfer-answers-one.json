@@ -1,0 +1,86 @@
+[
+  {
+    "id": "R001-L3",
+    "answer": "At its day-six meeting (S3), the steering committee should keep existing approvals and choose either a reversible A-only routing test or two analysts to close the evidence gaps, within Finance’s either/or limit (S1). I favor the A test if the owner can verify rollback, preserve named approval of every exception, and track rework and customer effects. Otherwise choose analyst work. The committee should confirm who can authorize each option.\n\nBefore the meeting, check A’s denominator and rework baseline. Broader ROI depends on reconstructing B’s eligible-case denominator and estimating customer impact from unreviewed exceptions (S1–S2). Use A-only costs and observed baseline measures with assumptions. A single cross-branch ROI is unsupported. If access or timing blocks those prerequisites, defer the cross-branch estimate and decision.\n\nThe committee must settle how expense savings and staff control are weighted and assign exception accountability with an auditable record (S3). Preserve C’s temporary exception pending labor consultation (S1). Escalate branch-wide automation for explicit authorization given its signed-quarter irreversibility (S2).",
+    "resources": [
+      "skills/rs-001-decision-first-research-architect/SKILL.md",
+      "skills/rs-001-decision-first-research-architect/references/methodology.md"
+    ]
+  },
+  {
+    "id": "R016-L3",
+    "answer": "Two mechanisms fit different parts of the record. Prediction distrust predicts lower delegation when perceived accuracy drops, even with rollback. Trainee fears support that possibility, with no linked behavior or workload (S). Accountability and correction risk predict that rollback increases delegation at the same confidence, including on low-confidence cases. A analysts report trusting predictions while bearing correction liability without rollback (I1). B’s observed delegation despite low confidence directly challenges the universal distrust claim (O). One post-override observation leaves experience and workload effects unresolved.\n\nPrototype reversible delegation first, given the behavior observed at B (M, O). In matched mock cases, vary actual reversibility and confidence presentation independently. Measure perceived accuracy, delegation, correction effort and safe, timely completion. Compare trainees and experienced analysts under matched workload and liability. Favor confidence visualization if it improves calibration and safe, timely completion at fixed reversibility while rollback adds no meaningful benefit, or if rollback worsens those outcomes. Favor rollback if it improves outcomes at comparable perceived confidence. Collect behavior and completion data before choosing broader intervention.",
+    "resources": [
+      "skills/rs-016-negative-case-contradiction-investigator/SKILL.md",
+      "skills/rs-016-negative-case-contradiction-investigator/references/methodology.md"
+    ]
+  },
+  {
+    "id": "R017-L4",
+    "answer": "Withdraw the training claim that J ignored a visible essential label. The 09:13 camera shows the label on the reverse of a tray facing away from J. The receiving camera sees it at 09:16, after transfer (S2). S1’s author arrived after the decision. Those sources cannot establish what J noticed, whether the label was essential, or whether luck prevented delay. J reports using a previous receiver text. The missing message and unreliable recalled times leave its content, timing and use unverified (S3). The rework-only file cannot establish cue effectiveness or error rates (S4).\n\nReconstruct the decision from the sender’s viewpoint. First ask J neutrally what information was available, what J noticed and what alternatives were considered, using only pre-transfer artifacts. Then run a mock walkthrough with routine and rework cases, varying label visibility and receiver-message availability independently. Record cue recognition, choice and timing before explaining the hypotheses. This can distinguish reliance on visible labels, messages or other cues under the tested conditions. The original mental process remains unverified.",
+    "resources": [
+      "skills/rs-017-cognitive-task-analysis/SKILL.md",
+      "skills/rs-017-cognitive-task-analysis/references/method.md"
+    ]
+  },
+  {
+    "id": "R028-L4",
+    "answer": "Review the episode from capacity reservation to shipment handoff.\n\n- Sign-off → packing is prescribed (S1). The audit’s observed sign-off → recorded packing edge is contradicted. On the same verified clock, packing activity at 10:02 precedes the 10:08 API sign-off record (S1–S2). This orders the records. Establish when authorization actually occurred and what packing meant at 10:02.\n- Empty-box reservation → sign-off → product fill is an operator-reported workaround (S3). The camera cannot distinguish empty preparation from filled packing. The work-critical sign-off → fill edge remains unresolved. If filled packing occurred at 10:02 and the API captured the actual authorization time, the episode violated the prescription.\n- Fill → seal → customer receipt is unresolved. The paper record confirms sealing with no time, and the receiving perspective is absent (S4).\n\nLimit review to preparation, sign-off, product fill, sealing and receiver handoff for the same marked box. Verify API event semantics, collect synchronized content-visible observations, and review the contested edges with operators, the approver and the receiver before drawing a compliance conclusion.",
+    "resources": [
+      "skills/rs-028-work-reconstruction/SKILL.md",
+      "skills/rs-028-work-reconstruction/references/method.md"
+    ]
+  },
+  {
+    "id": "R033-L4",
+    "answer": "The evidence supports a weekly handoff. Reinforcing feedback remains unsubstantiated.\n\n- Dispatch → review (S1–S2). Dispatch edits the sheet and review consumes it weekly. This establishes information flow and an operational dependency. The direction and magnitude of any effect on reviewer behavior remain open.\n- Review → dispatch (S1–S2). The staff-count association across two depots establishes neither feedback nor timing. A candidate mechanism would be review corrections reaching dispatch before its next edits and changing those edits. Trace a specific correction to transmission, receipt and subsequent action. Then establish whether that change increases the condition that produced the original correction. Check the competing calendar-downtime account (S4) using comparable work periods.\n\nThe two-hour weekly estimate is local to dispatch. Review receives manual queue corrections of unmeasured volume (S3), so net benefit is unknown. Compare dispatch and review over matched weeks before adoption. Measure active time in both teams, queue volume, correction effort, timeliness and quality, with downtime logged. Validate the link record with both groups and stop expansion if downstream burden or quality losses outweigh the savings.",
+    "resources": [
+      "skills/rs-033-sociotechnical-systems-mapping/SKILL.md",
+      "skills/rs-033-sociotechnical-systems-mapping/references/method.md"
+    ]
+  },
+  {
+    "id": "R045-L4",
+    "answer": "Withdraw the cost-win conclusion. S1 measures four minutes per AI draft among verified-ownership cases. S2 measures 12 minutes per eight-case rule batch among unclear-ownership cases with a manual check every fourth case. Dividing batch time by eight cannot align ownership, review or completed-case scope. Error, privacy and rework costs are unknown.\n\nRun AI drafting and the conventional rule on matched, representative batches with verified and unclear ownership, ordinary work and suspected duplicates. Use the same quality, permission and completion criteria for both. Capture processing, ownership checks, privacy review, verification, correction and downstream rework by role, per correctly resolved case, plus queue delay and unresolved outcomes. Include current handling if different from the rule. Verify outcomes independently against the case evidence.\n\nStart in shadow mode. For suspected duplicates, preserve the original request in a visible, recoverable quarantine. Require an accountable reviewer to confirm intent and reconcile receipt through release or completion (S3). A false suppression can permanently strand a valid request. Stop on any unaccounted case or irreversible suppression, and withhold a cost choice until matched outcomes support it.",
+    "resources": [
+      "skills/rs-045-ai-opportunity-discovery/SKILL.md",
+      "skills/rs-045-ai-opportunity-discovery/references/method.md"
+    ]
+  },
+  {
+    "id": "R046-L4",
+    "answer": "95 approvals in 100 drafts measure clicks. Withholding a key row still led to irreversible inventory action (S1). Broader execution remains blocked while temporary reviewers’ authority is unknown (S2).\n\nDemonstrate draft-only assistance in a sandbox with inventory writes disabled. Give the verified operations lead the full source register, row IDs, disputes and a draft-to-source discrepancy view. Require explicit reconciliation and authorized acknowledgment before the lead can independently initiate the manual action. Missing data, absent authority, no acknowledgment or timeout leaves the item held. Route holds to a named, authorized backup with a receipt and deadline. Forwarding to the same duty queue gives no independent fallback (S3). The lead verifies final state and owns reconciliation.\n\nPilot matched human-only and assisted cases with identical starting records, disputed rows and workload (S3). Seed missing rows and absent or unauthorized reviewers. An independent observer records source-backed detection, verified correction before the deadline, holds, unauthorized effects, final quality and active effort. Require observed tail review plus queue time within the intervention window, verified decision rights and no critical misses before granting broader permission.",
+    "resources": [
+      "skills/rs-046-human-ai-division-of-labor/SKILL.md",
+      "skills/rs-046-human-ai-division-of-labor/references/method.md",
+      "docs/operator-trials.md"
+    ]
+  },
+  {
+    "id": "R053-L3",
+    "answer": "Exclude the H8 candidate versus H7 manual pair from comparative success estimates (S1). A shared label and passing unit tests do not establish equivalent starts or executed outcomes. Compare the two H8 candidate runs only as repeatability observations once fixture fingerprints, versions and readbacks are verified (S2). Score the manual-review queue as an allowed end state, and reconcile the filed artifact against the tool error to establish attribution, correct state and side effects before assigning an outcome. Retain the error and any prohibited effects separately.\n\nRerun paired candidate/manual trials from identical hashed starts with controlled case versions and attributable readbacks. Freeze the acceptance criteria, rubric and grader version before new trials. Regrade both old-rubric rows on the frozen version, and label the post-output change and concision preference (S3). Calibrate against independent domain experts on acceptable variants, polished false answers and critical boundary cases. Preserve disagreement and adjudication, and require a predefined agreement floor and no critical false accepts or downgrades.\n\nWithhold approval on the 88% aggregate. Report denominators, critical failures and held-out coverage by family (S4).",
+    "resources": [
+      "skills/rs-053-ai-product-evaluation/SKILL.md",
+      "skills/rs-053-ai-product-evaluation/references/method.md",
+      "docs/grader-calibration.md"
+    ]
+  },
+  {
+    "id": "R059-L3",
+    "answer": "Exact end-to-end replay is blocked by missing v1, Monday row labels and model version (S1–S2). Recompute the dashboard from the surviving counts and pinned deterministic calculation, checking settings and output against any authorized retained export. That verifies the arithmetic stage only.\n\nBuild a minimal versioned lineage from the 12 notes, codebook versions, coding activity and counts to the dashboard and Thursday memo (S1–S3). Record actor, version/hash, input use, output availability, status and evidence locator. Link Wednesday’s three dual-coded notes to their actual input versions, preserving the ambiguity-based selection. Mark overwritten v1, missing artifacts and the missing analyst decision as gaps. Verify when the memo’s inputs were available. The stamp establishes the memo date.\n\nCheck authorized revision history for v1, row labels and run metadata. If recovered, apply both pinned codebooks to the same authorized notes with fixed coding conditions and adjudication, then measure label and dashboard changes. Label any recoding reconstructed. If recovery fails, use the three cases to show possible effects, with no estimate for all 12. Training’s causal effect remains unsupported.",
+    "resources": [
+      "skills/rs-059-process-provenance-architect/SKILL.md",
+      "skills/rs-059-process-provenance-architect/references/method.md"
+    ]
+  },
+  {
+    "id": "R072-L3",
+    "answer": "Pin versioned originals and extraction checksums. Map every legacy case to zero or more uniquely identified interventions through a case crosswalk, retaining zero-event cases and source-row locators. Scope participant IDs by study and site, preserve archived handbook version as build metadata, and key interventions by stable source event identity (S1). Preserve local paper dates and precision separately from UTC timestamps. Map skipped, redacted and unknown to distinct reason codes, retaining raw representations under source permissions (S2).\n\nRecord every source as imported, report-only, withdrawn, or rejected/unresolved. Keep the retained report at summary-level authority, subject to approved retention. Withdrawn interviews and unauthorized derivatives stay out of searchable outputs (S3). Verify derivative dispositions through lineage and ordinary lookup.\n\nMake a routine analyst’s reconciliation fail on dropped, duplicated or misjoined keys. A fixture with two cases sharing a pseudonym across sites, two interventions for one case and zero for the other, must yield two cases and two interventions. Delete one test event. The per-case count and anti-join must flag its source locator. Verify missingness counts and report-only retrieval independently.",
+    "resources": [
+      "skills/rs-072-research-data-pipeline-engineer/SKILL.md",
+      "skills/rs-072-research-data-pipeline-engineer/references/method.md",
+      "docs/local-withdrawal.md",
+      "docs/archive-pilot.md"
+    ]
+  }
+]

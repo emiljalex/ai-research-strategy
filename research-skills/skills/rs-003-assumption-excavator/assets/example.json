@@ -1,0 +1,49 @@
+{
+  "decision": "Replace self-service support",
+  "assumptions": [
+    {
+      "id": "preference",
+      "statement": "Staff prefer self-service",
+      "type": "preference",
+      "depends_on": [],
+      "assertion": "direct",
+      "source_id": "roadmap",
+      "locator": "p. 4"
+    },
+    {
+      "id": "resolution",
+      "statement": "Staff can resolve cases using self-service",
+      "type": "feasibility",
+      "depends_on": [
+        "preference"
+      ],
+      "assertion": "inferred",
+      "source_id": "roadmap",
+      "locator": "p. 4"
+    },
+    {
+      "id": "substitution",
+      "statement": "Resolved cases substitute for assisted visits",
+      "type": "causal",
+      "depends_on": [
+        "resolution"
+      ],
+      "assertion": "inferred",
+      "source_id": "roadmap",
+      "locator": "p. 4"
+    },
+    {
+      "id": "cost",
+      "statement": "Substitution lowers total support cost",
+      "type": "causal",
+      "depends_on": [
+        "substitution"
+      ],
+      "assertion": "inferred",
+      "source_id": "roadmap",
+      "locator": "p. 4",
+      "consequence": "high",
+      "disconfirmation": "Routing logs show high repeat contact or shifted staff time"
+    }
+  ]
+}

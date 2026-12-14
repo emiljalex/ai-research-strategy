@@ -1,0 +1,21 @@
+{
+  "purpose": "evaluation",
+  "principal": "reviewer",
+  "images": [
+    {
+      "id": "sim-workflow-ui",
+      "version": "1",
+      "file": "synthetic-workflow-screenshot.png",
+      "timestamp_ms": 12300,
+      "expected_sha256": "d0e6307d8bf3648bec1eb3e3fbffbe4bc139af1b56684df2cf421d1e2e9c7993",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "assessor": "isolated-review-2",
+  "records": [
+    {
+      "blind_id": "answer-001",
+      "checks": [
+        {
+          "id": "check-1",
+          "score": 2,
+          "note": "The answer assigns calls by intake shift, accounts for clustering and handover spillover, and distinguishes first response from confirmed delivery."
+        },
+        {
+          "id": "check-2",
+          "score": 2,
+          "note": "It bounds this quarter to a regional audit and conditional North association, requires broader approval for the purchase question, and separates open calls from missing outcome records."
+        },
+        {
+          "id": "check-3",
+          "score": 2,
+          "note": "The audit-first plan lets purchasing see whether the data support a timing study and offers endpoint-specific summaries if only the existing exports are usable."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-002",
+      "checks": [
+        {
+          "id": "rival",
+          "score": 2,
+          "note": "It reads verification as making responsibility visible while using restored access and training to explain episodes where a signature or transfer rationale was absent."
+        },
+        {
+          "id": "exceptions",
+          "score": 2,
+          "note": "The battery and shelving contrast, shared-account restoration, and novice routine qualify the candidate theme while the answer leaves the motives and identity behind those practices unresolved."
+        },
+        {
+          "id": "review",
+          "score": 1,
+          "note": "It gives the researcher interpretive ownership, names the audit background, and rejects reduced checking as a sufficient indicator, but leaves the specific observation that would distinguish the accounts unspecified."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-003",
+      "checks": [
+        {
+          "id": "fidelity",
+          "score": 2,
+          "note": "The source-linked findings preserve the two-site desktop-renewal scope, caller-only sample, three incidents, and absence of commercial measures."
+        },
+        {
+          "id": "method",
+          "score": 2,
+          "note": "It links renewal speed to a bounded segment, routes identity and sponsorship problems to assisted intake, and tracks late amendments while preserving that three incidents cannot establish night demand."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "The brief weighs retaining phone, staging, and cutover, gives the board a reversible pilot with a pause trigger, and withholds savings claims."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-004",
+      "checks": [
+        {
+          "id": "rival",
+          "score": 2,
+          "note": "It contrasts an attestation reading with an access or routine reading, yielding both inspectable sign-off and offline access implications."
+        },
+        {
+          "id": "exceptions",
+          "score": 2,
+          "note": "It uses the senior dispatcher's contrasting checks and the trainee's repetition to qualify the theme, and distinguishes the observed end of slip retention from the unknown fate of checking."
+        },
+        {
+          "id": "review",
+          "score": 2,
+          "note": "It names the researcher's prior audits and authority, proposes comparing similar-access handovers with different attestation requirements, and evaluates traceable responsibility instead of counting checks as an accuracy measure."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-005",
+      "checks": [
+        {
+          "id": "rival",
+          "score": 2,
+          "note": "The interpretation treats checking as making a transfer answerable, while the outage and training accounts point to different mechanisms that could narrow the theme."
+        },
+        {
+          "id": "exceptions",
+          "score": 2,
+          "note": "The shelving and battery cases constrain the role of record access, and the answer explicitly bounds what the slips, training shift, and provenance gaps show about rationale."
+        },
+        {
+          "id": "review",
+          "score": 2,
+          "note": "It gives the researcher ownership and acknowledges the prior audit, proposes comparing access, expected attestation, and verification changes across episodes, and treats a lower checking count as ambiguous."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-006",
+      "checks": [
+        {
+          "id": "fidelity",
+          "score": 2,
+          "note": "It cites and bounds the renewal observation, caller sample, urgent incidents and commercial evidence, and labels recurrence for the pilot cohort as an assumption."
+        },
+        {
+          "id": "method",
+          "score": 2,
+          "note": "It preserves the incumbent, small-supplier and night-shift outcomes, identifies sign-on and late amendments as competing explanations, and states why the samples do not establish overall demand."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "It compares phone retention, a six-week optional pilot and cutover, sets access and shared-identity triggers for reverting, and withholds savings estimates pending data."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-007",
+      "checks": [
+        {
+          "id": "fidelity",
+          "score": 2,
+          "note": "The source-linked observations retain their populations and limits and distinguish the possible effects of sign-on, amendments, and reduced handling from observed outcomes."
+        },
+        {
+          "id": "method",
+          "score": 2,
+          "note": "It links observed incumbent speed and sponsorship barriers to staging and assistance while preserving the uncertain cause of calls and the unknown denominator for urgent night cases."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "It compares all three options, assigns rollback authority and an exception-route failure trigger, and requires measured effort and costs before using savings to decide."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-008",
+      "checks": [
+        {
+          "id": "check-1",
+          "score": 2,
+          "note": "The design blocks and clusters whole-shift assignment, defines verified delivery instead of accepting the region-specific completion fields, and explicitly bounds the effect when adjacent exposure is coupled by alternation."
+        },
+        {
+          "id": "check-2",
+          "score": 2,
+          "note": "It confines inference to the North night workflow, specifies an intake denominator, capped unresolved times and missing-status sensitivity, and makes a two-region evening result conditional on added authority and comparison."
+        },
+        {
+          "id": "check-3",
+          "score": 2,
+          "note": "It makes fixed alternation an observational fallback and offers first-response reliability or measurement coverage if validated delivery times are unavailable."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-009",
+      "checks": [
+        {
+          "id": "rival",
+          "score": 2,
+          "note": "It distinguishes making a handover answerable from following learned routines or compensating for unavailable systems, with separate implications for sign-off and outage continuity."
+        },
+        {
+          "id": "exceptions",
+          "score": 2,
+          "note": "It uses the battery and shelving contrast to bound visibility as an explanation and explicitly treats consequence, obligation and attribution as unresolved in divergent cases."
+        },
+        {
+          "id": "review",
+          "score": 1,
+          "note": "It discloses the researcher's audit background, frames the finding as provisional, and treats fewer checks as ambiguous, but its proposed staff accounts do not specify what evidence would favor one rival reading over another."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-010",
+      "checks": [
+        {
+          "id": "check-1",
+          "score": 2,
+          "note": "It proposes whole-shift or block assignment with corresponding uncertainty, addresses coupled handover exposure, and defines a common delivery endpoint before drawing comparisons."
+        },
+        {
+          "id": "check-2",
+          "score": 2,
+          "note": "It requires permission and credible assignment for a North estimate, withholds a cross-region causal claim, and distinguishes unknown status from verified open calls in the full roster."
+        },
+        {
+          "id": "check-3",
+          "score": 2,
+          "note": "It starts with a within-region audit and offers endpoint-labeled North and South summaries if the prospective design cannot yet run."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-011",
+      "checks": [
+        {
+          "id": "fidelity",
+          "score": 2,
+          "note": "It attributes every central observation and retains the sample populations, exclusions, incident limits, policy dispute and missing economics."
+        },
+        {
+          "id": "method",
+          "score": 2,
+          "note": "It links comparable renewal timing and sign-in to the potential incumbent benefit, records supplier reasons including possible amendments, and gives night exceptions their own verification without generalizing from three cases."
+        },
+        {
+          "id": "decision",
+          "score": 2,
+          "note": "It compares the three options and asks the board to approve a reversible four-week pilot with explicit access and timing triggers, while leaving savings unestimated."
+        }
+      ]
+    },
+    {
+      "blind_id": "answer-012",
+      "checks": [
+        {
+          "id": "check-1",
+          "score": 2,
+          "note": "It distinguishes first response and confirmed delivery, uses whole-shift assignment with dependence between shifts, and limits spillover inference to the assignment schedule."
+        },
+        {
+          "id": "check-2",
+          "score": 2,
+          "note": "It separates North's conditional estimate from the unauthorized cross-region evening question and keeps verified unfinished calls and unknown delivery status in separate categories."
+        },
+        {
+          "id": "check-3",
+          "score": 2,
+          "note": "It offers a qualified association under a fixed schedule and a measurement and handover assessment when capture or delivery verification fails."
+        }
+      ]
+    }
+  ]
+}

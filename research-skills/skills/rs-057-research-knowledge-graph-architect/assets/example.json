@@ -1,0 +1,320 @@
+{
+  "purpose": "evaluation",
+  "principal": "reviewer",
+  "questions": [
+    {
+      "question": "What evidence informs the decision?",
+      "start": "decision",
+      "depth": 2
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "version": "1",
+      "study_id": "a",
+      "kind": "synthetic",
+      "text": "Shift interviews reported handover delayed by credential mismatch.",
+      "origin_id": "cohort",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "b",
+      "version": "1",
+      "study_id": "b",
+      "kind": "synthetic",
+      "text": "Walkthrough observations covered authority to clear handovers.",
+      "origin_id": "cohort",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "c",
+      "version": "1",
+      "study_id": "c",
+      "kind": "synthetic",
+      "text": "Report rolls up both studies.",
+      "origin_id": "summary",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      },
+      "derived_from": [
+        {
+          "source_id": "a",
+          "source_version": "1"
+        },
+        {
+          "source_id": "b",
+          "source_version": "1"
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "version": "1",
+      "study_id": "decision",
+      "kind": "synthetic",
+      "text": "Decision pending conditions.",
+      "origin_id": "decision",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "terms",
+      "version": "1",
+      "study_id": "terms",
+      "kind": "synthetic",
+      "text": "Terms from separate operational units.",
+      "origin_id": "terms",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "study-a",
+      "kind": "study",
+      "label": "Interview study",
+      "source_id": "a",
+      "source_version": "1",
+      "locator": "line 1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "study-b",
+      "kind": "study",
+      "label": "Walkthrough study",
+      "source_id": "b",
+      "source_version": "1",
+      "locator": "line 1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "summary",
+      "kind": "asset",
+      "label": "Rollup report",
+      "source_id": "c",
+      "source_version": "1",
+      "locator": "line 1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "finding",
+      "kind": "finding",
+      "label": "Credential mismatch",
+      "source_id": "a",
+      "source_version": "1",
+      "locator": "line 1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "decision",
+      "kind": "decision",
+      "label": "Pilot decision",
+      "source_id": "decision",
+      "source_version": "1",
+      "locator": "line 1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "role-site",
+      "kind": "role",
+      "label": "Case lead",
+      "source_id": "terms",
+      "source_version": "1",
+      "locator": "line 1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      },
+      "aliases": [
+        "local authority"
+      ]
+    },
+    {
+      "id": "role-vendor",
+      "kind": "role",
+      "label": "Case lead",
+      "source_id": "terms",
+      "source_version": "1",
+      "locator": "line 1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      },
+      "aliases": [
+        "vendor liaison"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "sample",
+      "from": "study-a",
+      "to": "study-b",
+      "relation": "shared_sample",
+      "assertion": "reported",
+      "asserted_by": "study team",
+      "locator": "line 1",
+      "source_id": "a",
+      "source_version": "1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "rollup-a",
+      "from": "summary",
+      "to": "study-a",
+      "relation": "summarizes",
+      "assertion": "reported",
+      "asserted_by": "study team",
+      "locator": "line 1",
+      "source_id": "c",
+      "source_version": "1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "rollup-b",
+      "from": "summary",
+      "to": "study-b",
+      "relation": "summarizes",
+      "assertion": "reported",
+      "asserted_by": "study team",
+      "locator": "line 1",
+      "source_id": "c",
+      "source_version": "1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "basis",
+      "from": "decision",
+      "to": "finding",
+      "relation": "draws_on",
+      "assertion": "reported",
+      "asserted_by": "study team",
+      "locator": "line 1",
+      "source_id": "a",
+      "source_version": "1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "meaning",
+      "from": "finding",
+      "to": "role-site",
+      "relation": "applies_to",
+      "assertion": "reported",
+      "asserted_by": "study team",
+      "locator": "line 1",
+      "source_id": "terms",
+      "source_version": "1",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    }
+  ]
+}

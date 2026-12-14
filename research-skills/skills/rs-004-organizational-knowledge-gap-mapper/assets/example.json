@@ -1,0 +1,98 @@
+{
+  "purpose": "service-redesign",
+  "principal": "research",
+  "questions": [
+    {
+      "id": "returns",
+      "text": "How do frontline staff verify returns?",
+      "decision": "Change triage",
+      "population": "frontline",
+      "setting": "distribution center",
+      "change_date": "2024-04-01"
+    }
+  ],
+  "coverage": {
+    "complete": true,
+    "searched_locations": [
+      "Shared research index"
+    ]
+  },
+  "reports": [
+    {
+      "id": "brief",
+      "study_id": "X",
+      "question_ids": [
+        "returns"
+      ],
+      "population": "frontline",
+      "setting": "distribution center",
+      "date": "2025-02-26",
+      "stance": "descriptive",
+      "policy": {
+        "purposes": [
+          "service-redesign"
+        ],
+        "principals": [
+          "research"
+        ]
+      }
+    },
+    {
+      "id": "summary",
+      "study_id": "X",
+      "question_ids": [
+        "returns"
+      ],
+      "population": "frontline",
+      "setting": "distribution center",
+      "date": "2025-02-26",
+      "stance": "descriptive",
+      "policy": {
+        "purposes": [
+          "service-redesign"
+        ],
+        "principals": [
+          "research"
+        ]
+      }
+    },
+    {
+      "id": "readout",
+      "study_id": "X",
+      "question_ids": [
+        "returns"
+      ],
+      "population": "frontline",
+      "setting": "distribution center",
+      "date": "2025-02-26",
+      "stance": "descriptive",
+      "policy": {
+        "purposes": [
+          "service-redesign"
+        ],
+        "principals": [
+          "research"
+        ]
+      }
+    },
+    {
+      "id": "field-report",
+      "study_id": "Y",
+      "question_ids": [
+        "returns"
+      ],
+      "population": "frontline",
+      "setting": "distribution center",
+      "date": "2025-02-26",
+      "stance": "descriptive",
+      "policy": {
+        "purposes": [
+          "service-redesign"
+        ],
+        "principals": [
+          "research"
+        ]
+      }
+    }
+  ]
+}

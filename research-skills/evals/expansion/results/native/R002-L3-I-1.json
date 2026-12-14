@@ -1,0 +1,59 @@
+{
+  "answer": "# Night-shift dispatch assistant study\n\n**Decision.** Use this quarter to assess workflow reliability within each region and determine whether a credible resolution-time evaluation is feasible. Purchasing’s question is whether the assistant shortens evening resolution time across both regions. That question requires approval for the broader evaluation and an explicit definition of which evening and night hours count. [S3]\n\n**Observations.** North plans to alternate assistant availability by whole shift. Dispatchers cover one another’s queues during handover, so calls can encounter both conditions. South bars live assignment and has experienced staff. North logs first response as completion, South requires delivery, and both exports omit incomplete calls. [S1, S2]\n\n**Alternatives within the current approval**\n\n1. **North shift comparison.** Compare workflow reliability under scheduled assistant-on and assistant-off shifts over the quarter. Assign exposure by the shift in which each call arrived and retain handover calls in that group. Report handover exposure separately and account for shift-level clustering. Check whether the alternating schedule aligns with weekday, staffing, demand or logging changes. This design can estimate a local association by scheduled availability if coverage and overlap are adequate. Predictable alternation and spillover limit causal attribution. [S1–S3]\n2. **Within-region workflow audit.** Sample shifts across weekdays and handover periods in each region. Where authorized records permit, trace calls from intake through first response, delivery or open status at follow-up. Compare event capture and handover continuity within each region. South’s audit can show whether common measures are feasible in its workflow. Its staff and lack of live assignment make it unsuitable as North’s control. [S1–S3]\n\n**Design and inference contract.** Run the audit first and proceed with the North comparison if the pilot verifies intake coverage, event timestamps and enough comparable shifts for useful precision. Review the protocol with the researcher and confirm record access, any consent requirements, and the approved reliability endpoints before extraction. For a future causal evaluation, define the outcome as elapsed time from intake to confirmed delivery within a prespecified follow-up window. The population is all eligible calls arriving in the agreed hours, including calls still open at follow-up. Calls are the analysis unit and shifts are North’s assignment unit. Use an intake roster as the denominator if available, retain open calls in the analysis, and report missing outcomes separately. Prespecify the precision needed for a purchasing decision and report uncertainty at the shift level. [S1–S3]\n\n**What this quarter can establish.** The audit can document which workflow events are captured and where handovers or follow-up records are incomplete. If the pilot passes, North can also estimate a shift-level association for approved reliability outcomes. With the current exports alone, any timing summary applies only to exported calls under each region’s own completion definition. A causal claim about delivery time across both regions remains unsupported. [S1–S3]\n\nThe study contract was drafted manually. The skill’s companion module and referenced materials were unavailable in the case workspace.",
+  "arm": "I",
+  "case_id": "R002-L3",
+  "case_sha256": "d7cce82b197e4e1066b09bad129a67bda43a0c6bc91f8c0e79d947c39f5d0ec3",
+  "completed": true,
+  "duration_seconds": 28.287,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-002-research-methodology-architect/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R002"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-002-research-methodology-architect/references/method.md'",
+      "exit_code": 1,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'rg --files --hidden'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'PYTHONDONTWRITEBYTECODE=1 python3 -m research_skills run R002 skills/rs-002-research-methodology-architect/assets/example.json'",
+      "exit_code": 1,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R002"
+  ],
+  "prompt_characters": 1104,
+  "prompt_sha256": "4bd67f4aafc2c29d99a80e6974d91ced063291c789581c38426de62ca5a030f3",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 63872,
+    "input_tokens": 85904,
+    "output_tokens": 1005,
+    "reasoning_output_tokens": 61
+  },
+  "workspace_sha256": "0b25ec58f712120fea87363227cac1a2c465702fb07290578d5959e579412876"
+}

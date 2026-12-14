@@ -1,0 +1,31 @@
+{
+  "purpose": "service-research",
+  "principal": "researcher",
+  "question": "How are site visits assigned?",
+  "sources": [
+    {
+      "id": "sop",
+      "study_id": "study-sop",
+      "version": "1",
+      "kind": "historical_report",
+      "text": "Assignment follows a rotating roster unless a supervisor approves an exception.",
+      "policy": {
+        "purposes": [
+          "service-research"
+        ],
+        "principals": [
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "practices": [
+    {
+      "source_id": "sop",
+      "source_version": "1",
+      "locator": "p. 1",
+      "basis": "documented",
+      "step": "roster assignment"
+    }
+  ]
+}

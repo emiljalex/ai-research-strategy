@@ -1,0 +1,123 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "usability study",
+      "source_version": "1",
+      "locator": "session 3",
+      "kind": "observation"
+    },
+    {
+      "id": "E2",
+      "source_id": "contractor calls",
+      "source_version": "1",
+      "locator": "week 2",
+      "kind": "reported_action"
+    }
+  ],
+  "decision": {
+    "question": "Should access move to a self-service portal?",
+    "owner": "Facilities board",
+    "constraint": "Preserve an urgent assisted route",
+    "value_judgment": "Protect equitable access even at slower average speed",
+    "user_outcome": "Know whether I may enter"
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "supported_claim": "Long-standing contractors used the status tab",
+      "scope": "renewals by participating incumbents",
+      "limitations": "First-time applicants were not sampled",
+      "segment": "Incumbent contractors",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "F2",
+      "supported_claim": "New contractors called the desk to locate a sponsor",
+      "scope": "callers in the first two weeks",
+      "limitations": "No denominator for all new contractors",
+      "segment": "New contractors",
+      "evidence_ids": [
+        "E2"
+      ]
+    }
+  ],
+  "options": [
+    {
+      "id": "O1",
+      "choice": "Mandatory portal rollout",
+      "reversibility": "partially_reversible",
+      "risk": "Excludes some new suppliers"
+    },
+    {
+      "id": "O2",
+      "choice": "Stage a portal and callback pilot",
+      "reversibility": "reversible"
+    },
+    {
+      "id": "O3",
+      "choice": "Maintain the current assisted route",
+      "reversibility": "reversible"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A1",
+      "finding_id": "F1",
+      "option_id": "O1",
+      "direction": "improves",
+      "implication": "Reduced navigation effort",
+      "connecting_assumption": "Familiar logins will persist after launch",
+      "alternative_explanation": "Incumbents recognized labels from training",
+      "expected_outcome": "A 9% revenue improvement",
+      "uncertainty": "No causal comparison",
+      "commercial_metric": {
+        "name": "revenue",
+        "unit": "percent",
+        "scope": "renewals by participating incumbents",
+        "basis": "observed",
+        "value": 9,
+        "evidence_ids": [
+          "E1"
+        ]
+      }
+    },
+    {
+      "id": "A2",
+      "finding_id": "F2",
+      "option_id": "O1",
+      "direction": "worsens",
+      "implication": "No assisted path to correct missing sponsorship",
+      "connecting_assumption": "Identity barriers apply at first application",
+      "alternative_explanation": "Calls follow late contract amendments",
+      "expected_outcome": "Access failures may concentrate among new contractors",
+      "uncertainty": "No population denominator"
+    },
+    {
+      "id": "A3",
+      "finding_id": "F2",
+      "option_id": "O2",
+      "direction": "uncertain",
+      "implication": "The current callback path can test the identity gap",
+      "connecting_assumption": "The same assisted route can scale to both sites",
+      "alternative_explanation": "Failures derive from late contract amendments",
+      "expected_outcome": "Recipient access without universal rollout",
+      "uncertainty": "Evidence comes from callers only"
+    }
+  ],
+  "proposed_option_id": "O2",
+  "scenarios": [
+    {
+      "id": "T1",
+      "condition": "The assisted route cannot clear time-sensitive cases in comparable shifts",
+      "observable_signal": "Deferred approvals over the eligibility window",
+      "assumption_owner": "Night shift facilities lead",
+      "switch_to_option_id": "O3",
+      "argument_ids": [
+        "A3"
+      ]
+    }
+  ]
+}

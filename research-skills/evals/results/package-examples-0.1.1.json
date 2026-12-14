@@ -1,0 +1,122 @@
+[
+  {
+    "id": "R001",
+    "package": "skills/rs-001-decision-first-research-architect",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R006",
+    "package": "skills/rs-006-deep-domain-immersion",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R010",
+    "package": "skills/rs-010-multimodal-research-evidence-processor",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R016",
+    "package": "skills/rs-016-negative-case-contradiction-investigator",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R017",
+    "package": "skills/rs-017-cognitive-task-analysis",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R019",
+    "package": "skills/rs-019-cross-study-meta-synthesis",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R020",
+    "package": "skills/rs-020-mixed-methods-triangulation",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R028",
+    "package": "skills/rs-028-work-reconstruction",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R033",
+    "package": "skills/rs-033-sociotechnical-systems-mapping",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R045",
+    "package": "skills/rs-045-ai-opportunity-discovery",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R046",
+    "package": "skills/rs-046-human-ai-division-of-labor",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R047",
+    "package": "skills/rs-047-agentic-workflow-architecture",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R053",
+    "package": "skills/rs-053-ai-product-evaluation",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R058",
+    "package": "skills/rs-058-evidence-provenance-claim-auditor",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R059",
+    "package": "skills/rs-059-process-provenance-architect",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R061",
+    "package": "skills/rs-061-research-repository-intelligence",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R062",
+    "package": "skills/rs-062-research-ethics-data-governance",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R069",
+    "package": "skills/rs-069-research-context-engineer",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R072",
+    "package": "skills/rs-072-research-data-pipeline-engineer",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  },
+  {
+    "id": "R076",
+    "package": "skills/rs-076-research-skill-engineering-maintenance",
+    "quick_validator": "pass",
+    "example_cli": "pass"
+  }
+]

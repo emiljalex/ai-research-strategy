@@ -1,0 +1,28 @@
+{
+  "decision": "Approve fleet-wide rollout",
+  "methodological_stance": "effect-evaluation",
+  "claims": [
+    {
+      "id": "time",
+      "text": "Automated triage caused faster repair",
+      "inference": "causal-effect",
+      "design": "cross-sectional",
+      "evidence_ids": [
+        "shift-survey#table2"
+      ],
+      "confounders": [
+        "operator tenure",
+        "case complexity"
+      ]
+    }
+  ],
+  "coverage": {
+    "reviewed_stages": [
+      "analysis"
+    ],
+    "shared_dependencies": [
+      "same analyst script"
+    ]
+  },
+  "challenges": []
+}

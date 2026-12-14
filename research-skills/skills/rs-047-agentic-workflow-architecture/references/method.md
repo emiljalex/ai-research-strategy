@@ -1,0 +1,7 @@
+# Agentic Workflow Architect method notes
+
+Use a deterministic orchestration sequence when task outcomes and transitions can be specified. Add model discretion at a bounded decision point only when fixed logic would fail and the result can be evaluated. Select components according to distinct responsibility and minimum necessary context. Avoid using model agreement as independent evidence.
+
+Use simulated state to rehearse recovery without acting on production assets. Ensure a real implementation can observe authorization, look up the effect by the run-specific operation key and reuse that key when retrying after verified absence. The target system would also need to enforce idempotency. In the prototype, the key binds a simulated intent to one run and component. Identical workflow contracts preserve checkpoint compatibility in this prototype, and mock source pointers still need review. [Anthropic, Building Effective AI Agents](https://www.anthropic.com/research/building-effective-agents)
+
+A same-named receipt from another run does not prove the expected effect. Represent timeout as pending state, require the operation-bound readback artifact, and revalidate contract scope before mock resumption. File references are caller supplied and need verification. This helper never performs effects. [Anthropic’s primary workflow design guidance](https://www.anthropic.com/research/building-effective-agents)

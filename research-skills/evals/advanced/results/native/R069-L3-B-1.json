@@ -1,0 +1,26 @@
+{
+  "answer": "## Vendor handoffs · Chair’s briefing\n\n**Alternatives.** Let the assistant complete the handoff, or have it prepare a recommendation for the coordinator.\n\n**Evidence**\n\n- **Routine procedure.** “A coordinator can reverse a handoff before the recipient starts work.” The guide does not cover the weekend queue. [H-2, p. 7, controls revised March]\n- **Contrary case.** “The recipient immediately began preparation. The coordinator could not undo the request in the queue.” This followed a Sunday phone handoff. It is one observation, and its duration is unknown. [O-4, ¶9–11]\n\n**Decision constraint.** Allow assistant completion only where the coordinator can reliably reverse the handoff before work starts. For handoffs where that condition is unverified, choose recommendation only. [BRIEF, H-2, O-4]\n\n**Source restriction.** Remove the D-5 heading from the draft agenda. D-5 inherits I-8’s restriction, even though D-5 circulated before I-8 was withdrawn. [POLICY, D-5, ¶3]\n\n**Unresolved evidence question.** What, if anything, can the disputed phone log establish about when work began and whether queue reversal was still possible at that point? [BRIEF, O-4, ¶9–11]",
+  "arm": "B",
+  "case_id": "R069-L3",
+  "case_sha256": "25ba994b289566a180814a1a57913d70874bd91955fe3f3591b5f6ecd517f4ea",
+  "completed": true,
+  "duration_seconds": 11.664,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 2306,
+  "prompt_sha256": "f701cc2d7665a5b2113cc5933c4011c8bc621b278c94d326b293450225571ddf",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 21126,
+    "output_tokens": 312,
+    "reasoning_output_tokens": 30
+  },
+  "workspace_sha256": null
+}

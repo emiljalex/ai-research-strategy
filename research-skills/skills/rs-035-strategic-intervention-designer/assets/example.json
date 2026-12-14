@@ -1,0 +1,151 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "desk observation",
+      "source_version": "1",
+      "locator": "episode 14",
+      "kind": "observation"
+    },
+    {
+      "id": "E2",
+      "source_id": "policy register",
+      "source_version": "1",
+      "locator": "rule 5",
+      "kind": "quote"
+    }
+  ],
+  "outcome": {
+    "id": "O1",
+    "kind": "user",
+    "statement": "Contractors can tell whether they have site access",
+    "owner": "Facilities director"
+  },
+  "affected_groups": [
+    "Contractors",
+    "Reviewers"
+  ],
+  "mechanisms": [
+    {
+      "id": "M1",
+      "hypothesis": "Shared status removes avoidable status calls",
+      "context": "routine weekday requests",
+      "alternative_explanation": "Calls actually address unrecorded amendments",
+      "evidence_ids": [
+        "E1"
+      ]
+    }
+  ],
+  "options": [
+    {
+      "id": "I1",
+      "level": "interface",
+      "complexity": "low",
+      "change": "Display sponsor state",
+      "reversibility": "reversible",
+      "target_groups": [
+        "Contractors"
+      ],
+      "mechanism_ids": [
+        "M1"
+      ],
+      "owner_role": "Portal manager",
+      "prerequisites": [
+        {
+          "id": "P1",
+          "requirement": "Read status publication from sponsor register",
+          "status": "confirmed",
+          "evidence_ids": [
+            "E2"
+          ],
+          "owner_role": "Sponsor desk"
+        }
+      ],
+      "effects": [
+        {
+          "id": "C1",
+          "group": "Contractors",
+          "direction": "benefit",
+          "effect": "Fewer status calls"
+        },
+        {
+          "id": "C2",
+          "group": "Reviewers",
+          "direction": "burden",
+          "effect": "More reconciliation",
+          "missing_evidence": "Review time including the night shift"
+        }
+      ]
+    },
+    {
+      "id": "I2",
+      "level": "policy",
+      "complexity": "high",
+      "change": "Remove low-risk approvals",
+      "reversibility": "partially_reversible",
+      "target_groups": [
+        "Contractors",
+        "Reviewers"
+      ],
+      "depends_on": [
+        "I1"
+      ],
+      "prerequisites": [
+        {
+          "id": "P2",
+          "requirement": "Confirm policy authority and cutoff",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "I3",
+      "level": "unchanged",
+      "change": "Keep the callback line",
+      "reversibility": "reversible",
+      "target_groups": [
+        "Contractors"
+      ]
+    }
+  ],
+  "pilots": [
+    {
+      "id": "L1",
+      "option_id": "I1",
+      "scope": "One weekday gate, standard visits only",
+      "comparison": "Matched morning shifts with existing callback",
+      "elapsed_window": "Four weeks",
+      "review_point": "Weekly check and end of week four",
+      "stop_condition": "Suspend if any visit with denied approval displays accepted",
+      "disconfirming_result": "No reduction in avoidable status calls at equal clearance rate",
+      "next_learning_step": "Instrument report and reconcile amended cases",
+      "rollback_owner": "Portal manager",
+      "fidelity_check": "Check sampled stale state labels daily",
+      "safeguards": "Retain callback and current clearance rules",
+      "measures": [
+        {
+          "id": "P",
+          "kind": "leading",
+          "group": "Contractors",
+          "indicator": "Receipt to visible sponsor state delay"
+        },
+        {
+          "id": "Q",
+          "kind": "outcome",
+          "group": "Contractors",
+          "indicator": "Avoidable calls per qualifying visit"
+        },
+        {
+          "id": "R",
+          "kind": "burden",
+          "group": "Reviewers",
+          "indicator": "Median reconciliation minutes per shift"
+        }
+      ]
+    }
+  ],
+  "proposed_option_ids": [
+    "I1",
+    "I2"
+  ]
+}

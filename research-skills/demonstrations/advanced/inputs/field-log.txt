@@ -1,0 +1,6 @@
+FICTIONAL field observation log, not real participant research.
+F1 E-119 evening. Queue status changed to closed at 21:13 per routing service. Receiver mail had no acknowledgment at 21:14. Dispatch dialed the depot; the depot recorded a hold at 21:16, per the separately recorded call. Clock alignment across services was not established.
+F2 E-147 morning. A receiving clerk saw a queued permit exception but held it because the submitting badge had expired. The exception did not enter the official queue state.
+F3 E-157 evening. A caller asked for the vendor name to be read back and re-entered it in a separate ledger. The queue only records a final routed event. The dispatcher described knowing which alternative ledger to check from prior after-hours experience.
+F4 E-161 shift change. The shift coordinator describes escalating on an absent reference; the supervisor recalls an unusual damage code. Both recollections postdate the incident. The screen recording starts after the escalation.
+F5 E-171 weekend. The screen shows "draft prepared" with two recipient rows. A downstream approval record is missing. The receiver was unavailable for follow-up.

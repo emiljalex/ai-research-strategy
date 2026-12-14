@@ -1,0 +1,42 @@
+{
+  "purpose": "service-research",
+  "principal": "researcher",
+  "task_id": "compare-triage",
+  "task": "Compare queue routing in overnight shifts.",
+  "output_contract": "A scoped evidence matrix",
+  "max_chars": 48,
+  "sources": [
+    {
+      "id": "counter",
+      "study_id": "study-counter",
+      "version": "1",
+      "kind": "primary",
+      "text": "Queue routed for routine cases. Night requests bounced back.",
+      "policy": {
+        "purposes": [
+          "service-research"
+        ],
+        "principals": [
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "required": [
+    {
+      "source_id": "counter",
+      "source_version": "1",
+      "start": 0,
+      "end": 15,
+      "role": "support"
+    },
+    {
+      "source_id": "counter",
+      "source_version": "1",
+      "start": 32,
+      "end": 58,
+      "role": "challenge",
+      "significance": "Night-shift transfer limit"
+    }
+  ]
+}

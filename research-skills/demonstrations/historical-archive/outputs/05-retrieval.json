@@ -1,0 +1,90 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "status": "matches",
+    "query": "routine supervisor review",
+    "hits": [
+      {
+        "source_id": "deck-copy",
+        "source_version": "1",
+        "study_id": "AR-2022",
+        "evidence_status": "report_only",
+        "date": "2022-12-12",
+        "method": null,
+        "population": null,
+        "participant_count": null,
+        "limitations": null,
+        "start": 11,
+        "end": 229,
+        "text": "tudy AR-2022. Interviews with three dispatch leads during a winter surge. The surviving report says routine requests consistently bypassed supervisor review. Raw field material and recruitment details are unavailable.\n",
+        "matched_terms": [
+          "review",
+          "routine",
+          "supervisor"
+        ],
+        "version_status": "retained"
+      },
+      {
+        "source_id": "queue",
+        "source_version": "1",
+        "study_id": "AR-2025",
+        "evidence_status": "primary",
+        "date": "2025-11-10",
+        "method": null,
+        "population": null,
+        "participant_count": null,
+        "limitations": null,
+        "start": 0,
+        "end": 195,
+        "text": "episode,period,group,route,outcome\nC01,2025-Q4,dispatch lead,routine,supervisor review\nC02,2025-Q4,dispatch lead,routine,direct to warehouse\nC03,2025-Q4,warehouse clerk,routine,supervisor review\n",
+        "matched_terms": [
+          "review",
+          "routine",
+          "supervisor"
+        ],
+        "version_status": "retained"
+      },
+      {
+        "source_id": "report",
+        "source_version": "1",
+        "study_id": "AR-2022",
+        "evidence_status": "report_only",
+        "date": "2022-12-12",
+        "method": null,
+        "population": null,
+        "participant_count": null,
+        "limitations": null,
+        "start": 11,
+        "end": 229,
+        "text": "tudy AR-2022. Interviews with three dispatch leads during a winter surge. The surviving report says routine requests consistently bypassed supervisor review. Raw field material and recruitment details are unavailable.\n",
+        "matched_terms": [
+          "review",
+          "routine",
+          "supervisor"
+        ],
+        "version_status": "retained"
+      },
+      {
+        "source_id": "clip",
+        "source_version": "1",
+        "study_id": "AR-2025",
+        "evidence_status": "primary",
+        "date": "2025-11-10",
+        "method": null,
+        "population": null,
+        "participant_count": null,
+        "limitations": null,
+        "start": 0,
+        "end": 152,
+        "text": "WEBVTT\n\n00:00:09.000 --> 00:00:11.000\nThe supervisor checked the damaged-item request.\n\n00:00:11.000 --> 00:00:14.000\n[Overlapping speech, sentence inco",
+        "matched_terms": [
+          "supervisor"
+        ],
+        "version_status": "retained"
+      }
+    ],
+    "matching_authorized_versions": 4,
+    "coverage": "lexical_match_only",
+    "cache": "none"
+  }
+}

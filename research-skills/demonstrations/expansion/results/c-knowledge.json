@@ -1,0 +1,1989 @@
+{
+  "deliverable": "Retrieve dated evidence with attributable paths and mark the summary as a derivative. The same cohort appears in two protocols. Test credential failures and authority coverage as competing explanations; changes in shift, protocol and date constrain interpretation.",
+  "intake_keys": [
+    "affected",
+    "changes",
+    "duplicates",
+    "excluded",
+    "manifest",
+    "sources"
+  ],
+  "project": "C · Research knowledge architecture",
+  "release": "0.3.0",
+  "stages": [
+    {
+      "input": {
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "sources": [
+          {
+            "format": "text",
+            "id": "a",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "a",
+            "text": "Shift interviews reported handover delayed by credential mismatch.",
+            "version": "1"
+          },
+          {
+            "format": "text",
+            "id": "b",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "b",
+            "text": "Walkthrough observations covered authority to clear handovers.",
+            "version": "1"
+          },
+          {
+            "derived_from": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              },
+              {
+                "source_id": "b",
+                "source_version": "1"
+              }
+            ],
+            "format": "text",
+            "id": "c",
+            "kind": "synthetic",
+            "origin_id": "summary",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "c",
+            "text": "Report rolls up both studies.",
+            "version": "1"
+          },
+          {
+            "format": "text",
+            "id": "decision",
+            "kind": "synthetic",
+            "origin_id": "decision",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "decision",
+            "text": "Decision pending conditions.",
+            "version": "1"
+          },
+          {
+            "format": "text",
+            "id": "terms",
+            "kind": "synthetic",
+            "origin_id": "terms",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "terms",
+            "text": "Terms from separate operational units.",
+            "version": "1"
+          }
+        ]
+      },
+      "output": {
+        "affected": [],
+        "changes": [
+          {
+            "id": "a",
+            "supersedes": null,
+            "version": "1"
+          },
+          {
+            "id": "b",
+            "supersedes": null,
+            "version": "1"
+          },
+          {
+            "id": "c",
+            "supersedes": null,
+            "version": "1"
+          },
+          {
+            "id": "decision",
+            "supersedes": null,
+            "version": "1"
+          },
+          {
+            "id": "terms",
+            "supersedes": null,
+            "version": "1"
+          }
+        ],
+        "duplicates": [
+          {
+            "basis": "declared_shared_origin",
+            "sources": [
+              {
+                "id": "a",
+                "version": "1"
+              },
+              {
+                "id": "b",
+                "version": "1"
+              }
+            ]
+          }
+        ],
+        "excluded": [],
+        "manifest": [
+          {
+            "completeness": "content_available",
+            "consent_reference": null,
+            "format": "text",
+            "id": "a",
+            "origin_id": "cohort",
+            "sample_size": null,
+            "sha256": "8240d0e0c63be5c473991554e979bc305ab7b586f6de1ef97db41675296b2002",
+            "study_date": null,
+            "study_id": "a",
+            "version": "1"
+          },
+          {
+            "completeness": "content_available",
+            "consent_reference": null,
+            "format": "text",
+            "id": "b",
+            "origin_id": "cohort",
+            "sample_size": null,
+            "sha256": "6f3135e3a368768d95f1a6900951bea5530aaa8a69217bd35f3745153e5a05e4",
+            "study_date": null,
+            "study_id": "b",
+            "version": "1"
+          },
+          {
+            "completeness": "content_available",
+            "consent_reference": null,
+            "format": "text",
+            "id": "c",
+            "origin_id": "summary",
+            "sample_size": null,
+            "sha256": "3aa98c0202a923839e3919a9fe9192b6df35ff9aa80c108ced606230528a5e1d",
+            "study_date": null,
+            "study_id": "c",
+            "version": "1"
+          },
+          {
+            "completeness": "content_available",
+            "consent_reference": null,
+            "format": "text",
+            "id": "decision",
+            "origin_id": "decision",
+            "sample_size": null,
+            "sha256": "83ad909fe8602463d511e85dff616b94fd6e6d6be63b7159b2c6b8c5c3fe6f36",
+            "study_date": null,
+            "study_id": "decision",
+            "version": "1"
+          },
+          {
+            "completeness": "content_available",
+            "consent_reference": null,
+            "format": "text",
+            "id": "terms",
+            "origin_id": "terms",
+            "sample_size": null,
+            "sha256": "5f838fd47d62a74a3a2ee665564997b434788de9cb30100134a344630d55bb3a",
+            "study_date": null,
+            "study_id": "terms",
+            "version": "1"
+          }
+        ],
+        "sources": [
+          {
+            "format": "text",
+            "id": "a",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "a",
+            "text": "Shift interviews reported handover delayed by credential mismatch.",
+            "version": "1"
+          },
+          {
+            "format": "text",
+            "id": "b",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "b",
+            "text": "Walkthrough observations covered authority to clear handovers.",
+            "version": "1"
+          },
+          {
+            "derived_from": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              },
+              {
+                "source_id": "b",
+                "source_version": "1"
+              }
+            ],
+            "format": "text",
+            "id": "c",
+            "kind": "synthetic",
+            "origin_id": "summary",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "c",
+            "text": "Report rolls up both studies.",
+            "version": "1"
+          },
+          {
+            "format": "text",
+            "id": "decision",
+            "kind": "synthetic",
+            "origin_id": "decision",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "decision",
+            "text": "Decision pending conditions.",
+            "version": "1"
+          },
+          {
+            "format": "text",
+            "id": "terms",
+            "kind": "synthetic",
+            "origin_id": "terms",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "terms",
+            "text": "Terms from separate operational units.",
+            "version": "1"
+          }
+        ]
+      },
+      "skill": "R072"
+    },
+    {
+      "input": {
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "query": "clearance routing",
+        "sources": [
+          {
+            "id": "a",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "a",
+            "text": "Shift interviews reported handover delayed by credential mismatch.",
+            "version": "1"
+          },
+          {
+            "id": "b",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "b",
+            "text": "Walkthrough observations covered authority to clear handovers.",
+            "version": "1"
+          },
+          {
+            "derived_from": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              },
+              {
+                "source_id": "b",
+                "source_version": "1"
+              }
+            ],
+            "id": "c",
+            "kind": "synthetic",
+            "origin_id": "summary",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "c",
+            "text": "Report rolls up both studies.",
+            "version": "1"
+          },
+          {
+            "id": "decision",
+            "kind": "synthetic",
+            "origin_id": "decision",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "decision",
+            "text": "Decision pending conditions.",
+            "version": "1"
+          },
+          {
+            "id": "terms",
+            "kind": "synthetic",
+            "origin_id": "terms",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "terms",
+            "text": "Terms from separate operational units.",
+            "version": "1"
+          }
+        ]
+      },
+      "output": {
+        "cache": "none",
+        "coverage": "lexical_match_only",
+        "diversification": "distinct_declared_origins_first",
+        "hits": [],
+        "matching_authorized_versions": 0,
+        "query": "clearance routing",
+        "status": "no_matching_evidence"
+      },
+      "skill": "R061"
+    },
+    {
+      "input": {
+        "edges": [
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "study-a",
+            "id": "sample",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "shared_sample",
+            "source_id": "a",
+            "source_version": "1",
+            "to": "study-b"
+          },
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "summary",
+            "id": "rollup-a",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "summarizes",
+            "source_id": "c",
+            "source_version": "1",
+            "to": "study-a"
+          },
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "summary",
+            "id": "rollup-b",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "summarizes",
+            "source_id": "c",
+            "source_version": "1",
+            "to": "study-b"
+          },
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "decision",
+            "id": "basis",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "draws_on",
+            "source_id": "a",
+            "source_version": "1",
+            "to": "finding"
+          },
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "finding",
+            "id": "meaning",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "applies_to",
+            "source_id": "terms",
+            "source_version": "1",
+            "to": "concept"
+          },
+          {
+            "asserted_by": "walkthrough team",
+            "assertion": "reported",
+            "from": "authority-finding",
+            "id": "authority-concept",
+            "locator": "walkthrough line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "applies_to",
+            "source_id": "b",
+            "source_version": "1",
+            "to": "concept"
+          }
+        ],
+        "nodes": [
+          {
+            "id": "study-a",
+            "kind": "study",
+            "label": "Interview study",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "a",
+            "source_version": "1"
+          },
+          {
+            "id": "study-b",
+            "kind": "study",
+            "label": "Walkthrough study",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "b",
+            "source_version": "1"
+          },
+          {
+            "id": "summary",
+            "kind": "asset",
+            "label": "Rollup report",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "c",
+            "source_version": "1"
+          },
+          {
+            "id": "finding",
+            "kind": "finding",
+            "label": "Credential mismatch",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "a",
+            "source_version": "1"
+          },
+          {
+            "id": "decision",
+            "kind": "decision",
+            "label": "Pilot decision",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "decision",
+            "source_version": "1"
+          },
+          {
+            "aliases": [
+              "local authority"
+            ],
+            "id": "role-site",
+            "kind": "role",
+            "label": "Case lead",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "terms",
+            "source_version": "1"
+          },
+          {
+            "aliases": [
+              "vendor liaison"
+            ],
+            "id": "role-vendor",
+            "kind": "role",
+            "label": "Case lead",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "terms",
+            "source_version": "1"
+          },
+          {
+            "aliases": [
+              "clearance routing",
+              "credential mismatch"
+            ],
+            "id": "concept",
+            "kind": "concept",
+            "label": "handover authorization",
+            "locator": "governed terminology table",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "terms",
+            "source_version": "1"
+          },
+          {
+            "id": "authority-finding",
+            "kind": "finding",
+            "label": "Authority to clear a handover",
+            "locator": "walkthrough line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "b",
+            "source_version": "1"
+          }
+        ],
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "query": "clearance routing",
+        "retrieval_mode": "hybrid",
+        "sources": [
+          {
+            "id": "a",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "a",
+            "text": "Shift interviews reported handover delayed by credential mismatch.",
+            "version": "1"
+          },
+          {
+            "id": "b",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "b",
+            "text": "Walkthrough observations covered authority to clear handovers.",
+            "version": "1"
+          },
+          {
+            "derived_from": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              },
+              {
+                "source_id": "b",
+                "source_version": "1"
+              }
+            ],
+            "id": "c",
+            "kind": "synthetic",
+            "origin_id": "summary",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "c",
+            "text": "Report rolls up both studies.",
+            "version": "1"
+          },
+          {
+            "id": "decision",
+            "kind": "synthetic",
+            "origin_id": "decision",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "decision",
+            "text": "Decision pending conditions.",
+            "version": "1"
+          },
+          {
+            "id": "terms",
+            "kind": "synthetic",
+            "origin_id": "terms",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "terms",
+            "text": "Terms from separate operational units.",
+            "version": "1"
+          }
+        ]
+      },
+      "output": {
+        "ambiguities": [],
+        "cache": "none",
+        "coverage": "governed_lexical_alias_and_link_search",
+        "duplicates_suppressed": 0,
+        "hits": [
+          {
+            "date": null,
+            "end": 66,
+            "evidence_status": "synthetic",
+            "exact_terms": [],
+            "expanded_terms": [
+              "credential",
+              "handover",
+              "mismatch"
+            ],
+            "graph_edges": [
+              "meaning"
+            ],
+            "limitations": null,
+            "matched_terms": [
+              "credential",
+              "handover",
+              "mismatch"
+            ],
+            "method": null,
+            "origin_id": "cohort",
+            "participant_count": null,
+            "population": null,
+            "score": 4,
+            "source_id": "a",
+            "source_version": "1",
+            "start": 0,
+            "study_id": "a",
+            "text": "Shift interviews reported handover delayed by credential mismatch.",
+            "version_status": "retained"
+          },
+          {
+            "end": null,
+            "exact_terms": [],
+            "expanded_terms": [],
+            "graph_edges": [
+              "authority-concept"
+            ],
+            "score": 2,
+            "source_id": "b",
+            "source_version": "1",
+            "start": null,
+            "study_id": "b",
+            "text": null,
+            "version_status": "retained"
+          }
+        ],
+        "query": "clearance routing",
+        "status": "matches"
+      },
+      "skill": "R061"
+    },
+    {
+      "input": {
+        "corrections": [
+          {
+            "id": "finding"
+          }
+        ],
+        "edges": [
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "study-a",
+            "id": "sample",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "shared_sample",
+            "source_id": "a",
+            "source_version": "1",
+            "to": "study-b"
+          },
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "summary",
+            "id": "rollup-a",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "summarizes",
+            "source_id": "c",
+            "source_version": "1",
+            "to": "study-a"
+          },
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "summary",
+            "id": "rollup-b",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "summarizes",
+            "source_id": "c",
+            "source_version": "1",
+            "to": "study-b"
+          },
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "decision",
+            "id": "basis",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "draws_on",
+            "source_id": "a",
+            "source_version": "1",
+            "to": "finding"
+          },
+          {
+            "asserted_by": "study team",
+            "assertion": "reported",
+            "from": "finding",
+            "id": "meaning",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "applies_to",
+            "source_id": "terms",
+            "source_version": "1",
+            "to": "concept"
+          },
+          {
+            "asserted_by": "walkthrough team",
+            "assertion": "reported",
+            "from": "authority-finding",
+            "id": "authority-concept",
+            "locator": "walkthrough line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "relation": "applies_to",
+            "source_id": "b",
+            "source_version": "1",
+            "to": "concept"
+          }
+        ],
+        "nodes": [
+          {
+            "id": "study-a",
+            "kind": "study",
+            "label": "Interview study",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "a",
+            "source_version": "1"
+          },
+          {
+            "id": "study-b",
+            "kind": "study",
+            "label": "Walkthrough study",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "b",
+            "source_version": "1"
+          },
+          {
+            "id": "summary",
+            "kind": "asset",
+            "label": "Rollup report",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "c",
+            "source_version": "1"
+          },
+          {
+            "id": "finding",
+            "kind": "finding",
+            "label": "Credential mismatch",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "a",
+            "source_version": "1"
+          },
+          {
+            "id": "decision",
+            "kind": "decision",
+            "label": "Pilot decision",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "decision",
+            "source_version": "1"
+          },
+          {
+            "aliases": [
+              "local authority"
+            ],
+            "id": "role-site",
+            "kind": "role",
+            "label": "Case lead",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "terms",
+            "source_version": "1"
+          },
+          {
+            "aliases": [
+              "vendor liaison"
+            ],
+            "id": "role-vendor",
+            "kind": "role",
+            "label": "Case lead",
+            "locator": "line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "terms",
+            "source_version": "1"
+          },
+          {
+            "aliases": [
+              "clearance routing",
+              "credential mismatch"
+            ],
+            "id": "concept",
+            "kind": "concept",
+            "label": "handover authorization",
+            "locator": "governed terminology table",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "terms",
+            "source_version": "1"
+          },
+          {
+            "id": "authority-finding",
+            "kind": "finding",
+            "label": "Authority to clear a handover",
+            "locator": "walkthrough line 1",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "source_id": "b",
+            "source_version": "1"
+          }
+        ],
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "questions": [
+          {
+            "depth": 2,
+            "question": "What evidence informs the decision?",
+            "start": "decision"
+          }
+        ],
+        "sources": [
+          {
+            "id": "a",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "a",
+            "text": "Shift interviews reported handover delayed by credential mismatch.",
+            "version": "1"
+          },
+          {
+            "id": "b",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "b",
+            "text": "Walkthrough observations covered authority to clear handovers.",
+            "version": "1"
+          },
+          {
+            "derived_from": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              },
+              {
+                "source_id": "b",
+                "source_version": "1"
+              }
+            ],
+            "id": "c",
+            "kind": "synthetic",
+            "origin_id": "summary",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "c",
+            "text": "Report rolls up both studies.",
+            "version": "1"
+          },
+          {
+            "id": "decision",
+            "kind": "synthetic",
+            "origin_id": "decision",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "decision",
+            "text": "Decision pending conditions.",
+            "version": "1"
+          },
+          {
+            "id": "terms",
+            "kind": "synthetic",
+            "origin_id": "terms",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "terms",
+            "text": "Terms from separate operational units.",
+            "version": "1"
+          }
+        ]
+      },
+      "output": {
+        "correction_review": [
+          "decision",
+          "finding"
+        ],
+        "dependencies": {
+          "interpretation": "Linked groups flag dependence. Separate groups leave independence unknown.",
+          "linked_study_groups": [
+            [
+              "study-a",
+              "study-b"
+            ]
+          ],
+          "shared_sample_claims": [
+            {
+              "assertion": "reported",
+              "edge_id": "sample",
+              "study_ids": [
+                "study-a",
+                "study-b"
+              ]
+            }
+          ]
+        },
+        "duplicates_to_review": [],
+        "governance": "Rebuild after changes to scope. Stewards review identities and relationship authority.",
+        "graph": {
+          "edges": [
+            {
+              "access_scope": "authorized_for_requested_use",
+              "asserted_by": "study team",
+              "assertion": "reported",
+              "from": "study-a",
+              "id": "sample",
+              "locator": "line 1",
+              "relation": "shared_sample",
+              "source_id": "a",
+              "source_version": "1",
+              "to": "study-b",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "access_scope": "authorized_for_requested_use",
+              "asserted_by": "study team",
+              "assertion": "reported",
+              "from": "summary",
+              "id": "rollup-a",
+              "locator": "line 1",
+              "relation": "summarizes",
+              "source_id": "c",
+              "source_version": "1",
+              "to": "study-a",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "access_scope": "authorized_for_requested_use",
+              "asserted_by": "study team",
+              "assertion": "reported",
+              "from": "summary",
+              "id": "rollup-b",
+              "locator": "line 1",
+              "relation": "summarizes",
+              "source_id": "c",
+              "source_version": "1",
+              "to": "study-b",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "access_scope": "authorized_for_requested_use",
+              "asserted_by": "study team",
+              "assertion": "reported",
+              "from": "decision",
+              "id": "basis",
+              "locator": "line 1",
+              "relation": "draws_on",
+              "source_id": "a",
+              "source_version": "1",
+              "to": "finding",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "access_scope": "authorized_for_requested_use",
+              "asserted_by": "study team",
+              "assertion": "reported",
+              "from": "finding",
+              "id": "meaning",
+              "locator": "line 1",
+              "relation": "applies_to",
+              "source_id": "terms",
+              "source_version": "1",
+              "to": "concept",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "access_scope": "authorized_for_requested_use",
+              "asserted_by": "walkthrough team",
+              "assertion": "reported",
+              "from": "authority-finding",
+              "id": "authority-concept",
+              "locator": "walkthrough line 1",
+              "relation": "applies_to",
+              "source_id": "b",
+              "source_version": "1",
+              "to": "concept",
+              "valid_from": null,
+              "valid_to": null
+            }
+          ],
+          "excluded_graph_rows": 0,
+          "nodes": [
+            {
+              "aliases": [],
+              "id": "study-a",
+              "kind": "study",
+              "label": "Interview study",
+              "locator": "line 1",
+              "source_id": "a",
+              "source_version": "1",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "aliases": [],
+              "id": "study-b",
+              "kind": "study",
+              "label": "Walkthrough study",
+              "locator": "line 1",
+              "source_id": "b",
+              "source_version": "1",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "aliases": [],
+              "id": "summary",
+              "kind": "asset",
+              "label": "Rollup report",
+              "locator": "line 1",
+              "source_id": "c",
+              "source_version": "1",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "aliases": [],
+              "id": "finding",
+              "kind": "finding",
+              "label": "Credential mismatch",
+              "locator": "line 1",
+              "source_id": "a",
+              "source_version": "1",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "aliases": [],
+              "id": "decision",
+              "kind": "decision",
+              "label": "Pilot decision",
+              "locator": "line 1",
+              "source_id": "decision",
+              "source_version": "1",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "aliases": [
+                "local authority"
+              ],
+              "id": "role-site",
+              "kind": "role",
+              "label": "Case lead",
+              "locator": "line 1",
+              "source_id": "terms",
+              "source_version": "1",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "aliases": [
+                "vendor liaison"
+              ],
+              "id": "role-vendor",
+              "kind": "role",
+              "label": "Case lead",
+              "locator": "line 1",
+              "source_id": "terms",
+              "source_version": "1",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "aliases": [
+                "clearance routing",
+                "credential mismatch"
+              ],
+              "id": "concept",
+              "kind": "concept",
+              "label": "handover authorization",
+              "locator": "governed terminology table",
+              "source_id": "terms",
+              "source_version": "1",
+              "valid_from": null,
+              "valid_to": null
+            },
+            {
+              "aliases": [],
+              "id": "authority-finding",
+              "kind": "finding",
+              "label": "Authority to clear a handover",
+              "locator": "walkthrough line 1",
+              "source_id": "b",
+              "source_version": "1",
+              "valid_from": null,
+              "valid_to": null
+            }
+          ]
+        },
+        "ontology": {
+          "assertions": [
+            "observed",
+            "reported",
+            "inferred",
+            "reviewed"
+          ],
+          "edge_cardinality": "many_to_many",
+          "relationships": {
+            "applies_to": [
+              [
+                "finding",
+                "observation",
+                "study"
+              ],
+              [
+                "concept",
+                "role"
+              ]
+            ],
+            "contradicts": [
+              [
+                "finding",
+                "observation"
+              ],
+              [
+                "finding",
+                "observation"
+              ]
+            ],
+            "draws_on": [
+              [
+                "decision",
+                "finding",
+                "observation",
+                "outcome"
+              ],
+              [
+                "asset",
+                "finding",
+                "observation"
+              ]
+            ],
+            "evaluates": [
+              [
+                "outcome"
+              ],
+              [
+                "decision"
+              ]
+            ],
+            "informs": [
+              [
+                "finding"
+              ],
+              [
+                "decision"
+              ]
+            ],
+            "shared_sample": [
+              [
+                "study"
+              ],
+              [
+                "study"
+              ]
+            ],
+            "summarizes": [
+              [
+                "asset"
+              ],
+              [
+                "study"
+              ]
+            ]
+          }
+        },
+        "queries": [
+          {
+            "coverage": "visible_graph_scope",
+            "edges": [
+              "basis",
+              "meaning"
+            ],
+            "nodes": [
+              "concept",
+              "decision",
+              "finding"
+            ],
+            "question": "What evidence informs the decision?",
+            "start": "decision",
+            "status": "traversed"
+          }
+        ],
+        "schema_version": "1.0.0",
+        "status": "ready",
+        "unresolved_matches": [
+          {
+            "candidates": [
+              "role-site",
+              "role-vendor"
+            ],
+            "label": "case lead"
+          }
+        ]
+      },
+      "skill": "R057"
+    },
+    {
+      "input": {
+        "findings": [
+          {
+            "concept": "approval latency",
+            "content": "Shift interviews reported handover delayed by credential mismatch.",
+            "definition": "time to clearance",
+            "direction": "delayed",
+            "id": "early",
+            "layer": "simulation",
+            "locator": "a v1 line 1",
+            "study_id": "a"
+          },
+          {
+            "concept": "approval latency",
+            "content": "Walkthrough observations covered authority to clear handovers.",
+            "definition": "time to clearance",
+            "direction": "variable",
+            "id": "later",
+            "layer": "simulation",
+            "locator": "b v1 line 1",
+            "study_id": "b"
+          }
+        ],
+        "interpretations": [
+          {
+            "condition": "Approver has recognized authority and sufficient staffing.",
+            "counter_ids": [
+              "later"
+            ],
+            "discriminating_observation": "Same staffing and cases before and after credential correction.",
+            "id": "system",
+            "mechanism": "Credential mismatch delays clearance on affected shifts.",
+            "support_ids": [
+              "early"
+            ]
+          },
+          {
+            "condition": "Policy changes redistribute permission to clear handovers.",
+            "counter_ids": [
+              "early"
+            ],
+            "discriminating_observation": "Compare moves of approval rights while technical credentials remain fixed.",
+            "id": "authority",
+            "mechanism": "Uneven authority coverage generates variable dwell time.",
+            "support_ids": [
+              "later"
+            ]
+          }
+        ],
+        "question": "Is a credential issue the likely constraint across both periods?",
+        "sample_relationships": [
+          {
+            "locator": "shared shift roster",
+            "relationship": "overlapping",
+            "study_ids": [
+              "a",
+              "b"
+            ]
+          }
+        ],
+        "studies": [
+          {
+            "availability": "synthetic",
+            "context": "night",
+            "date": "2025-01-15",
+            "id": "a",
+            "method": "interviews",
+            "origin_id": "shared-shifts",
+            "population": "handover staff",
+            "version": "1"
+          },
+          {
+            "availability": "synthetic",
+            "context": "day",
+            "date": "2026-02-15",
+            "id": "b",
+            "method": "walkthrough",
+            "origin_id": "shared-shifts",
+            "population": "handover staff",
+            "version": "1"
+          }
+        ]
+      },
+      "output": {
+        "approach": "structured_cross_study_comparison",
+        "comparisons": [
+          {
+            "coding_check": null,
+            "concept": "approval latency",
+            "locators": [
+              "a v1 line 1",
+              "b v1 line 1"
+            ],
+            "relation": "contextual_divergence",
+            "sample_relationship": {
+              "locator": "shared shift roster",
+              "relationship": "overlapping"
+            },
+            "scope_differences": [
+              "context",
+              "method"
+            ],
+            "scope_unverified": [],
+            "shared_origin": true,
+            "study_ids": [
+              "a",
+              "b"
+            ]
+          }
+        ],
+        "coverage": {
+          "a": "findings_supplied",
+          "b": "findings_supplied"
+        },
+        "cross_study_matrix": [
+          {
+            "availability": "synthetic",
+            "concept": "approval latency",
+            "content": "Shift interviews reported handover delayed by credential mismatch.",
+            "context": "night",
+            "date": "2025-01-15",
+            "definition": "time to clearance",
+            "direction": "delayed",
+            "id": "early",
+            "layer": "simulation",
+            "limitations": null,
+            "locator": "a v1 line 1",
+            "method": "interviews",
+            "origin_id": "shared-shifts",
+            "population": "handover staff",
+            "study_id": "a",
+            "version": "1"
+          },
+          {
+            "availability": "synthetic",
+            "concept": "approval latency",
+            "content": "Walkthrough observations covered authority to clear handovers.",
+            "context": "day",
+            "date": "2026-02-15",
+            "definition": "time to clearance",
+            "direction": "variable",
+            "id": "later",
+            "layer": "simulation",
+            "limitations": null,
+            "locator": "b v1 line 1",
+            "method": "walkthrough",
+            "origin_id": "shared-shifts",
+            "population": "handover staff",
+            "study_id": "b",
+            "version": "1"
+          }
+        ],
+        "excluded_studies": [],
+        "higher_order_candidates": [
+          {
+            "authority": "interpretation_for_researcher_review",
+            "condition": "Approver has recognized authority and sufficient staffing.",
+            "declared_sample_relationships": [],
+            "discriminating_observation": "Same staffing and cases before and after credential correction.",
+            "distinct_recoverable_origins": 0,
+            "evidence": {
+              "counter_ids": [
+                {
+                  "context": "day",
+                  "id": "later",
+                  "layer": "simulation",
+                  "locator": "b v1 line 1",
+                  "origin_id": "shared-shifts",
+                  "study_id": "b"
+                }
+              ],
+              "support_ids": [
+                {
+                  "context": "night",
+                  "id": "early",
+                  "layer": "simulation",
+                  "locator": "a v1 line 1",
+                  "origin_id": "shared-shifts",
+                  "study_id": "a"
+                }
+              ]
+            },
+            "id": "system",
+            "mechanism": "Credential mismatch delays clearance on affected shifts.",
+            "status": "candidate_for_review"
+          },
+          {
+            "authority": "interpretation_for_researcher_review",
+            "condition": "Policy changes redistribute permission to clear handovers.",
+            "declared_sample_relationships": [],
+            "discriminating_observation": "Compare moves of approval rights while technical credentials remain fixed.",
+            "distinct_recoverable_origins": 0,
+            "evidence": {
+              "counter_ids": [
+                {
+                  "context": "night",
+                  "id": "early",
+                  "layer": "simulation",
+                  "locator": "a v1 line 1",
+                  "origin_id": "shared-shifts",
+                  "study_id": "a"
+                }
+              ],
+              "support_ids": [
+                {
+                  "context": "day",
+                  "id": "later",
+                  "layer": "simulation",
+                  "locator": "b v1 line 1",
+                  "origin_id": "shared-shifts",
+                  "study_id": "b"
+                }
+              ]
+            },
+            "id": "authority",
+            "mechanism": "Uneven authority coverage generates variable dwell time.",
+            "status": "candidate_for_review"
+          }
+        ],
+        "identified_origin_count": 0,
+        "question": "Is a credential issue the likely constraint across both periods?",
+        "review": "Verify independence, semantic equivalence, source access and limits before higher-order synthesis.",
+        "study_registry": [
+          {
+            "availability": "synthetic",
+            "context": "night",
+            "date": "2025-01-15",
+            "id": "a",
+            "method": "interviews",
+            "origin_id": "shared-shifts",
+            "origin_status": "identified",
+            "population": "handover staff",
+            "version": "1"
+          },
+          {
+            "availability": "synthetic",
+            "context": "day",
+            "date": "2026-02-15",
+            "id": "b",
+            "method": "walkthrough",
+            "origin_id": "shared-shifts",
+            "origin_status": "identified",
+            "population": "handover staff",
+            "version": "1"
+          }
+        ],
+        "synthetic_origin_count": 1
+      },
+      "skill": "R019"
+    },
+    {
+      "input": {
+        "activities": [
+          {
+            "actor": "Researcher A",
+            "basis": "observed",
+            "id": "code-a",
+            "inputs": [
+              "codebook-v1"
+            ],
+            "operation": "code-a",
+            "outputs": [
+              "segment-a"
+            ],
+            "status": "succeeded"
+          },
+          {
+            "actor": "Researcher A",
+            "basis": "observed",
+            "id": "code-b",
+            "inputs": [
+              "codebook-v2"
+            ],
+            "operation": "code-b",
+            "outputs": [
+              "segment-b"
+            ],
+            "status": "succeeded"
+          },
+          {
+            "actor": "Researcher A",
+            "basis": "observed",
+            "id": "synthesize",
+            "inputs": [
+              "segment-a",
+              "segment-b"
+            ],
+            "operation": "synthesize",
+            "outputs": [
+              "finding"
+            ],
+            "status": "succeeded"
+          }
+        ],
+        "changed_ids": [
+          "codebook-v1"
+        ],
+        "entities": [
+          {
+            "id": "codebook-v1",
+            "version": "1"
+          },
+          {
+            "id": "codebook-v2",
+            "version": "2"
+          },
+          {
+            "id": "segment-a",
+            "version": "1"
+          },
+          {
+            "id": "segment-b",
+            "version": "1"
+          },
+          {
+            "id": "finding",
+            "version": "1"
+          }
+        ]
+      },
+      "output": {
+        "activities": [
+          {
+            "access_scope": null,
+            "actor": "Researcher A",
+            "basis": "observed",
+            "declared_rationale_ref": null,
+            "failure_code": null,
+            "id": "code-a",
+            "inputs": [
+              {
+                "id": "codebook-v1",
+                "version": "1"
+              }
+            ],
+            "model": null,
+            "operation": "code-a",
+            "outputs": [
+              {
+                "id": "segment-a",
+                "version": "1"
+              }
+            ],
+            "review_status": "pending",
+            "status": "succeeded",
+            "timestamp": null,
+            "tool_version": null
+          },
+          {
+            "access_scope": null,
+            "actor": "Researcher A",
+            "basis": "observed",
+            "declared_rationale_ref": null,
+            "failure_code": null,
+            "id": "code-b",
+            "inputs": [
+              {
+                "id": "codebook-v2",
+                "version": "2"
+              }
+            ],
+            "model": null,
+            "operation": "code-b",
+            "outputs": [
+              {
+                "id": "segment-b",
+                "version": "1"
+              }
+            ],
+            "review_status": "pending",
+            "status": "succeeded",
+            "timestamp": null,
+            "tool_version": null
+          },
+          {
+            "access_scope": null,
+            "actor": "Researcher A",
+            "basis": "observed",
+            "declared_rationale_ref": null,
+            "failure_code": null,
+            "id": "synthesize",
+            "inputs": [
+              {
+                "id": "segment-a",
+                "version": "1"
+              },
+              {
+                "id": "segment-b",
+                "version": "1"
+              }
+            ],
+            "model": null,
+            "operation": "synthesize",
+            "outputs": [
+              {
+                "id": "finding",
+                "version": "1"
+              }
+            ],
+            "review_status": "pending",
+            "status": "succeeded",
+            "timestamp": null,
+            "tool_version": null
+          }
+        ],
+        "affected": [
+          "finding",
+          "segment-a"
+        ],
+        "gaps": [],
+        "repeatability": "trace_available_replay_unverified"
+      },
+      "skill": "R059"
+    }
+  ]
+}

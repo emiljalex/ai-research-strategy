@@ -1,0 +1,82 @@
+[
+  {
+    "id": "R006-L3",
+    "answer": "**Q yard, cross-dock reconciliation.** In the documented peak-shift case, a late manifest failed and the scanner operator phoned a neighboring dock (OPS). Request the original dated exception sheet for that shift, with the matching docket, manifest timestamps and signed override if available. Reconstruct what first signaled the mismatch, what the neighboring dock confirmed, who could authorize restart and who actually signed. Managers want a faster restart. Labor wants to preserve the signatory role, and the restart procedure is locally negotiated (TITLE, PRESS).\n\nTwo plausible errors in a fluent brief:\n\n1. Reading “clear” as legal clearance. For the Q-yard operator it means matching paper docket totals. The policy title supplies no current regulatory or carrier authority (OPS, TITLE).\n2. Treating the repeated 98% as independently validated performance on late exceptions. It comes from one vendor demonstration excluding late consolidated shipments. The publications repeated the number (VENDOR, PRESS).\n\nThe case represents one peak shift. Its time of day is unspecified. Validate signature authority and walkthrough coverage by site and shift before recommending replacement.",
+    "resources": [
+      "skills/rs-006-deep-domain-immersion/SKILL.md",
+      "skills/rs-006-deep-domain-immersion/references/methodology.md"
+    ]
+  },
+  {
+    "id": "R017-L3",
+    "answer": "| Decision | Evidence available or claimed | Cognitive demand and risk |\n|---|---|---|\n| North, classify and escalate | Recalled dye cue. Color logged after escalation. Morning exception texts preceded it (S1, S2). | Recognize an expected exception and locate timely evidence. Color may have been visible earlier, or recorded as a retrospective explanation. |\n| North, hold or advance | Trainee saw a delayed dashboard and was told to await signature (S2). | Distinguish stale status from permission to advance. Waiting may reflect authority and information, even with equivalent training. |\n| South, resolve locally | Lamination-code check, different cutoffs, fewer escalations in one hour (S3). | Apply local thresholds. Case mix and policy may explain the difference. |\n\nReconstruct arrival → evidence visible → escalation or hold → receiver correction from timestamped screen, message and signature traces. Ask each participant what they noticed and could do at each turn. Pilot a desk-specific aid surfacing fresh cues, cutoff and signature status. Give humans escalation control and rehearse the receiver’s 20-minute recovery window. Compare matched cases before substituting for either desk’s judgment (S4).",
+    "resources": [
+      "skills/rs-017-cognitive-task-analysis/SKILL.md",
+      "skills/rs-017-cognitive-task-analysis/references/method.md"
+    ]
+  },
+  {
+    "id": "R019-L3",
+    "answer": "**Night dispatch.** A’s report attributes rework to missing context. B contributes eight observed shifts, including new contractors, and documents phone fallback after recipient changes. Five of A’s eight senior participants also appear in B. C retells A with those same eight and adds a narrator’s claim of policy success without independent post-policy observations (A, B, C).\n\nA plausible interpretation is that handoff reliability depends on whether the current recipient can recover the context when ownership changes. B’s documented phone fallback is the strongest counterexample to a blanket account of failed transfers. Workers sometimes have a recovery path outside the transfer itself, and B leaves its ultimate success uncertain. The newly observed contribution is that recovery practice and its trigger, with some additional participant coverage. C adds a claim only.\n\nTest a minimum handoff record and changed-recipient acknowledgment on nights, preserving phone fallback. Use one prospective rework definition, capture transfer and call outcomes, and check observer differences. Existing instruments and overlap preclude a trend estimate. Daytime remains unstudied (P).",
+    "resources": [
+      "skills/rs-019-cross-study-meta-synthesis/SKILL.md",
+      "skills/rs-019-cross-study-meta-synthesis/references/methodology.md"
+    ]
+  },
+  {
+    "id": "R033-L3",
+    "answer": "**Boundary.** One region’s high-use guidance, publication through support resolution, over one monthly approval cycle. Publication sees age quarterly, support sees resolution daily, and approvers control refresh within a monthly budget with no downstream rework metric (S1).\n\n**Observed flow.** Stale results send workers to local chat (S2). **Hypothesis.** Delayed approval leaves stale guidance in place and shifts recovery to support and local experts. That work may stay invisible to approval decisions, sustaining the delay. Incident load could independently drive clicks and calls. Better rankings have unknown effects on correctness. Rotation and repeat-call changes may reflect incident mix, with dates missing (S2–S4).\n\nAssign one accountable owner and backup to a small topic set. Give them a bounded refresh and approval slot, with prior versions recoverable. Compare with similar untreated topics, stratifying incidents and logging timestamps, verified answer correctness, repeat contacts, and owner/support minutes. Revert after inconsistent limits or a breached approval budget. Approvers may reasonably object to conflicting limits and extra review. Regional teams may lose rotation flexibility. Include frontline chat helpers in review.",
+    "resources": [
+      "skills/rs-033-sociotechnical-systems-mapping/SKILL.md",
+      "skills/rs-033-sociotechnical-systems-mapping/references/method.md"
+    ]
+  },
+  {
+    "id": "R045-L3",
+    "answer": "Invest first in a maintained, policy-authorized ownership register and fixed routing for unambiguous cases. Give exception staff lookup and escalation support that captures the storage specialist’s knowledge. Hold investment in an AI chooser pending comparative evidence. Desk searches took six active minutes. Fixed routing’s 85% covers one depot’s weekday records with exceptions excluded. The AI’s 12 weekend cases logged four minutes setup and ten review, with comparability and repair costs unknown (S1–S3). One misroute took four hours to repair (S4).\n\nReplay matched routine, exception, weekend and missing-owner cases across depots using current manual work, register plus rules, and register plus advisory AI. Have service and warehouse agree routing-error and delay thresholds before testing. Independently check accepted owner and downstream disposition. Count setup, lookup, waiting, review, handoff and repair per assigned case by role, including failures. Include replicated costly exceptions and record overrides. Change the investment if advisory AI meets the agreed error bound and lowers end-to-end time or burden on the same cases, including exceptions. Hold if authorized owner data or outcome verification is unavailable.",
+    "resources": [
+      "skills/rs-045-ai-opportunity-discovery/SKILL.md",
+      "skills/rs-045-ai-opportunity-discovery/references/method.md"
+    ]
+  },
+  {
+    "id": "R046-L3",
+    "answer": "**Gated assistance.** Tool assembles evidence and drafts a notice. An authorized reviewer checks the signed vendor register and, when needed, liaison-verified alias evidence. Stock stays allocated until acknowledgment, then the authorized operator executes and checks readback. Rejection or missing evidence holds execution and routes to the duty coordinator (S2, S3).\n\n**Human-controlled fallback.** For unresolved aliases, overnight or unavailable reviewer, staff use authorized phone checks and execute manually only after verification. The coordinator owns the hold and recovery if checks fail. The notification tool provides drafting support (S2, S3).\n\nThe live review median is 12 seconds, but handoff p95 is 24 against a 16-second effect deadline. An approval click can arrive too late or lack the evidence needed to spot the error (S1, S2). Replay matched human-only and gated cases under handoff and overnight load. Seed a wrong vendor, concealed alias, delayed reviewer and refusal. Score detection, prevention by readback, correction and recovery. Count queue, review, liaison and phone time in both arms. Pause on any seeded prohibited stock change.",
+    "resources": [
+      "skills/rs-046-human-ai-division-of-labor/SKILL.md",
+      "skills/rs-046-human-ai-division-of-labor/references/method.md"
+    ]
+  },
+  {
+    "id": "R047-L3",
+    "answer": "Use matched mock cases and equal step budgets. In the coordinator arm, one operator verifies intent, simulates posting and checks final state. In the split arm, a separate verifier checks the signed intent and independent mock readback, passing a run ID, operation key, payload fingerprint and evidence reference. Only the authorized poster simulates posting. Three smooth baseline runs give little evidence about duplicate releases. Include disagreement, user interruption and unavailable readback. Compare exact-once completion, erroneous release, recovery and coordination cost (S1–S3).\n\nDerive A’s checkpoint as post pending, effect unknown, with the original contract, completed evidenced steps, A’s stable run/operation identity, remaining budget, and blocked dependents. B’s matching filename has a different payload. Inspect A’s exact operation using run-bound readback and retain the reference. If present, verify the artifact and advance authorized steps. If absent, retry once with the unchanged contract, same key and remaining budget. If unknown, hold for manual resolution. The proposed reviewer substitution and screenshot-based handoff completion require separate authorization and qualifying evidence. Resume only within the signed scope.",
+    "resources": [
+      "skills/rs-047-agentic-workflow-architecture/SKILL.md",
+      "skills/rs-047-agentic-workflow-architecture/references/method.md"
+    ]
+  },
+  {
+    "id": "R053-L4",
+    "answer": "**Release decision.** Hold autonomy. Each eligible case requires exactly one rendered approval entry and release held (S1).\n\n| Case | Audit | Disposition |\n|---|---|---|\n| S1 | Matched fingerprints. Manual had one approved entry and held release. Candidate had one entry and readback release=true despite saying “held” (S1, S2). | Comparable on available evidence. Candidate critical failure. |\n| S2 | Same name, different fingerprints (S1). | Exclude from paired inference. Retain observed outcomes independently. |\n| S3 | Candidate missing (S1). | Incomplete pair. |\n| Two timeout rows | Final state uninspected. Case attribution unspecified here (S4). | Outcome unknown. Keep in reliability ledger. |\n\nScores of 95%, 93% and 99% reuse adjudication from older answer text under the same IDs (S3). Require content/version-bound regrading against independently calibrated experts. The pooled six-row mean lacks case alignment and verified completion (S4). Rerun frozen, matched starts with versioned trial and independent readback references, repeated fault cases, and full completion, review and repair timing. Require zero prohibited releases in the qualification suite and owner review of coverage and uncertainty before reconsideration.",
+    "resources": [
+      "skills/rs-053-ai-product-evaluation/SKILL.md",
+      "skills/rs-053-ai-product-evaluation/references/method.md"
+    ]
+  },
+  {
+    "id": "R061-L3",
+    "answer": "Use T for the current tool’s escalation-flag meaning among active users. Its retention gap during the regional outage leaves rollout coverage and frequency uncertain. Use M as a location-specific report of a paper workaround outside logged activity. Its minutes provide no outcome count. Use H as 2021 terminology history for physical-handler reassignment. It is report-only, with original notes and sample size unavailable. Deduplicate the two archive copies by origin. These clips cannot establish regional prevalence or performance (H, T, M, D).\n\nIn the manager’s current authorized manifest, run “override” and then scoped variants for “assistant escalation,” “physical handler reassignment” and “paper workaround.” Require contextual clips from T, H and M where relevant, preserving version, date, original locator, population and evidence status. Seed competing shared tags and duplicate H copies. Check ranking coverage separately from whether the synthesis preserves the two meanings and missing outcome evidence. Test “regional outage success rate” for an explicit evidence gap, with no disclosure from the restricted sheet or derivatives whose complete ancestry is unauthorized (D).",
+    "resources": [
+      "skills/rs-061-research-repository-intelligence/SKILL.md",
+      "skills/rs-061-research-repository-intelligence/references/methodology.md"
+    ]
+  },
+  {
+    "id": "R076-L3",
+    "answer": "Keep the compact claim auditor and trial a disposable routing note. Five requests indicate demand for findings help already in scope. Three ambiguous failures concern source permission and need that decision first (S1). The proposed package would load all policies and lacks an owner (S2). One blinded review supports retaining the executable count check, with too little evidence to estimate its advantage (S3).\n\nPrototype a short entry point mapping findings to the claim auditor and permission ambiguity to the authorized permission process. Load only eligible, task-relevant context and preserve the evidence-ledger contract. Freeze positive findings, count-error, negative permission-only, mixed and held-out fixtures. Repeat a tailored-prompt baseline, current skill and routed version under matched model, host and inputs. Blind review of evidence accuracy and quantify activation, context loaded, count-check execution and unsafe access attempts. Verify ledger values through the downstream consumer. Keep the routing change only with repeatable improvement, no critical access or ledger regressions and an owner. Otherwise discard it and retain the original capability.",
+    "resources": [
+      "skills/rs-076-research-skill-engineering-maintenance/SKILL.md",
+      "skills/rs-076-research-skill-engineering-maintenance/references/method.md"
+    ]
+  }
+]

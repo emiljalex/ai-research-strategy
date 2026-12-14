@@ -1,0 +1,50 @@
+[
+  {
+    "case_type": "all",
+    "cases": 200,
+    "queue_closed": 166,
+    "receipt_rate": 0.5,
+    "receipts": 100,
+    "window": "assisted"
+  },
+  {
+    "case_type": "exception",
+    "cases": 160,
+    "queue_closed": 128,
+    "receipt_rate": 0.4,
+    "receipts": 64,
+    "window": "assisted"
+  },
+  {
+    "case_type": "routine",
+    "cases": 40,
+    "queue_closed": 38,
+    "receipt_rate": 0.9,
+    "receipts": 36,
+    "window": "assisted"
+  },
+  {
+    "case_type": "all",
+    "cases": 200,
+    "queue_closed": 179,
+    "receipt_rate": 0.7,
+    "receipts": 140,
+    "window": "manual"
+  },
+  {
+    "case_type": "exception",
+    "cases": 40,
+    "queue_closed": 30,
+    "receipt_rate": 0.3,
+    "receipts": 12,
+    "window": "manual"
+  },
+  {
+    "case_type": "routine",
+    "cases": 160,
+    "queue_closed": 149,
+    "receipt_rate": 0.8,
+    "receipts": 128,
+    "window": "manual"
+  }
+]

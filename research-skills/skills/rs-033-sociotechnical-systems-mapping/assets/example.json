@@ -1,0 +1,36 @@
+{
+  "focal_problem": "Access rework persists after queue improvements",
+  "decision": "Whether to invest in a shared exception process",
+  "boundary": "Fictional access intake, 48 hours",
+  "elements": [
+    {
+      "id": "access",
+      "type": "team",
+      "label": "Access intake"
+    },
+    {
+      "id": "svc",
+      "type": "team",
+      "label": "Vendor service"
+    },
+    {
+      "id": "queue",
+      "type": "system",
+      "label": "Access queue"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "assoc-01",
+      "from": "access",
+      "to": "svc",
+      "relation": "association",
+      "source_ids": [
+        "ops-log#queue-24"
+      ]
+    }
+  ],
+  "missing_perspectives": [
+    "Vendor service"
+  ]
+}

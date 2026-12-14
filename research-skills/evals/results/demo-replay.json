@@ -1,0 +1,17 @@
+{
+  "enterprise-work": {
+    "checked": 8,
+    "matching_stage_outputs": 6,
+    "retained_hashes_verified": true
+  },
+  "historical-archive": {
+    "checked": 10,
+    "matching_stage_outputs": 10,
+    "retained_hashes_verified": true
+  },
+  "intelligent-workflow": {
+    "checked": 8,
+    "matching_stage_outputs": 5,
+    "retained_hashes_verified": true
+  }
+}

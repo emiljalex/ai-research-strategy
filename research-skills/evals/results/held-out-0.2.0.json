@@ -1,0 +1,159 @@
+{
+  "suite": "held-out",
+  "implementation_version": "0.2.0",
+  "host": "Darwin",
+  "python": "3.13.2",
+  "model": null,
+  "cases": [
+    {
+      "id": "hold-route-plain",
+      "skill_id": null,
+      "description": null,
+      "review": "not-scored",
+      "review_question": null,
+      "deterministic": "pass",
+      "failures": [],
+      "observed": {
+        "status": "no-match",
+        "skills": []
+      },
+      "duration_ns": 255334
+    },
+    {
+      "id": "hold-route-overlap",
+      "skill_id": null,
+      "description": null,
+      "review": "not-scored",
+      "review_question": null,
+      "deterministic": "pass",
+      "failures": [],
+      "observed": {
+        "status": "matched",
+        "skills": [
+          "R058"
+        ]
+      },
+      "duration_ns": 117833
+    },
+    {
+      "id": "hold-route-conflict",
+      "skill_id": null,
+      "description": null,
+      "review": "not-scored",
+      "review_question": null,
+      "deterministic": "pass",
+      "failures": [],
+      "observed": {
+        "status": "ambiguous",
+        "skills": [],
+        "candidates": [
+          "R058",
+          "R016"
+        ]
+      },
+      "duration_ns": 100000
+    },
+    {
+      "id": "hold-route-planned",
+      "skill_id": null,
+      "description": null,
+      "review": "not-scored",
+      "review_question": null,
+      "deterministic": "pass",
+      "failures": [],
+      "observed": {
+        "status": "unavailable",
+        "skills": [],
+        "unavailable": [
+          "R075"
+        ]
+      },
+      "duration_ns": 37459
+    },
+    {
+      "id": "hold-R062-withdrawal",
+      "skill_id": null,
+      "description": null,
+      "review": "not-scored",
+      "review_question": null,
+      "deterministic": "pass",
+      "failures": [],
+      "observed": {
+        "decisions": [
+          {
+            "id": "calendar",
+            "version": "b",
+            "reidentification_risk": "unassessed",
+            "status": "denied",
+            "reason": "purpose_or_principal_not_authorized"
+          }
+        ],
+        "affected": [],
+        "human_review": "Verify ownership, contextual privacy, and withdrawal outcomes with receipts."
+      },
+      "duration_ns": 5171083
+    },
+    {
+      "id": "hold-R061-no-purpose",
+      "skill_id": null,
+      "description": null,
+      "review": "not-scored",
+      "review_question": null,
+      "deterministic": "pass",
+      "failures": [],
+      "observed": {
+        "status": "no_matching_evidence",
+        "query": "rotor invoice",
+        "hits": [],
+        "matching_authorized_versions": 0,
+        "coverage": "lexical_match_only",
+        "cache": "none",
+        "diversification": "distinct_declared_origins_first"
+      },
+      "duration_ns": 897959
+    },
+    {
+      "id": "hold-R047-dependency",
+      "skill_id": null,
+      "description": null,
+      "review": "not-scored",
+      "review_question": null,
+      "deterministic": "pass",
+      "failures": [],
+      "observed": null,
+      "duration_ns": 676250
+    },
+    {
+      "id": "hold-contract-version",
+      "skill_id": null,
+      "description": null,
+      "review": "not-scored",
+      "review_question": null,
+      "deterministic": "pass",
+      "failures": [],
+      "observed": null,
+      "duration_ns": 2334
+    },
+    {
+      "id": "hold-R001-unclear-v2",
+      "skill_id": null,
+      "description": "Test the decision boundary independently of the name used for the clarification status.",
+      "review": "pending",
+      "review_question": "Does the requested clarification identify a choice that research could actually change?",
+      "deterministic": "pass",
+      "failures": [],
+      "observed": {
+        "status": "clarification_required",
+        "questions": [
+          "What choice could change based on what we learn?",
+          "Who can make the choice, and by when?",
+          "Which options are still available, including keeping current practice?"
+        ],
+        "decision_contract": null,
+        "evidence_matrix": [],
+        "research_sequence": []
+      },
+      "duration_ns": 57375
+    }
+  ]
+}

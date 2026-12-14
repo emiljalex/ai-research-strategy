@@ -1,0 +1,21 @@
+{
+  "claim": {
+    "text": "Dispatchers always escalate urgent tickets immediately.",
+    "scope": "universal",
+    "as_of": "2025-04-01",
+    "context": "overnight dispatch",
+    "population": "dispatchers",
+    "outcome": "escalation on first contact"
+  },
+  "challenges": [
+    {
+      "id": "exception",
+      "kind": "observation",
+      "context": "overnight dispatch",
+      "population": "dispatchers",
+      "locator": "study-night/session-2 04:21–06:13",
+      "description": "A dispatcher waited for a permissions check before escalating an urgent leak ticket.",
+      "date": "2025-04-03"
+    }
+  ]
+}

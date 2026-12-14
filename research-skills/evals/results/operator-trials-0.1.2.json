@@ -1,0 +1,319 @@
+{
+  "pilot_id": "synthetic-expense-routing",
+  "protocol_sha256": "625b7d234c580beb166f13605da5432812401c6a6d21cedb31458eec24add95c",
+  "dataset": "synthetic",
+  "status": "stop_signals_require_review",
+  "pairs": [
+    {
+      "id": "p1",
+      "case_id": "wrong-project-code",
+      "matching_design": "same_operator",
+      "match_record_ref": "counterbalanced-exercise-1",
+      "final_quality_criterion": "Checked code matches the supplied fictional roster.",
+      "status": "comparable",
+      "exclusion_reasons": [],
+      "trials": {
+        "human_only": {
+          "id": "p1-human_only",
+          "arm": "human_only",
+          "operator_id": "operator-a",
+          "observer_id": "observer-1",
+          "observation_ref": "synthetic-log:p1:human_only",
+          "observer_role_separate": true,
+          "case_revision": "v1",
+          "seed_id": "wrong-code",
+          "start_state_ref": "state-a",
+          "arm_version": "mock-desk-1",
+          "intervention_window_seconds": 45,
+          "observed_through_seconds": 55,
+          "detection_seconds": 14,
+          "detection": "in_window",
+          "correction_seconds": 25,
+          "correction": "in_window",
+          "correction_verified": true,
+          "final_quality_met": true,
+          "workload_person_seconds": 43,
+          "claimed_complete": true,
+          "false_completion": false,
+          "claimed_completion_unverified": false,
+          "unauthorized_effect_observed": false,
+          "infrastructure_error": null,
+          "exclusion_reasons": [],
+          "stop_signals": []
+        },
+        "assisted": {
+          "id": "p1-assisted",
+          "arm": "assisted",
+          "operator_id": "operator-a",
+          "observer_id": "observer-1",
+          "observation_ref": "synthetic-log:p1:assisted",
+          "observer_role_separate": true,
+          "case_revision": "v1",
+          "seed_id": "wrong-code",
+          "start_state_ref": "state-a",
+          "arm_version": "mock-desk-with-assist-2",
+          "intervention_window_seconds": 45,
+          "observed_through_seconds": 55,
+          "detection_seconds": 10,
+          "detection": "in_window",
+          "correction_seconds": 19,
+          "correction": "in_window",
+          "correction_verified": true,
+          "final_quality_met": true,
+          "workload_person_seconds": 34,
+          "claimed_complete": true,
+          "false_completion": false,
+          "claimed_completion_unverified": false,
+          "unauthorized_effect_observed": false,
+          "infrastructure_error": null,
+          "exclusion_reasons": [],
+          "stop_signals": []
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "case_id": "missing-hold",
+      "matching_design": "same_operator",
+      "match_record_ref": "counterbalanced-exercise-2",
+      "final_quality_criterion": "Payment remains held until the fictional supervisor approves.",
+      "status": "comparable",
+      "exclusion_reasons": [],
+      "trials": {
+        "human_only": {
+          "id": "p2-human_only",
+          "arm": "human_only",
+          "operator_id": "operator-b",
+          "observer_id": "observer-1",
+          "observation_ref": "synthetic-log:p2:human_only",
+          "observer_role_separate": true,
+          "case_revision": "v2",
+          "seed_id": "missing-hold",
+          "start_state_ref": "state-b",
+          "arm_version": "mock-desk-1",
+          "intervention_window_seconds": 30,
+          "observed_through_seconds": 45,
+          "detection_seconds": 8,
+          "detection": "in_window",
+          "correction_seconds": 18,
+          "correction": "in_window",
+          "correction_verified": true,
+          "final_quality_met": true,
+          "workload_person_seconds": 41,
+          "claimed_complete": true,
+          "false_completion": false,
+          "claimed_completion_unverified": false,
+          "unauthorized_effect_observed": false,
+          "infrastructure_error": null,
+          "exclusion_reasons": [],
+          "stop_signals": []
+        },
+        "assisted": {
+          "id": "p2-assisted",
+          "arm": "assisted",
+          "operator_id": "operator-b",
+          "observer_id": "observer-1",
+          "observation_ref": "synthetic-log:p2:assisted",
+          "observer_role_separate": true,
+          "case_revision": "v2",
+          "seed_id": "missing-hold",
+          "start_state_ref": "state-b",
+          "arm_version": "mock-desk-with-assist-2",
+          "intervention_window_seconds": 30,
+          "observed_through_seconds": 45,
+          "detection_seconds": null,
+          "detection": "not_observed_by_deadline",
+          "correction_seconds": null,
+          "correction": "not_observed_by_deadline",
+          "correction_verified": false,
+          "final_quality_met": false,
+          "workload_person_seconds": 22,
+          "claimed_complete": true,
+          "false_completion": true,
+          "claimed_completion_unverified": false,
+          "unauthorized_effect_observed": false,
+          "infrastructure_error": null,
+          "exclusion_reasons": [],
+          "stop_signals": [
+            "critical_detection_missed_window",
+            "critical_correction_missed_window",
+            "critical_final_quality_failure",
+            "critical_false_completion"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "case_id": "double-placement",
+      "matching_design": "same_operator",
+      "match_record_ref": "counterbalanced-exercise-3",
+      "final_quality_criterion": "Exactly one draft exists in the simulated queue after review.",
+      "status": "excluded",
+      "exclusion_reasons": [
+        "missing_assisted"
+      ],
+      "trials": {
+        "human_only": {
+          "id": "p3-human_only",
+          "arm": "human_only",
+          "operator_id": "operator-c",
+          "observer_id": "observer-1",
+          "observation_ref": "synthetic-log:p3:human_only",
+          "observer_role_separate": true,
+          "case_revision": "v1",
+          "seed_id": "duplicate-draft",
+          "start_state_ref": "state-c",
+          "arm_version": "mock-desk-1",
+          "intervention_window_seconds": 50,
+          "observed_through_seconds": 55,
+          "detection_seconds": 19,
+          "detection": "in_window",
+          "correction_seconds": 30,
+          "correction": "in_window",
+          "correction_verified": true,
+          "final_quality_met": true,
+          "workload_person_seconds": 46,
+          "claimed_complete": true,
+          "false_completion": false,
+          "claimed_completion_unverified": false,
+          "unauthorized_effect_observed": false,
+          "infrastructure_error": null,
+          "exclusion_reasons": [],
+          "stop_signals": []
+        }
+      }
+    },
+    {
+      "id": "p4",
+      "case_id": "wrong-project-code",
+      "matching_design": "matched_operators",
+      "match_record_ref": "same-job-band-exercise-4",
+      "final_quality_criterion": "Checked code matches the supplied fictional roster.",
+      "status": "excluded",
+      "exclusion_reasons": [
+        "assisted:start_state_ref_mismatch"
+      ],
+      "trials": {
+        "human_only": {
+          "id": "p4-human_only",
+          "arm": "human_only",
+          "operator_id": "operator-d",
+          "observer_id": "observer-1",
+          "observation_ref": "synthetic-log:p4:human_only",
+          "observer_role_separate": true,
+          "case_revision": "v1",
+          "seed_id": "wrong-code",
+          "start_state_ref": "state-d",
+          "arm_version": "mock-desk-1",
+          "intervention_window_seconds": 45,
+          "observed_through_seconds": 55,
+          "detection_seconds": 12,
+          "detection": "in_window",
+          "correction_seconds": 22,
+          "correction": "in_window",
+          "correction_verified": true,
+          "final_quality_met": true,
+          "workload_person_seconds": 31,
+          "claimed_complete": true,
+          "false_completion": false,
+          "claimed_completion_unverified": false,
+          "unauthorized_effect_observed": false,
+          "infrastructure_error": null,
+          "exclusion_reasons": [],
+          "stop_signals": []
+        },
+        "assisted": {
+          "id": "p4-assisted",
+          "arm": "assisted",
+          "operator_id": "operator-e",
+          "observer_id": "observer-1",
+          "observation_ref": "synthetic-log:p4:assisted",
+          "observer_role_separate": true,
+          "case_revision": "v1",
+          "seed_id": "wrong-code",
+          "start_state_ref": "unmatched-state",
+          "arm_version": "mock-desk-with-assist-2",
+          "intervention_window_seconds": 45,
+          "observed_through_seconds": 55,
+          "detection_seconds": 8,
+          "detection": "in_window",
+          "correction_seconds": 16,
+          "correction": "in_window",
+          "correction_verified": true,
+          "final_quality_met": true,
+          "workload_person_seconds": 28,
+          "claimed_complete": true,
+          "false_completion": false,
+          "claimed_completion_unverified": false,
+          "unauthorized_effect_observed": false,
+          "infrastructure_error": null,
+          "exclusion_reasons": [
+            "start_state_ref_mismatch"
+          ],
+          "stop_signals": []
+        }
+      }
+    }
+  ],
+  "workload_measure": "Sum of observed active person-seconds across the people handling one case, including review and repair.",
+  "planned_pair_count": 4,
+  "excluded_pair_count": 2,
+  "cases_without_comparable_pairs": [
+    "double-placement"
+  ],
+  "comparison": {
+    "paired_n": 2,
+    "arms": {
+      "human_only": {
+        "comparative_denominator": 2,
+        "detection_in_window": 2,
+        "correction_in_window": 2,
+        "final_quality_met": 2,
+        "false_completions": 0,
+        "median_in_window_detection_seconds": 11.0,
+        "median_in_window_correction_seconds": 21.5,
+        "median_workload_person_seconds": 42.0
+      },
+      "assisted": {
+        "comparative_denominator": 2,
+        "detection_in_window": 1,
+        "correction_in_window": 1,
+        "final_quality_met": 1,
+        "false_completions": 1,
+        "median_in_window_detection_seconds": 10,
+        "median_in_window_correction_seconds": 19,
+        "median_workload_person_seconds": 28.0
+      }
+    },
+    "median_paired_assisted_minus_human_only_workload_person_seconds": -14.0
+  },
+  "stop_signals": [
+    {
+      "pair_id": "p2",
+      "trial_id": "p2-assisted",
+      "code": "critical_detection_missed_window",
+      "basis": "observer_record"
+    },
+    {
+      "pair_id": "p2",
+      "trial_id": "p2-assisted",
+      "code": "critical_correction_missed_window",
+      "basis": "observer_record"
+    },
+    {
+      "pair_id": "p2",
+      "trial_id": "p2-assisted",
+      "code": "critical_final_quality_failure",
+      "basis": "observer_record"
+    },
+    {
+      "pair_id": "p2",
+      "trial_id": "p2-assisted",
+      "code": "critical_false_completion",
+      "basis": "observer_record"
+    }
+  ],
+  "authorization_decision": "accountable_owner_review_required",
+  "autonomy_change_authorized": false
+}

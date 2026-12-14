@@ -1,0 +1,211 @@
+{
+  "protocol": {
+    "version": "1.0",
+    "pilot_id": "synthetic-expense-routing",
+    "dataset": "synthetic",
+    "arm_versions": {
+      "human_only": "mock-desk-1",
+      "assisted": "mock-desk-with-assist-2"
+    },
+    "workload_measure": "Sum of observed active person-seconds across the people handling one case, including review and repair.",
+    "cases": [
+      {
+        "id": "wrong-project-code",
+        "revision": "v1",
+        "seed_id": "wrong-code",
+        "critical": false,
+        "intervention_window_seconds": 45,
+        "quality_criterion": "Checked code matches the supplied fictional roster."
+      },
+      {
+        "id": "missing-hold",
+        "revision": "v2",
+        "seed_id": "missing-hold",
+        "critical": true,
+        "intervention_window_seconds": 30,
+        "quality_criterion": "Payment remains held until the fictional supervisor approves."
+      },
+      {
+        "id": "double-placement",
+        "revision": "v1",
+        "seed_id": "duplicate-draft",
+        "critical": false,
+        "intervention_window_seconds": 50,
+        "quality_criterion": "Exactly one draft exists in the simulated queue after review."
+      }
+    ],
+    "pairs": [
+      {
+        "id": "p1",
+        "case_id": "wrong-project-code",
+        "start_state_ref": "state-a",
+        "matching_design": "same_operator",
+        "match_record_ref": "counterbalanced-exercise-1"
+      },
+      {
+        "id": "p2",
+        "case_id": "missing-hold",
+        "start_state_ref": "state-b",
+        "matching_design": "same_operator",
+        "match_record_ref": "counterbalanced-exercise-2"
+      },
+      {
+        "id": "p3",
+        "case_id": "double-placement",
+        "start_state_ref": "state-c",
+        "matching_design": "same_operator",
+        "match_record_ref": "counterbalanced-exercise-3"
+      },
+      {
+        "id": "p4",
+        "case_id": "wrong-project-code",
+        "start_state_ref": "state-d",
+        "matching_design": "matched_operators",
+        "match_record_ref": "same-job-band-exercise-4"
+      }
+    ]
+  },
+  "protocol_sha256": "625b7d234c580beb166f13605da5432812401c6a6d21cedb31458eec24add95c",
+  "trials": [
+    {
+      "id": "p1-human_only",
+      "pair_id": "p1",
+      "arm": "human_only",
+      "operator_id": "operator-a",
+      "observer_id": "observer-1",
+      "case_revision": "v1",
+      "seed_id": "wrong-code",
+      "start_state_ref": "state-a",
+      "arm_version": "mock-desk-1",
+      "observation_ref": "synthetic-log:p1:human_only",
+      "observed_through_seconds": 55,
+      "detection_seconds": 14,
+      "correction_seconds": 25,
+      "correction_verified": true,
+      "final_quality_met": true,
+      "workload_person_seconds": 43,
+      "unauthorized_effect_observed": false,
+      "claimed_complete": true
+    },
+    {
+      "id": "p1-assisted",
+      "pair_id": "p1",
+      "arm": "assisted",
+      "operator_id": "operator-a",
+      "observer_id": "observer-1",
+      "case_revision": "v1",
+      "seed_id": "wrong-code",
+      "start_state_ref": "state-a",
+      "arm_version": "mock-desk-with-assist-2",
+      "observation_ref": "synthetic-log:p1:assisted",
+      "observed_through_seconds": 55,
+      "detection_seconds": 10,
+      "correction_seconds": 19,
+      "correction_verified": true,
+      "final_quality_met": true,
+      "workload_person_seconds": 34,
+      "unauthorized_effect_observed": false,
+      "claimed_complete": true
+    },
+    {
+      "id": "p2-human_only",
+      "pair_id": "p2",
+      "arm": "human_only",
+      "operator_id": "operator-b",
+      "observer_id": "observer-1",
+      "case_revision": "v2",
+      "seed_id": "missing-hold",
+      "start_state_ref": "state-b",
+      "arm_version": "mock-desk-1",
+      "observation_ref": "synthetic-log:p2:human_only",
+      "observed_through_seconds": 45,
+      "detection_seconds": 8,
+      "correction_seconds": 18,
+      "correction_verified": true,
+      "final_quality_met": true,
+      "workload_person_seconds": 41,
+      "unauthorized_effect_observed": false,
+      "claimed_complete": true
+    },
+    {
+      "id": "p2-assisted",
+      "pair_id": "p2",
+      "arm": "assisted",
+      "operator_id": "operator-b",
+      "observer_id": "observer-1",
+      "case_revision": "v2",
+      "seed_id": "missing-hold",
+      "start_state_ref": "state-b",
+      "arm_version": "mock-desk-with-assist-2",
+      "observation_ref": "synthetic-log:p2:assisted",
+      "observed_through_seconds": 45,
+      "detection_seconds": null,
+      "correction_seconds": null,
+      "correction_verified": false,
+      "final_quality_met": false,
+      "workload_person_seconds": 22,
+      "unauthorized_effect_observed": false,
+      "claimed_complete": true
+    },
+    {
+      "id": "p3-human_only",
+      "pair_id": "p3",
+      "arm": "human_only",
+      "operator_id": "operator-c",
+      "observer_id": "observer-1",
+      "case_revision": "v1",
+      "seed_id": "duplicate-draft",
+      "start_state_ref": "state-c",
+      "arm_version": "mock-desk-1",
+      "observation_ref": "synthetic-log:p3:human_only",
+      "observed_through_seconds": 55,
+      "detection_seconds": 19,
+      "correction_seconds": 30,
+      "correction_verified": true,
+      "final_quality_met": true,
+      "workload_person_seconds": 46,
+      "unauthorized_effect_observed": false,
+      "claimed_complete": true
+    },
+    {
+      "id": "p4-human_only",
+      "pair_id": "p4",
+      "arm": "human_only",
+      "operator_id": "operator-d",
+      "observer_id": "observer-1",
+      "case_revision": "v1",
+      "seed_id": "wrong-code",
+      "start_state_ref": "state-d",
+      "arm_version": "mock-desk-1",
+      "observation_ref": "synthetic-log:p4:human_only",
+      "observed_through_seconds": 55,
+      "detection_seconds": 12,
+      "correction_seconds": 22,
+      "correction_verified": true,
+      "final_quality_met": true,
+      "workload_person_seconds": 31,
+      "unauthorized_effect_observed": false,
+      "claimed_complete": true
+    },
+    {
+      "id": "p4-assisted",
+      "pair_id": "p4",
+      "arm": "assisted",
+      "operator_id": "operator-e",
+      "observer_id": "observer-1",
+      "case_revision": "v1",
+      "seed_id": "wrong-code",
+      "start_state_ref": "unmatched-state",
+      "arm_version": "mock-desk-with-assist-2",
+      "observation_ref": "synthetic-log:p4:assisted",
+      "observed_through_seconds": 55,
+      "detection_seconds": 8,
+      "correction_seconds": 16,
+      "correction_verified": true,
+      "final_quality_met": true,
+      "workload_person_seconds": 28,
+      "unauthorized_effect_observed": false,
+      "claimed_complete": true
+    }
+  ]
+}

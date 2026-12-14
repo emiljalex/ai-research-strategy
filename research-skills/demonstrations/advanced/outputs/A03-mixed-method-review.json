@@ -1,0 +1,103 @@
+{
+  "design_relationship": "unconfirmed",
+  "joint_display": [
+    {
+      "comparison_differences": [
+        "construct",
+        "population",
+        "unit",
+        "window"
+      ],
+      "conditional_explanations_to_test": [],
+      "independence_established": false,
+      "integration_check": null,
+      "left": {
+        "construct": "perceived ease of initial entry",
+        "denominator": 15,
+        "direction": "positive",
+        "finding": "12 of 15 rate entry easy",
+        "id": "self-reported",
+        "locator": "context-notes.txt line 4",
+        "method": "quantitative",
+        "numerator": 12,
+        "population": "volunteer day shift",
+        "unit": "person",
+        "window": "entry study",
+        "within_strand_rate": 0.8
+      },
+      "pooled_denominator": null,
+      "relation": "non_comparable",
+      "right": {
+        "construct": "confirmed receipt",
+        "denominator": 200,
+        "direction": "negative",
+        "finding": "100 of 200 have a receipt",
+        "id": "case-log",
+        "locator": "A02 stratified receipt",
+        "method": "behavioral",
+        "numerator": 100,
+        "population": "all recorded assisted window cases",
+        "unit": "case",
+        "window": "assisted window",
+        "within_strand_rate": 0.5
+      },
+      "shared_sample": null
+    }
+  ],
+  "participant_level_linkage": "not_performed",
+  "question": "Can reported ease of entry establish dependable receiving?",
+  "review": "Confirm compatibility, overlap, and the wording of conclusions before relying on the display.",
+  "stratified_comparison": {
+    "disjoint_units_confirmed": true,
+    "endpoint": "verified receiver acknowledgment",
+    "left_label": "assisted",
+    "left_relative_to_right_pooled": "lower",
+    "locator": "A02-stratified-receipt-calculation.json",
+    "pattern": "composition_reversal",
+    "pooled_counts": {
+      "left": {
+        "denominator": 200,
+        "numerator": 100,
+        "rate": 0.5
+      },
+      "right": {
+        "denominator": 200,
+        "numerator": 140,
+        "rate": 0.7
+      }
+    },
+    "right_label": "manual",
+    "scope": "Descriptive comparison within the declared endpoint, arms and strata. Assignment, selection and case mix require review before attributing a cause.",
+    "strata": [
+      {
+        "id": "routine",
+        "left": {
+          "denominator": 40,
+          "numerator": 36,
+          "rate": 0.9
+        },
+        "left_relative_to_right": "higher",
+        "right": {
+          "denominator": 160,
+          "numerator": 128,
+          "rate": 0.8
+        }
+      },
+      {
+        "id": "exception",
+        "left": {
+          "denominator": 160,
+          "numerator": 64,
+          "rate": 0.4
+        },
+        "left_relative_to_right": "higher",
+        "right": {
+          "denominator": 40,
+          "numerator": 12,
+          "rate": 0.3
+        }
+      }
+    ],
+    "unit": "case"
+  }
+}

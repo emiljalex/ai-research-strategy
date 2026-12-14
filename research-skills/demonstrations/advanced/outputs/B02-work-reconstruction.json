@@ -1,0 +1,393 @@
+{
+  "exception_matrix": [
+    {
+      "action": "phone the depot after apparent close",
+      "actor_role": "dispatch",
+      "episode_id": "F1",
+      "event_id": "F1-record",
+      "evidence_type": "observed",
+      "kind": "repair",
+      "source_locator": "field-log.txt F1",
+      "unresolved_status": "provisional"
+    },
+    {
+      "action": "hold the queued permit exception",
+      "actor_role": "receiving clerk",
+      "episode_id": "F2",
+      "event_id": "F2-record",
+      "evidence_type": "observed",
+      "kind": "exception",
+      "source_locator": "field-log.txt F2",
+      "unresolved_status": "provisional"
+    },
+    {
+      "action": "re-enter vendor name in separate ledger",
+      "actor_role": "dispatch",
+      "episode_id": "F3",
+      "event_id": "F3-record",
+      "evidence_type": "observed",
+      "kind": "repair",
+      "source_locator": "field-log.txt F3",
+      "unresolved_status": "provisional"
+    },
+    {
+      "action": "seek supervisor input during changeover",
+      "actor_role": "shift coordinator",
+      "episode_id": "F4",
+      "event_id": "F4-record",
+      "evidence_type": "observed",
+      "kind": "handoff",
+      "source_locator": "field-log.txt F4",
+      "unresolved_status": "provisional"
+    },
+    {
+      "action": "receiver logged a hold",
+      "actor_role": "receiving clerk",
+      "episode_id": "F1",
+      "event_id": "F1-depot-clock",
+      "evidence_type": "observed",
+      "kind": "exception",
+      "predecessor_ids": [
+        "F1-queue-clock"
+      ],
+      "source_locator": "field-log.txt F1 depot record 21:16",
+      "time_window": {
+        "clock": "depot",
+        "earliest_minutes": 1276,
+        "latest_minutes": 1276
+      },
+      "unresolved_status": "provisional"
+    },
+    {
+      "action": "Verify whether receiving clerk accepted the transfer",
+      "actor_role": "unknown",
+      "episode_id": "F1",
+      "event_id": "F1-fork",
+      "evidence_type": "inferred",
+      "kind": "handoff",
+      "predecessor_ids": [
+        "F1-record"
+      ],
+      "unresolved_status": "unresolved"
+    },
+    {
+      "action": "Verify whether supervisor accepted the transfer",
+      "actor_role": "unknown",
+      "episode_id": "F2",
+      "event_id": "F2-fork",
+      "evidence_type": "inferred",
+      "kind": "handoff",
+      "predecessor_ids": [
+        "F2-record"
+      ],
+      "unresolved_status": "unresolved"
+    },
+    {
+      "action": "Verify whether shift coordinator accepted the transfer",
+      "actor_role": "unknown",
+      "episode_id": "F3",
+      "event_id": "F3-fork",
+      "evidence_type": "inferred",
+      "kind": "handoff",
+      "predecessor_ids": [
+        "F3-record"
+      ],
+      "unresolved_status": "unresolved"
+    },
+    {
+      "action": "Verify whether supervisor accepted the transfer",
+      "actor_role": "unknown",
+      "episode_id": "F4",
+      "event_id": "F4-fork",
+      "evidence_type": "inferred",
+      "kind": "handoff",
+      "predecessor_ids": [
+        "F4-record"
+      ],
+      "unresolved_status": "unresolved"
+    },
+    {
+      "action": "Verify whether vendor responder accepted the transfer",
+      "actor_role": "unknown",
+      "episode_id": "F5",
+      "event_id": "F5-fork",
+      "evidence_type": "inferred",
+      "kind": "handoff",
+      "predecessor_ids": [
+        "F5-record"
+      ],
+      "unresolved_status": "unresolved"
+    }
+  ],
+  "reconstruction_notes": [
+    "Verify the sequence from F1-record to F1-fork.",
+    "Verify the sequence from F2-record to F2-fork.",
+    "Verify the sequence from F3-record to F3-fork.",
+    "Verify the sequence from F4-record to F4-fork.",
+    "Verify the sequence from F5-record to F5-fork.",
+    "Verify the sequence from F1-queue-clock to F1-depot-clock.",
+    "Gather the vendor responder perspective."
+  ],
+  "review_required": "Validate consequential branches with people sending and receiving work.",
+  "work_model": {
+    "contested_transitions": [
+      {
+        "difference": "Two post-event explanations for one escalation.",
+        "event_ids": [
+          "F4-dispatch",
+          "F4-supervisor"
+        ]
+      }
+    ],
+    "coverage": "partial",
+    "end": "Receiving confirms or hold remains",
+    "events": [
+      {
+        "action": "routing service logged a close",
+        "actor_role": "dispatch",
+        "episode_id": "F1",
+        "event_id": "F1-queue-clock",
+        "evidence_type": "observed",
+        "kind": "action",
+        "source_locator": "field-log.txt F1 routing service 21:13",
+        "time_window": {
+          "clock": "routing",
+          "earliest_minutes": 1273,
+          "latest_minutes": 1273
+        },
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "phone the depot after apparent close",
+        "actor_role": "dispatch",
+        "episode_id": "F1",
+        "event_id": "F1-record",
+        "evidence_type": "observed",
+        "kind": "repair",
+        "source_locator": "field-log.txt F1",
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "hold the queued permit exception",
+        "actor_role": "receiving clerk",
+        "episode_id": "F2",
+        "event_id": "F2-record",
+        "evidence_type": "observed",
+        "kind": "exception",
+        "source_locator": "field-log.txt F2",
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "re-enter vendor name in separate ledger",
+        "actor_role": "dispatch",
+        "episode_id": "F3",
+        "event_id": "F3-record",
+        "evidence_type": "observed",
+        "kind": "repair",
+        "source_locator": "field-log.txt F3",
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "refer missing documentation",
+        "actor_role": "shift coordinator",
+        "episode_id": "F4",
+        "event_id": "F4-dispatch",
+        "evidence_type": "reported",
+        "kind": "decision",
+        "source_locator": "field-log.txt F4 coordinator",
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "seek supervisor input during changeover",
+        "actor_role": "shift coordinator",
+        "episode_id": "F4",
+        "event_id": "F4-record",
+        "evidence_type": "observed",
+        "kind": "handoff",
+        "source_locator": "field-log.txt F4",
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "refer unusual damage code",
+        "actor_role": "supervisor",
+        "episode_id": "F4",
+        "event_id": "F4-supervisor",
+        "evidence_type": "reported",
+        "kind": "decision",
+        "source_locator": "field-log.txt F4 supervisor",
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "prepare a draft with missing approval record",
+        "actor_role": "dispatch",
+        "episode_id": "F5",
+        "event_id": "F5-record",
+        "evidence_type": "observed",
+        "kind": "action",
+        "source_locator": "field-log.txt F5",
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "close after routing",
+        "actor_role": "dispatch",
+        "episode_id": "SOP",
+        "event_id": "sop-close",
+        "evidence_type": "prescribed",
+        "kind": "action",
+        "source_locator": "context-notes.txt Legacy process map",
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "receiver logged a hold",
+        "actor_role": "receiving clerk",
+        "episode_id": "F1",
+        "event_id": "F1-depot-clock",
+        "evidence_type": "observed",
+        "kind": "exception",
+        "predecessor_ids": [
+          "F1-queue-clock"
+        ],
+        "source_locator": "field-log.txt F1 depot record 21:16",
+        "time_window": {
+          "clock": "depot",
+          "earliest_minutes": 1276,
+          "latest_minutes": 1276
+        },
+        "unresolved_status": "provisional"
+      },
+      {
+        "action": "Verify whether receiving clerk accepted the transfer",
+        "actor_role": "unknown",
+        "episode_id": "F1",
+        "event_id": "F1-fork",
+        "evidence_type": "inferred",
+        "kind": "handoff",
+        "predecessor_ids": [
+          "F1-record"
+        ],
+        "unresolved_status": "unresolved"
+      },
+      {
+        "action": "Verify whether supervisor accepted the transfer",
+        "actor_role": "unknown",
+        "episode_id": "F2",
+        "event_id": "F2-fork",
+        "evidence_type": "inferred",
+        "kind": "handoff",
+        "predecessor_ids": [
+          "F2-record"
+        ],
+        "unresolved_status": "unresolved"
+      },
+      {
+        "action": "Verify whether shift coordinator accepted the transfer",
+        "actor_role": "unknown",
+        "episode_id": "F3",
+        "event_id": "F3-fork",
+        "evidence_type": "inferred",
+        "kind": "handoff",
+        "predecessor_ids": [
+          "F3-record"
+        ],
+        "unresolved_status": "unresolved"
+      },
+      {
+        "action": "Verify whether supervisor accepted the transfer",
+        "actor_role": "unknown",
+        "episode_id": "F4",
+        "event_id": "F4-fork",
+        "evidence_type": "inferred",
+        "kind": "handoff",
+        "predecessor_ids": [
+          "F4-record"
+        ],
+        "unresolved_status": "unresolved"
+      },
+      {
+        "action": "Verify whether vendor responder accepted the transfer",
+        "actor_role": "unknown",
+        "episode_id": "F5",
+        "event_id": "F5-fork",
+        "evidence_type": "inferred",
+        "kind": "handoff",
+        "predecessor_ids": [
+          "F5-record"
+        ],
+        "unresolved_status": "unresolved"
+      }
+    ],
+    "missing_roles": [
+      "vendor responder"
+    ],
+    "perspectives": [
+      "dispatch",
+      "receiving clerk",
+      "shift coordinator",
+      "supervisor"
+    ],
+    "start": "Intake claims a route",
+    "work_outcome": "Route a maintenance case to a verified recipient"
+  },
+  "workflow_edges": [
+    {
+      "episode_id": "F1",
+      "evidence_type": "inferred",
+      "from": "F1-record",
+      "sequence_status": "requires_corroboration",
+      "source_locator": null,
+      "timing_status": "timing_not_available",
+      "to": "F1-fork",
+      "transition_locator": null
+    },
+    {
+      "episode_id": "F2",
+      "evidence_type": "inferred",
+      "from": "F2-record",
+      "sequence_status": "requires_corroboration",
+      "source_locator": null,
+      "timing_status": "timing_not_available",
+      "to": "F2-fork",
+      "transition_locator": null
+    },
+    {
+      "episode_id": "F3",
+      "evidence_type": "inferred",
+      "from": "F3-record",
+      "sequence_status": "requires_corroboration",
+      "source_locator": null,
+      "timing_status": "timing_not_available",
+      "to": "F3-fork",
+      "transition_locator": null
+    },
+    {
+      "episode_id": "F4",
+      "evidence_type": "inferred",
+      "from": "F4-record",
+      "sequence_status": "requires_corroboration",
+      "source_locator": null,
+      "timing_status": "timing_not_available",
+      "to": "F4-fork",
+      "transition_locator": null
+    },
+    {
+      "episode_id": "F5",
+      "evidence_type": "inferred",
+      "from": "F5-record",
+      "sequence_status": "requires_corroboration",
+      "source_locator": null,
+      "timing_status": "timing_not_available",
+      "to": "F5-fork",
+      "transition_locator": null
+    },
+    {
+      "episode_id": "F1",
+      "evidence_type": "inferred",
+      "from": "F1-queue-clock",
+      "sequence_status": "requires_corroboration",
+      "source_locator": null,
+      "timing_status": "unlinked_clocks",
+      "to": "F1-depot-clock",
+      "transition_locator": null
+    }
+  ]
+}

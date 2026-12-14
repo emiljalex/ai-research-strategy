@@ -1,0 +1,80 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "responsibility_matrix": [
+      {
+        "id": "prepare",
+        "task": "Prepare a draft",
+        "consequential": false,
+        "review_context": "Display the source logs and uncertainty in the draft.",
+        "allocation": "assist_without_action",
+        "escalation_trigger": "escalate_on_missing_context",
+        "missing_control_fields": [
+          "decision_owner",
+          "authorized_actor",
+          "observable_result",
+          "recovery_owner",
+          "fallback"
+        ],
+        "approval_observable": false,
+        "approval_timely": false,
+        "ai_action_authorized": false
+      },
+      {
+        "id": "approve",
+        "task": "Approve and release disposition",
+        "consequential": true,
+        "decision_owner": "supervisor",
+        "authorized_actor": "supervisor",
+        "recovery_owner": "dispatch analyst",
+        "observable_result": "Approval and independently confirmed receiving disposition",
+        "fallback": "Escalate to an on-duty supervisor before release.",
+        "review_seconds": 55,
+        "intervention_window_seconds": 15,
+        "review_can_detect": false,
+        "review_context": "Source, approval identity, and receipt state",
+        "action_permitted": true,
+        "allocation": "human_first_or_verified_precondition",
+        "escalation_trigger": "ineffective_review",
+        "missing_control_fields": [],
+        "approval_observable": false,
+        "approval_timely": false,
+        "ai_action_authorized": false
+      }
+    ],
+    "handoffs": [
+      {
+        "task_id": "prepare",
+        "review_context": "Display the source logs and uncertainty in the draft.",
+        "recovery_owner": null,
+        "fallback": null,
+        "completion": null,
+        "acknowledgment_required": false
+      },
+      {
+        "task_id": "approve",
+        "review_context": "Source, approval identity, and receipt state",
+        "recovery_owner": "dispatch analyst",
+        "fallback": "Escalate to an on-duty supervisor before release.",
+        "completion": "Approval and independently confirmed receiving disposition",
+        "acknowledgment_required": true
+      }
+    ],
+    "evaluation_plan": {
+      "baseline": "human_only",
+      "seed_failures": [
+        "omitted exception",
+        "late approval",
+        "reviewer unavailable"
+      ],
+      "measure": [
+        "detection",
+        "correction",
+        "quality",
+        "workload",
+        "intervention_time"
+      ],
+      "expansion_authority": "accountable_owner_after_review"
+    }
+  }
+}

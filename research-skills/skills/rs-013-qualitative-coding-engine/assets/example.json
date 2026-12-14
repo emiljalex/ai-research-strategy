@@ -1,0 +1,98 @@
+{
+  "purpose": "method_check",
+  "principal": "local_reviewer",
+  "method": "codebook",
+  "unit": "decision episode",
+  "rule_hints": true,
+  "codebook": {
+    "version": "1",
+    "approved": true,
+    "codes": [
+      {
+        "id": "ownership",
+        "definition": "A known item has no designated recipient on this shift.",
+        "includes": "Explicitly unassigned next work or a responsibility gap.",
+        "excludes": "Known recipient cannot authorize; already routed.",
+        "examples": [
+          "Nobody assigned the night handoff."
+        ],
+        "include_terms": [
+          "owner missing",
+          "nobody assigned"
+        ],
+        "exclude_terms": [
+          "approval blocked"
+        ]
+      },
+      {
+        "id": "authority",
+        "definition": "A named recipient is restricted from making a decision.",
+        "includes": "A routed episode where permission or delegated authority is missing.",
+        "excludes": "A reviewer is authorized and the item has no assignment.",
+        "examples": [
+          "The assigned clerk cannot approve."
+        ],
+        "include_terms": [
+          "approval blocked",
+          "cannot approve"
+        ],
+        "exclude_terms": [
+          "reviewer can approve"
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "case_id": "A",
+      "source_id": "source-E1",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode E1",
+      "text": "Owner missing in portal, but this was routed yesterday and now approval blocked.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    },
+    {
+      "id": "E2",
+      "case_id": "B",
+      "source_id": "source-E2",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode E2",
+      "text": "The reviewer can approve; nobody assigned the night handoff.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    },
+    {
+      "id": "E3",
+      "case_id": "B",
+      "source_id": "source-E3",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode E3",
+      "text": "It got stuck again at secondary review.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    }
+  ]
+}

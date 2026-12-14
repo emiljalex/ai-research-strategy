@@ -1,0 +1,112 @@
+{
+  "boundary": "Local Alder handoff and reconciliation up to verified receipt",
+  "decision": "Whether to make receiver confirmation a different state",
+  "elements": [
+    {
+      "id": "dispatcher",
+      "label": "dispatcher",
+      "type": "role"
+    },
+    {
+      "id": "supervisor",
+      "label": "supervisor",
+      "type": "role"
+    },
+    {
+      "id": "receiver",
+      "label": "receiver",
+      "type": "role"
+    },
+    {
+      "id": "alternate-ledger",
+      "label": "alternate-ledger",
+      "type": "technology"
+    },
+    {
+      "id": "close-target",
+      "label": "close-target",
+      "type": "metric"
+    },
+    {
+      "id": "queue",
+      "label": "queue",
+      "type": "technology"
+    }
+  ],
+  "feedback_loops": [],
+  "focal_problem": "Queue status and receipt do not represent the same outcome",
+  "interventions": [
+    {
+      "changes": [
+        {
+          "group": "dispatch",
+          "impact": "Receipt can be distinguished from queue closure."
+        },
+        {
+          "group": "receiver",
+          "impact": "May add ongoing acknowledgment burden on busy shifts."
+        }
+      ],
+      "id": "visible-receipt",
+      "status": "hypothesis"
+    }
+  ],
+  "missing_perspectives": [
+    "vendor responder"
+  ],
+  "relationships": [
+    {
+      "causality_confirmed": false,
+      "evidence_status": "documented_relationship",
+      "from": "dispatcher",
+      "id": "ledger",
+      "relation": "flow",
+      "source_ids": [
+        "field-log.txt F3"
+      ],
+      "to": "alternate-ledger"
+    },
+    {
+      "causality_confirmed": false,
+      "evidence_status": "documented_relationship",
+      "from": "dispatcher",
+      "id": "approval",
+      "relation": "flow",
+      "source_ids": [
+        "field-log.txt F4"
+      ],
+      "to": "supervisor"
+    },
+    {
+      "causality_confirmed": false,
+      "evidence_status": "documented_relationship",
+      "from": "queue",
+      "id": "ack",
+      "relation": "dependency",
+      "source_ids": [
+        "field-log.txt F1",
+        "field-log.txt F2"
+      ],
+      "to": "receiver"
+    },
+    {
+      "alternative_explanations": [
+        "automatic closure",
+        "inter-service clock skew"
+      ],
+      "causality_confirmed": false,
+      "evidence_status": "hypothesis_with_gaps",
+      "from": "close-target",
+      "id": "pressure",
+      "mechanism": "Visibility of close timestamps may shift work out of the official queue",
+      "relation": "causal_hypothesis",
+      "source_ids": [],
+      "to": "queue"
+    }
+  ],
+  "review_questions": [
+    "pressure: investigate delay, source_ids.",
+    "Validate with the absent vendor responder perspective."
+  ],
+  "review_required": "Ask affected groups to challenge the scope, mechanism and burden allocation."
+}

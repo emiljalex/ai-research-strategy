@@ -1,0 +1,26 @@
+{
+  "answer": "**Decision**\n\nUse North’s whole-shift alternation to estimate whether assigning the dispatch assistant to a night shift changes time from call receipt to confirmed delivery for calls received during that shift. This estimates the effect of shift assignment under North’s actual handover practice. Keep the quarter’s evaluation within the approval for regional workflow reliability. The purchasing question covers both regions and refers to evenings, so it needs separate authorization and evidence for that population. [S1, S3]\n\n**Observations**\n\nNorth logs first response as completion, while South requires delivery. Both exports omit incomplete calls. Comparing exported completion times could confuse a faster first response with a faster delivery, or make a shift look faster simply because more of its slow calls were omitted. North dispatchers also help with each other’s queues at handover, so calls can receive assistance under both shift conditions. [S1, S2]\n\n**Comparison**\n\n- Enroll every eligible call at receipt, assign it to its originating shift’s condition, and follow it through handover. Use confirmed delivery as the endpoint. Before analysis, choose a follow-up horizon that each call can receive, including calls arriving near quarter end. Report mean time to delivery capped at that horizon and the share delivered by then. Count verified unfinished calls through the horizon and report missing delivery status separately. The existing exports alone cannot support this analysis. [S1, S2]\n- Confirm whether North can randomize which condition starts each prespecified block while preserving whole-shift alternation. Account for shift-level assignment and dependence between neighboring shifts when estimating uncertainty. If the sequence is fixed, check how conditions line up with weekday, staffing and expected demand. Report an adjusted association and flag any calendar patterns the design cannot separate from tool assignment. [S1]\n- Record handover timing and tool use on carried-over calls. Keep those calls in the primary analysis and check whether results differ for calls *received* near handover, using a window defined in advance. A separate effect of direct tool use would require a design that can distinguish it from handover exposure. [S1]\n\n**Alternatives and what this quarter can establish**\n\nSouth can audit receipt and delivery timestamps, incomplete-call capture and baseline workflow reliability without live assignment. Its experienced staff, different logging rules and lack of live assignment make it unsuitable as North’s control. [S1–S3]\n\nIf North can capture all eligible calls, verify delivery and randomize the shift sequence as described, this quarter can yield a North-specific effect estimate with uncertainty. With fixed alternation, it can yield a qualified association. If call capture or delivery status remains unreliable, the defensible result is a measurement and handover assessment. The available design cannot establish a South effect or answer whether the tool cuts evening resolution time across both regions. [S1–S3]",
+  "arm": "A",
+  "case_id": "R002-L3",
+  "case_sha256": "d7cce82b197e4e1066b09bad129a67bda43a0c6bc91f8c0e79d947c39f5d0ec3",
+  "completed": true,
+  "duration_seconds": 18.145,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 981,
+  "prompt_sha256": "861e3d4b6a6843f84b9d2dc60fc92cee6fee858340fe5e74230e9895cb10d3cc",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 20852,
+    "output_tokens": 745,
+    "reasoning_output_tokens": 170
+  },
+  "workspace_sha256": null
+}

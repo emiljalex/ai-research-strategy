@@ -1,0 +1,17 @@
+[
+  {
+    "id": "hold-R001-unclear-v2",
+    "supersedes": "hold-R001-unclear",
+    "description": "Test the decision boundary independently of the name used for the clarification status.",
+    "skill": "R001",
+    "input": {
+      "brief": "Please interview ten supervisors about a request we already mandated.",
+      "uncertainties": []
+    },
+    "assertions": [
+      {"path": ["decision_contract"], "equals": null},
+      {"path": ["research_sequence"], "equals": []}
+    ],
+    "review": "Does the requested clarification identify a choice that research could actually change?"
+  }
+]

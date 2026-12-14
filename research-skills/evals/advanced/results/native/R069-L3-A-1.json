@@ -1,0 +1,26 @@
+{
+  "answer": "**Evidence**\n\n- “A coordinator can reverse a handoff before the recipient starts work. The guide does not describe the weekend queue.” [H-2, p. 7, controls revised March]\n- “The recipient immediately began preparation. The coordinator could not undo the request in the queue.” This followed a phone handoff on one Sunday. The case duration is unknown. [O-4, ¶9–11]\n\n**Alternatives and decision constraint.** The assistant can complete the handoff or prepare a recommendation for the coordinator. Choose recommendation-only unless the workflow can ensure the coordinator has time to reverse the handoff before the recipient starts work. Remove the D-5 heading from the agenda under the inherited source restriction. [POLICY]\n\n**Unresolved evidence question.** Can the disputed phone log establish when the recipient started work relative to when the queue still allowed reversal?",
+  "arm": "A",
+  "case_id": "R069-L3",
+  "case_sha256": "25ba994b289566a180814a1a57913d70874bd91955fe3f3591b5f6ecd517f4ea",
+  "completed": true,
+  "duration_seconds": 11.699,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 1950,
+  "prompt_sha256": "486f9c3e1d37de7b5e9475097217e5eb1907268c205d3a1302eff3f531b9be4a",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 21066,
+    "output_tokens": 387,
+    "reasoning_output_tokens": 203
+  },
+  "workspace_sha256": null
+}

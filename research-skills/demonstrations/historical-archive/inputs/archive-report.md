@@ -1,0 +1,1 @@
+Fictional study AR-2022. Interviews with three dispatch leads during a winter surge. The surviving report says routine requests consistently bypassed supervisor review. Raw field material and recruitment details are unavailable.

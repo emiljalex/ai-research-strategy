@@ -1,0 +1,666 @@
+{
+  "contract_version": "1.0.0",
+  "coverage": {
+    "declared_sources": 7,
+    "eligible": 6,
+    "import_exceptions": [],
+    "ingested": 6,
+    "inherited_lineage_exclusions": 0,
+    "inventory_exceptions": [],
+    "policy_outcomes": {
+      "allowed_for_declared_scope": 6,
+      "denied": 1
+    },
+    "segment_exceptions": []
+  },
+  "duplicate_groups": [
+    {
+      "basis": "same_text",
+      "sources": [
+        {
+          "id": "legacy",
+          "version": "1"
+        },
+        {
+          "id": "duplicate",
+          "version": "1"
+        }
+      ]
+    },
+    {
+      "basis": "declared_shared_origin",
+      "sources": [
+        {
+          "id": "legacy",
+          "version": "1"
+        },
+        {
+          "id": "duplicate",
+          "version": "1"
+        }
+      ]
+    }
+  ],
+  "implementation_version": "0.2.0",
+  "integrity": {
+    "counts": {
+      "claims": 1,
+      "evidence": 3,
+      "sessions": 0,
+      "sources": 6,
+      "studies": 6
+    },
+    "error": null,
+    "status": "validated_structure"
+  },
+  "pilot_id": "alder-archive",
+  "process_provenance": {
+    "manifest_sha256": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8",
+    "model": null,
+    "stage_sha256": {
+      "access": "de9980cde358fe9bb859881406225965a01836e5c0d99d1c52ee2a3b66dc0916",
+      "audit": "92867abe7fadfeaba74b8e741f57551ce4a9b50deea522ee4d884df953fc79dd",
+      "context": "5469a3773f594500c7b407b8615bfc4b09bd3efdc0391eb68535dfd17eaf0046",
+      "decision": "9dfa557fb708814db6949f92f0b5809dab9ba1d035f6351f5a7e0735abf74b60",
+      "evidence": "8aa6580699ceaf747fc913b18caa9add6585b96319bbea44b720b8da77a751e5",
+      "handoff": "732a9e9fb4c2a12fc2f0c87a019081a249401fb08b0e504a0dc7ef7d6ee866f6",
+      "imports": "c5dc58d64097c9116fc9602008365cfe68eea009aea00ff7f0d500a191c0bfeb",
+      "inventory": "220c9be29efbb56f57f4bcfb4ea186109adea2068cd859afdba1edcba34e98f2",
+      "manifest": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8",
+      "retrieval": "962cf299519b43af5793049c61b7c05e814163446bafc021eddcd1423fe156d4",
+      "validation": "30fed968a8d78cb88f5ee815e83bc30020381e0582e5aa60d727bf8b350e8078"
+    },
+    "trace": {
+      "activities": [
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "decision",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8"
+            }
+          ],
+          "model": null,
+          "operation": "R001",
+          "outputs": [
+            {
+              "id": "decision",
+              "version": "9dfa557fb708814db6949f92f0b5809dab9ba1d035f6351f5a7e0735abf74b60"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        },
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "access",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8"
+            }
+          ],
+          "model": null,
+          "operation": "R062",
+          "outputs": [
+            {
+              "id": "access",
+              "version": "de9980cde358fe9bb859881406225965a01836e5c0d99d1c52ee2a3b66dc0916"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        },
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "imports",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8"
+            },
+            {
+              "id": "access",
+              "version": "de9980cde358fe9bb859881406225965a01836e5c0d99d1c52ee2a3b66dc0916"
+            }
+          ],
+          "model": null,
+          "operation": "local versioned text import",
+          "outputs": [
+            {
+              "id": "imports",
+              "version": "c5dc58d64097c9116fc9602008365cfe68eea009aea00ff7f0d500a191c0bfeb"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        },
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "inventory",
+          "inputs": [
+            {
+              "id": "imports",
+              "version": "c5dc58d64097c9116fc9602008365cfe68eea009aea00ff7f0d500a191c0bfeb"
+            }
+          ],
+          "model": null,
+          "operation": "R072",
+          "outputs": [
+            {
+              "id": "inventory",
+              "version": "220c9be29efbb56f57f4bcfb4ea186109adea2068cd859afdba1edcba34e98f2"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        },
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "retrieval",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8"
+            },
+            {
+              "id": "inventory",
+              "version": "220c9be29efbb56f57f4bcfb4ea186109adea2068cd859afdba1edcba34e98f2"
+            }
+          ],
+          "model": null,
+          "operation": "R061",
+          "outputs": [
+            {
+              "id": "retrieval",
+              "version": "962cf299519b43af5793049c61b7c05e814163446bafc021eddcd1423fe156d4"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        },
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "context",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8"
+            },
+            {
+              "id": "inventory",
+              "version": "220c9be29efbb56f57f4bcfb4ea186109adea2068cd859afdba1edcba34e98f2"
+            },
+            {
+              "id": "retrieval",
+              "version": "962cf299519b43af5793049c61b7c05e814163446bafc021eddcd1423fe156d4"
+            }
+          ],
+          "model": null,
+          "operation": "R069",
+          "outputs": [
+            {
+              "id": "context",
+              "version": "5469a3773f594500c7b407b8615bfc4b09bd3efdc0391eb68535dfd17eaf0046"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        },
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "evidence",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8"
+            },
+            {
+              "id": "inventory",
+              "version": "220c9be29efbb56f57f4bcfb4ea186109adea2068cd859afdba1edcba34e98f2"
+            }
+          ],
+          "model": null,
+          "operation": "R010",
+          "outputs": [
+            {
+              "id": "evidence",
+              "version": "8aa6580699ceaf747fc913b18caa9add6585b96319bbea44b720b8da77a751e5"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        },
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "audit",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8"
+            },
+            {
+              "id": "evidence",
+              "version": "8aa6580699ceaf747fc913b18caa9add6585b96319bbea44b720b8da77a751e5"
+            },
+            {
+              "id": "context",
+              "version": "5469a3773f594500c7b407b8615bfc4b09bd3efdc0391eb68535dfd17eaf0046"
+            }
+          ],
+          "model": null,
+          "operation": "R058",
+          "outputs": [
+            {
+              "id": "audit",
+              "version": "92867abe7fadfeaba74b8e741f57551ce4a9b50deea522ee4d884df953fc79dd"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        },
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "validation",
+          "inputs": [
+            {
+              "id": "manifest",
+              "version": "4f68fd7fe69485edd10fe43c5e6d6b800f5d3db8131dac0e02cec23056e736d8"
+            },
+            {
+              "id": "inventory",
+              "version": "220c9be29efbb56f57f4bcfb4ea186109adea2068cd859afdba1edcba34e98f2"
+            },
+            {
+              "id": "evidence",
+              "version": "8aa6580699ceaf747fc913b18caa9add6585b96319bbea44b720b8da77a751e5"
+            },
+            {
+              "id": "audit",
+              "version": "92867abe7fadfeaba74b8e741f57551ce4a9b50deea522ee4d884df953fc79dd"
+            }
+          ],
+          "model": null,
+          "operation": "validate_bundle",
+          "outputs": [
+            {
+              "id": "validation",
+              "version": "30fed968a8d78cb88f5ee815e83bc30020381e0582e5aa60d727bf8b350e8078"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        },
+        {
+          "access_scope": null,
+          "actor": "local Python pilot runner",
+          "basis": "observed",
+          "declared_rationale_ref": null,
+          "failure_code": null,
+          "id": "handoff",
+          "inputs": [
+            {
+              "id": "decision",
+              "version": "9dfa557fb708814db6949f92f0b5809dab9ba1d035f6351f5a7e0735abf74b60"
+            },
+            {
+              "id": "context",
+              "version": "5469a3773f594500c7b407b8615bfc4b09bd3efdc0391eb68535dfd17eaf0046"
+            },
+            {
+              "id": "audit",
+              "version": "92867abe7fadfeaba74b8e741f57551ce4a9b50deea522ee4d884df953fc79dd"
+            },
+            {
+              "id": "validation",
+              "version": "30fed968a8d78cb88f5ee815e83bc30020381e0582e5aa60d727bf8b350e8078"
+            }
+          ],
+          "model": null,
+          "operation": "prepare local review",
+          "outputs": [
+            {
+              "id": "handoff",
+              "version": "732a9e9fb4c2a12fc2f0c87a019081a249401fb08b0e504a0dc7ef7d6ee866f6"
+            }
+          ],
+          "review_status": "pending",
+          "status": "succeeded",
+          "timestamp": null,
+          "tool_version": "0.2.0"
+        }
+      ],
+      "affected": [
+        "access",
+        "audit",
+        "context",
+        "decision",
+        "evidence",
+        "handoff",
+        "imports",
+        "inventory",
+        "retrieval",
+        "validation"
+      ],
+      "gaps": [],
+      "repeatability": "trace_available_replay_unverified"
+    }
+  },
+  "retrieval": {
+    "matching_authorized_versions": 3,
+    "status": "matches"
+  },
+  "reviewer_handoff": {
+    "claim_audit": {
+      "critical_failures": [],
+      "human_review": "Check meaning, context, sampling, contrary evidence, and final wording.",
+      "ledger": [
+        {
+          "claim_id": "official-coverage",
+          "declared_origin_count": 1,
+          "declared_origins": [
+            "interviews-2022"
+          ],
+          "downstream_revisions": [],
+          "evidence_ceiling": "report_only",
+          "independent_participant_count": null,
+          "issues": [],
+          "original_text": "The queue records all exception handling.",
+          "status": "method_review_required",
+          "traces": {
+            "contradicts": [
+              {
+                "end": 512,
+                "evidence_id": "field",
+                "original_locators": [
+                  {
+                    "end": 512,
+                    "original": "decoded text",
+                    "start": 459
+                  }
+                ],
+                "source_id": "field",
+                "source_kind": "primary",
+                "source_version": "1",
+                "start": 459
+              }
+            ],
+            "support": [
+              {
+                "end": 191,
+                "evidence_id": "legacy",
+                "original_locators": [
+                  {
+                    "end": 191,
+                    "original": "decoded text",
+                    "start": 118
+                  }
+                ],
+                "source_id": "legacy",
+                "source_kind": "historical_report",
+                "source_version": "1",
+                "start": 118
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "context": {
+      "evidence_packets": [
+        {
+          "annotations": [
+            {
+              "role": "support",
+              "significance": "Unrecorded hold invalidates queue completeness"
+            }
+          ],
+          "authority": "research_data",
+          "context_end": 256,
+          "context_start": 53,
+          "date": null,
+          "end": 191,
+          "evidence_status": "report_only",
+          "limitations": null,
+          "method": null,
+          "original_locators": [
+            {
+              "end": 191,
+              "original": "decoded text",
+              "start": 118
+            }
+          ],
+          "participant_count": null,
+          "population": null,
+          "role": "support",
+          "roles": [
+            "support"
+          ],
+          "significance": "Unrecorded hold invalidates queue completeness",
+          "source_id": "legacy",
+          "source_version": "1",
+          "start": 118,
+          "study_id": "interviews-2022",
+          "text": "der page 7.\nInterviews with five day-shift dispatchers described routine maintenance requests as generally sent directly to field services. The interview guide asked about typical cases. The recording fi"
+        },
+        {
+          "annotations": [
+            {
+              "role": "challenge",
+              "significance": "Unrecorded hold invalidates queue completeness"
+            }
+          ],
+          "authority": "research_data",
+          "context_end": 577,
+          "context_start": 394,
+          "date": null,
+          "end": 512,
+          "evidence_status": "primary",
+          "limitations": null,
+          "method": null,
+          "original_locators": [
+            {
+              "end": 512,
+              "original": "decoded text",
+              "start": 459
+            }
+          ],
+          "participant_count": null,
+          "population": null,
+          "role": "challenge",
+          "roles": [
+            "challenge"
+          ],
+          "significance": "Unrecorded hold invalidates queue completeness",
+          "source_id": "field",
+          "source_version": "1",
+          "start": 459,
+          "study_id": "field",
+          "text": " exception but held it because the submitting badge had expired. The exception did not enter the official queue state.\nF3 E-157 evening. A caller asked for the vendor name to be read "
+        },
+        {
+          "annotations": [
+            {
+              "role": "support",
+              "significance": "Unrecorded hold invalidates queue completeness"
+            }
+          ],
+          "authority": "research_data",
+          "context_end": 568,
+          "context_start": 378,
+          "date": null,
+          "end": 503,
+          "evidence_status": "synthetic",
+          "limitations": null,
+          "method": null,
+          "original_locators": [
+            {
+              "end": 503,
+              "original": "decoded text",
+              "start": 443
+            }
+          ],
+          "participant_count": null,
+          "population": null,
+          "role": "support",
+          "roles": [
+            "support"
+          ],
+          "significance": "Unrecorded hold invalidates queue completeness",
+          "source_id": "framing",
+          "source_version": "1",
+          "start": 443,
+          "study_id": "framing",
+          "text": " a close event.\nDigest of synthetic participant-study responses: 12 of 15 volunteer day-shift staff rated initial entry easy. They did not review receipt checking, vendor holds, or superviso"
+        }
+      ],
+      "manifest": {
+        "contract_version": "1.0",
+        "evidence_gap": null,
+        "evidence_treatment": "research_data_only",
+        "known_gaps": [],
+        "method": null,
+        "output_contract": "Versioned excerpts, counterevidence and unresolved questions for researcher review",
+        "question": "Does the existing record measure receipt and exception handling consistently?",
+        "required_unavailable_count": 0,
+        "scope": null,
+        "selection_rule": "Required excerpts first, then lexical candidates only when no excerpts are required.",
+        "task": "Decide what evidence can justify an operational pilot at Alder.",
+        "task_id": "alder-archive",
+        "unused_excerpt_budget_chars": 324
+      },
+      "status": "ready"
+    },
+    "decision_frame": {
+      "decision_contract": {
+        "alternatives": [
+          "manual",
+          "receipt rule",
+          "draft for review"
+        ],
+        "brief": "Decide what evidence can justify an operational pilot at Alder.",
+        "choice": "Select a routing research pilot",
+        "deadline": "2026-12-31",
+        "id": "triage",
+        "owner": "test owner",
+        "population": "fictional service desk",
+        "reference": "context-notes.txt",
+        "unresolved_fields": []
+      },
+      "evidence_matrix": [],
+      "nonresearch_referrals": [],
+      "research_options": {
+        "before_checkpoint": [],
+        "minimal": [],
+        "policy_or_ownership": []
+      },
+      "research_sequence": [],
+      "status": "review_required",
+      "stop_when": "Review when remaining evidence could not change or constrain a viable option."
+    },
+    "disposition": {
+      "assigned_reviewer": null,
+      "authorization_ref": null,
+      "dataset_class": "synthetic",
+      "decision": "pending",
+      "method_review": "pending",
+      "qualification": "pending",
+      "reviewer_kind": "unassigned",
+      "status": "method_review_required"
+    },
+    "research_question": "Does the existing record measure receipt and exception handling consistently?"
+  },
+  "source_fixity": [
+    {
+      "id": "legacy",
+      "original_sha256": "1aeffb7dc59ec0dd717410189e06cfc21e35e7ae9b96e6d6fd06b0a92aa648db",
+      "sha256": "1aeffb7dc59ec0dd717410189e06cfc21e35e7ae9b96e6d6fd06b0a92aa648db",
+      "version": "1"
+    },
+    {
+      "id": "duplicate",
+      "original_sha256": "1aeffb7dc59ec0dd717410189e06cfc21e35e7ae9b96e6d6fd06b0a92aa648db",
+      "sha256": "1aeffb7dc59ec0dd717410189e06cfc21e35e7ae9b96e6d6fd06b0a92aa648db",
+      "version": "1"
+    },
+    {
+      "id": "queue",
+      "original_sha256": "eb7e4155d486aab32fc4c7a60885da7988f84ef4c6c193daf16a3325ba218a4f",
+      "sha256": "eb7e4155d486aab32fc4c7a60885da7988f84ef4c6c193daf16a3325ba218a4f",
+      "version": "1"
+    },
+    {
+      "id": "field",
+      "original_sha256": "0295a5cd14247c1dcee0cc2148bdce0cd8e2f881383d7569589f1d1dde985745",
+      "sha256": "0295a5cd14247c1dcee0cc2148bdce0cd8e2f881383d7569589f1d1dde985745",
+      "version": "1"
+    },
+    {
+      "id": "framing",
+      "original_sha256": "c85beb3b744d943c505ddea82656eef25fd685d4f7a024899cf029a1ccf2312a",
+      "sha256": "c85beb3b744d943c505ddea82656eef25fd685d4f7a024899cf029a1ccf2312a",
+      "version": "1"
+    },
+    {
+      "id": "context-comparator",
+      "original_sha256": "a601b5710d9a39e7f8f36bd3a32fb64fa76c17b1922e66cdd6595c9a300c4692",
+      "sha256": "a601b5710d9a39e7f8f36bd3a32fb64fa76c17b1922e66cdd6595c9a300c4692",
+      "version": "1"
+    }
+  ]
+}

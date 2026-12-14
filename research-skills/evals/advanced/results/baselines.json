@@ -1,0 +1,28 @@
+{
+  "0.1.1": {
+    "zip": "releases/ai-research-skills-0.1.1.zip",
+    "sha256": "923cfd2f2077ba9cf3a9283d8b08287dd34d7d21fc134dc53f4c82504c401840",
+    "member_manifest_sha256": "c80308fe7b3ddbac051e81ddcc0dde93ee0c3a0802ff4b641eeaf13084486c28",
+    "members_verified": 276,
+    "clean_rebuild_matches": true,
+    "archived_checks": [
+      "............................................................\n----------------------------------------------------------------------\nRan 60 tests in 0.044s\n\nOK",
+      "acceptance: {'pass': 60, 'fail': 0, 'review-only': 0}, 28 pending reviews",
+      "held-out: {'pass': 9, 'fail': 0, 'review-only': 0}, 1 pending reviews",
+      "Exported 277 archive members to <scratch>/recreated.zip"
+    ]
+  },
+  "0.1.2": {
+    "zip": "releases/ai-research-skills-0.1.2.zip",
+    "sha256": "482ff8eccd71d8ac495ea1560308c39cd60d7c0c16c9c86fb5defa19af5360f4",
+    "member_manifest_sha256": "071b8339c8a40a7bb6841a25d9896c253177557012f9886c4faaea48a035e496",
+    "members_verified": 307,
+    "clean_rebuild_matches": true,
+    "archived_checks": [
+      "....................................................................................................\n----------------------------------------------------------------------\nRan 100 tests in 0.090s\n\nOK",
+      "acceptance: {'pass': 60, 'fail': 0, 'review-only': 0}, 28 pending reviews",
+      "held-out: {'pass': 9, 'fail': 0, 'review-only': 0}, 1 pending reviews",
+      "Exported 308 archive members to <scratch>/recreated.zip"
+    ]
+  }
+}

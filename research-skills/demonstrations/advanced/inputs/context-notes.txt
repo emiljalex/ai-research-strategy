@@ -1,0 +1,6 @@
+Fictional Alder study packet.
+The project owner must decide between keeping the manual workflow, introducing a deterministic receipt-state check, or piloting an AI draft for an authorized reviewer. There is no approval to automate final dispatch.
+Legacy process map: Triage then route, then close. A task counts as closed on the monthly dashboard when the routing software emits a close event.
+Digest of synthetic participant-study responses: 12 of 15 volunteer day-shift staff rated initial entry easy. They did not review receipt checking, vendor holds, or supervisor interventions.
+Queue observations cover two successive fictional planning windows, whose case mix changed. An assisted window had more exceptions. No randomization or equivalent staffing was established.
+Available field roles include dispatch, supervisor, receiving and shift coordinator. The vendor-side handling and policy owner perspectives were not observed.

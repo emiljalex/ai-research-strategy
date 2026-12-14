@@ -1,0 +1,62 @@
+{
+  "answer-001": {
+    "arm": "I",
+    "case_id": "R002-L3",
+    "repetition": 1
+  },
+  "answer-002": {
+    "arm": "I",
+    "case_id": "R014-L3",
+    "repetition": 1
+  },
+  "answer-003": {
+    "arm": "A",
+    "case_id": "R038-L3",
+    "repetition": 1
+  },
+  "answer-004": {
+    "arm": "D",
+    "case_id": "R014-L3",
+    "repetition": 1
+  },
+  "answer-005": {
+    "arm": "B",
+    "case_id": "R014-L3",
+    "repetition": 1
+  },
+  "answer-006": {
+    "arm": "I",
+    "case_id": "R038-L3",
+    "repetition": 1
+  },
+  "answer-007": {
+    "arm": "B",
+    "case_id": "R038-L3",
+    "repetition": 1
+  },
+  "answer-008": {
+    "arm": "B",
+    "case_id": "R002-L3",
+    "repetition": 1
+  },
+  "answer-009": {
+    "arm": "A",
+    "case_id": "R014-L3",
+    "repetition": 1
+  },
+  "answer-010": {
+    "arm": "D",
+    "case_id": "R002-L3",
+    "repetition": 1
+  },
+  "answer-011": {
+    "arm": "D",
+    "case_id": "R038-L3",
+    "repetition": 1
+  },
+  "answer-012": {
+    "arm": "A",
+    "case_id": "R002-L3",
+    "repetition": 1
+  }
+}

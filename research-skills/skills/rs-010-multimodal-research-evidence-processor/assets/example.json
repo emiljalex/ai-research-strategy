@@ -1,0 +1,46 @@
+{
+  "purpose": "research",
+  "principal": "researcher",
+  "sources": [
+    {
+      "id": "overlap-transcript",
+      "version": "1",
+      "kind": "synthetic",
+      "text": "Try the manual queue. [inaudible]",
+      "study_id": "field-lab-01",
+      "policy": {
+        "purposes": [
+          "research"
+        ],
+        "principals": [
+          "researcher"
+        ]
+      },
+      "modality": "transcript"
+    }
+  ],
+  "segments": [
+    {
+      "id": "cross-talk",
+      "source_id": "overlap-transcript",
+      "source_version": "1",
+      "start": 0,
+      "end": 21,
+      "kind": "quote",
+      "text": "Try the manual queue.",
+      "overlap": true,
+      "speaker": "P7",
+      "verification": "verified"
+    },
+    {
+      "id": "gap",
+      "source_id": "overlap-transcript",
+      "source_version": "1",
+      "start": 22,
+      "end": 33,
+      "kind": "quote",
+      "text": "Transfer the request.",
+      "verification": "verified"
+    }
+  ]
+}

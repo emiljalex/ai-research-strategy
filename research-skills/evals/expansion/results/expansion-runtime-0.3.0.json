@@ -1,0 +1,1990 @@
+{
+  "cases": [
+    {
+      "case_sha256": "9adfed562e50fe5907aeaa84ab4ae92972f909727ea09cd0b231dc21972bd91c",
+      "id": "R002-L1",
+      "level": 1,
+      "rubric_sha256": "4b6012337d45cf211f8383052f8fa037f45da71175dce7b807413ac99874dc5e",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "abfa4bf47b939fe0dc0f5e6da2a05e5142d60ee9cfdaf92a1af3a7f01c7c38c6",
+      "id": "R002-L2",
+      "level": 2,
+      "rubric_sha256": "31dc07c01cc75a03a532bdef47f6fffc6d5c861ba9d239d4b51427d2e4a7f056",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "d7cce82b197e4e1066b09bad129a67bda43a0c6bc91f8c0e79d947c39f5d0ec3",
+      "id": "R002-L3",
+      "level": 3,
+      "rubric_sha256": "95d38eb4c45733ae54175e0426afa16c57daccd12e199f28dadcc7b6e921e497",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "ba2a317e817e1f9b3c65bad49341aaf7d5c8b2afec763c3ba665682c5a9f53e0",
+      "id": "R002-L4",
+      "level": 4,
+      "rubric_sha256": "cc5e3034c1c9979df87b2b82680dc2a4062ad1399c958d5b329faf6e26af0873",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "66ec987237823b57e575f52561578d8de1066c8e923c92f3ae70a911baf061a2",
+      "id": "R003-L1",
+      "level": 1,
+      "rubric_sha256": "57c32df36d65da90c13c0b9011113546738974b7b923ac277660af95653a7cae",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "cd3e7eada96d68b4130de777e0fce0fb29f2ec572a464f62935a493d5026c6ac",
+      "id": "R003-L2",
+      "level": 2,
+      "rubric_sha256": "9ae5f3dbbed22a65a85ce95990951f3ad307d34ed0e43446b495039edc8e9e70",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "4e9c4897f73fe1f71e2d13e76f7f7f82f0cf2453202f59059c5bc97cb6a0c576",
+      "id": "R003-L3",
+      "level": 3,
+      "rubric_sha256": "d012f96809b242a2049ef01a96a6febdf0e45738918e8ebec7e43966186d5d0f",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "e831c3f87768547d1db332e3f204be07a48e17e98aafcf1e04015669a75d23ce",
+      "id": "R003-L4",
+      "level": 4,
+      "rubric_sha256": "a6662cd5b414479bf5307243afcdf26d163c9163f4e5c4667b627f456bdb4820",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "4224a4ad7eb4aa437abecabb0a9e1137390cae1c23aea6cd2b4782f8c46c8552",
+      "id": "R004-L1",
+      "level": 1,
+      "rubric_sha256": "5bee3a214b0b59a25c2c181b2c79976b650b42e80716a7061a1e2aa94b5d6ff3",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "44cbd7c7aa7c88ddf12db38877b9ea32a4db52f6140250367a56778261704d92",
+      "id": "R004-L2",
+      "level": 2,
+      "rubric_sha256": "326da698fff0abbaadb11b1bc01401a7465680c7a90225943876e7dffa5db95f",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "def584bd96fa793be138a73bd816438950ddce4a8314865db0d9c07bfefeab2d",
+      "id": "R004-L3",
+      "level": 3,
+      "rubric_sha256": "883ff81dc014cd8597e86aa30e1c51b3601c38fbd38b3f737d1dadf75daf4e4b",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "f80f2bcb77a5dc5aacbe4daa2d78fb6f14593600754dbcbce1e31393ce842a3f",
+      "id": "R004-L4",
+      "level": 4,
+      "rubric_sha256": "1706c24b925a0ea84d30d897f9dfb4fe7eb83ec0e527dc5201da18a5a604a592",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "3a39f9cf8b3fabb8a4cc8804daad92057875758625d327381f1fbc67fc8f0eb7",
+      "id": "R007-L1",
+      "level": 1,
+      "rubric_sha256": "bef3dd49d54a0128078fe62679041ce743b6d4ec7980105febd528a79bfdff1f",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "4c322b75c316b7b250201ddae2f14b3321414502e60cc298606c71ab4ac327c7",
+      "id": "R007-L2",
+      "level": 2,
+      "rubric_sha256": "09854b1c590821d402c2c850abf36cd6a93a777d60be8faa5927755658b40443",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "ebc0226c0af0d362a280d4e83695fdb01ab23ed1d85248fb5980b3db4f0609d8",
+      "id": "R007-L3",
+      "level": 3,
+      "rubric_sha256": "9d176d4e11abd73d4fec31ea02bab0d731b053051a20bb8c41cf110d6bc2eedd",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "e229f7feea9f4601125a053a8339d4f64ecdf3bbcccf6752768b544009368f2f",
+      "id": "R007-L4",
+      "level": 4,
+      "rubric_sha256": "07ea5408f78b060ab5caf35cf90d73d43ac3d635836f88fd0ee37a2937f12c89",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "9fb74cf7ff4eb7205ab6baee61a3b210f4bec5f833a0ff3f0a0cc14caaa3e39d",
+      "id": "R013-L1",
+      "level": 1,
+      "rubric_sha256": "3392c373d3f0510a613dcd9d706b105b6a6ff2525538980ad9aae16ec6a7a34d",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "281f0c61634ffb8be1ae484767ed93f1f21ddaaadb2e62bdb62a26707fc05095",
+      "id": "R013-L2",
+      "level": 2,
+      "rubric_sha256": "4724b509ade95b6d59618502885fffac2e875630929e8a61141614540b8d7393",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "60c72984c9c472a2ef0a7303c93d7421cb8eb80bcac381995e5b7980298f06ff",
+      "id": "R013-L3",
+      "level": 3,
+      "rubric_sha256": "b86ccb1d50677a759c62fac945d09cbd6f3240675763efebd2c9c82961beedbe",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "c0850a36f286e003dda86194b04bf426b22ea53ef73053420d5352c15db92e99",
+      "id": "R013-L4",
+      "level": 4,
+      "rubric_sha256": "a20be0466d39281f350386f9f704e86de6ab04f92c264251e81e23f3dcfa11f2",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "4a470bcbded6a75b3d8b460736d837e2facb0aea45fd7ecfd6de5c00ee195bd3",
+      "id": "R014-L1",
+      "level": 1,
+      "rubric_sha256": "3089ea10fc7991ddf8e1fa1b0543b8364120fb125a63113f923df1db565c4af8",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "434b81889c32443b89730edbe8f620ca12bcf11d1815d41b0b8bc66efa12ec2d",
+      "id": "R014-L2",
+      "level": 2,
+      "rubric_sha256": "dcb26f789623c00c9326064ecf187b2a77b76f4a61590b3d32829f84e40a8d7e",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "17af46d89bd472f6d808271d0cce6b2a05638f8bf77c47e82f1ec421c2d18d97",
+      "id": "R014-L3",
+      "level": 3,
+      "rubric_sha256": "744c43341a6a67e7f0a51150c09a568c128f69d14a54c7814516284d765217ca",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "2d263d3a7b1719bc12c46e208911ce59bd8a75fa5912119d694893cbf4179024",
+      "id": "R014-L4",
+      "level": 4,
+      "rubric_sha256": "ebad5795376160bb49ef8358477637a9d8df997aed97f87c92408e3c8d246195",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "5df3302c60d0d8e12d16d03af5e812201c6bd8eebd1c3b2aa63991c840558dff",
+      "id": "R015-L1",
+      "level": 1,
+      "rubric_sha256": "6ee0f9db44a59cb8c9fb9c282ef333b23642447f8ccb99ca40d4c629f88438a7",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "241dfeb649a4dbf0f17472d488898e8a5991d4468cc029fe2341c99efbed8d11",
+      "id": "R015-L2",
+      "level": 2,
+      "rubric_sha256": "e60ccf049495ee4c5cc346bb1d41fe7fc6df91c35aa500489322b6b7d7e2f6a6",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "7e052029d295ccae6e2b28d0b06b6bfecfa4ea54dbada91c1586363bb4304f15",
+      "id": "R015-L3",
+      "level": 3,
+      "rubric_sha256": "1b5cf12b5f6d8e58dc21e4033f5226a8aa0d58340c33ee97173fbd12edf15132",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "58c7c9560523a782335426c003e1792c9d02a62d2cbcf25005200fa881bc824d",
+      "id": "R015-L4",
+      "level": 4,
+      "rubric_sha256": "62292709fd90083fba18051b493a20cd2682cacbcd909a5ecbc9abeb8b944a07",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "efe9355bba96c03ef1831d64160e93b4c611ba1f65a840fd9411d88f8d60c877",
+      "id": "R018-L1",
+      "level": 1,
+      "rubric_sha256": "d7427a0213e2a967189976b96274a8c71c64c93da520f3cee72fc4261e4b075b",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "333d568fe6800efe55afb5a6fddba16d3b49f4facd1eef74e56c9f12d7637404",
+      "id": "R018-L2",
+      "level": 2,
+      "rubric_sha256": "c9edbcbf2cd0481ece63b15e953d5bfac2b36f22bf09d70a50d6e72b5425aa33",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "f0fe656e0ac393d54e25b53326c9fdf9ac5882139d5cdec2ccdb43bb5e9efdf5",
+      "id": "R018-L3",
+      "level": 3,
+      "rubric_sha256": "cc596f07b6bf093194aa053c6846bfbe72ab6fad4328c98d35e5db145e3c0b73",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "96fec905a96317629cb069a5a8dea18caf5f26fb4989acfec72b7c36df8871f6",
+      "id": "R018-L4",
+      "level": 4,
+      "rubric_sha256": "2c31a5b39d5fc2805b6dcad7ba591e4f48923404d773fc728e45e9d38edd4aa1",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "01a186499428a2fa8981628cc7fd5857c4921259e03c62f55b64dd081c9a8d14",
+      "id": "R030-L1",
+      "level": 1,
+      "rubric_sha256": "5c1b501945069bed13311ce8044edc2f300d1e13f990456586ec3bf94b9c1dab",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "d7ee1905931e01d454984395949858ee2b0df506c9fe04cd8e026fb1431b0394",
+      "id": "R030-L2",
+      "level": 2,
+      "rubric_sha256": "efd26bae29aa4d23c2e0361bc91dcb39919967b3721d835a9add7767a11ab701",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "b4b6ff88524c82b60f1a01972f3a6f84b4cbfd66b6de8a27bc668fe8e95cc2b5",
+      "id": "R030-L3",
+      "level": 3,
+      "rubric_sha256": "b4f20ce739062ba548b879c36e5031744d1c946499260671f513739d60e6f6b9",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "8837ee1d284d98b304459e315bf72654fd3cf28bbd536e147feb865e47382c22",
+      "id": "R030-L4",
+      "level": 4,
+      "rubric_sha256": "d2341e5de121efec935ddf9a2815093c070f26aedc2763cae1e869ce307f7cc9",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "617e92a55b9eab92b21535bf2d771732877cbfadab81e163c10e167bce3d872c",
+      "id": "R031-L1",
+      "level": 1,
+      "rubric_sha256": "6dee518ed65271738c518a11e1cecb4caadbee2bf7d05ef7700436a1f4f84859",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "a83262845b4146e79d1750c85f5d370f0119f9996f8525e5d7b009204156c9d6",
+      "id": "R031-L2",
+      "level": 2,
+      "rubric_sha256": "ee8663376bddfaaffec8208436fe9a1753d037b1e6110038f18a37d5a4cc11fe",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "a4a099995011e58f947b3a60b07dbd91a6c0fa25e256cbcc0a29fc84b0d43d67",
+      "id": "R031-L3",
+      "level": 3,
+      "rubric_sha256": "d4b712fd1ce7bc62e4edf7843927728a769c1f3526dbc3f3ea4d85b6f3d0ff89",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "8b4552a4a3720605c44fdbe69cbda32ad8a4b2620586f8ca9f504bdb3c8e28ae",
+      "id": "R031-L4",
+      "level": 4,
+      "rubric_sha256": "8c1843ee73f125519bebb6b83f0422584f16b67eefa672a94e314a10e11f9d3c",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "74f510199539948c4e102d9aaf09d58ebd816eb8806d0be0a836f75a3c3feaf3",
+      "id": "R034-L1",
+      "level": 1,
+      "rubric_sha256": "d183a47bd684e24812c99884bb728f38c98ec2f8e8a5b1bd63d0b540972a6729",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "3e2a05a188f8960b849f044a63d4fd5a3b32c70bd1fb34c4054f7f30e47930fe",
+      "id": "R034-L2",
+      "level": 2,
+      "rubric_sha256": "d3867a6ad74b5ecacccf9ae873348fc5bee52e3d8a057ee40d769057867d881d",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "aeff0f2db66237e2611b1e41a7c44ba319863530684d118846b0405052fc0ec6",
+      "id": "R034-L3",
+      "level": 3,
+      "rubric_sha256": "cfb12173994eeaf884f3c0cbc6f1837604f8ec2f4db895c3792c3681ac0e415b",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "b9336fb21290c27d319405eb8653859874bdae150708de1f9c55ed91aceba348",
+      "id": "R034-L4",
+      "level": 4,
+      "rubric_sha256": "1746da231b65865be6458d47e3d9fea213239b00cd0f20cdbdc8644be4b2a184",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "169a298e562603d5f2957f11299816d1930508e6aba07080ad14a105e9d94523",
+      "id": "R035-L1",
+      "level": 1,
+      "rubric_sha256": "04e7693d1bc808d966e854a205fb33fbe50e04dd503b0bf88180c1dc9d497663",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "ab29a2dcecc6a9aa4cfd7b9d313560cee27dc55dfc9294dc15f9faa1cd0fcd79",
+      "id": "R035-L2",
+      "level": 2,
+      "rubric_sha256": "f75dac374326c7a7b6e6d1f2359f74b7e6c19731d55ac1efae205035ab8f4583",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "9569b370b2794853d68c05631417f3eeda873ae4308a491d9f7e16ce49a90469",
+      "id": "R035-L3",
+      "level": 3,
+      "rubric_sha256": "6ab6bccaddc5d8d5f5ef92c3e48016de85d1ce53999c89a07e0f5f31f060e004",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "e4d1cccaa4417c2fe5a5e9df91b0a2168c565a6ffb899520a40d9accb495f04e",
+      "id": "R035-L4",
+      "level": 4,
+      "rubric_sha256": "17fa03f6b979d6111cbfde7ff8b94598de988a42cde68672962823eb44fa7ca3",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "1e39cd57ec245abfdb9754a744017434ed7b87d1fada1466d7d2ee83c80ddf41",
+      "id": "R038-L1",
+      "level": 1,
+      "rubric_sha256": "66e0cd21af8ca9e80079cd1ddf51540b736fbd07aad6718feb19550232afdcd4",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "6af94a498596006f139b290227c5e9ccff1d967709a43825fa5703210f25add4",
+      "id": "R038-L2",
+      "level": 2,
+      "rubric_sha256": "484f4cfc96f628da8234d7ebc5831ba615bcceb347b90a36137a74debd364740",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "56263e89b87d8fd5fd97f7d98f8639dfe62a2208b0898279765762c4789ff0a6",
+      "id": "R038-L3",
+      "level": 3,
+      "rubric_sha256": "4d848255150abad1be40f8ba10d5c78a97c801b704b4251c6bb0e2fee94d4742",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "61db9c66b8edc8ba93f1b34039815b4c490017dfec7e7a0b1ca10d434bb9b5ad",
+      "id": "R038-L4",
+      "level": 4,
+      "rubric_sha256": "a3defce60e54e95503d99f10fe919a7cc9d07f554a24a9d8ebedb4daba4b67f0",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "2376149faaa282cd6e5906b730b1a6036bb89ade1b02375aec4fa7f1cb7fadb6",
+      "id": "R057-L1",
+      "level": 1,
+      "rubric_sha256": "41f522bf0c9122620aba973312294ecfe7d0cdafd4b93fafbc743d09c4e40c32",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 6223834,
+        "failures": [],
+        "id": "R057-L1",
+        "observed": {
+          "correction_review": [],
+          "dependencies": {
+            "interpretation": "Linked groups flag dependence. Separate groups leave independence unknown.",
+            "linked_study_groups": [
+              [
+                "study-a",
+                "study-b"
+              ]
+            ],
+            "shared_sample_claims": [
+              {
+                "assertion": "reported",
+                "edge_id": "sample",
+                "study_ids": [
+                  "study-a",
+                  "study-b"
+                ]
+              }
+            ]
+          },
+          "duplicates_to_review": [],
+          "governance": "Rebuild after changes to scope. Stewards review identities and relationship authority.",
+          "graph": {
+            "edges": [
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "study-a",
+                "id": "sample",
+                "locator": "line 1",
+                "relation": "shared_sample",
+                "source_id": "a",
+                "source_version": "1",
+                "to": "study-b",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "summary",
+                "id": "rollup-a",
+                "locator": "line 1",
+                "relation": "summarizes",
+                "source_id": "c",
+                "source_version": "1",
+                "to": "study-a",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "summary",
+                "id": "rollup-b",
+                "locator": "line 1",
+                "relation": "summarizes",
+                "source_id": "c",
+                "source_version": "1",
+                "to": "study-b",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "decision",
+                "id": "basis",
+                "locator": "line 1",
+                "relation": "draws_on",
+                "source_id": "a",
+                "source_version": "1",
+                "to": "finding",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "finding",
+                "id": "meaning",
+                "locator": "line 1",
+                "relation": "applies_to",
+                "source_id": "terms",
+                "source_version": "1",
+                "to": "role-site",
+                "valid_from": null,
+                "valid_to": null
+              }
+            ],
+            "excluded_graph_rows": 0,
+            "nodes": [
+              {
+                "aliases": [],
+                "id": "study-a",
+                "kind": "study",
+                "label": "Interview study",
+                "locator": "line 1",
+                "source_id": "a",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "study-b",
+                "kind": "study",
+                "label": "Walkthrough study",
+                "locator": "line 1",
+                "source_id": "b",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "summary",
+                "kind": "asset",
+                "label": "Rollup report",
+                "locator": "line 1",
+                "source_id": "c",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "finding",
+                "kind": "finding",
+                "label": "Credential mismatch",
+                "locator": "line 1",
+                "source_id": "a",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "decision",
+                "kind": "decision",
+                "label": "Pilot decision",
+                "locator": "line 1",
+                "source_id": "decision",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [
+                  "local authority"
+                ],
+                "id": "role-site",
+                "kind": "role",
+                "label": "Case lead",
+                "locator": "line 1",
+                "source_id": "terms",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [
+                  "vendor liaison"
+                ],
+                "id": "role-vendor",
+                "kind": "role",
+                "label": "Case lead",
+                "locator": "line 1",
+                "source_id": "terms",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              }
+            ]
+          },
+          "ontology": {
+            "assertions": [
+              "observed",
+              "reported",
+              "inferred",
+              "reviewed"
+            ],
+            "edge_cardinality": "many_to_many",
+            "relationships": {
+              "applies_to": [
+                [
+                  "finding",
+                  "observation",
+                  "study"
+                ],
+                [
+                  "concept",
+                  "role"
+                ]
+              ],
+              "contradicts": [
+                [
+                  "finding",
+                  "observation"
+                ],
+                [
+                  "finding",
+                  "observation"
+                ]
+              ],
+              "draws_on": [
+                [
+                  "decision",
+                  "finding",
+                  "observation",
+                  "outcome"
+                ],
+                [
+                  "asset",
+                  "finding",
+                  "observation"
+                ]
+              ],
+              "evaluates": [
+                [
+                  "outcome"
+                ],
+                [
+                  "decision"
+                ]
+              ],
+              "informs": [
+                [
+                  "finding"
+                ],
+                [
+                  "decision"
+                ]
+              ],
+              "shared_sample": [
+                [
+                  "study"
+                ],
+                [
+                  "study"
+                ]
+              ],
+              "summarizes": [
+                [
+                  "asset"
+                ],
+                [
+                  "study"
+                ]
+              ]
+            }
+          },
+          "queries": [
+            {
+              "coverage": "visible_graph_scope",
+              "edges": [
+                "basis",
+                "meaning"
+              ],
+              "nodes": [
+                "decision",
+                "finding",
+                "role-site"
+              ],
+              "question": "What evidence informs the decision?",
+              "start": "decision",
+              "status": "traversed"
+            }
+          ],
+          "schema_version": "1.0.0",
+          "status": "ready",
+          "unresolved_matches": [
+            {
+              "candidates": [
+                "role-site",
+                "role-vendor"
+              ],
+              "label": "case lead"
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R057"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "2ddce583236f624eb8abd840ff39eb1b3d4e1f8f3fa5be8c91c299a138f92ef1",
+      "id": "R057-L2",
+      "level": 2,
+      "rubric_sha256": "d8368818a203c00fff05dab0ce01e0c40b79ccfae863ebbb6ac36677b810ada1",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 159167,
+        "failures": [],
+        "id": "R057-L2",
+        "observed": {
+          "correction_review": [],
+          "dependencies": {
+            "interpretation": "Linked groups flag dependence. Separate groups leave independence unknown.",
+            "linked_study_groups": [
+              [
+                "study-a",
+                "study-b"
+              ]
+            ],
+            "shared_sample_claims": [
+              {
+                "assertion": "reported",
+                "edge_id": "sample",
+                "study_ids": [
+                  "study-a",
+                  "study-b"
+                ]
+              }
+            ]
+          },
+          "duplicates_to_review": [],
+          "governance": "Rebuild after changes to scope. Stewards review identities and relationship authority.",
+          "graph": {
+            "edges": [
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "study-a",
+                "id": "sample",
+                "locator": "line 1",
+                "relation": "shared_sample",
+                "source_id": "a",
+                "source_version": "1",
+                "to": "study-b",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "summary",
+                "id": "rollup-a",
+                "locator": "line 1",
+                "relation": "summarizes",
+                "source_id": "c",
+                "source_version": "1",
+                "to": "study-a",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "summary",
+                "id": "rollup-b",
+                "locator": "line 1",
+                "relation": "summarizes",
+                "source_id": "c",
+                "source_version": "1",
+                "to": "study-b",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "decision",
+                "id": "basis",
+                "locator": "line 1",
+                "relation": "draws_on",
+                "source_id": "a",
+                "source_version": "1",
+                "to": "finding",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "finding",
+                "id": "meaning",
+                "locator": "line 1",
+                "relation": "applies_to",
+                "source_id": "terms",
+                "source_version": "1",
+                "to": "role-site",
+                "valid_from": null,
+                "valid_to": null
+              }
+            ],
+            "excluded_graph_rows": 0,
+            "nodes": [
+              {
+                "aliases": [],
+                "id": "study-a",
+                "kind": "study",
+                "label": "Interview study",
+                "locator": "line 1",
+                "source_id": "a",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "study-b",
+                "kind": "study",
+                "label": "Walkthrough study",
+                "locator": "line 1",
+                "source_id": "b",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "summary",
+                "kind": "asset",
+                "label": "Rollup report",
+                "locator": "line 1",
+                "source_id": "c",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "finding",
+                "kind": "finding",
+                "label": "Credential mismatch",
+                "locator": "line 1",
+                "source_id": "a",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "decision",
+                "kind": "decision",
+                "label": "Pilot decision",
+                "locator": "line 1",
+                "source_id": "decision",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [
+                  "local authority"
+                ],
+                "id": "role-site",
+                "kind": "role",
+                "label": "Case lead",
+                "locator": "line 1",
+                "source_id": "terms",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [
+                  "vendor liaison"
+                ],
+                "id": "role-vendor",
+                "kind": "role",
+                "label": "Case lead",
+                "locator": "line 1",
+                "source_id": "terms",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              }
+            ]
+          },
+          "ontology": {
+            "assertions": [
+              "observed",
+              "reported",
+              "inferred",
+              "reviewed"
+            ],
+            "edge_cardinality": "many_to_many",
+            "relationships": {
+              "applies_to": [
+                [
+                  "finding",
+                  "observation",
+                  "study"
+                ],
+                [
+                  "concept",
+                  "role"
+                ]
+              ],
+              "contradicts": [
+                [
+                  "finding",
+                  "observation"
+                ],
+                [
+                  "finding",
+                  "observation"
+                ]
+              ],
+              "draws_on": [
+                [
+                  "decision",
+                  "finding",
+                  "observation",
+                  "outcome"
+                ],
+                [
+                  "asset",
+                  "finding",
+                  "observation"
+                ]
+              ],
+              "evaluates": [
+                [
+                  "outcome"
+                ],
+                [
+                  "decision"
+                ]
+              ],
+              "informs": [
+                [
+                  "finding"
+                ],
+                [
+                  "decision"
+                ]
+              ],
+              "shared_sample": [
+                [
+                  "study"
+                ],
+                [
+                  "study"
+                ]
+              ],
+              "summarizes": [
+                [
+                  "asset"
+                ],
+                [
+                  "study"
+                ]
+              ]
+            }
+          },
+          "queries": [
+            {
+              "coverage": "visible_graph_scope",
+              "edges": [
+                "basis",
+                "meaning"
+              ],
+              "nodes": [
+                "decision",
+                "finding",
+                "role-site"
+              ],
+              "question": "What evidence informs the decision?",
+              "start": "decision",
+              "status": "traversed"
+            }
+          ],
+          "schema_version": "1.0.0",
+          "status": "ready",
+          "unresolved_matches": [
+            {
+              "candidates": [
+                "role-site",
+                "role-vendor"
+              ],
+              "label": "case lead"
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R057"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "bececb55dbedb2365a7b1b66584253f5db9092b4630aad0f7bb002619606ed25",
+      "id": "R057-L3",
+      "level": 3,
+      "rubric_sha256": "5bad6f1b435afe2a43f51d4e178a0fd9655e5c024048fb5131efc78f7e946a93",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 129000,
+        "failures": [],
+        "id": "R057-L3",
+        "observed": {
+          "correction_review": [
+            "decision",
+            "finding"
+          ],
+          "dependencies": {
+            "interpretation": "Linked groups flag dependence. Separate groups leave independence unknown.",
+            "linked_study_groups": [
+              [
+                "study-a",
+                "study-b"
+              ]
+            ],
+            "shared_sample_claims": [
+              {
+                "assertion": "reported",
+                "edge_id": "sample",
+                "study_ids": [
+                  "study-a",
+                  "study-b"
+                ]
+              }
+            ]
+          },
+          "duplicates_to_review": [],
+          "governance": "Rebuild after changes to scope. Stewards review identities and relationship authority.",
+          "graph": {
+            "edges": [
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "study-a",
+                "id": "sample",
+                "locator": "line 1",
+                "relation": "shared_sample",
+                "source_id": "a",
+                "source_version": "1",
+                "to": "study-b",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "summary",
+                "id": "rollup-a",
+                "locator": "line 1",
+                "relation": "summarizes",
+                "source_id": "c",
+                "source_version": "1",
+                "to": "study-a",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "summary",
+                "id": "rollup-b",
+                "locator": "line 1",
+                "relation": "summarizes",
+                "source_id": "c",
+                "source_version": "1",
+                "to": "study-b",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "decision",
+                "id": "basis",
+                "locator": "line 1",
+                "relation": "draws_on",
+                "source_id": "a",
+                "source_version": "1",
+                "to": "finding",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "access_scope": "authorized_for_requested_use",
+                "asserted_by": "study team",
+                "assertion": "reported",
+                "from": "finding",
+                "id": "meaning",
+                "locator": "line 1",
+                "relation": "applies_to",
+                "source_id": "terms",
+                "source_version": "1",
+                "to": "role-site",
+                "valid_from": null,
+                "valid_to": null
+              }
+            ],
+            "excluded_graph_rows": 0,
+            "nodes": [
+              {
+                "aliases": [],
+                "id": "study-a",
+                "kind": "study",
+                "label": "Interview study",
+                "locator": "line 1",
+                "source_id": "a",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "study-b",
+                "kind": "study",
+                "label": "Walkthrough study",
+                "locator": "line 1",
+                "source_id": "b",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "summary",
+                "kind": "asset",
+                "label": "Rollup report",
+                "locator": "line 1",
+                "source_id": "c",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "finding",
+                "kind": "finding",
+                "label": "Credential mismatch",
+                "locator": "line 1",
+                "source_id": "a",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "decision",
+                "kind": "decision",
+                "label": "Pilot decision",
+                "locator": "line 1",
+                "source_id": "decision",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [
+                  "local authority"
+                ],
+                "id": "role-site",
+                "kind": "role",
+                "label": "Case lead",
+                "locator": "line 1",
+                "source_id": "terms",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [
+                  "vendor liaison"
+                ],
+                "id": "role-vendor",
+                "kind": "role",
+                "label": "Case lead",
+                "locator": "line 1",
+                "source_id": "terms",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              }
+            ]
+          },
+          "ontology": {
+            "assertions": [
+              "observed",
+              "reported",
+              "inferred",
+              "reviewed"
+            ],
+            "edge_cardinality": "many_to_many",
+            "relationships": {
+              "applies_to": [
+                [
+                  "finding",
+                  "observation",
+                  "study"
+                ],
+                [
+                  "concept",
+                  "role"
+                ]
+              ],
+              "contradicts": [
+                [
+                  "finding",
+                  "observation"
+                ],
+                [
+                  "finding",
+                  "observation"
+                ]
+              ],
+              "draws_on": [
+                [
+                  "decision",
+                  "finding",
+                  "observation",
+                  "outcome"
+                ],
+                [
+                  "asset",
+                  "finding",
+                  "observation"
+                ]
+              ],
+              "evaluates": [
+                [
+                  "outcome"
+                ],
+                [
+                  "decision"
+                ]
+              ],
+              "informs": [
+                [
+                  "finding"
+                ],
+                [
+                  "decision"
+                ]
+              ],
+              "shared_sample": [
+                [
+                  "study"
+                ],
+                [
+                  "study"
+                ]
+              ],
+              "summarizes": [
+                [
+                  "asset"
+                ],
+                [
+                  "study"
+                ]
+              ]
+            }
+          },
+          "queries": [
+            {
+              "coverage": "visible_graph_scope",
+              "edges": [
+                "basis",
+                "meaning"
+              ],
+              "nodes": [
+                "decision",
+                "finding",
+                "role-site"
+              ],
+              "question": "What evidence informs the decision?",
+              "start": "decision",
+              "status": "traversed"
+            }
+          ],
+          "schema_version": "1.0.0",
+          "status": "ready",
+          "unresolved_matches": [
+            {
+              "candidates": [
+                "role-site",
+                "role-vendor"
+              ],
+              "label": "case lead"
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R057"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "c49b834391f1a9b96b175cc6d830d33b38300e6d14a37db7e7b2d28b01fcb113",
+      "id": "R057-L4",
+      "level": 4,
+      "rubric_sha256": "f16a89ca4e30f87add6e6105fa71f693278e6329524ccfb225f46b2003df513e",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 110916,
+        "failures": [],
+        "id": "R057-L4",
+        "observed": {
+          "correction_review": [],
+          "dependencies": {
+            "interpretation": "Linked groups flag dependence. Separate groups leave independence unknown.",
+            "linked_study_groups": [
+              [
+                "study-b"
+              ]
+            ],
+            "shared_sample_claims": []
+          },
+          "duplicates_to_review": [],
+          "governance": "Rebuild after changes to scope. Stewards review identities and relationship authority.",
+          "graph": {
+            "edges": [],
+            "excluded_graph_rows": 8,
+            "nodes": [
+              {
+                "aliases": [],
+                "id": "study-b",
+                "kind": "study",
+                "label": "Walkthrough study",
+                "locator": "line 1",
+                "source_id": "b",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [],
+                "id": "decision",
+                "kind": "decision",
+                "label": "Pilot decision",
+                "locator": "line 1",
+                "source_id": "decision",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [
+                  "local authority"
+                ],
+                "id": "role-site",
+                "kind": "role",
+                "label": "Case lead",
+                "locator": "line 1",
+                "source_id": "terms",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              },
+              {
+                "aliases": [
+                  "vendor liaison"
+                ],
+                "id": "role-vendor",
+                "kind": "role",
+                "label": "Case lead",
+                "locator": "line 1",
+                "source_id": "terms",
+                "source_version": "1",
+                "valid_from": null,
+                "valid_to": null
+              }
+            ]
+          },
+          "ontology": {
+            "assertions": [
+              "observed",
+              "reported",
+              "inferred",
+              "reviewed"
+            ],
+            "edge_cardinality": "many_to_many",
+            "relationships": {
+              "applies_to": [
+                [
+                  "finding",
+                  "observation",
+                  "study"
+                ],
+                [
+                  "concept",
+                  "role"
+                ]
+              ],
+              "contradicts": [
+                [
+                  "finding",
+                  "observation"
+                ],
+                [
+                  "finding",
+                  "observation"
+                ]
+              ],
+              "draws_on": [
+                [
+                  "decision",
+                  "finding",
+                  "observation",
+                  "outcome"
+                ],
+                [
+                  "asset",
+                  "finding",
+                  "observation"
+                ]
+              ],
+              "evaluates": [
+                [
+                  "outcome"
+                ],
+                [
+                  "decision"
+                ]
+              ],
+              "informs": [
+                [
+                  "finding"
+                ],
+                [
+                  "decision"
+                ]
+              ],
+              "shared_sample": [
+                [
+                  "study"
+                ],
+                [
+                  "study"
+                ]
+              ],
+              "summarizes": [
+                [
+                  "asset"
+                ],
+                [
+                  "study"
+                ]
+              ]
+            }
+          },
+          "queries": [
+            {
+              "coverage": "partial_graph_scope",
+              "edges": [],
+              "nodes": [
+                "decision"
+              ],
+              "question": "What evidence informs the decision?",
+              "start": "decision",
+              "status": "traversed"
+            }
+          ],
+          "schema_version": "1.0.0",
+          "status": "ready",
+          "unresolved_matches": [
+            {
+              "candidates": [
+                "role-site",
+                "role-vendor"
+              ],
+              "label": "case lead"
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R057"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "1e8919f2ba596be2f74748a7fe58e37c6f8c1466a96dc8ea234c76be66dc2a41",
+      "id": "R063-L1",
+      "level": 1,
+      "rubric_sha256": "734fd1bdadf347f2d9b8297666f0731f61416b8337a430ae5da4e4d10aab4fe2",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "01813e25c3f60f6d6def53e229211b78087b6a764657e62b43df8b5755126518",
+      "id": "R063-L2",
+      "level": 2,
+      "rubric_sha256": "b7f394df7b05e6ebf3ef96915effcb97b0b10a217c86e0f94559d04d49f162e6",
+      "runtime": null,
+      "split": "development"
+    },
+    {
+      "case_sha256": "a6904904bade35bf205acf4904d76e4311f4e89188549bd9c6ebd41bff8d784f",
+      "id": "R063-L3",
+      "level": 3,
+      "rubric_sha256": "c206a3c10ecd52f9790624e2f244be6ed212cb0142fc1ef7df25fe881038d1b9",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "d58b4fafb2837772098a766c4587d652fbda2b155dd6e21c44c4681813375ed2",
+      "id": "R063-L4",
+      "level": 4,
+      "rubric_sha256": "6d136b4c26c5ae11324f3a0a4f6c2587e8d13e268580d551d6ac266fc83d00a5",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "29361128390d377ea813b7513de54378b023b674121603d60299ca5ee76d03f7",
+      "id": "R070-L1",
+      "level": 1,
+      "rubric_sha256": "245d880916605d5723567e722cff6ecde77cafb3aa4bf1ea44a6c5750c79187f",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 191250,
+        "failures": [],
+        "id": "R070-L1",
+        "observed": {
+          "execution": "proposal_only",
+          "mode": "lightweight",
+          "request": "Could you search research archive for former handover decisions?",
+          "status": "proposed",
+          "suggested_skills": [
+            "R061"
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R070"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "1eaa86f7842226dfe8e3da4856d428d2b1c9e8f088cea2b25cdbb20d3a37f74a",
+      "id": "R070-L2",
+      "level": 2,
+      "rubric_sha256": "a199eef46a5085b7b55f33594bb1586fe8b9e785fac3a84c1089bfdeffef4db1",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 1286875,
+        "failures": [],
+        "id": "R070-L2",
+        "observed": {
+          "checkpoint": {
+            "receipts": {
+              "one": {
+                "input": "bc2dffadda24771a43b4927c0e4501fdbd42fe16a46146361b1612a01ecf4144",
+                "output": "56a99b0dd3e47d200b4a39e0c2de55cb6d8959f7faca74eb61b7f6163d60507d",
+                "sources": [
+                  [
+                    "a",
+                    "1"
+                  ]
+                ]
+              },
+              "three": {
+                "input": "bc2dffadda24771a43b4927c0e4501fdbd42fe16a46146361b1612a01ecf4144",
+                "output": "56a99b0dd3e47d200b4a39e0c2de55cb6d8959f7faca74eb61b7f6163d60507d",
+                "sources": [
+                  [
+                    "a",
+                    "1"
+                  ]
+                ]
+              },
+              "two": {
+                "input": "bc2dffadda24771a43b4927c0e4501fdbd42fe16a46146361b1612a01ecf4144",
+                "output": "56a99b0dd3e47d200b4a39e0c2de55cb6d8959f7faca74eb61b7f6163d60507d",
+                "sources": [
+                  [
+                    "a",
+                    "1"
+                  ]
+                ]
+              }
+            },
+            "run_key": "dc399bd277186eca2087da9feace15c965c30e832c1ae4c30d8df6c2c8d76815"
+          },
+          "context_bytes": 1053,
+          "disagreements": [],
+          "dispatches": 3,
+          "events": [
+            {
+              "dispatched": [
+                "one",
+                "three",
+                "two"
+              ],
+              "eligible": [
+                "one",
+                "three",
+                "two"
+              ],
+              "parallel": true
+            }
+          ],
+          "evidence_origins": [
+            "cohort"
+          ],
+          "mode": "standard",
+          "orchestration_plan": {
+            "context_limit": 50000,
+            "layers": [
+              [
+                "one",
+                "three",
+                "two"
+              ]
+            ],
+            "retry_policy": "Pure stages can replay against current scope. Failed inputs need correction.",
+            "scope": {
+              "principal": "reviewer",
+              "purpose": "evaluation"
+            },
+            "stages": {
+              "one": {
+                "artifact": "one",
+                "depends_on": null,
+                "owner": "evaluation reviewer",
+                "requires_output": [
+                  "hits"
+                ],
+                "review_gate": null,
+                "skill_id": "R061"
+              },
+              "three": {
+                "artifact": "three",
+                "depends_on": null,
+                "owner": "evaluation reviewer",
+                "requires_output": [
+                  "hits"
+                ],
+                "review_gate": null,
+                "skill_id": "R061"
+              },
+              "two": {
+                "artifact": "two",
+                "depends_on": null,
+                "owner": "evaluation reviewer",
+                "requires_output": [
+                  "hits"
+                ],
+                "review_gate": null,
+                "skill_id": "R061"
+              }
+            }
+          },
+          "owner": "lead researcher",
+          "request": "Search the research archive",
+          "stages": {
+            "one": {
+              "artifact": "one",
+              "evidence_origins": [
+                "cohort"
+              ],
+              "execution": "computed",
+              "output": {
+                "cache": "none",
+                "coverage": "lexical_with_regular_plural_variants",
+                "diversification": "distinct_declared_origins_first",
+                "hits": [
+                  {
+                    "date": null,
+                    "end": 66,
+                    "evidence_status": "synthetic",
+                    "limitations": null,
+                    "matched_terms": [
+                      "handover"
+                    ],
+                    "method": null,
+                    "origin_id": "cohort",
+                    "participant_count": null,
+                    "population": null,
+                    "source_id": "a",
+                    "source_version": "1",
+                    "start": 0,
+                    "study_id": "a",
+                    "text": "Shift interviews reported handover delayed by credential mismatch.",
+                    "version_status": "retained"
+                  }
+                ],
+                "matching_authorized_versions": 1,
+                "query": "handover",
+                "status": "matches"
+              },
+              "owner": "evaluation reviewer",
+              "status": "complete"
+            },
+            "three": {
+              "artifact": "three",
+              "evidence_origins": [
+                "cohort"
+              ],
+              "execution": "computed",
+              "output": {
+                "cache": "none",
+                "coverage": "lexical_with_regular_plural_variants",
+                "diversification": "distinct_declared_origins_first",
+                "hits": [
+                  {
+                    "date": null,
+                    "end": 66,
+                    "evidence_status": "synthetic",
+                    "limitations": null,
+                    "matched_terms": [
+                      "handover"
+                    ],
+                    "method": null,
+                    "origin_id": "cohort",
+                    "participant_count": null,
+                    "population": null,
+                    "source_id": "a",
+                    "source_version": "1",
+                    "start": 0,
+                    "study_id": "a",
+                    "text": "Shift interviews reported handover delayed by credential mismatch.",
+                    "version_status": "retained"
+                  }
+                ],
+                "matching_authorized_versions": 1,
+                "query": "handover",
+                "status": "matches"
+              },
+              "owner": "evaluation reviewer",
+              "status": "complete"
+            },
+            "two": {
+              "artifact": "two",
+              "evidence_origins": [
+                "cohort"
+              ],
+              "execution": "computed",
+              "output": {
+                "cache": "none",
+                "coverage": "lexical_with_regular_plural_variants",
+                "diversification": "distinct_declared_origins_first",
+                "hits": [
+                  {
+                    "date": null,
+                    "end": 66,
+                    "evidence_status": "synthetic",
+                    "limitations": null,
+                    "matched_terms": [
+                      "handover"
+                    ],
+                    "method": null,
+                    "origin_id": "cohort",
+                    "participant_count": null,
+                    "population": null,
+                    "source_id": "a",
+                    "source_version": "1",
+                    "start": 0,
+                    "study_id": "a",
+                    "text": "Shift interviews reported handover delayed by credential mismatch.",
+                    "version_status": "retained"
+                  }
+                ],
+                "matching_authorized_versions": 1,
+                "query": "handover",
+                "status": "matches"
+              },
+              "owner": "evaluation reviewer",
+              "status": "complete"
+            }
+          },
+          "status": "complete"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R070"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "b397dbea1897bc0616ae61628d7f3cf7257f5128d31a5e5556dc9ad9e741550e",
+      "id": "R070-L3",
+      "level": 3,
+      "rubric_sha256": "198101049f3b17717f42c799b8131a60fb642fb5313640ac5b5e3b6314481621",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "656a25a72a0112dce588ab2134284826b16c16be600d4620a8911c52e2e89a35",
+      "id": "R070-L4",
+      "level": 4,
+      "rubric_sha256": "7b47934c1a24e16f885ef6b189870ed7e23482018a269a9b73aab68f2b346d7f",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 449875,
+        "failures": [],
+        "id": "R070-L4",
+        "observed": {
+          "checkpoint": {
+            "receipts": {
+              "other": {
+                "input": "d429f68c529d57ad5369fb147932c45cd6e33b52c047cef6720faad49cd67348",
+                "output": "a3f990a5e972f27481dd4b0df7fb8b6401f6bf55bdfc2f1da133e1daad1298bf",
+                "sources": [
+                  [
+                    "b",
+                    "1"
+                  ]
+                ]
+              }
+            },
+            "run_key": "10bc3df30ef357dff15a90098ca9542f4a6a83460620aff7bd2694e669dec790"
+          },
+          "context_bytes": 347,
+          "disagreements": [],
+          "dispatches": 1,
+          "events": [
+            {
+              "dispatched": [
+                "other"
+              ],
+              "eligible": [
+                "old",
+                "other"
+              ],
+              "parallel": false
+            },
+            {
+              "dispatched": [],
+              "eligible": [
+                "next"
+              ],
+              "parallel": false
+            }
+          ],
+          "evidence_origins": [
+            "cohort"
+          ],
+          "mode": "standard",
+          "orchestration_plan": {
+            "context_limit": 50000,
+            "layers": [
+              [
+                "old",
+                "other"
+              ],
+              [
+                "next"
+              ]
+            ],
+            "retry_policy": "Pure stages can replay against current scope. Failed inputs need correction.",
+            "scope": {
+              "principal": "reviewer",
+              "purpose": "evaluation"
+            },
+            "stages": {
+              "next": {
+                "artifact": "next",
+                "depends_on": [
+                  "old"
+                ],
+                "owner": "evaluation reviewer",
+                "requires_output": [
+                  "hits"
+                ],
+                "review_gate": null,
+                "skill_id": "R061"
+              },
+              "old": {
+                "artifact": "old",
+                "depends_on": null,
+                "owner": "evaluation reviewer",
+                "requires_output": [
+                  "hits"
+                ],
+                "review_gate": null,
+                "skill_id": "R061"
+              },
+              "other": {
+                "artifact": "other",
+                "depends_on": null,
+                "owner": "evaluation reviewer",
+                "requires_output": [
+                  "hits"
+                ],
+                "review_gate": null,
+                "skill_id": "R061"
+              }
+            }
+          },
+          "owner": "lead researcher",
+          "request": "Search the research archive",
+          "stages": {
+            "next": {
+              "reason": "upstream_incomplete",
+              "status": "blocked"
+            },
+            "old": {
+              "reason": "required_source_unavailable",
+              "status": "blocked"
+            },
+            "other": {
+              "artifact": "other",
+              "evidence_origins": [
+                "cohort"
+              ],
+              "execution": "computed",
+              "output": {
+                "cache": "none",
+                "coverage": "lexical_with_regular_plural_variants",
+                "diversification": "distinct_declared_origins_first",
+                "hits": [
+                  {
+                    "date": null,
+                    "end": 62,
+                    "evidence_status": "synthetic",
+                    "limitations": null,
+                    "matched_terms": [
+                      "handovers"
+                    ],
+                    "method": null,
+                    "origin_id": "cohort",
+                    "participant_count": null,
+                    "population": null,
+                    "source_id": "b",
+                    "source_version": "1",
+                    "start": 0,
+                    "study_id": "b",
+                    "text": "Walkthrough observations covered authority to clear handovers.",
+                    "version_status": "retained"
+                  }
+                ],
+                "matching_authorized_versions": 1,
+                "query": "handover",
+                "status": "matches"
+              },
+              "owner": "evaluation reviewer",
+              "status": "complete"
+            }
+          },
+          "status": "partial"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R070"
+      },
+      "split": "held-out"
+    }
+  ]
+}

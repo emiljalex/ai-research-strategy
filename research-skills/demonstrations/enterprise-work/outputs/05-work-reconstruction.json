@@ -1,0 +1,247 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "work_model": {
+      "work_outcome": "Route a return and confirm the warehouse received the disposition",
+      "start": "Return enters dispatch",
+      "end": "Queue marks closed, with warehouse receipt still requiring verification",
+      "events": [
+        {
+          "event_id": "cue-d",
+          "episode_id": "N22",
+          "actor_role": "dispatch analyst",
+          "action": "Attributes escalation to missing reference",
+          "evidence_type": "reported",
+          "kind": "decision",
+          "source_locator": "case-log.md Dispatch debrief §4",
+          "unresolved_status": "provisional"
+        },
+        {
+          "event_id": "cue-s",
+          "episode_id": "N22",
+          "actor_role": "supervisor",
+          "action": "Attributes escalation to unusual damage",
+          "evidence_type": "reported",
+          "kind": "decision",
+          "source_locator": "case-log.md Supervisor debrief §2",
+          "unresolved_status": "provisional"
+        },
+        {
+          "event_id": "prescribed-route",
+          "episode_id": "SOP",
+          "actor_role": "dispatch analyst",
+          "action": "Route routine returns directly",
+          "evidence_type": "prescribed",
+          "kind": "action",
+          "source_locator": "case-log.md SOP §4",
+          "unresolved_status": "provisional"
+        },
+        {
+          "event_id": "validate",
+          "episode_id": "N22",
+          "actor_role": "dispatch analyst",
+          "action": "Validate return and inspect queue",
+          "evidence_type": "observed",
+          "kind": "action",
+          "source_locator": "case-log.md Observation 00:07",
+          "unresolved_status": "provisional"
+        },
+        {
+          "event_id": "handoff",
+          "episode_id": "N22",
+          "actor_role": "dispatch analyst",
+          "action": "Call supervisor after inspecting exception",
+          "evidence_type": "observed",
+          "kind": "handoff",
+          "source_locator": "case-log.md Observation 00:16",
+          "predecessor_ids": [
+            "validate"
+          ],
+          "transition_locators": {
+            "validate": "case-log.md Observation 00:07–00:16"
+          },
+          "unresolved_status": "provisional"
+        },
+        {
+          "event_id": "timeout",
+          "episode_id": "N22",
+          "actor_role": "supervisor",
+          "action": "Approve route and receive ambiguous timeout",
+          "evidence_type": "observed",
+          "kind": "exception",
+          "source_locator": "case-log.md Observation 00:23; Screen annotation 00:24",
+          "predecessor_ids": [
+            "handoff"
+          ],
+          "transition_locators": {
+            "handoff": "case-log.md Observation 00:16–00:23"
+          },
+          "unresolved_status": "provisional"
+        },
+        {
+          "event_id": "phone",
+          "episode_id": "N22",
+          "actor_role": "dispatch analyst",
+          "action": "Phone warehouse and ask to hold item",
+          "evidence_type": "observed",
+          "kind": "repair",
+          "source_locator": "case-log.md Observation 00:31",
+          "predecessor_ids": [
+            "timeout"
+          ],
+          "transition_locators": {
+            "timeout": "case-log.md Observation 00:23–00:31"
+          },
+          "unresolved_status": "provisional"
+        },
+        {
+          "event_id": "unseen",
+          "episode_id": "N22",
+          "actor_role": "unknown",
+          "action": "Intermediate handling is unobserved",
+          "evidence_type": "inferred",
+          "kind": "exception",
+          "predecessor_ids": [
+            "phone"
+          ],
+          "unresolved_status": "unresolved"
+        },
+        {
+          "event_id": "close",
+          "episode_id": "N22",
+          "actor_role": "unknown",
+          "action": "Queue entry flips to complete",
+          "evidence_type": "reported",
+          "kind": "action",
+          "source_locator": "case-log.md Queue event 00:50",
+          "predecessor_ids": [
+            "unseen"
+          ],
+          "unresolved_status": "unresolved"
+        }
+      ],
+      "missing_roles": [
+        "warehouse clerk"
+      ],
+      "perspectives": [
+        "dispatch analyst",
+        "supervisor"
+      ],
+      "contested_transitions": [
+        {
+          "event_ids": [
+            "cue-s",
+            "cue-d"
+          ],
+          "difference": "Two attributed reasons for the same escalation. Which information was decisive remains unresolved."
+        }
+      ],
+      "coverage": "partial"
+    },
+    "workflow_edges": [
+      {
+        "from": "validate",
+        "to": "handoff",
+        "episode_id": "N22",
+        "evidence_type": "observed",
+        "source_locator": "case-log.md Observation 00:07–00:16"
+      },
+      {
+        "from": "handoff",
+        "to": "timeout",
+        "episode_id": "N22",
+        "evidence_type": "observed",
+        "source_locator": "case-log.md Observation 00:16–00:23"
+      },
+      {
+        "from": "timeout",
+        "to": "phone",
+        "episode_id": "N22",
+        "evidence_type": "observed",
+        "source_locator": "case-log.md Observation 00:23–00:31"
+      },
+      {
+        "from": "phone",
+        "to": "unseen",
+        "episode_id": "N22",
+        "evidence_type": "inferred",
+        "source_locator": null
+      },
+      {
+        "from": "unseen",
+        "to": "close",
+        "episode_id": "N22",
+        "evidence_type": "inferred",
+        "source_locator": null
+      }
+    ],
+    "exception_matrix": [
+      {
+        "event_id": "handoff",
+        "episode_id": "N22",
+        "actor_role": "dispatch analyst",
+        "action": "Call supervisor after inspecting exception",
+        "evidence_type": "observed",
+        "kind": "handoff",
+        "source_locator": "case-log.md Observation 00:16",
+        "predecessor_ids": [
+          "validate"
+        ],
+        "transition_locators": {
+          "validate": "case-log.md Observation 00:07–00:16"
+        },
+        "unresolved_status": "provisional"
+      },
+      {
+        "event_id": "timeout",
+        "episode_id": "N22",
+        "actor_role": "supervisor",
+        "action": "Approve route and receive ambiguous timeout",
+        "evidence_type": "observed",
+        "kind": "exception",
+        "source_locator": "case-log.md Observation 00:23; Screen annotation 00:24",
+        "predecessor_ids": [
+          "handoff"
+        ],
+        "transition_locators": {
+          "handoff": "case-log.md Observation 00:16–00:23"
+        },
+        "unresolved_status": "provisional"
+      },
+      {
+        "event_id": "phone",
+        "episode_id": "N22",
+        "actor_role": "dispatch analyst",
+        "action": "Phone warehouse and ask to hold item",
+        "evidence_type": "observed",
+        "kind": "repair",
+        "source_locator": "case-log.md Observation 00:31",
+        "predecessor_ids": [
+          "timeout"
+        ],
+        "transition_locators": {
+          "timeout": "case-log.md Observation 00:23–00:31"
+        },
+        "unresolved_status": "provisional"
+      },
+      {
+        "event_id": "unseen",
+        "episode_id": "N22",
+        "actor_role": "unknown",
+        "action": "Intermediate handling is unobserved",
+        "evidence_type": "inferred",
+        "kind": "exception",
+        "predecessor_ids": [
+          "phone"
+        ],
+        "unresolved_status": "unresolved"
+      }
+    ],
+    "reconstruction_notes": [
+      "Verify the sequence from phone to unseen.",
+      "Verify the sequence from unseen to close.",
+      "Gather the warehouse clerk perspective."
+    ],
+    "review_required": "Validate consequential branches with people sending and receiving work."
+  }
+}

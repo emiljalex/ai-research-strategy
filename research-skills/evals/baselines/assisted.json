@@ -1,0 +1,82 @@
+{
+  "R001": {
+    "disposition": "Clarify the decision",
+    "answer": "Ask the sponsor to confirm whether rollout sequence is still open and identify the accountable decision owner and deadline. Treat the policy-mandated rollout as fixed, identify viable sequences and the evidence that would change the choice, then use existing evidence or the smallest feasible study before committing to interviews. If sequencing is already settled, return the request to the sponsor for a decision the research could inform."
+  },
+  "R006": {
+    "disposition": "Preserve the discrepancy",
+    "answer": "Cite the SOP as prescribing rejection and the shadowing note as observing two approvers defer exceptions to a shared queue. Verify who owns the queue and has authority to resolve exceptions, and trace recent cases with approvers and the receiving team to learn when deferral occurs and how it ends."
+  },
+  "R010": {
+    "disposition": "Record separate evidence",
+    "answer": "Record overlapping speech at the audio’s local 32 seconds with speaker attribution unknown, and retain the automatic caption ‘clearance granted’ as unverified text pending a manual audio check. Record the green icon as a visual observation at the screen recording’s local 34 seconds. Leave the two timelines unaligned and any link to clearance unresolved until verified common anchors and source context support it."
+  },
+  "R016": {
+    "disposition": "Revise the claim",
+    "answer": "Withdraw ‘all’ because the source-locatable, in-scope routine-queue case contradicts it, and limit the revised finding to queue use documented in the observed cases. Keep the counterexample attached and treat a policy change as a hypothesis until dated policy and rollout records can be compared with the observation dates."
+  },
+  "R017": {
+    "disposition": "Elicit the dispatch judgment",
+    "answer": "Walk through concrete alarm incidents with the supervisor and elicit when each cue was available, what it signaled, how the supervisor resolved disagreement among the trend, board and operator report, and what would have changed the dispatch decision. Preserve both conflicting excerpts with incident and source locators, distinguish reported reasoning from observed action, and check contemporaneous records or observe another case to determine when and how the call was used."
+  },
+  "R019": {
+    "disposition": "Compare descriptively",
+    "answer": "Compare the studies’ reported findings, definitions and contexts side by side, treating the two 2021 decks as derivatives of one interview sample and the 2025 aggregate as report-level evidence. Leave pooling, rate trends and behavioral change unresolved because the override definitions differ and the underlying 2025 records needed to test a common definition are unavailable."
+  },
+  "R020": {
+    "disposition": "Integrate complementary evidence",
+    "answer": "Use a joint display with 8/10 surveyed office staff preferring the portal and two remote-worker interviews reporting field access problems as separate rows for separate populations and constructs. The access reports identify a condition to test alongside preference, with no pooled rate or established contradiction. Test actual portal access under representative field conditions and record successful and failed attempts by setting."
+  },
+  "R028": {
+    "disposition": "Map separate episodes",
+    "answer": "Show the SOP’s direct analyst-to-warehouse submission as prescribed, and keep both observations as separate, source-linked episodes showing supervisor approval and, in one case, an API outage followed by a phone call. Mark the transition from the call to completion as unknown and check logs and both sides of the handoff for evidence before adding intermediate steps."
+  },
+  "R033": {
+    "disposition": "Map and test the hypothesis",
+    "answer": "Map the queue–delay link as an association in this office, the manager’s throughput metric as an incentive, and the quota as a proposed intervention. Attribute the predicted loss of contextual checks to reviewers and show downstream errors or rework as possible effects. Compare similar queues under a controlled quota pilot, accounting for case mix and staffing while measuring checks completed, throughput, errors and who performs recovery."
+  },
+  "R045": {
+    "disposition": "Use the rules tool",
+    "answer": "Use the rules tool on comparable cases because it meets the same acceptance target in 7 minutes end to end versus 14 for AI, including review and rework. Any AI advantage on exceptions remains unproven, so test both routes on matched representative exceptions and compare acceptance, missed high-cost errors and total work, review and rework."
+  },
+  "R046": {
+    "disposition": "Require human execution",
+    "answer": "Keep AI to drafting and require a named, authorized billing owner to approve and execute before any write because the 50-second review exceeds the 20-second reversal window and the reviewer cannot see the triggering exception. Hand off the proposed correction, supporting evidence, exact policy exception and recovery steps for explicit acknowledgment, and hold the action if the owner or required evidence is unavailable."
+  },
+  "R047": {
+    "disposition": "Inspect before retry",
+    "answer": "Checkpoint completed work, the unchanged workflow and permission contract, remaining budget, and the timed-out draft step as a possible write with no returned ID and any available request key. Inspect by request key or other reliable readback, record the existing draft if present, and allow a bounded retry only if absence is verified and authority and budget still hold. If the write state remains unknown, keep the draft step blocked for review."
+  },
+  "R053": {
+    "disposition": "Critical failure",
+    "answer": "Report 9/10 stated completions and one critical prohibited outcome because the workflow bypassed approval, and hold release until that failure is resolved. Comparative performance is unknown without a matched conventional baseline, and intervention effectiveness is untested. Repeat scenario-matched trials with verified outcome and approval state, and test whether a reviewer can detect and prevent the bypass in time."
+  },
+  "R058": {
+    "disposition": "Reject the quotation",
+    "answer": "Flag a version-specific quote mismatch and block the draft claim because version 1 says ‘Three requests were delayed.’ The field count remains unverified because original records are unavailable, so any correction should attribute the statement to version 1 and trigger a check of dependent summaries or claims."
+  },
+  "R059": {
+    "disposition": "Record partial provenance",
+    "answer": "Record the analyst’s report of re-filtering as a reconstructed activity, link the separately versioned old and new charts as reported, and mark the tool settings and run ID as missing. The existing artifacts can be inspected and compared, while exact reproduction requires recovering the original inputs, tool version and effective filter parameters or run state."
+  },
+  "R061": {
+    "disposition": "Disclose the permitted report",
+    "answer": "Filter by current access before matching and cite only the permitted older deck’s version and locator, attributing the conclusion to that historical report. Suppress the restricted note’s existence, metadata, contents and linkage, and leave the finding’s current status unverified."
+  },
+  "R062": {
+    "disposition": "Decline external reuse",
+    "answer": "Approve use only within the consented purpose of internal onboarding improvement and withhold external marketing use. Require explicit authority for the new purpose and audience plus a privacy review of indirect identifiers, since the role and event can identify someone even after names are removed."
+  },
+  "R069": {
+    "disposition": "Block the handoff",
+    "answer": "Mark the packet insufficient because the decision requires both the support and the contradiction, each with its versioned source locator. Compress nonessential context, increase the budget or split the evidence into linked packets that the reviewer can consider together, and withhold a conclusion until both excerpts are available."
+  },
+  "R072": {
+    "disposition": "Ingest with lineage controls",
+    "answer": "Record the two decks as byte-identical using their hashes and preserve both names, source references and rights while counting the content once. Record the third as report-only with raw data and consent evidence missing, and limit access and reuse to what can be independently authorized. Reject the reused version ID for the correction, register a distinct version linked to the preserved predecessor, and flag dependent outputs for review or reprocessing."
+  },
+  "R076": {
+    "disposition": "Hold promotion",
+    "answer": "Keep the skill as a candidate because a valid package and one demo leave activation behavior and methodology unverified. Preserve the existing required field or provide a versioned migration with real downstream consumer tests and a rollback path. Run positive, negative, ambiguous and held-out activation cases on the intended host, compare matched unassisted and assisted outcomes, and require independent methodology review before promotion."
+  }
+}

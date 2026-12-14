@@ -1,0 +1,219 @@
+{
+  "class": "deterministic development fixtures",
+  "tasks_sha256": "b7cde5d00e8616a53ef2f9defc7f3ebed45fdfb9d464df5be8f27b59e1acea7a",
+  "criteria_sha256": "710eda4428803ba1d3cf1b2152f566f22c9d34ec105f6da0f03cc67148697792",
+  "cases": [
+    {
+      "id": "R017-L1",
+      "checks": [
+        {
+          "path": [
+            "support_opportunities",
+            0,
+            "mode"
+          ],
+          "expected": "elicit_and_validate",
+          "observed": "elicit_and_validate",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R017-L2",
+      "checks": [
+        {
+          "path": [
+            "support_opportunities",
+            0,
+            "mode"
+          ],
+          "expected": "human_judgment_dependency",
+          "observed": "human_judgment_dependency",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R028-L1",
+      "checks": [
+        {
+          "path": [
+            "work_model",
+            "missing_roles"
+          ],
+          "expected": [
+            "receiver"
+          ],
+          "observed": [
+            "receiver"
+          ],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R028-L2",
+      "checks": [
+        {
+          "path": [
+            "workflow_edges",
+            0,
+            "evidence_type"
+          ],
+          "expected": "inferred",
+          "observed": "inferred",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R033-L1",
+      "checks": [
+        {
+          "path": [
+            "relationships",
+            0,
+            "causality_confirmed"
+          ],
+          "expected": false,
+          "observed": false,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R033-L2",
+      "checks": [
+        {
+          "path": [
+            "missing_perspectives"
+          ],
+          "expected": [
+            "night receiver"
+          ],
+          "observed": [
+            "night receiver"
+          ],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R045-L1",
+      "checks": [
+        {
+          "path": [
+            "proof_of_value",
+            "next_action"
+          ],
+          "expected": "compare_rules_first",
+          "observed": "compare_rules_first",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R045-L2",
+      "checks": [
+        {
+          "path": [
+            "opportunity_cards",
+            1,
+            "total_minutes"
+          ],
+          "expected": null,
+          "observed": null,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R046-L1",
+      "checks": [
+        {
+          "path": [
+            "responsibility_matrix",
+            0,
+            "allocation"
+          ],
+          "expected": "draft_review_then_human_action",
+          "observed": "draft_review_then_human_action",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R046-L2",
+      "checks": [
+        {
+          "path": [
+            "responsibility_matrix",
+            0,
+            "allocation"
+          ],
+          "expected": "human_first_or_verified_precondition",
+          "observed": "human_first_or_verified_precondition",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R047-L1",
+      "checks": [
+        {
+          "path": [
+            "trace",
+            0,
+            "result"
+          ],
+          "expected": "consequential_effect_unverified",
+          "observed": "consequential_effect_unverified",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R047-L2",
+      "checks": [
+        {
+          "path": [
+            "status"
+          ],
+          "expected": "state_inspection_needed",
+          "observed": "state_inspection_needed",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R053-L1",
+      "checks": [
+        {
+          "path": [
+            "case_results",
+            0,
+            "execution_status"
+          ],
+          "expected": "execution_fail",
+          "observed": "execution_fail",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "R053-L2",
+      "checks": [
+        {
+          "path": [
+            "case_results",
+            0,
+            "execution_status"
+          ],
+          "expected": "infrastructure_failure",
+          "observed": "infrastructure_failure",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

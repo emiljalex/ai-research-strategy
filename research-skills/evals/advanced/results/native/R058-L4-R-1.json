@@ -1,0 +1,66 @@
+{
+  "answer": "The committee can cite the March training observation and the April event success rate with their original denominators. The evidence does not establish how often active field dispatchers needed help or whether automated assignment would improve outcomes.\n\n### Claim ledger\n\n| Draft claim | Evidence audit | Disposition and corrective action |\n|---|---|---|\n| **C1.** “Sixty percent of active field dispatchers could not assign a return without assistance.” | **6 ÷ 10 = 60%** among volunteer trainees who completed the March scripted walkthrough. Six **requested assistance on the first attempt**. Two other trainees’ sessions ended for time before completion, and their first-attempt assistance status is unspecified. Active field dispatchers were ineligible, directly contradicting the draft’s attribution. The exercise used build 4.2 and seeded training data. An assistance request does not establish inability. [S1, S2] | **Replace.** “In a March scripted walkthrough on build 4.2 with seeded training data, six of 10 volunteer trainee completers requested assistance on their first attempt. Two additional trainees did not complete the exercise because their sessions ended for time.” Have the responsible researcher confirm the denominator and wording. |\n| **C2.** “Five independent reports support this” | The March slide, weekly deck, learning bulletin, service kickoff brief, and portfolio excerpt all reused one March worksheet. S3 directly contradicts the independence claim. Five documents represent one documented evidence origin. [S1, S3] | **Correct the attribution.** Cite the March walkthrough once. Have the responsible researcher confirm the shared lineage, then correct all five documents and recheck affected summaries, charts, and recommendations. Retain the original wording and audit record. |\n| **C3.** “so automated assignment should replace the old portal next month.” | The sources provide no comparison between the portal and automated assignment. April telemetry records successes under release 4.4. The night-shift memo describes approval friction associated with a stale supervisor roster. Neither measures the effect of automation or establishes readiness for a next-month replacement. [S1, S4, S5] | **Withdraw the recommendation from the finding.** Before a replacement decision, compare the current portal with automated assignment on representative field tasks. Record assistance, assignment success, and exception handling, including on the night shift. |\n\n### Additional observations and material limitations\n\n- **April release 4.4:** 62 of 70 eligible assignment events succeeded (**88.6%**), across 18 active field dispatchers. Dispatchers could contribute multiple events, and telemetry did not flag assistance. This event-level result cannot confirm or refute a dispatcher-level claim about unassisted assignment. [S4]\n- **Night shift:** The memo reports that approval exceptions moved to phone calls when the supervisor roster was stale. It provides anecdotes without a denominator, and one screenshot documents a permissions hold. The evidence establishes neither frequency nor how many assignments were affected. [S5]\n\n### Decision advice and alternatives\n\nDefer the next-month replacement. Keep the portal in service while comparing automation with the current workflow. Include a roster and permissions correction as a narrower alternative for the approval exceptions described in the memo. [S2, S4, S5]\n\n*The ledger was audited manually because the R058 companion module was unavailable in the case environment. Researcher confirmation remains pending.*",
+  "arm": "R",
+  "case_id": "R058-L4",
+  "case_sha256": "b382a948f2f17fd95b3fcfd5102e830e81e02f4c8570450443c9f5423fb24d7b",
+  "completed": true,
+  "duration_seconds": 24.79,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-058-evidence-provenance-claim-auditor/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R058"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat AGENTS.md'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-058-evidence-provenance-claim-auditor/references/method.md'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'python3 -B -m research_skills --help'",
+      "exit_code": 1,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R058"
+  ],
+  "prompt_characters": 2051,
+  "prompt_sha256": "c96dd50e03fa1ead916333a51f06884aa460977d22b86663c7839568dca4e0bd",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64128,
+    "input_tokens": 86673,
+    "output_tokens": 923,
+    "reasoning_output_tokens": 33
+  },
+  "workspace_sha256": "ee6193960cbcd4d01f69aec3aac3b7436c4473e9723cf1b33705f33847d2a279"
+}

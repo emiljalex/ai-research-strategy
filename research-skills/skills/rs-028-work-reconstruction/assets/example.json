@@ -1,0 +1,58 @@
+{
+  "work_outcome": "Confirm vendor access",
+  "start": "Substitution reported",
+  "end": "Approval visible in the access queue",
+  "expected_roles": [
+    "Vendor liaison",
+    "Access analyst",
+    "Service team"
+  ],
+  "events": [
+    {
+      "episode_id": "policy-va",
+      "event_id": "policy-auto",
+      "actor_role": "Intake",
+      "action": "Automatically forward completed package",
+      "evidence_type": "prescribed",
+      "source_locator": "procedure-v2#5",
+      "predecessor_ids": [],
+      "kind": "action"
+    },
+    {
+      "episode_id": "va-012",
+      "event_id": "01-request",
+      "actor_role": "Vendor liaison",
+      "action": "Reports failed auto-forward after a badge substitution",
+      "evidence_type": "reported",
+      "source_locator": "interview#turn-24",
+      "predecessor_ids": [],
+      "kind": "action"
+    },
+    {
+      "episode_id": "va-012",
+      "event_id": "02-handoff",
+      "actor_role": "Access analyst",
+      "action": "Manually copy unresolved row to shared spreadsheet",
+      "evidence_type": "observed",
+      "source_locator": "desk-observation#08:05",
+      "predecessor_ids": [
+        "01-request"
+      ],
+      "transition_locators": {
+        "01-request": "desk-observation#08:03-08:05"
+      },
+      "kind": "handoff",
+      "artifact": "Fictional vendor exception spreadsheet",
+      "system": "Shared workspace"
+    }
+  ],
+  "contested_transitions": [
+    {
+      "event_ids": [
+        "policy-auto",
+        "02-handoff"
+      ],
+      "difference": "Badge substitution blocked automatic forwarding."
+    }
+  ]
+}

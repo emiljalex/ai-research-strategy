@@ -169,6 +169,9 @@ def render(folder, root, review_dir=None, production=False):
     (folder / "_headers").write_text(headers, encoding="utf-8")
     (folder / "robots.txt").write_text(robots, encoding="utf-8")
     audit(folder)
+    if review_dir is None and (root / "site" / "rc03" / "scripts.json").is_file():
+        from rc03_site import publish
+        return len(pages) + publish(folder, root, production)
     return len(pages)
 
 

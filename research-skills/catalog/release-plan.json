@@ -1,0 +1,335 @@
+{
+  "waves": [
+    [
+      "R076",
+      "R062",
+      "R072",
+      "R010",
+      "R058",
+      "R059"
+    ],
+    [
+      "R001",
+      "R006",
+      "R061",
+      "R069",
+      "R016",
+      "R019",
+      "R020"
+    ],
+    [
+      "R017",
+      "R028",
+      "R033"
+    ],
+    [
+      "R045",
+      "R046",
+      "R047",
+      "R053"
+    ],
+    [
+      "R002",
+      "R003",
+      "R004",
+      "R007"
+    ],
+    [
+      "R013",
+      "R014",
+      "R015",
+      "R018"
+    ],
+    [
+      "R030",
+      "R031",
+      "R034",
+      "R035",
+      "R038"
+    ],
+    [
+      "R057",
+      "R063",
+      "R070"
+    ]
+  ],
+  "dependencies": {
+    "R076": [],
+    "R062": [],
+    "R072": [
+      "R062"
+    ],
+    "R010": [
+      "R072"
+    ],
+    "R058": [
+      "R010"
+    ],
+    "R059": [],
+    "R001": [],
+    "R006": [
+      "R001"
+    ],
+    "R061": [
+      "R072",
+      "R062"
+    ],
+    "R069": [
+      "R061"
+    ],
+    "R016": [
+      "R058"
+    ],
+    "R019": [
+      "R061",
+      "R016"
+    ],
+    "R020": [
+      "R019"
+    ],
+    "R017": [
+      "R010",
+      "R006"
+    ],
+    "R028": [
+      "R010",
+      "R017"
+    ],
+    "R033": [
+      "R028"
+    ],
+    "R045": [
+      "R028",
+      "R033"
+    ],
+    "R046": [
+      "R045"
+    ],
+    "R047": [
+      "R046",
+      "R059"
+    ],
+    "R053": [
+      "R047"
+    ],
+    "R002": [
+      "R001"
+    ],
+    "R003": [
+      "R001"
+    ],
+    "R004": [
+      "R061"
+    ],
+    "R007": [
+      "R002",
+      "R062"
+    ],
+    "R013": [
+      "R010"
+    ],
+    "R014": [
+      "R010"
+    ],
+    "R015": [
+      "R010"
+    ],
+    "R018": [
+      "R015"
+    ],
+    "R030": [
+      "R028"
+    ],
+    "R031": [
+      "R006"
+    ],
+    "R034": [
+      "R019"
+    ],
+    "R035": [
+      "R034"
+    ],
+    "R038": [
+      "R035",
+      "R019"
+    ],
+    "R057": [
+      "R031",
+      "R059"
+    ],
+    "R063": [
+      "R058"
+    ],
+    "R070": [
+      "R069",
+      "R063"
+    ]
+  },
+  "routes": {
+    "R076": [
+      "evaluate a skill",
+      "maintain skills",
+      "regression test a skill"
+    ],
+    "R062": [
+      "permission to reuse",
+      "check data consent",
+      "participant withdrawal"
+    ],
+    "R072": [
+      "ingest legacy research",
+      "fingerprint research files",
+      "build a source inventory"
+    ],
+    "R010": [
+      "align transcript",
+      "process multimodal evidence",
+      "extract transcript evidence"
+    ],
+    "R058": [
+      "verify quotes",
+      "audit claims",
+      "trace claims to evidence"
+    ],
+    "R059": [
+      "record process provenance",
+      "replay research run",
+      "trace transformations"
+    ],
+    "R001": [
+      "frame the decision",
+      "decision first",
+      "what research would change"
+    ],
+    "R006": [
+      "domain immersion",
+      "learn the domain",
+      "build a domain glossary"
+    ],
+    "R061": [
+      "search research archive",
+      "retrieve earlier studies",
+      "find historical research"
+    ],
+    "R069": [
+      "prepare a context package",
+      "assemble research context",
+      "handoff context"
+    ],
+    "R016": [
+      "investigate contradictions",
+      "find negative cases",
+      "challenge this finding"
+    ],
+    "R019": [
+      "cross study synthesis",
+      "synthesize multiple studies",
+      "compare findings across studies"
+    ],
+    "R020": [
+      "triangulate mixed methods",
+      "compare survey and interviews",
+      "integrate qualitative and quantitative"
+    ],
+    "R017": [
+      "cognitive task analysis",
+      "elicit expert decision cues",
+      "investigate expert judgment"
+    ],
+    "R028": [
+      "reconstruct actual work",
+      "map handoffs and workarounds",
+      "reconstruct the workflow"
+    ],
+    "R033": [
+      "map sociotechnical systems",
+      "map organizational feedback",
+      "map system dependencies"
+    ],
+    "R045": [
+      "discover ai opportunities",
+      "compare ai and rules",
+      "where should we use ai"
+    ],
+    "R046": [
+      "allocate human and ai responsibility",
+      "decide delegation boundaries",
+      "define human oversight"
+    ],
+    "R047": [
+      "design agentic workflow",
+      "plan agent exception recovery",
+      "design an agentic workflow"
+    ],
+    "R053": [
+      "evaluate an ai product",
+      "compare intelligent workflow outcomes",
+      "benchmark ai workflow"
+    ],
+    "R002": [
+      "design a research methodology",
+      "select research methods"
+    ],
+    "R003": [
+      "excavate assumptions",
+      "map hidden assumptions"
+    ],
+    "R004": [
+      "map organizational knowledge gaps",
+      "audit what we know"
+    ],
+    "R007": [
+      "systematic secondary research",
+      "design a literature search"
+    ],
+    "R013": [
+      "code qualitative evidence",
+      "apply a qualitative codebook"
+    ],
+    "R014": [
+      "reflexive thematic analysis",
+      "develop reflexive themes"
+    ],
+    "R015": [
+      "cross case analysis",
+      "compare qualitative cases",
+      "cross-case comparative analysis"
+    ],
+    "R018": [
+      "behavioral segmentation",
+      "build behavioral archetypes"
+    ],
+    "R030": [
+      "create a service blueprint",
+      "blueprint enterprise services"
+    ],
+    "R031": [
+      "design an ontology",
+      "design information architecture"
+    ],
+    "R034": [
+      "map the opportunity space",
+      "identify unmet opportunities"
+    ],
+    "R035": [
+      "design a strategic intervention",
+      "compare intervention mechanisms"
+    ],
+    "R038": [
+      "translate research into strategy",
+      "build a strategy decision brief"
+    ],
+    "R057": [
+      "build a research knowledge graph",
+      "trace research graph relationships"
+    ],
+    "R063": [
+      "red team the methodology",
+      "challenge research methodology"
+    ],
+    "R070": [
+      "orchestrate a research investigation",
+      "coordinate research skills"
+    ]
+  }
+}

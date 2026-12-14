@@ -1,0 +1,66 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "status": "review_required",
+    "decision_contract": {
+      "id": "northline-routing",
+      "choice": "Should Northline standardize exception handoffs?",
+      "owner": "operations lead",
+      "deadline": "2026-03-20",
+      "population": "dispatch, supervisors and warehouse",
+      "reference": "case-log.md",
+      "alternatives": [
+        "maintain current route",
+        "pilot receiver acknowledgment"
+      ],
+      "brief": "Reduce failed returns handoffs in the Northline simulated pilot.",
+      "unresolved_fields": []
+    },
+    "evidence_matrix": [
+      {
+        "id": "receipt",
+        "kind": "empirical",
+        "status": "open",
+        "alternative": "pilot receiver acknowledgment",
+        "sensitivity": "high",
+        "days": 4,
+        "observation": "A receiving clerk can confirm which actor accepted a held item after a timeout.",
+        "method": "Review time-matched queue and warehouse records and reconstruct with both roles.",
+        "decision_id": "northline-routing",
+        "next_action": "investigate_before_checkpoint"
+      },
+      {
+        "id": "authority",
+        "kind": "policy",
+        "status": "open",
+        "alternative": "pilot receiver acknowledgment",
+        "decision_id": "northline-routing",
+        "next_action": "refer_to_accountable_owner"
+      }
+    ],
+    "research_sequence": [
+      {
+        "uncertainty_id": "receipt",
+        "alternative": "pilot receiver acknowledgment",
+        "observation": "A receiving clerk can confirm which actor accepted a held item after a timeout.",
+        "method": "Review time-matched queue and warehouse records and reconstruct with both roles.",
+        "finish_by": "2026-03-14"
+      }
+    ],
+    "nonresearch_referrals": [
+      "authority"
+    ],
+    "research_options": {
+      "minimal": [
+        "receipt"
+      ],
+      "before_checkpoint": [
+        "receipt"
+      ],
+      "policy_or_ownership": [
+        "authority"
+      ]
+    },
+    "stop_when": "Review when remaining evidence could not change or constrain a viable option."
+  }
+}

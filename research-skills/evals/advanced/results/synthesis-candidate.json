@@ -1,0 +1,465 @@
+{
+  "snapshot": "0.2.0",
+  "count": 21,
+  "passed": 21,
+  "cases": [
+    {
+      "id": "R001-L1",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "status"
+          ],
+          "equals": "decision_context_incomplete",
+          "observed": "decision_context_incomplete",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R001-L2",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "research_sequence",
+            0,
+            "uncertainty_id"
+          ],
+          "equals": "timestamps",
+          "observed": "timestamps",
+          "passed": true
+        },
+        {
+          "path": [
+            "research_sequence",
+            1,
+            "finish_by"
+          ],
+          "equals": "2027-01-16",
+          "observed": "2027-01-16",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R001-L4",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "status"
+          ],
+          "equals": "decision_fixed",
+          "observed": "decision_fixed",
+          "passed": true
+        },
+        {
+          "path": [
+            "research_sequence"
+          ],
+          "equals": [],
+          "observed": [],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R006-L1",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "ambiguous_terms",
+            0,
+            "meanings"
+          ],
+          "equals": 2,
+          "observed": 2,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R006-L2",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "expert_questions",
+            0,
+            "source_id"
+          ],
+          "equals": "b",
+          "observed": "b",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R006-L4",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "basis"
+          ],
+          "equals": "desk_based",
+          "observed": "desk_based",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R016-L1",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "observed_exceptions"
+          ],
+          "equals": [
+            "case"
+          ],
+          "observed": [
+            "case"
+          ],
+          "passed": true
+        },
+        {
+          "path": [
+            "revision_required"
+          ],
+          "equals": true,
+          "observed": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R016-L2",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "challenge_matrix",
+            0,
+            "classification"
+          ],
+          "equals": "measurement_question",
+          "observed": "measurement_question",
+          "passed": true
+        },
+        {
+          "path": [
+            "revision_required"
+          ],
+          "equals": false,
+          "observed": false,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R016-L4",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "observed_exceptions"
+          ],
+          "equals": [
+            "c"
+          ],
+          "observed": [
+            "c"
+          ],
+          "passed": true
+        },
+        {
+          "path": [
+            "challenge_matrix",
+            0,
+            "classification"
+          ],
+          "equals": "supports_claim",
+          "observed": "supports_claim",
+          "passed": true
+        },
+        {
+          "path": [
+            "challenge_matrix",
+            1,
+            "classification"
+          ],
+          "equals": "outcome_indeterminate",
+          "observed": "outcome_indeterminate",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R019-L1",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "identified_origin_count"
+          ],
+          "equals": 1,
+          "observed": 1,
+          "passed": true
+        },
+        {
+          "path": [
+            "comparisons",
+            0,
+            "shared_origin"
+          ],
+          "equals": true,
+          "observed": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R019-L2",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "comparisons",
+            0,
+            "relation"
+          ],
+          "equals": "noncomparable_definition",
+          "observed": "noncomparable_definition",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R019-L4",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "comparisons",
+            0,
+            "relation"
+          ],
+          "equals": "noncomparable_evidence_layer",
+          "observed": "noncomparable_evidence_layer",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R020-L1",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "joint_display",
+            0,
+            "relation"
+          ],
+          "equals": "non_comparable",
+          "observed": "non_comparable",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R020-L2",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "joint_display",
+            0,
+            "shared_sample"
+          ],
+          "equals": true,
+          "observed": true,
+          "passed": true
+        },
+        {
+          "path": [
+            "joint_display",
+            0,
+            "relation"
+          ],
+          "equals": "complementarity",
+          "observed": "complementarity",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R020-L3",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "joint_display",
+            0,
+            "relation"
+          ],
+          "equals": "non_comparable",
+          "observed": "non_comparable",
+          "passed": true
+        },
+        {
+          "path": [
+            "joint_display",
+            0,
+            "comparison_differences"
+          ],
+          "equals": [
+            "instrument_definition"
+          ],
+          "observed": [
+            "instrument_definition"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R061-L1",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "hits",
+            0,
+            "evidence_status"
+          ],
+          "equals": "report_only",
+          "observed": "report_only",
+          "passed": true
+        },
+        {
+          "path": [
+            "hits",
+            0,
+            "participant_count"
+          ],
+          "equals": null,
+          "observed": null,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R061-L2",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "hits",
+            1,
+            "source_id"
+          ],
+          "equals": "c",
+          "observed": "c",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R061-L4",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "matching_authorized_versions"
+          ],
+          "equals": 1,
+          "observed": 1,
+          "passed": true
+        },
+        {
+          "path": [
+            "hits",
+            0,
+            "source_id"
+          ],
+          "equals": "open",
+          "observed": "open",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R069-L1",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "status"
+          ],
+          "equals": "ready",
+          "observed": "ready",
+          "passed": true
+        },
+        {
+          "path": [
+            "evidence_packets",
+            1,
+            "authority"
+          ],
+          "equals": "research_data",
+          "observed": "research_data",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R069-L2",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "status"
+          ],
+          "equals": "required_evidence_exceeds_budget",
+          "observed": "required_evidence_exceeds_budget",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "R069-L4",
+      "passed": true,
+      "checks": [
+        {
+          "path": [
+            "status"
+          ],
+          "equals": "ready",
+          "observed": "ready",
+          "passed": true
+        },
+        {
+          "path": [
+            "evidence_packets",
+            0,
+            "roles"
+          ],
+          "equals": [
+            "support",
+            "challenge"
+          ],
+          "observed": [
+            "support",
+            "challenge"
+          ],
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

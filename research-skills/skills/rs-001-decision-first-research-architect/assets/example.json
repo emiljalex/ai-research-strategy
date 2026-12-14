@@ -1,0 +1,40 @@
+{
+  "brief": "The fictional maintenance service will decide whether to keep central dispatch or delegate after-hours work.",
+  "decision": {
+    "id": "dispatch",
+    "choice": "Select after-hours dispatch ownership",
+    "owner": "Operations lead",
+    "deadline": "2026-08-06",
+    "population": "Overnight maintenance teams",
+    "reference": "brief §1",
+    "alternatives": [
+      "central",
+      "delegate"
+    ]
+  },
+  "start_date": "2026-08-01",
+  "uncertainties": [
+    {
+      "id": "coverage",
+      "status": "open",
+      "kind": "empirical",
+      "alternative": "central",
+      "observation": "Central queue misses the current contract call-back window in overflow shifts.",
+      "method": "Review overflow logs",
+      "days": 2,
+      "sensitivity": "high",
+      "reference": "brief §2"
+    },
+    {
+      "id": "training",
+      "status": "open",
+      "kind": "empirical",
+      "alternative": "delegate",
+      "observation": "Technicians cannot triage safety-critical exceptions without phone support.",
+      "method": "Review simulated escalations with shift leads",
+      "days": 3,
+      "sensitivity": "high",
+      "reference": "brief §3"
+    }
+  ]
+}

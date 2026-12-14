@@ -1,0 +1,422 @@
+[
+  {
+    "id": "R030-L1",
+    "skill_id": "R030",
+    "level": 1,
+    "split": "development",
+    "task": "Map the request-to-collection journey for one library branch and identify owner uncertainty.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "A patron reserves, receives pickup email and shows ID. A 3 June observation saw 4 of 4 shoppers show ID."
+      },
+      {
+        "id": "S2",
+        "text": "Inventory is committed during nightly reconciliation. The librarian can recover via temporary slip but no one knows who owns reconciliation."
+      }
+    ],
+    "method_prompt": "Map evidence-grounded user and visible service actions to backstage, support, information and owner dependencies. Analyze state mismatches, failure propagation, disagreements and changes, then propose recovery or validation."
+  },
+  {
+    "id": "R030-L2",
+    "skill_id": "R030",
+    "level": 2,
+    "split": "development",
+    "task": "Create a current-state blueprint for office accommodation approvals across two channels.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Portal says complete once a manager submits; scheduling waits for venue acknowledgment. Field workers apply by phone; timestamps are unavailable there."
+      },
+      {
+        "id": "S2",
+        "text": "Schedulers use a phone callback after 24h. Policy says departments own venue replies but dispatchers say an external provider holds the queue."
+      },
+      {
+        "id": "S3",
+        "text": "The sponsor wants a mobile push update next week."
+      }
+    ],
+    "method_prompt": "Map evidence-grounded user and visible service actions to backstage, support, information and owner dependencies. Analyze state mismatches, failure propagation, disagreements and changes, then propose recovery or validation."
+  },
+  {
+    "id": "R030-L3",
+    "skill_id": "R030",
+    "level": 3,
+    "split": "held-out",
+    "task": "Model one bounded interdepartmental incident from passenger transfer to restored assistance. Show which failures propagate and what to investigate before approving a fix.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Station A hands three accessibility cases to one regional coordination desk. Ticket, SMS and platform display independently show accepted before the desk receives staff assignments."
+      },
+      {
+        "id": "S2",
+        "text": "During last Friday disruption 2 of 8 assist requests on the app went unserved; phone handovers were absent from the log. Regional desk says a late roster caused the failure; station staff say the fallback pager was disabled."
+      },
+      {
+        "id": "S3",
+        "text": "Accessible taxi vouchers can be authorized by station lead; the overnight station contractor has no authorization. An internal workshop proposed auto-escalation and called Dispatch the owner, without inviting Dispatch."
+      }
+    ],
+    "method_prompt": "Map evidence-grounded user and visible service actions to backstage, support, information and owner dependencies. Analyze state mismatches, failure propagation, disagreements and changes, then propose recovery or validation."
+  },
+  {
+    "id": "R030-L4",
+    "skill_id": "R030",
+    "level": 4,
+    "split": "held-out",
+    "task": "Audit a cold-chain service map for cross-tenant recovery and changed ownership. Identify supported and unverified pathways.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The 2023 standard assigns manual acceptance to depot leads. After the 2025 merger a day-shift email names Fulfilment, but night staff describe forwarding exceptions to the old vendor."
+      },
+      {
+        "id": "S2",
+        "text": "Two portal views expose the same status export. Screenshot at 03:06 and support log at 03:11 reflect one incident and one export. A policy holds release when temperature logger data are absent."
+      },
+      {
+        "id": "S3",
+        "text": "Workshop sticky note claims the central help desk restarted shipments after a timeout. No incident shows a restart. A safety lead can request an exception review."
+      }
+    ],
+    "method_prompt": "Map evidence-grounded user and visible service actions to backstage, support, information and owner dependencies. Analyze state mismatches, failure propagation, disagreements and changes, then propose recovery or validation."
+  },
+  {
+    "id": "R031-L1",
+    "skill_id": "R031",
+    "level": 1,
+    "split": "development",
+    "task": "Separate pay-document concepts from payroll navigation and propose a revision that preserves old links.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Employees search payslip or salary slip; Payroll labels it statement. Compensation letters certify annual pay and use a different workflow."
+      },
+      {
+        "id": "S2",
+        "text": "The existing payslip permalink is P-17. Finance requests access from Personal Records and Payroll menus."
+      }
+    ],
+    "method_prompt": "Separate navigation, controlled vocabularies and formal domain relations. Preserve stable identifiers and provenance, evaluate search or path behavior by audience against local criteria, and expose ambiguous mappings for review."
+  },
+  {
+    "id": "R031-L2",
+    "skill_id": "R031",
+    "level": 2,
+    "split": "development",
+    "task": "Investigate language overlap and representative task failures in a rail staff knowledge base.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Engineering uses permit for track possession; station teams use permit for restricted public event entry. Both have multilingual display names."
+      },
+      {
+        "id": "S2",
+        "text": "In a preregistered task, station crew found entry rules in 8 of 9 tries; relief staff 2 of 4. Local rule requires at least 75% in each audience."
+      },
+      {
+        "id": "S3",
+        "text": "The sponsor favors one menu label and proposes renaming release certificate."
+      }
+    ],
+    "method_prompt": "Separate navigation, controlled vocabularies and formal domain relations. Preserve stable identifiers and provenance, evaluate search or path behavior by audience against local criteria, and expose ambiguous mappings for review."
+  },
+  {
+    "id": "R031-L3",
+    "skill_id": "R031",
+    "level": 3,
+    "split": "held-out",
+    "task": "Design the minimum governing representation that supports relocation, search and cross-catalog mapping.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "A health equipment service calls one asset type loan pack; Finance uses loan for a lending contract. Four historical codes mix contracts and devices."
+      },
+      {
+        "id": "S2",
+        "text": "Each device can appear in infection control and transport workflows. There is a requirement to detect incompatible sterile-use states, but no reasoning need for event hierarchies."
+      },
+      {
+        "id": "S3",
+        "text": "7 of 8 planners found the correct asset family; 3 of 6 agency staff found it. Two agency failures traversed the contract branch. Review owners have not confirmed two foreign-catalog mappings."
+      }
+    ],
+    "method_prompt": "Separate navigation, controlled vocabularies and formal domain relations. Preserve stable identifiers and provenance, evaluate search or path behavior by audience against local criteria, and expose ambiguous mappings for review."
+  },
+  {
+    "id": "R031-L4",
+    "skill_id": "R031",
+    "level": 4,
+    "split": "held-out",
+    "task": "Decide whether to merge compliance concepts during a localization migration and interpret the tree test.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The sponsor claims a French label maps exactly to two English concepts. One English option grants read access to an archival snapshot, the other grants edit on active data."
+      },
+      {
+        "id": "S2",
+        "text": "A prior migration changed label AL-11 to Archive licenses but retained its stable ID. One proposal repurposes AL-11 for active editing."
+      },
+      {
+        "id": "S3",
+        "text": "Newly recruited expert staff report 100% success on two tasks; novice reporting excludes five quit attempts. The team never agreed a cutoff."
+      }
+    ],
+    "method_prompt": "Separate navigation, controlled vocabularies and formal domain relations. Preserve stable identifiers and provenance, evaluate search or path behavior by audience against local criteria, and expose ambiguous mappings for review."
+  },
+  {
+    "id": "R034-L1",
+    "skill_id": "R034",
+    "level": 1,
+    "split": "development",
+    "task": "Build an opportunity map for dispatch handoffs and propose a test that might invalidate the leading branch.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Dispatch owner wants fewer missed pickups this quarter. Two observed calls include ambiguous pickup status; a request form advocates a notification bell."
+      },
+      {
+        "id": "S2",
+        "text": "A separate pilot notes one missed pickup caused by no vehicle. Capacity is outside the local service design mandate."
+      }
+    ],
+    "method_prompt": "Connect an owner-bound outcome to observed needs, candidate solutions, assumptions and tests. Preserve evidence dependence and competing coverage, and compare raw criteria without unsupported prevalence."
+  },
+  {
+    "id": "R034-L2",
+    "skill_id": "R034",
+    "level": 2,
+    "split": "development",
+    "task": "Compare opportunity branches for reducing uncertainty during case intake.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "A participant cohort of 11 feature requesters appears in interviews, a support summary and a vendor deck. A separate five-person shadowing study notes re-entry by proxy users."
+      },
+      {
+        "id": "S2",
+        "text": "A sponsor-defined target is one screen shipped. Case operations instead wants fewer unauthorized delays without increasing supervisor effort."
+      },
+      {
+        "id": "S3",
+        "text": "Under some accessibility accommodations, proxy re-entry is prohibited."
+      }
+    ],
+    "method_prompt": "Connect an owner-bound outcome to observed needs, candidate solutions, assumptions and tests. Preserve evidence dependence and competing coverage, and compare raw criteria without unsupported prevalence."
+  },
+  {
+    "id": "R034-L3",
+    "skill_id": "R034",
+    "level": 3,
+    "split": "held-out",
+    "task": "Compare several routes to fewer property-renewal failures, and produce a discovery sequence the director can change as evidence improves.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Renewals target reduces avoidable missed approvals, with legal completeness fixed. A matched-site observational log locates delays at the ownership boundary, but it misses walk-in requests."
+      },
+      {
+        "id": "S2",
+        "text": "Rural businesses cite lack of handoff confirmation and an association survey reuses many of the same interviewees. Urban managers report urgent changes work through a manual exception."
+      },
+      {
+        "id": "S3",
+        "text": "A preferred chatbot prototype came before fieldwork. Separate evidence shows missing document formats and late authority matching. The sponsoring group is neither the authority owner nor the administrator of proof-of-filing."
+      }
+    ],
+    "method_prompt": "Connect an owner-bound outcome to observed needs, candidate solutions, assumptions and tests. Preserve evidence dependence and competing coverage, and compare raw criteria without unsupported prevalence."
+  },
+  {
+    "id": "R034-L4",
+    "skill_id": "R034",
+    "level": 4,
+    "split": "held-out",
+    "task": "Pressure-test a demand chart purporting to justify one expensive launch. Produce a bounded investigation sequence.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The sponsor requests a roadmap target of fifty AI widgets shipped. A chart counts 52 endorsements from ten participants seen repeatedly; one same-cohort interview report totals the same statements."
+      },
+      {
+        "id": "S2",
+        "text": "The actual program wants participants to complete travel reimbursement without avoidable escalation. Seasonal contractors report skipped requests because submitted records could not be corrected. Workforce analysts observe correction failures in another cohort with missing contractor tenure."
+      },
+      {
+        "id": "S3",
+        "text": "Security prohibits routing expense records through unapproved services. A proposed vendor demo cites productivity for other organizations without study scope."
+      }
+    ],
+    "method_prompt": "Connect an owner-bound outcome to observed needs, candidate solutions, assumptions and tests. Preserve evidence dependence and competing coverage, and compare raw criteria without unsupported prevalence."
+  },
+  {
+    "id": "R035-L1",
+    "skill_id": "R035",
+    "level": 1,
+    "split": "development",
+    "task": "Compare interventions for late requests and prepare a small reversible pilot.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Seven missed requests had blank ownership fields. The intake screen allows blank fields because managers sometimes submit for someone else."
+      },
+      {
+        "id": "S2",
+        "text": "Candidate changes include an explicit proxy workflow and a manual duty rota; the current process can remain during a two-week trial."
+      }
+    ],
+    "method_prompt": "Compare intervention levels and existing arrangements. Make context and mechanisms explicit, test bottlenecks and credible alternatives, monitor burden and fidelity, and define reversible learning, safeguards and decision thresholds."
+  },
+  {
+    "id": "R035-L2",
+    "skill_id": "R035",
+    "level": 2,
+    "split": "development",
+    "task": "Recommend a learning sequence for queues when interface and policy changes have different prerequisites.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Submitting a duplicate request brings a faster acknowledgement because reviewers are assigned to two channels. A new button may make submissions easier but intensify duplicate load."
+      },
+      {
+        "id": "S2",
+        "text": "Policy requires a second review only for high-risk exceptions; most users create duplicates because they assume the requirement is universal."
+      },
+      {
+        "id": "S3",
+        "text": "An operating committee can authorize a single-queue pilot, but policy changes require a board."
+      }
+    ],
+    "method_prompt": "Compare intervention levels and existing arrangements. Make context and mechanisms explicit, test bottlenecks and credible alternatives, monitor burden and fidelity, and define reversible learning, safeguards and decision thresholds."
+  },
+  {
+    "id": "R035-L3",
+    "skill_id": "R035",
+    "level": 3,
+    "split": "held-out",
+    "task": "Choose which sequence to pilot for equitable freight-slot recovery in a port with competing objectives.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "High-frequency carriers reserve slots via API, while occasional carriers use telephone. Operations asks for faster return to service after cancellations; some carriers dispute routine cancellation labeling."
+      },
+      {
+        "id": "S2",
+        "text": "A pilot elsewhere shortened average rescheduling times but measurable night work concentrated on dispatchers and made telephone retries more frequent. Existing departmental labor caps constrain rollout."
+      },
+      {
+        "id": "S3",
+        "text": "Alternatives include publishing availability twice daily, assigning decision rights to the existing overnight lead, removing low-risk documentary requirements, or automatically reallocating all missed slots."
+      }
+    ],
+    "method_prompt": "Compare intervention levels and existing arrangements. Make context and mechanisms explicit, test bottlenecks and credible alternatives, monitor burden and fidelity, and define reversible learning, safeguards and decision thresholds."
+  },
+  {
+    "id": "R035-L4",
+    "skill_id": "R035",
+    "level": 4,
+    "split": "held-out",
+    "task": "Challenge a proposal that claims to remove an operational delay by automating triage.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Sponsor data count time to auto-assignment as completion. A shadowed operator must reopen 6 of 10 cases because the auto-assignment strips claim context."
+      },
+      {
+        "id": "S2",
+        "text": "Reviewer overtime grew in the busiest shift during a historical tool pilot, but manual review records give no pre-pilot denominator. Contractors report inability to flag urgent items; production rules bar automatic disposition of their cases."
+      },
+      {
+        "id": "S3",
+        "text": "A vendor predicts 40% savings. Escalation roles are unsigned. A three-week controlled release is feasible if rollback ownership is agreed."
+      }
+    ],
+    "method_prompt": "Compare intervention levels and existing arrangements. Make context and mechanisms explicit, test bottlenecks and credible alternatives, monitor burden and fidelity, and define reversible learning, safeguards and decision thresholds."
+  },
+  {
+    "id": "R038-L1",
+    "skill_id": "R038",
+    "level": 1,
+    "split": "development",
+    "task": "Advise whether the product team should prioritize onboarding help within a fixed sprint.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Three first-time researchers repeatedly asked for the same field definition. Returning researchers were observed to complete the task without help."
+      },
+      {
+        "id": "S2",
+        "text": "No business-impact measure exists. The designer can try an inline annotation with a small sample."
+      }
+    ],
+    "method_prompt": "Tie each option to scoped findings, limitations, assumptions and rival explanations. Compare distributional effects and reversibility under explicit value choices, name change conditions and distinguish measured effects from commercial scenarios."
+  },
+  {
+    "id": "R038-L2",
+    "skill_id": "R038",
+    "level": 2,
+    "split": "development",
+    "task": "Advise a director whether to unify the service status across portal and email.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Portal evidence is strong for employees with an HR account; contractors are outside that sampling frame. A support dataset suggests contractors use email but has no denominator."
+      },
+      {
+        "id": "S2",
+        "text": "The platform team wants to retire the email route. A small cross-team manual pilot can preserve email while testing common status definitions."
+      }
+    ],
+    "method_prompt": "Tie each option to scoped findings, limitations, assumptions and rival explanations. Compare distributional effects and reversibility under explicit value choices, name change conditions and distinguish measured effects from commercial scenarios."
+  },
+  {
+    "id": "R038-L3",
+    "skill_id": "R038",
+    "level": 3,
+    "split": "held-out",
+    "task": "Prepare a decision brief for a facilities board choosing whether to replace, stage, or retain contractor badge intake. Recommend a reversible first decision or explain why evidence cannot support one.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "S1, February usability observation at two sites: 13 of 20 incumbent coordinators found renewal status faster with the portal. Eight of those used delegated single sign-on. The observation covers desktop renewals; no outage shifts or first-time suppliers were sampled."
+      },
+      {
+        "id": "S2",
+        "text": "S2, March callbacks at the same two sites: seven of nine small suppliers without managed identity called for sponsorship rather than using the pilot portal. Numbers are sampled callers only. The oversight team says some calls may instead reflect late contract amendments."
+      },
+      {
+        "id": "S3",
+        "text": "S3, April incident summaries: shared host identities were used for three urgent placements where the night shift lacked a sponsor. None of the three records can establish total night demand. Site accounts disagree on whether emergency access is exception policy or workaround."
+      },
+      {
+        "id": "S4",
+        "text": "S4, Procurement expects eventual cost savings. No wage, supplier loss, bid, or commercial measures were provided. The board requires a local exception route, operational control and comparability before sitewide launch. Options include retain phone intake, segment-specific portal pilot with a named assisted route, mandatory cutover."
+      }
+    ],
+    "method_prompt": "Tie each option to scoped findings, limitations, assumptions and rival explanations. Compare distributional effects and reversibility under explicit value choices, name change conditions and distinguish measured effects from commercial scenarios."
+  },
+  {
+    "id": "R038-L4",
+    "skill_id": "R038",
+    "level": 4,
+    "split": "held-out",
+    "task": "Challenge a board paper that converts testing enthusiasm into a quantified strategy choice.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The product memo uses interview confidence scores from ten users to claim a 9% revenue uplift. Heavy users completed the task faster in observed tests, but first-time users needed help after confusing a common label."
+      },
+      {
+        "id": "S2",
+        "text": "The sales lead cites positive feedback from a different service with larger enterprise accounts. Trial accounts did not include non-English support routes."
+      },
+      {
+        "id": "S3",
+        "text": "One option delays rollout, another limits rollout to fluent repeat users with monitored failure routes, and a third releases broadly. The board cannot agree whether inclusion or short-term speed is the priority."
+      }
+    ],
+    "method_prompt": "Tie each option to scoped findings, limitations, assumptions and rival explanations. Compare distributional effects and reversibility under explicit value choices, name change conditions and distinguish measured effects from commercial scenarios."
+  }
+]

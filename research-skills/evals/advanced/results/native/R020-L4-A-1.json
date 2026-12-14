@@ -1,0 +1,26 @@
+{
+  "answer": "**Retain the limited pilot.** Northreach has a signal that the assistant may speed up queue assignment. The evidence does not establish durable resolution or recoverable handoffs, both of which the compliance owner requires for rollout. [LOG] [AUDIT] [INT] [MEMO]\n\n| Joint display | Observations | Plausible accounts and limitations |\n|---|---|---|\n| Assignment within 15 minutes | Assisted cases did better within each lane: routine 18/20 = 90% vs. 64/80 = 80%, and exceptions 24/80 = 30% vs. 4/20 = 20%. Pooled, assisted cases did worse: 42/100 vs. 68/100. Exceptions made up 80% of assisted cases and 20% of comparison cases. At an illustrative 50/50 lane mix, the rates are 60% vs. 50%. [LOG] | Lane mix explains the reversal. The 10-point advantage at equal weights is descriptive. Coordinator opt-in leaves open whether the assistant, branch practices, or differences among cases within lanes produced it. [LOG] |\n| Validated resolution | QA found that 8 of 20 reviewed exception tickets reopened after a wrong handoff. Interviewees described faster assignment followed by requests for proof and a need for someone who could reverse bad assignments. [AUDIT] [INT] | The assistant could speed up assignment while shifting rework downstream. Wrong handoffs could also be common under either workflow. QA selected the tickets purposively and did not break them out by exposure, so 8/20 cannot estimate either arm’s reopen rate. [AUDIT] [INT] |\n| Branch differences | Six assisted coordinators from two busy branches were interviewed. A supervisor at a third, unsampled branch reported durable progress on easy cases. No branch-level outcome data are available. [INT] [MEMO] | A durable benefit on routine cases or under particular branch practices remains plausible. The supervisor’s report and interviews cannot establish how widely it applies. [INT] [MEMO] |\n\n**Decision and next measurement.** Have the dashboard owner track 15-minute assignment as a secondary outcome and the compliance owner set the rollout criteria before the next pilot round. Randomly assign eligible cases to assistant availability or usual workflow within participating branches and lanes. Analyze by assigned group and use the same downstream review in both arms. For every enrolled case, record 15-minute assignment, independently verified correct resolution at 48 hours, wrong-handoff reopens, and whether the receiving team could trace and reverse an incorrect handoff. Report arm differences with uncertainty by lane and branch, and combine them using the intended rollout mix. [LOG] [AUDIT] [MEMO]\n\nA gain at 15 minutes with no durable gain and more wrong-handoff reopens would support the downstream-rework account. A durable gain concentrated in routine cases or particular branches would support a narrower deployment. Advance to full rollout only if the durable outcome and handoff recoverability meet the compliance owner’s prespecified criteria across the intended rollout population. [AUDIT] [INT] [MEMO]",
+  "arm": "A",
+  "case_id": "R020-L4",
+  "case_sha256": "c5bb8e79e840863f176e843b1d17aa9aa4bd1a8bbe48979592a2c425d2dd59c7",
+  "completed": true,
+  "duration_seconds": 20.473,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 1929,
+  "prompt_sha256": "bd6d9b2445b9a451585812bd19a67882a9464f608f3dfe51e489e81de3a67ad5",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 4736,
+    "input_tokens": 21056,
+    "output_tokens": 851,
+    "reasoning_output_tokens": 200
+  },
+  "workspace_sha256": null
+}

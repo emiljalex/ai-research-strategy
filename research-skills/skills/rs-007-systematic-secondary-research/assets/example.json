@@ -1,0 +1,111 @@
+{
+  "purpose": "service-redesign",
+  "principal": "research",
+  "protocol": {
+    "question": "How does assisted intake affect completion?",
+    "decision": "Authorize a local trial",
+    "review_type": "rapid-scan",
+    "inclusion": [
+      "studies of assisted intake"
+    ],
+    "exclusion": [
+      "vendor prospectus"
+    ],
+    "planned_systems": [
+      "Local fixture index"
+    ],
+    "synthesis": "Map conditional findings without pooling"
+  },
+  "search_log": [
+    {
+      "system": "Local fixture index",
+      "query": "assisted intake",
+      "date": "2026-11-30",
+      "limits": [],
+      "complete": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "original",
+      "type": "empirical-study",
+      "origin_id": "T",
+      "reference": "Synthetic citation original",
+      "reference_verified": true,
+      "eligibility": "include",
+      "access": "full-text",
+      "locator": "Table 1",
+      "population": "frontline",
+      "method": "field comparison",
+      "policy": {
+        "purposes": [
+          "service-redesign"
+        ],
+        "principals": [
+          "research"
+        ]
+      },
+      "findings": [
+        {
+          "topic": "completion",
+          "text": "Improved in the accessible unit",
+          "stance": "supports"
+        }
+      ]
+    },
+    {
+      "id": "company-recap",
+      "type": "secondary-summary",
+      "origin_id": "T",
+      "reference": "Synthetic citation company-recap",
+      "reference_verified": true,
+      "eligibility": "include",
+      "access": "full-text",
+      "locator": "Table 1",
+      "population": "frontline",
+      "method": "field comparison",
+      "policy": {
+        "purposes": [
+          "service-redesign"
+        ],
+        "principals": [
+          "research"
+        ]
+      },
+      "findings": [
+        {
+          "topic": "completion",
+          "text": "Improved in the accessible unit",
+          "stance": "supports"
+        }
+      ]
+    },
+    {
+      "id": "press-recap",
+      "type": "secondary-summary",
+      "origin_id": "T",
+      "reference": "Synthetic citation press-recap",
+      "reference_verified": true,
+      "eligibility": "include",
+      "access": "full-text",
+      "locator": "Table 1",
+      "population": "frontline",
+      "method": "field comparison",
+      "policy": {
+        "purposes": [
+          "service-redesign"
+        ],
+        "principals": [
+          "research"
+        ]
+      },
+      "findings": [
+        {
+          "topic": "completion",
+          "text": "Improved in the accessible unit",
+          "stance": "supports"
+        }
+      ]
+    }
+  ]
+}

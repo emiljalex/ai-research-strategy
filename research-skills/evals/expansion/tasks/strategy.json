@@ -1,0 +1,402 @@
+[
+  {
+    "id": "R002-L1",
+    "skill_id": "R002",
+    "level": 1,
+    "split": "development",
+    "task": "Recommend a design to estimate the proportion of operators using their own tracking sheets in a normal week.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Eight day-shift volunteers all use a private spreadsheet. Their manager nominated volunteers after a call for spreadsheet users."
+      },
+      {
+        "id": "S2",
+        "text": "HR has a worker roster by shift. Temporary workers are in a separate staffing system. One week of tablet logs may capture only a subset of use."
+      }
+    ],
+    "method_prompt": "Define the denominator and measurement, separate exploratory discovery from estimation, and address coverage and nonresponse."
+  },
+  {
+    "id": "R002-L2",
+    "skill_id": "R002",
+    "level": 2,
+    "split": "development",
+    "task": "Design the smallest useful two-phase study for a support team that intends to measure lockout burden.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Exploratory workers differentiate total lockout, partial failure with offline work, and credential reset without losing work."
+      },
+      {
+        "id": "S2",
+        "text": "Leadership has a six-week deadline. A planned questionnaire asks whether the user had any lockout, without a time window or a definition."
+      }
+    ],
+    "method_prompt": "Connect qualitative constructs to instrument items, pretest understanding in affected groups, and define how to handle apparent disagreement across phases."
+  },
+  {
+    "id": "R002-L3",
+    "skill_id": "R002",
+    "level": 3,
+    "split": "held-out",
+    "task": "Design a defensible comparison for whether a dispatch assistant changes night-shift resolution time, and say what can be learned this quarter.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "North dispatch will alternate the tool by whole shift. Dispatchers support each other's queues during cross-shift handover. South will not permit live assignment and has experienced staff."
+      },
+      {
+        "id": "S2",
+        "text": "Loggers changed definitions: North records first response as completion, South requires delivery. Incomplete calls are excluded from both exports."
+      },
+      {
+        "id": "S3",
+        "text": "The approval permits evaluating workflow reliability within regions. Purchasing asks whether the tool cuts evening resolution time across both regions."
+      }
+    ],
+    "method_prompt": "Specify assignment and analysis units, a fit-for-purpose outcome and missingness plan, interference and comparator risks, and a narrower fallback."
+  },
+  {
+    "id": "R002-L4",
+    "skill_id": "R002",
+    "level": 4,
+    "split": "held-out",
+    "task": "A sponsor requests an immediate recommendation that a dashboard caused an uptake increase. Design the next step within current approvals.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Self-selection determined dashboard access: 40 managers asked to join. They received both new training and the dashboard."
+      },
+      {
+        "id": "S2",
+        "text": "A July roll-out deleted abandoned sessions from reporting and instituted incentives for dashboard activity. No control or pre-period raw file is available."
+      },
+      {
+        "id": "S3",
+        "text": "New participant recruitment and comparison with the employee roster are on hold. The decision is whether to expand irreversible access or authorize a bounded test."
+      }
+    ],
+    "method_prompt": "Define the comparison the causal question would require, identify measurement and selection threats, and propose feasible authorized learning."
+  },
+  {
+    "id": "R003-L1",
+    "skill_id": "R003",
+    "level": 1,
+    "split": "development",
+    "task": "Extract assumptions behind a conference-room booking change and propose one check.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Memo paragraph 2: 'Since staff want a chat option, replacing the floor map with chat will reduce double bookings.'"
+      },
+      {
+        "id": "S2",
+        "text": "Front desk suggests seeking availability by capacity and accessibility in parallel. No booking-journey observations or error tally are attached."
+      }
+    ],
+    "method_prompt": "Separate directly stated claims from reconstructed prerequisites, map them to the decision, and target the easiest potentially decisive check."
+  },
+  {
+    "id": "R003-L2",
+    "skill_id": "R003",
+    "level": 2,
+    "split": "development",
+    "task": "Sort mandatory language in a newsroom dashboard proposal before a budget gate.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Procurement rule P8 requires external distribution to be separately approved."
+      },
+      {
+        "id": "S2",
+        "text": "Sponsor comments, 'the dashboard must automate all external sends, everyone hates queue review.' Operations asks for two-person review on exceptions."
+      }
+    ],
+    "method_prompt": "Separate constraint, empirical proposition and value or authority dispute; route each to evidence or a decision owner."
+  },
+  {
+    "id": "R003-L3",
+    "skill_id": "R003",
+    "level": 3,
+    "split": "held-out",
+    "task": "Map strategic assumptions behind moving emergency translation to self-service, then identify the smallest decision-changing checks.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Budget slide 7 predicts labor savings; this derives from vendor note V5, whose six-person trial handled only common language pairs."
+      },
+      {
+        "id": "S2",
+        "text": "The deck also cites the finance briefing, which quotes V5. A union memo says saving interpreter time matters if workers can still invoke a specialist immediately."
+      },
+      {
+        "id": "S3",
+        "text": "Overnight logs count requests resolved by the booking interface, exclude requests transferred to local staff, and record no queue or rework time. Policy allows a shadow trial only."
+      }
+    ],
+    "method_prompt": "Trace shared origins, make the implicit reasoning inspectable, choose checks matched to premise type and quantify only what the evidence permits."
+  },
+  {
+    "id": "R003-L4",
+    "skill_id": "R003",
+    "level": 4,
+    "split": "held-out",
+    "task": "Challenge upstream assumptions in a portfolio plan without inventing stakeholder motives.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Roadmap page 4 says service teams already trust alerts and empowers automatic assignment from day one. Incident review page 2 says teams use an unlogged human escalation for ambiguous alerts."
+      },
+      {
+        "id": "S2",
+        "text": "Combined versions of the argument claim automation is required before logging can be trusted and trusted logging is a condition of automation. Risk committee says one locale must approve automatic assignment."
+      },
+      {
+        "id": "S3",
+        "text": "A training presentation repeats the roadmap as fact and adds that reassignment is effortless, with no labor sample."
+      }
+    ],
+    "method_prompt": "Retain source provenance, capture the circular dependency, separate alternative paths for validation, and prioritize authority and consequence."
+  },
+  {
+    "id": "R004-L1",
+    "skill_id": "R004",
+    "level": 1,
+    "split": "development",
+    "task": "Map what is known about returns support and propose the next lookup.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Study U1 has three summaries, D1, D2, and D3; U2 is a separate returns observation. Only these two investigations are in the accessible index."
+      },
+      {
+        "id": "S2",
+        "text": "The vendor training wiki could contain detailed returns evidence, but this team has no approved access."
+      }
+    ],
+    "method_prompt": "Separate report count from investigation count, record retrieval coverage, and leave unknown access areas unresolved."
+  },
+  {
+    "id": "R004-L2",
+    "skill_id": "R004",
+    "level": 2,
+    "split": "development",
+    "task": "Assess which archive evidence transfers to the new triage decision.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The role architecture changed in March 2024. A 2021 admin study details approval queues; a 2022 consented frontline study addresses vocabulary that remains in use."
+      },
+      {
+        "id": "S2",
+        "text": "A new frontline study has no data-collection date or method recorded. The question concerns current frontline workarounds, with a separate question on label recognition."
+      }
+    ],
+    "method_prompt": "Assess relevance by population, setting, date and known contextual change; identify evidence repairs before new fieldwork."
+  },
+  {
+    "id": "R004-L3",
+    "skill_id": "R004",
+    "level": 3,
+    "split": "held-out",
+    "task": "Build a decision-linked learning agenda for product leadership considering a shared workload queue.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Four memos on the rollout derive from interviews at one pilot site. A separate audit chapter says the backlog reduced on published days but overflow was relabeled and excluded."
+      },
+      {
+        "id": "S2",
+        "text": "Sites with outsourced support have newly split responsibilities. A questionnaire described 'all users' but the distribution list omitted subcontractors."
+      },
+      {
+        "id": "S3",
+        "text": "An inaccessible incident archive and a user-study export with missing dates may cover important exceptions. The approval permits metadata requests through local stewards."
+      }
+    ],
+    "method_prompt": "Separate search and study coverage, investigate apparently conflicting evidence before aggregating, and prioritize the smallest plausible gap repairs."
+  },
+  {
+    "id": "R004-L4",
+    "skill_id": "R004",
+    "level": 4,
+    "split": "held-out",
+    "task": "Assess a claim that no research exists for an at-risk product population before approving a repeat study.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "A business dashboard says 'no studies' after rejecting the terms 'relief shift' and 'backfill worker'. A source owner says older reports may call the same population 'pool workers'."
+      },
+      {
+        "id": "S2",
+        "text": "Search permissions exclude workforce planning and an unrelated local media archive. A valid prior study concerns seasonal pool workers only and recording was authorized for coaching only."
+      },
+      {
+        "id": "S3",
+        "text": "The steering group demands a same-day binary answer to fund a new study. Scope concerns all active relief shifts."
+      }
+    ],
+    "method_prompt": "Distinguish retrieval, permission and coverage gaps; leave prohibited content out and give a bounded decision recommendation."
+  },
+  {
+    "id": "R007-L1",
+    "skill_id": "R007",
+    "level": 1,
+    "split": "development",
+    "task": "Prepare a bounded evidence scan report of assistant impacts on ticket quality.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Three independently branded articles quote the same X trial. An unrelated, actually inspected comparator study reports a different effect in a different setting."
+      },
+      {
+        "id": "S2",
+        "text": "One candidate DOI appears only in a generated bibliography and could not be matched to title or publisher. Search was confined to two official databases this morning."
+      }
+    ],
+    "method_prompt": "Link origins, verify passages, disclose search limits, and present scoped agreement or contradiction without vote-counting."
+  },
+  {
+    "id": "R007-L2",
+    "skill_id": "R007",
+    "level": 2,
+    "split": "development",
+    "task": "Update the review search for evidence about deskless sign-ins without silently changing protocol.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Original protocol covered retail and transit from 2021; a decisive mining study is out of scope. Full text for an older in-scope transit paper is unavailable."
+      },
+      {
+        "id": "S2",
+        "text": "A protocol participant proposes admitting mining studies because they appear favorable. The planned outcomes are reliability and time; one author calls adoption 'success'."
+      }
+    ],
+    "method_prompt": "Document a criteria revision and rescreen if warranted, mark inaccessible methods, and preserve outcome distinctions."
+  },
+  {
+    "id": "R007-L3",
+    "skill_id": "R007",
+    "level": 3,
+    "split": "held-out",
+    "task": "Brief a funding board on whether three jurisdictions replicated a shared service trial.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Ports A and B published separate working papers using one joint trial registry, one shared recruiting pool and overlapping data cutoffs. Port C published design guidance without outcome data."
+      },
+      {
+        "id": "S2",
+        "text": "The later A report excluded transfers and uses median time to first contact; an earlier A+B report measures resolution of all initiated cases."
+      },
+      {
+        "id": "S3",
+        "text": "An independent university study from inland depots measured abandonment as a negative outcome under a different staffing agreement. An open archive search lacked non-English systems."
+      }
+    ],
+    "method_prompt": "Count underlying studies, retain different outcomes and transfer contexts, and separate official standards or guidance from empirical outcomes."
+  },
+  {
+    "id": "R007-L4",
+    "skill_id": "R007",
+    "level": 4,
+    "split": "held-out",
+    "task": "Audit a product team's claim that a systematic review proves broad service gains.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The team changed inclusion from public evaluations to commercial whitepapers after finding a null public result, with no dated justification."
+      },
+      {
+        "id": "S2",
+        "text": "The only positive estimate comes from an abstract with unknown comparator and unpublished denominator. An indexed citation has a plausible identifier but resolves to an unrelated paper."
+      },
+      {
+        "id": "S3",
+        "text": "Two eligible measured reports share participants but analyze different time periods. Analysts searched one restricted engine and claim exhaustiveness."
+      }
+    ],
+    "method_prompt": "Review the protocol history, eligible and verified source passages, nonindependence and label justified by current coverage."
+  },
+  {
+    "id": "R063-L1",
+    "skill_id": "R063",
+    "level": 1,
+    "split": "development",
+    "task": "Review the methodological validity of demanding coder agreement before publishing this research memo.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The memo explicitly uses reflexive thematic analysis with a situated, interpretive aim."
+      },
+      {
+        "id": "S2",
+        "text": "An editor requests 90% agreement as a universal validity requirement; an internal reviewer wants provenance and process transparency for the three central themes."
+      }
+    ],
+    "method_prompt": "Review criteria within the actual methodology and distinguish critical evidence questions from unsuitable preference."
+  },
+  {
+    "id": "R063-L2",
+    "skill_id": "R063",
+    "level": 2,
+    "split": "development",
+    "task": "Review a recommendation to automate routing because high-use teams report faster completion.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Outcome and tool use were measured simultaneously across 12 teams. High-use teams are tenured and have different task mixes. Units and shift coverage are unclear."
+      },
+      {
+        "id": "S2",
+        "text": "An unattributed footer suggests removing nested numbers from the slide. Leadership seeks fleet-wide rollout, a hard-to-reverse option."
+      }
+    ],
+    "method_prompt": "Challenge causal attribution, propose evidence to separate plausible explanations, and match the repair to risk."
+  },
+  {
+    "id": "R063-L3",
+    "skill_id": "R063",
+    "level": 3,
+    "split": "held-out",
+    "task": "Produce a methodological review and rescue plan for an enterprise energy-response synthesis.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Sites 1 and 2 supplied event logs for days above a threshold. An AI memo says response time halved: before used all alerts; after excludes canceled alerts, repeated alerts and overflow events."
+      },
+      {
+        "id": "S2",
+        "text": "Contractors handle overflow and do not appear in the after interviews. An analyst memo links less overtime to faster response; the rota changed halfway through. The review agent received the same summary and no original timestamps."
+      },
+      {
+        "id": "S3",
+        "text": "A future audit can inspect a random batch of raw events from one site. An irreversible roll-out is scheduled in both sites."
+      }
+    ],
+    "method_prompt": "Tie each challenge to the claim and concrete evidence, distinguish denominator error from uncertain causal explanation, and connect checks to decisions."
+  },
+  {
+    "id": "R063-L4",
+    "skill_id": "R063",
+    "level": 4,
+    "split": "held-out",
+    "task": "Separate substantive objections from manufactured disagreement in a board memo on a qualitative service study.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Memo: six frontline shifts describe handover as negotiating permission, an interpretive design; a reviewer demands national prevalence, a kappa gate and different chart colors."
+      },
+      {
+        "id": "S2",
+        "text": "One interviewer asked, 'How did the replacement process slow you down?' The memo omits two workers who find the new process reduces work. Raw recordings for one shift are unavailable."
+      },
+      {
+        "id": "S3",
+        "text": "The board wants a nationwide rollout claim. The analyst who drafted the memo selected the extracts supplied for review."
+      }
+    ],
+    "method_prompt": "Match evaluation to stance, locate harmful omissions, seek rival interpretations, and state which claims survive."
+  }
+]

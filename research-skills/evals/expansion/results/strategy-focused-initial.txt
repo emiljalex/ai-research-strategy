@@ -1,0 +1,58 @@
+======================================================================
+ERROR: test_count_distinct_origins_without_asserting_replication (evals.test_wave5_strategy.SecondaryResearchTest.test_count_distinct_origins_without_asserting_replication)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_wave5_strategy.py", line 132, in test_count_distinct_origins_without_asserting_replication
+    self.assertEqual(result["empirical_origin_count"], 2)
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'empirical_origin_count'
+
+======================================================================
+FAIL: test_confirmed_error_must_be_an_evidence_led_finding (evals.test_wave5_strategy.MethodologicalChallengeTest.test_confirmed_error_must_be_an_evidence_led_finding)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_wave5_strategy.py", line 165, in test_confirmed_error_must_be_an_evidence_led_finding
+    self.assertEqual(outcome["challenge_ledger"][0]["status"], "criteria-mismatch")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'confirmed-error' != 'criteria-mismatch'
+- confirmed-error
++ criteria-mismatch
+
+
+======================================================================
+FAIL: test_declared_outcome_incompatibility_blocks_effect_and_independent_assignment (evals.test_wave5_strategy.ResearchDesignTest.test_declared_outcome_incompatibility_blocks_effect_and_independent_assignment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_wave5_strategy.py", line 45, in test_declared_outcome_incompatibility_blocks_effect_and_independent_assignment
+    self.assertIn("causal-effect", result["inference_contract"][0]["prohibited_claims"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'causal-effect' not found in []
+
+======================================================================
+FAIL: test_unavailable_observation_keeps_workflow_scope_bounded (evals.test_wave5_strategy.ResearchDesignTest.test_unavailable_observation_keeps_workflow_scope_bounded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_wave5_strategy.py", line 56, in test_unavailable_observation_keeps_workflow_scope_bounded
+    self.assertEqual(result["inference_contract"][0]["claim_scope"], "bounded-context-only")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'within-declared-design' != 'bounded-context-only'
+- within-declared-design
++ bounded-context-only
+
+
+======================================================================
+FAIL: test_systematic_label_requires_declared_screening_and_appraisal (evals.test_wave5_strategy.SecondaryResearchTest.test_systematic_label_requires_declared_screening_and_appraisal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_wave5_strategy.py", line 121, in test_systematic_label_requires_declared_screening_and_appraisal
+    self.assertEqual(result["review_protocol"]["reported_type"], "bounded-evidence-review")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'systematic-review' != 'bounded-evidence-review'
+- systematic-review
++ bounded-evidence-review
+
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.003s
+
+FAILED (failures=4, errors=1)

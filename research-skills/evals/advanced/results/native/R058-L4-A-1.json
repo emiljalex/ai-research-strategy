@@ -1,0 +1,26 @@
+{
+  "answer": "## Claim ledger\n\n| Audit area | What the evidence supports today | Corrective action |\n|---|---|---|\n| **Attribution and scope** | Six volunteer trainees who completed a scripted March walkthrough requested assistance on their first attempt. The exercise used build 4.2 and seeded training data. Active field dispatchers were ineligible. A request for help does not establish inability to assign a return. [S1, S2] | Replace the draft’s claim about active dispatchers with the observed trainee behavior and exercise conditions. |\n| **Calculation** | Six of 10 completers requested assistance (60%). Two additional trainees did not complete the exercise because the instructor ended their sessions for time. The source gives no assistance outcome for those two. [S2] | Report the count and denominator together and disclose the two noncompletions. |\n| **Evidence dependence** | Five documents reused the same March worksheet. The evidence register records no independent collection for those documents, directly contradicting the draft’s claim of five independent reports. [S1, S3] | Cite the March evidence once and identify the other documents as restatements. |\n| **Apparent contradiction** | April build 4.4 telemetry recorded 62 successful assignments across 70 eligible events from 18 active field dispatchers (88.6% of events). Events were not one per dispatcher, and telemetry did not capture assistance. The April result can neither confirm nor refute an unassisted completion rate. [S2, S4] | Cite April success at the event level. In the next study, record assistance and report both event-level and dispatcher-level results. |\n| **Alternative explanation** | The night-shift memo describes approval exceptions moving to phone calls when the supervisor roster was stale. One screenshot shows a permissions hold. The memo has no denominator, so it cannot establish prevalence or explain the March assistance requests. [S2, S5] | Track roster problems, permission holds, and phone escalations separately during field observation. |\n\n## Decision advice\n\n**Defer the proposed replacement next month.** The committee can cite the March trainee observation and the April event success rate with their respective limitations. The evidence does not establish the rate of unassisted assignment among active dispatchers or show that automation would improve outcomes. [S1–S5]\n\nBefore deciding, compare the current portal and automated assignment with active dispatchers on representative return tasks, including night-shift approval exceptions. Measure unassisted completion and how each option handles exceptions.",
+  "arm": "A",
+  "case_id": "R058-L4",
+  "case_sha256": "b382a948f2f17fd95b3fcfd5102e830e81e02f4c8570450443c9f5423fb24d7b",
+  "completed": true,
+  "duration_seconds": 16.154,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 1925,
+  "prompt_sha256": "7fd5cbf70ad6b4fcb561b23e1bb3b1812058fe0d1e64388b9efee748d3a1ccf7",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 21025,
+    "output_tokens": 640,
+    "reasoning_output_tokens": 118
+  },
+  "workspace_sha256": null
+}

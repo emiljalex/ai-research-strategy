@@ -1,0 +1,2773 @@
+{
+  "deliverable": "Preserve an assisted urgent route. Test clearer approval status separately from delegating authority. Use completion and repeat-contact measures for ordinary requests, and missed urgent access and contractor burden as safeguards. The examples contain fictional evidence and illustrative thresholds.",
+  "handoffs": [
+    "The site access example frames a gap between approval on screen and operational clearance.",
+    "Work reconstruction surfaces actors and disputed transitions before applying the service blueprint.",
+    "The ontology treats approval status and approval authority as separate concepts. Opportunity and intervention artifacts retain their original scope, evidence, alternatives and owner roles."
+  ],
+  "project": "B · Enterprise strategic UX",
+  "release": "0.3.0",
+  "stages": [
+    {
+      "input": {
+        "practices": [
+          {
+            "basis": "reported",
+            "locator": "scenario paragraph",
+            "source_id": "journal",
+            "source_version": "1",
+            "step": "The sponsor or authorized delegate confirms the substitution."
+          }
+        ],
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "question": "Who can grant a temporary badge and where is the state visible?",
+        "sources": [
+          {
+            "id": "journal",
+            "kind": "synthetic",
+            "origin_id": "journal",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "badge-work",
+            "text": "A contractor substitution can appear approved in the scheduling form while still lacking clearance from the site sponsor. A reviewer can request a scoped emergency approval for urgent access.",
+            "version": "1"
+          }
+        ]
+      },
+      "output": {
+        "ambiguous_terms": [],
+        "basis": "desk_based",
+        "claim_origins": [],
+        "expert_questions": [],
+        "glossary": {},
+        "practices": [
+          {
+            "basis": "reported",
+            "locator": "scenario paragraph",
+            "source_date": null,
+            "source_id": "journal",
+            "source_version": "1",
+            "step": "The sponsor or authorized delegate confirms the substitution."
+          }
+        ],
+        "question": "Who can grant a temporary badge and where is the state visible?",
+        "scope": null
+      },
+      "skill": "R006"
+    },
+    {
+      "input": {
+        "assumptions": [
+          {
+            "assertion": "direct",
+            "depends_on": [],
+            "id": "preference",
+            "locator": "scenario paragraph",
+            "source_id": "journal",
+            "statement": "Portal approval means permission to enter the site.",
+            "type": "preference"
+          },
+          {
+            "assertion": "inferred",
+            "depends_on": [
+              "preference"
+            ],
+            "id": "resolution",
+            "locator": "p. 4",
+            "source_id": "roadmap",
+            "statement": "Staff can resolve cases using self-service",
+            "type": "feasibility"
+          },
+          {
+            "assertion": "inferred",
+            "depends_on": [
+              "resolution"
+            ],
+            "id": "substitution",
+            "locator": "p. 4",
+            "source_id": "roadmap",
+            "statement": "Resolved cases substitute for assisted visits",
+            "type": "causal"
+          },
+          {
+            "assertion": "inferred",
+            "consequence": "high",
+            "depends_on": [
+              "substitution"
+            ],
+            "disconfirmation": "Routing logs show high repeat contact or shifted staff time",
+            "id": "cost",
+            "locator": "p. 4",
+            "source_id": "roadmap",
+            "statement": "Substitution lowers total support cost",
+            "type": "causal"
+          }
+        ],
+        "decision": "Move badge approvals into a self-service portal or preserve assisted routing."
+      },
+      "output": {
+        "assumption_dependencies": {
+          "cycle_members": [],
+          "links": [
+            {
+              "dependent": "resolution",
+              "prerequisite": "preference"
+            },
+            {
+              "dependent": "substitution",
+              "prerequisite": "resolution"
+            },
+            {
+              "dependent": "cost",
+              "prerequisite": "substitution"
+            }
+          ],
+          "shared_prerequisites": []
+        },
+        "assumption_register": [
+          {
+            "assertion": "direct",
+            "consequence": "unspecified",
+            "decision": "Move badge approvals into a self-service portal or preserve assisted routing.",
+            "disconfirmation": null,
+            "disposition": "stakeholder-position",
+            "evidence_ids": [],
+            "evidence_status": "unverified",
+            "id": "preference",
+            "known_origin_count": 0,
+            "known_origin_ids": [],
+            "locator": "scenario paragraph",
+            "owner": null,
+            "requires_reconstruction_review": false,
+            "reversibility": "unknown",
+            "sources": [
+              {
+                "assertion": "direct",
+                "evidence_status": "unverified",
+                "id": "preference",
+                "locator": "scenario paragraph",
+                "origin_id": null,
+                "source_id": "journal",
+                "statement": "Portal approval means permission to enter the site."
+              }
+            ],
+            "statement": "Portal approval means permission to enter the site.",
+            "type": "preference",
+            "uncertainty_rationale": null,
+            "unknown_origin_reports": 1
+          },
+          {
+            "assertion": "inferred",
+            "consequence": "unspecified",
+            "decision": "Move badge approvals into a self-service portal or preserve assisted routing.",
+            "disconfirmation": null,
+            "disposition": "proposition-for-review",
+            "evidence_ids": [],
+            "evidence_status": "unverified",
+            "id": "resolution",
+            "known_origin_count": 0,
+            "known_origin_ids": [],
+            "locator": "p. 4",
+            "owner": null,
+            "requires_reconstruction_review": true,
+            "reversibility": "unknown",
+            "sources": [
+              {
+                "assertion": "inferred",
+                "evidence_status": "unverified",
+                "id": "resolution",
+                "locator": "p. 4",
+                "origin_id": null,
+                "source_id": "roadmap",
+                "statement": "Staff can resolve cases using self-service"
+              }
+            ],
+            "statement": "Staff can resolve cases using self-service",
+            "type": "feasibility",
+            "uncertainty_rationale": null,
+            "unknown_origin_reports": 1
+          },
+          {
+            "assertion": "inferred",
+            "consequence": "unspecified",
+            "decision": "Move badge approvals into a self-service portal or preserve assisted routing.",
+            "disconfirmation": null,
+            "disposition": "proposition-for-review",
+            "evidence_ids": [],
+            "evidence_status": "unverified",
+            "id": "substitution",
+            "known_origin_count": 0,
+            "known_origin_ids": [],
+            "locator": "p. 4",
+            "owner": null,
+            "requires_reconstruction_review": true,
+            "reversibility": "unknown",
+            "sources": [
+              {
+                "assertion": "inferred",
+                "evidence_status": "unverified",
+                "id": "substitution",
+                "locator": "p. 4",
+                "origin_id": null,
+                "source_id": "roadmap",
+                "statement": "Resolved cases substitute for assisted visits"
+              }
+            ],
+            "statement": "Resolved cases substitute for assisted visits",
+            "type": "causal",
+            "uncertainty_rationale": null,
+            "unknown_origin_reports": 1
+          },
+          {
+            "assertion": "inferred",
+            "consequence": "high",
+            "decision": "Move badge approvals into a self-service portal or preserve assisted routing.",
+            "disconfirmation": "Routing logs show high repeat contact or shifted staff time",
+            "disposition": "proposition-for-review",
+            "evidence_ids": [],
+            "evidence_status": "unverified",
+            "id": "cost",
+            "known_origin_count": 0,
+            "known_origin_ids": [],
+            "locator": "p. 4",
+            "owner": null,
+            "requires_reconstruction_review": true,
+            "reversibility": "unknown",
+            "sources": [
+              {
+                "assertion": "inferred",
+                "evidence_status": "unverified",
+                "id": "cost",
+                "locator": "p. 4",
+                "origin_id": null,
+                "source_id": "roadmap",
+                "statement": "Substitution lowers total support cost"
+              }
+            ],
+            "statement": "Substitution lowers total support cost",
+            "type": "causal",
+            "uncertainty_rationale": null,
+            "unknown_origin_reports": 1
+          }
+        ],
+        "status": "review",
+        "validation_backlog": [
+          {
+            "assumption_id": "cost",
+            "decision_effect": null,
+            "dependent_assumptions": [],
+            "disconfirmation": "Routing logs show high repeat contact or shifted staff time",
+            "next_check": "test a discriminating comparison",
+            "owner": null,
+            "priority": "decision-critical",
+            "resource_needs": null
+          },
+          {
+            "assumption_id": "preference",
+            "decision_effect": null,
+            "dependent_assumptions": [
+              "resolution"
+            ],
+            "disconfirmation": null,
+            "next_check": "test observed choices across affected groups",
+            "owner": null,
+            "priority": "review",
+            "resource_needs": null
+          },
+          {
+            "assumption_id": "resolution",
+            "decision_effect": null,
+            "dependent_assumptions": [
+              "substitution"
+            ],
+            "disconfirmation": null,
+            "next_check": "run a reversible feasibility test",
+            "owner": null,
+            "priority": "review",
+            "resource_needs": null
+          },
+          {
+            "assumption_id": "substitution",
+            "decision_effect": null,
+            "dependent_assumptions": [
+              "cost"
+            ],
+            "disconfirmation": null,
+            "next_check": "test a discriminating comparison",
+            "owner": null,
+            "priority": "review",
+            "resource_needs": null
+          }
+        ]
+      },
+      "skill": "R003"
+    },
+    {
+      "input": {
+        "contested_transitions": [
+          {
+            "difference": "Badge substitution blocked automatic forwarding.",
+            "event_ids": [
+              "policy-auto",
+              "02-handoff"
+            ]
+          }
+        ],
+        "end": "Approval visible in the access queue",
+        "events": [
+          {
+            "action": "Automatically forward completed package",
+            "actor_role": "Intake",
+            "episode_id": "policy-va",
+            "event_id": "policy-auto",
+            "evidence_type": "prescribed",
+            "kind": "action",
+            "predecessor_ids": [],
+            "source_locator": "procedure-v2#5"
+          },
+          {
+            "action": "Reports failed auto-forward after a badge substitution",
+            "actor_role": "Vendor liaison",
+            "episode_id": "va-012",
+            "event_id": "01-request",
+            "evidence_type": "reported",
+            "kind": "action",
+            "predecessor_ids": [],
+            "source_locator": "interview#turn-24"
+          },
+          {
+            "action": "Manually copy unresolved row to shared spreadsheet",
+            "actor_role": "Access analyst",
+            "artifact": "Fictional vendor exception spreadsheet",
+            "episode_id": "va-012",
+            "event_id": "02-handoff",
+            "evidence_type": "observed",
+            "kind": "handoff",
+            "predecessor_ids": [
+              "01-request"
+            ],
+            "source_locator": "desk-observation#08:05",
+            "system": "Shared workspace",
+            "transition_locators": {
+              "01-request": "desk-observation#08:03-08:05"
+            }
+          }
+        ],
+        "expected_roles": [
+          "Vendor liaison",
+          "Access analyst",
+          "Service team"
+        ],
+        "start": "Substitution reported",
+        "work_outcome": "Confirm vendor access"
+      },
+      "output": {
+        "exception_matrix": [
+          {
+            "action": "Manually copy unresolved row to shared spreadsheet",
+            "actor_role": "Access analyst",
+            "artifact": "Fictional vendor exception spreadsheet",
+            "episode_id": "va-012",
+            "event_id": "02-handoff",
+            "evidence_type": "observed",
+            "kind": "handoff",
+            "predecessor_ids": [
+              "01-request"
+            ],
+            "source_locator": "desk-observation#08:05",
+            "system": "Shared workspace",
+            "transition_locators": {
+              "01-request": "desk-observation#08:03-08:05"
+            },
+            "unresolved_status": "provisional"
+          }
+        ],
+        "reconstruction_notes": [
+          "Gather the Service team perspective."
+        ],
+        "review_required": "Validate consequential branches with people sending and receiving work.",
+        "work_model": {
+          "contested_transitions": [
+            {
+              "difference": "Badge substitution blocked automatic forwarding.",
+              "event_ids": [
+                "policy-auto",
+                "02-handoff"
+              ]
+            }
+          ],
+          "coverage": "partial",
+          "end": "Approval visible in the access queue",
+          "events": [
+            {
+              "action": "Reports failed auto-forward after a badge substitution",
+              "actor_role": "Vendor liaison",
+              "episode_id": "va-012",
+              "event_id": "01-request",
+              "evidence_type": "reported",
+              "kind": "action",
+              "predecessor_ids": [],
+              "source_locator": "interview#turn-24",
+              "unresolved_status": "provisional"
+            },
+            {
+              "action": "Automatically forward completed package",
+              "actor_role": "Intake",
+              "episode_id": "policy-va",
+              "event_id": "policy-auto",
+              "evidence_type": "prescribed",
+              "kind": "action",
+              "predecessor_ids": [],
+              "source_locator": "procedure-v2#5",
+              "unresolved_status": "provisional"
+            },
+            {
+              "action": "Manually copy unresolved row to shared spreadsheet",
+              "actor_role": "Access analyst",
+              "artifact": "Fictional vendor exception spreadsheet",
+              "episode_id": "va-012",
+              "event_id": "02-handoff",
+              "evidence_type": "observed",
+              "kind": "handoff",
+              "predecessor_ids": [
+                "01-request"
+              ],
+              "source_locator": "desk-observation#08:05",
+              "system": "Shared workspace",
+              "transition_locators": {
+                "01-request": "desk-observation#08:03-08:05"
+              },
+              "unresolved_status": "provisional"
+            }
+          ],
+          "missing_roles": [
+            "Service team"
+          ],
+          "perspectives": [
+            "Access analyst",
+            "Vendor liaison"
+          ],
+          "start": "Substitution reported",
+          "work_outcome": "Confirm vendor access"
+        },
+        "workflow_edges": [
+          {
+            "episode_id": "va-012",
+            "evidence_type": "reported",
+            "from": "01-request",
+            "sequence_status": "located",
+            "source_locator": "desk-observation#08:03-08:05",
+            "timing_status": "timing_not_available",
+            "to": "02-handoff",
+            "transition_locator": "desk-observation#08:03-08:05"
+          }
+        ]
+      },
+      "skill": "R028"
+    },
+    {
+      "input": {
+        "dependencies": [
+          {
+            "action": "Shared request register publishes status",
+            "evidence_ids": [
+              "E2"
+            ],
+            "id": "register",
+            "lane": "information_exchange",
+            "owner_role": "Facilities",
+            "owner_status": "confirmed",
+            "status": "observed"
+          },
+          {
+            "action": "Sponsor validates the site and dates",
+            "evidence_ids": [
+              "E2"
+            ],
+            "handoff_condition": "sponsor verifies employer and dates",
+            "id": "verify",
+            "lane": "backstage",
+            "prerequisites": [
+              "register"
+            ],
+            "status": "reported"
+          },
+          {
+            "action": "Desk prints badge and activates it",
+            "evidence_ids": [
+              "E2"
+            ],
+            "id": "issue",
+            "lane": "support",
+            "prerequisites": [
+              "verify"
+            ],
+            "status": "reported"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "E1",
+            "kind": "observation",
+            "locator": "page 2",
+            "source_id": "journal",
+            "source_version": "1"
+          },
+          {
+            "id": "E2",
+            "kind": "observation",
+            "locator": "line 12",
+            "source_id": "handoff-log",
+            "source_version": "1"
+          },
+          {
+            "id": "E3",
+            "kind": "workshop_hypothesis",
+            "locator": "wall note 7",
+            "source_id": "workshop",
+            "source_version": "1"
+          }
+        ],
+        "failures": [
+          {
+            "dependency_id": "register",
+            "evidence_ids": [
+              "E2"
+            ],
+            "id": "F1",
+            "recovery": "Desk opens a manual review case",
+            "recovery_condition": "lead on duty",
+            "recovery_owner": "Desk lead",
+            "status": "observed",
+            "symptom": "Receipt status reaches user but verifier sees no request"
+          }
+        ],
+        "journey": {
+          "actor": "Contractor",
+          "boundary": "Sponsor request to temporary badge issued",
+          "outcome": "Badge issued",
+          "scenario": "Arrive onsite for a weekday maintenance visit"
+        },
+        "proposals": [
+          {
+            "agreements_needed": [
+              "Sponsor validates common status semantics"
+            ],
+            "change": "Expose verification state alongside receipt",
+            "dependency_ids": [
+              "verify"
+            ],
+            "id": "P1",
+            "owner_role": "Facilities",
+            "pilot_boundary": "weekday maintenance only",
+            "step_ids": [
+              "request"
+            ],
+            "success_measure": "status interpretation errors per attempt"
+          }
+        ],
+        "steps": [
+          {
+            "channel": "portal",
+            "dependency_ids": [
+              "register"
+            ],
+            "evidence_ids": [
+              "E1"
+            ],
+            "id": "request",
+            "operational_state": "pending verification",
+            "perceived_state": "accepted",
+            "user_action": "Request access",
+            "visible_action": "Status received"
+          },
+          {
+            "channel": "email",
+            "dependency_ids": [
+              "verify"
+            ],
+            "evidence_ids": [
+              "E1"
+            ],
+            "id": "confirm",
+            "user_action": "Check request",
+            "visible_action": "Sponsor approved"
+          },
+          {
+            "channel": "desk",
+            "dependency_ids": [
+              "issue"
+            ],
+            "evidence_ids": [
+              "E1"
+            ],
+            "id": "collect",
+            "user_action": "Show photo ID",
+            "visible_action": "Collect badge"
+          }
+        ]
+      },
+      "output": {
+        "change_proposal": {
+          "changes": [
+            {
+              "agreements_needed": [
+                "Sponsor validates common status semantics"
+              ],
+              "change": "Expose verification state alongside receipt",
+              "dependency_ids": [
+                "verify"
+              ],
+              "id": "P1",
+              "owner_role": "Facilities",
+              "pilot_boundary": "weekday maintenance only",
+              "state": "proposed",
+              "step_ids": [
+                "request"
+              ],
+              "success_measure": "status interpretation errors per attempt"
+            }
+          ],
+          "review_questions": [
+            {
+              "dependency_id": "verify",
+              "question": "Who accepts this handoff and owns recovery in this scenario?"
+            },
+            {
+              "dependency_id": "issue",
+              "question": "Who accepts this handoff and owns recovery in this scenario?"
+            }
+          ],
+          "state": "proposed"
+        },
+        "dependency_register": [
+          {
+            "action": "Shared request register publishes status",
+            "affected_step_ids": [
+              "request",
+              "confirm",
+              "collect"
+            ],
+            "evidence_ids": [
+              "E2"
+            ],
+            "evidence_locators": [
+              {
+                "id": "E2",
+                "kind": "observation",
+                "locator": "line 12",
+                "source_id": "handoff-log",
+                "source_version": "1"
+              }
+            ],
+            "id": "register",
+            "lane": "information_exchange",
+            "owner_role": "Facilities",
+            "owner_status": "confirmed",
+            "ownership_gap": false,
+            "status": "observed"
+          },
+          {
+            "action": "Sponsor validates the site and dates",
+            "affected_step_ids": [
+              "confirm",
+              "collect"
+            ],
+            "evidence_ids": [
+              "E2"
+            ],
+            "evidence_locators": [
+              {
+                "id": "E2",
+                "kind": "observation",
+                "locator": "line 12",
+                "source_id": "handoff-log",
+                "source_version": "1"
+              }
+            ],
+            "handoff_condition": "sponsor verifies employer and dates",
+            "id": "verify",
+            "lane": "backstage",
+            "owner_role": null,
+            "owner_status": "unassigned",
+            "ownership_gap": true,
+            "prerequisites": [
+              "register"
+            ],
+            "status": "reported"
+          },
+          {
+            "action": "Desk prints badge and activates it",
+            "affected_step_ids": [
+              "collect"
+            ],
+            "evidence_ids": [
+              "E2"
+            ],
+            "evidence_locators": [
+              {
+                "id": "E2",
+                "kind": "observation",
+                "locator": "line 12",
+                "source_id": "handoff-log",
+                "source_version": "1"
+              }
+            ],
+            "id": "issue",
+            "lane": "support",
+            "owner_role": null,
+            "owner_status": "unassigned",
+            "ownership_gap": true,
+            "prerequisites": [
+              "verify"
+            ],
+            "status": "reported"
+          }
+        ],
+        "editable_diagram": {
+          "edges": [
+            {
+              "from": [
+                "dependency",
+                "register"
+              ],
+              "to": [
+                "dependency",
+                "verify"
+              ]
+            },
+            {
+              "from": [
+                "dependency",
+                "verify"
+              ],
+              "to": [
+                "dependency",
+                "issue"
+              ]
+            },
+            {
+              "from": [
+                "dependency",
+                "register"
+              ],
+              "to": [
+                "step",
+                "request"
+              ]
+            },
+            {
+              "from": [
+                "dependency",
+                "verify"
+              ],
+              "to": [
+                "step",
+                "confirm"
+              ]
+            },
+            {
+              "from": [
+                "dependency",
+                "issue"
+              ],
+              "to": [
+                "step",
+                "collect"
+              ]
+            }
+          ],
+          "nodes": [
+            {
+              "id": "register",
+              "kind": "dependency",
+              "label": "Shared request register publishes status",
+              "lane": "information_exchange"
+            },
+            {
+              "id": "verify",
+              "kind": "dependency",
+              "label": "Sponsor validates the site and dates",
+              "lane": "backstage"
+            },
+            {
+              "id": "issue",
+              "kind": "dependency",
+              "label": "Desk prints badge and activates it",
+              "lane": "support"
+            },
+            {
+              "id": "request",
+              "kind": "step",
+              "label": "Status received",
+              "lane": "visible"
+            },
+            {
+              "id": "confirm",
+              "kind": "step",
+              "label": "Sponsor approved",
+              "lane": "visible"
+            },
+            {
+              "id": "collect",
+              "kind": "step",
+              "label": "Collect badge",
+              "lane": "visible"
+            }
+          ]
+        },
+        "exports": {
+          "dependency_register.csv": "id,lane,action,prerequisites,handoff_condition,owner_role,owner_status,constraints,affected_step_ids\nregister,information_exchange,Shared request register publishes status,,,Facilities,confirmed,,\"[\"\"request\"\", \"\"confirm\"\", \"\"collect\"\"]\"\nverify,backstage,Sponsor validates the site and dates,\"[\"\"register\"\"]\",sponsor verifies employer and dates,,unassigned,,\"[\"\"confirm\"\", \"\"collect\"\"]\"\nissue,support,Desk prints badge and activates it,\"[\"\"verify\"\"]\",,,unassigned,,\"[\"\"collect\"\"]\"\n",
+          "service_blueprint.mmd": "flowchart LR\n subgraph lane_information_exchange[\"Information Exchange\"]\n  n0[\"Shared request register publishes status\"]\n end\n subgraph lane_backstage[\"Backstage\"]\n  n1[\"Sponsor validates the site and dates\"]\n end\n subgraph lane_support[\"Support\"]\n  n2[\"Desk prints badge and activates it\"]\n end\n subgraph lane_visible[\"Visible\"]\n  n3[\"Status received\"]\n  n4[\"Sponsor approved\"]\n  n5[\"Collect badge\"]\n end\n n0 --> n1\n n1 --> n2\n n0 --> n3\n n1 --> n4\n n2 --> n5\n"
+        },
+        "service_blueprint": {
+          "dependencies": [
+            {
+              "action": "Shared request register publishes status",
+              "affected_step_ids": [
+                "request",
+                "confirm",
+                "collect"
+              ],
+              "evidence_ids": [
+                "E2"
+              ],
+              "evidence_locators": [
+                {
+                  "id": "E2",
+                  "kind": "observation",
+                  "locator": "line 12",
+                  "source_id": "handoff-log",
+                  "source_version": "1"
+                }
+              ],
+              "id": "register",
+              "lane": "information_exchange",
+              "owner_role": "Facilities",
+              "owner_status": "confirmed",
+              "ownership_gap": false,
+              "status": "observed"
+            },
+            {
+              "action": "Sponsor validates the site and dates",
+              "affected_step_ids": [
+                "confirm",
+                "collect"
+              ],
+              "evidence_ids": [
+                "E2"
+              ],
+              "evidence_locators": [
+                {
+                  "id": "E2",
+                  "kind": "observation",
+                  "locator": "line 12",
+                  "source_id": "handoff-log",
+                  "source_version": "1"
+                }
+              ],
+              "handoff_condition": "sponsor verifies employer and dates",
+              "id": "verify",
+              "lane": "backstage",
+              "owner_role": null,
+              "owner_status": "unassigned",
+              "ownership_gap": true,
+              "prerequisites": [
+                "register"
+              ],
+              "status": "reported"
+            },
+            {
+              "action": "Desk prints badge and activates it",
+              "affected_step_ids": [
+                "collect"
+              ],
+              "evidence_ids": [
+                "E2"
+              ],
+              "evidence_locators": [
+                {
+                  "id": "E2",
+                  "kind": "observation",
+                  "locator": "line 12",
+                  "source_id": "handoff-log",
+                  "source_version": "1"
+                }
+              ],
+              "id": "issue",
+              "lane": "support",
+              "owner_role": null,
+              "owner_status": "unassigned",
+              "ownership_gap": true,
+              "prerequisites": [
+                "verify"
+              ],
+              "status": "reported"
+            }
+          ],
+          "failures": [
+            {
+              "dependency_id": "register",
+              "evidence_ids": [
+                "E2"
+              ],
+              "evidence_locators": [
+                {
+                  "id": "E2",
+                  "kind": "observation",
+                  "locator": "line 12",
+                  "source_id": "handoff-log",
+                  "source_version": "1"
+                }
+              ],
+              "id": "F1",
+              "path_status": "candidate_propagation",
+              "propagation_paths": {
+                "collect": [
+                  "register",
+                  "verify",
+                  "issue"
+                ],
+                "confirm": [
+                  "register",
+                  "verify"
+                ],
+                "request": [
+                  "register"
+                ]
+              },
+              "recovery": "Desk opens a manual review case",
+              "recovery_condition": "lead on duty",
+              "recovery_owner": "Desk lead",
+              "recovery_status": "proposed_or_reported",
+              "status": "observed",
+              "symptom": "Receipt status reaches user but verifier sees no request"
+            }
+          ],
+          "journey": {
+            "actor": "Contractor",
+            "boundary": "Sponsor request to temporary badge issued",
+            "outcome": "Badge issued",
+            "scenario": "Arrive onsite for a weekday maintenance visit"
+          },
+          "state": "current",
+          "steps": [
+            {
+              "channel": "portal",
+              "dependency_ids": [
+                "register"
+              ],
+              "evidence_ids": [
+                "E1"
+              ],
+              "evidence_locators": [
+                {
+                  "id": "E1",
+                  "kind": "observation",
+                  "locator": "page 2",
+                  "source_id": "journal",
+                  "source_version": "1"
+                }
+              ],
+              "evidence_status": "evidence_linked",
+              "id": "request",
+              "operational_state": "pending verification",
+              "perceived_state": "accepted",
+              "state_mismatch_to_verify": true,
+              "user_action": "Request access",
+              "visible_action": "Status received"
+            },
+            {
+              "channel": "email",
+              "dependency_ids": [
+                "verify"
+              ],
+              "evidence_ids": [
+                "E1"
+              ],
+              "evidence_locators": [
+                {
+                  "id": "E1",
+                  "kind": "observation",
+                  "locator": "page 2",
+                  "source_id": "journal",
+                  "source_version": "1"
+                }
+              ],
+              "evidence_status": "evidence_linked",
+              "id": "confirm",
+              "state_mismatch_to_verify": false,
+              "user_action": "Check request",
+              "visible_action": "Sponsor approved"
+            },
+            {
+              "channel": "desk",
+              "dependency_ids": [
+                "issue"
+              ],
+              "evidence_ids": [
+                "E1"
+              ],
+              "evidence_locators": [
+                {
+                  "id": "E1",
+                  "kind": "observation",
+                  "locator": "page 2",
+                  "source_id": "journal",
+                  "source_version": "1"
+                }
+              ],
+              "evidence_status": "evidence_linked",
+              "id": "collect",
+              "state_mismatch_to_verify": false,
+              "user_action": "Show photo ID",
+              "visible_action": "Collect badge"
+            }
+          ]
+        }
+      },
+      "skill": "R030"
+    },
+    {
+      "input": {
+        "concepts": [
+          {
+            "alternative_labels": [
+              "Factory"
+            ],
+            "definition": "A site producing materials",
+            "entity_type": "site",
+            "evidence_ids": [
+              "E1"
+            ],
+            "id": "plant",
+            "language": "en",
+            "lifecycle_status": "active",
+            "owner": "Records steward",
+            "preferred_label": "Plant"
+          },
+          {
+            "alternative_labels": [
+              "Flora"
+            ],
+            "definition": "A living plant used in the biosurvey",
+            "entity_type": "organism",
+            "evidence_ids": [
+              "E1"
+            ],
+            "id": "species",
+            "language": "en",
+            "lifecycle_status": "active",
+            "owner": "Records steward",
+            "preferred_label": "Plant"
+          },
+          {
+            "alternative_labels": [],
+            "definition": "Finance reporting domain",
+            "entity_type": "category",
+            "evidence_ids": [
+              "E1"
+            ],
+            "id": "asset",
+            "language": "en",
+            "lifecycle_status": "active",
+            "owner": "Records steward",
+            "preferred_label": "Asset"
+          },
+          {
+            "alternative_labels": [],
+            "definition": "Operations location domain",
+            "entity_type": "category",
+            "evidence_ids": [
+              "E1"
+            ],
+            "id": "workplace",
+            "language": "en",
+            "lifecycle_status": "active",
+            "owner": "Records steward",
+            "preferred_label": "Workplace"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "E1",
+            "kind": "observation",
+            "locator": "Q17",
+            "source_id": "observed queries",
+            "source_version": "1"
+          }
+        ],
+        "findability": [
+          {
+            "audience": "Operators",
+            "id": "A0",
+            "participant_id": "anon0",
+            "path": [
+              "Worksites",
+              "Plant"
+            ],
+            "result": "success",
+            "task_id": "find-site"
+          },
+          {
+            "audience": "Operators",
+            "id": "A1",
+            "participant_id": "anon1",
+            "path": [
+              "Worksites",
+              "Plant"
+            ],
+            "result": "success",
+            "task_id": "find-site"
+          },
+          {
+            "audience": "Finance",
+            "id": "A2",
+            "participant_id": "anon2",
+            "path": [
+              "Assets",
+              "Plant sites"
+            ],
+            "result": "success",
+            "task_id": "find-site"
+          },
+          {
+            "audience": "Finance",
+            "id": "A3",
+            "participant_id": "anon3",
+            "path": [
+              "Flora"
+            ],
+            "result": "abandoned",
+            "task_id": "find-site"
+          }
+        ],
+        "findability_criteria": [
+          {
+            "agreement_ref": "research-plan#criteria",
+            "audience": "Operators",
+            "id": "C1",
+            "min_attempts": 2,
+            "min_rate": 0.75,
+            "task_id": "find-site"
+          },
+          {
+            "agreement_ref": "research-plan#criteria",
+            "audience": "Finance",
+            "id": "C2",
+            "min_attempts": 2,
+            "min_rate": 0.75,
+            "task_id": "find-site"
+          }
+        ],
+        "migrations": [
+          {
+            "change": "rename",
+            "concept_id": "plant",
+            "id": "M1",
+            "old_label": "Factory",
+            "old_ref": "historical-factory"
+          }
+        ],
+        "navigation": [
+          {
+            "audience": "Finance",
+            "concept_ids": [
+              "plant"
+            ],
+            "id": "N1",
+            "path": [
+              "Assets",
+              "Plant sites"
+            ]
+          },
+          {
+            "audience": "Operators",
+            "concept_ids": [
+              "plant"
+            ],
+            "id": "N2",
+            "path": [
+              "Worksites",
+              "Plant"
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "from": "plant",
+            "id": "B1",
+            "relation": "broader",
+            "to": "asset"
+          },
+          {
+            "from": "plant",
+            "id": "B2",
+            "relation": "broader",
+            "to": "workplace"
+          },
+          {
+            "evidence_ids": [
+              "E1"
+            ],
+            "from": "plant",
+            "id": "Q1",
+            "relation": "exact_match",
+            "to": "species"
+          }
+        ]
+      },
+      "output": {
+        "concept_catalog": [
+          {
+            "alternative_labels": [
+              "Factory"
+            ],
+            "definition": "A site producing materials",
+            "entity_type": "site",
+            "evidence_ids": [
+              "E1"
+            ],
+            "evidence_locators": [
+              {
+                "id": "E1",
+                "kind": "observation",
+                "locator": "Q17",
+                "source_id": "observed queries",
+                "source_version": "1"
+              }
+            ],
+            "id": "plant",
+            "language": "en",
+            "lifecycle_status": "active",
+            "owner": "Records steward",
+            "preferred_label": "Plant",
+            "stable_link": "concept:plant"
+          },
+          {
+            "alternative_labels": [
+              "Flora"
+            ],
+            "definition": "A living plant used in the biosurvey",
+            "entity_type": "organism",
+            "evidence_ids": [
+              "E1"
+            ],
+            "evidence_locators": [
+              {
+                "id": "E1",
+                "kind": "observation",
+                "locator": "Q17",
+                "source_id": "observed queries",
+                "source_version": "1"
+              }
+            ],
+            "id": "species",
+            "language": "en",
+            "lifecycle_status": "active",
+            "owner": "Records steward",
+            "preferred_label": "Plant",
+            "stable_link": "concept:species"
+          },
+          {
+            "alternative_labels": [],
+            "definition": "Finance reporting domain",
+            "entity_type": "category",
+            "evidence_ids": [
+              "E1"
+            ],
+            "evidence_locators": [
+              {
+                "id": "E1",
+                "kind": "observation",
+                "locator": "Q17",
+                "source_id": "observed queries",
+                "source_version": "1"
+              }
+            ],
+            "id": "asset",
+            "language": "en",
+            "lifecycle_status": "active",
+            "owner": "Records steward",
+            "preferred_label": "Asset",
+            "stable_link": "concept:asset"
+          },
+          {
+            "alternative_labels": [],
+            "definition": "Operations location domain",
+            "entity_type": "category",
+            "evidence_ids": [
+              "E1"
+            ],
+            "evidence_locators": [
+              {
+                "id": "E1",
+                "kind": "observation",
+                "locator": "Q17",
+                "source_id": "observed queries",
+                "source_version": "1"
+              }
+            ],
+            "id": "workplace",
+            "language": "en",
+            "lifecycle_status": "active",
+            "owner": "Records steward",
+            "preferred_label": "Workplace",
+            "stable_link": "concept:workplace"
+          }
+        ],
+        "exports": {
+          "concept_catalog.csv": "id,preferred_label,alternative_labels,definition,scope_note,entity_type,language,owner,lifecycle_status,evidence_ids,stable_link\nplant,Plant,\"[\"\"Factory\"\"]\",A site producing materials,,site,en,Records steward,active,\"[\"\"E1\"\"]\",concept:plant\nspecies,Plant,\"[\"\"Flora\"\"]\",A living plant used in the biosurvey,,organism,en,Records steward,active,\"[\"\"E1\"\"]\",concept:species\nasset,Asset,[],Finance reporting domain,,category,en,Records steward,active,\"[\"\"E1\"\"]\",concept:asset\nworkplace,Workplace,[],Operations location domain,,category,en,Records steward,active,\"[\"\"E1\"\"]\",concept:workplace\n"
+        },
+        "historical_resolution": {
+          "asset": "asset",
+          "historical-factory": "plant",
+          "plant": "plant",
+          "species": "species",
+          "workplace": "workplace"
+        },
+        "migration_register": [
+          {
+            "change": "rename",
+            "concept_id": "plant",
+            "id": "M1",
+            "old_label": "Factory",
+            "old_ref": "historical-factory"
+          }
+        ],
+        "navigation_proposal": [
+          {
+            "audience": "Finance",
+            "concept_ids": [
+              "plant"
+            ],
+            "id": "N1",
+            "path": [
+              "Assets",
+              "Plant sites"
+            ]
+          },
+          {
+            "audience": "Operators",
+            "concept_ids": [
+              "plant"
+            ],
+            "id": "N2",
+            "path": [
+              "Worksites",
+              "Plant"
+            ]
+          }
+        ],
+        "relationship_table": [
+          {
+            "from": "plant",
+            "id": "B1",
+            "relation": "broader",
+            "status": "asserted",
+            "to": "asset"
+          },
+          {
+            "from": "plant",
+            "id": "B2",
+            "relation": "broader",
+            "status": "asserted",
+            "to": "workplace"
+          },
+          {
+            "evidence_ids": [
+              "E1"
+            ],
+            "from": "plant",
+            "id": "Q1",
+            "relation": "exact_match",
+            "status": "owner_review_required",
+            "to": "species"
+          }
+        ],
+        "validation_report": {
+          "by_audience_task": [
+            {
+              "attempts": 2,
+              "audience": "Finance",
+              "failed_paths": [
+                {
+                  "count": 1,
+                  "path": [
+                    "Flora"
+                  ],
+                  "result": "abandoned"
+                }
+              ],
+              "local_criteria": {
+                "agreement_ref": "research-plan#criteria",
+                "audience": "Finance",
+                "id": "C2",
+                "min_attempts": 2,
+                "min_rate": 0.75,
+                "task_id": "find-site"
+              },
+              "rate": 0.5,
+              "status": "below_local_criteria",
+              "successes": 1,
+              "task_id": "find-site"
+            },
+            {
+              "attempts": 2,
+              "audience": "Operators",
+              "failed_paths": [],
+              "local_criteria": {
+                "agreement_ref": "research-plan#criteria",
+                "audience": "Operators",
+                "id": "C1",
+                "min_attempts": 2,
+                "min_rate": 0.75,
+                "task_id": "find-site"
+              },
+              "rate": 1.0,
+              "status": "meets_local_criteria",
+              "successes": 2,
+              "task_id": "find-site"
+            }
+          ],
+          "governance_status": "owner_review_required",
+          "label_collisions": [
+            {
+              "concept_ids": [
+                "plant",
+                "species"
+              ],
+              "label": "plant",
+              "language": "en"
+            }
+          ],
+          "recommended_representation": "concept_scheme",
+          "relationships_for_owner_review": [
+            "Q1"
+          ],
+          "status": "provisional_or_below_criteria",
+          "unowned_concepts": []
+        }
+      },
+      "skill": "R031"
+    },
+    {
+      "input": {
+        "assumptions": [
+          {
+            "id": "AS1",
+            "kind": "feasibility",
+            "owner": "Operations",
+            "statement": "Verification events arrive in time"
+          },
+          {
+            "id": "AS2",
+            "kind": "adoption",
+            "owner": "Support",
+            "statement": "Contractors can contact a desk during working hours"
+          }
+        ],
+        "evidence": [
+          {
+            "cohort_id": "cohort-a",
+            "id": "E1",
+            "locator": "p5",
+            "participant_ids": [
+              "P1",
+              "P2"
+            ],
+            "source_id": "weekday interviews",
+            "source_version": "1"
+          },
+          {
+            "cohort_id": "cohort-b",
+            "id": "E2",
+            "locator": "slide 9",
+            "participant_ids": [
+              "P2",
+              "P3"
+            ],
+            "source_id": "summary deck",
+            "source_version": "1"
+          },
+          {
+            "cohort_id": "cohort-c",
+            "id": "E3",
+            "locator": "p2",
+            "participant_ids": [
+              "P3",
+              "P4"
+            ],
+            "source_id": "follow-up",
+            "source_version": "1"
+          },
+          {
+            "cohort_id": "cohort-d",
+            "id": "E4",
+            "locator": "p5",
+            "participant_ids": [
+              "P8"
+            ],
+            "source_id": "night observations",
+            "source_version": "1"
+          },
+          {
+            "id": "E5",
+            "kind": "feature_request",
+            "locator": "entry 6",
+            "source_id": "feature backlog",
+            "source_version": "1"
+          },
+          {
+            "cohort_id": "cohort-e",
+            "id": "E6",
+            "locator": "row 10",
+            "source_id": "support calls",
+            "source_version": "1"
+          }
+        ],
+        "opportunities": [
+          {
+            "actor": "Contractor",
+            "confidence_rationale": "Overlapping interview accounts plus separate night observations",
+            "consequence": "lost preparation time",
+            "context": "Daytime visit planning",
+            "counterevidence_ids": [
+              "E6"
+            ],
+            "coverage": "two workplace settings",
+            "evidence_ids": [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            "id": "N1",
+            "need_statement": "Know if a sponsor has accepted my visit",
+            "outcome_hypothesis": "Clear sponsor status reduces unnecessary calls if source status is current",
+            "tractability": "depends on timely sponsor status"
+          },
+          {
+            "actor": "Desk agent",
+            "context": "overnight",
+            "evidence_ids": [
+              "E4"
+            ],
+            "id": "N2",
+            "need_statement": "Find a status owner for urgent visits",
+            "outcome_hypothesis": "Known escalation path reduces missed visits"
+          },
+          {
+            "actor": "Site sponsor",
+            "context": "site change",
+            "evidence_ids": [
+              "E6"
+            ],
+            "id": "N3",
+            "need_statement": "Correct the location after submitting",
+            "outcome_hypothesis": "Correction prevents arrival at the wrong gate"
+          }
+        ],
+        "outcome": {
+          "id": "O1",
+          "kind": "user",
+          "owner": "Facilities director",
+          "statement": "Contractors can tell whether they have site access"
+        },
+        "selected_opportunity_ids": [
+          "N1"
+        ],
+        "solutions": [
+          {
+            "assumption_ids": [
+              "AS1"
+            ],
+            "evidence_ids": [
+              "E5"
+            ],
+            "id": "S1",
+            "idea": "Add shared status table",
+            "opportunity_ids": [
+              "N1"
+            ]
+          },
+          {
+            "assumption_ids": [
+              "AS2"
+            ],
+            "evidence_ids": [
+              "E5"
+            ],
+            "id": "S2",
+            "idea": "Publish guided callback script",
+            "opportunity_ids": [
+              "N1"
+            ]
+          },
+          {
+            "assumption_ids": [
+              "AS2"
+            ],
+            "evidence_ids": [
+              "E5"
+            ],
+            "id": "S3",
+            "idea": "Build a status bot",
+            "opportunity_ids": [
+              "N1"
+            ]
+          },
+          {
+            "assumption_ids": [
+              "AS1"
+            ],
+            "evidence_ids": [
+              "E5"
+            ],
+            "id": "S4",
+            "idea": "Send a daily digest",
+            "opportunity_ids": [
+              "N1"
+            ]
+          },
+          {
+            "assumption_ids": [
+              "AS1"
+            ],
+            "evidence_ids": [
+              "E5"
+            ],
+            "id": "S5",
+            "idea": "Add a portal bell",
+            "opportunity_ids": [
+              "N1"
+            ]
+          }
+        ],
+        "tests": [
+          {
+            "assumption_ids": [
+              "AS1"
+            ],
+            "disconfirming_result": "status lag breaches callback interval",
+            "expected_learning": "whether current data can support the status table",
+            "id": "T1",
+            "method": "Compare status event delay to logs"
+          },
+          {
+            "assumption_ids": [
+              "AS2"
+            ],
+            "disconfirming_result": "desk unavailable in target hours",
+            "expected_learning": "which access pattern could sustain callback",
+            "id": "T2",
+            "method": "Shadow sponsored and unsponsored calls"
+          }
+        ]
+      },
+      "output": {
+        "exports": {
+          "opportunity_catalog.csv": "id,actor,need_statement,context,evidence_ids,counterevidence_ids,coverage,confidence_rationale,outcome_id,dependency_ids,unresolved_questions\nN1,Contractor,Know if a sponsor has accepted my visit,Daytime visit planning,\"[\"\"E1\"\", \"\"E2\"\", \"\"E3\"\", \"\"E4\"\"]\",\"[\"\"E6\"\"]\",two workplace settings,Overlapping interview accounts plus separate night observations,O1,,\nN2,Desk agent,Find a status owner for urgent visits,overnight,\"[\"\"E4\"\"]\",,,,O1,,\nN3,Site sponsor,Correct the location after submitting,site change,\"[\"\"E6\"\"]\",,,,O1,,\n"
+        },
+        "opportunity_catalog": [
+          {
+            "actor": "Contractor",
+            "claim_status": "contested",
+            "confidence_rationale": "Overlapping interview accounts plus separate night observations",
+            "consequence": "lost preparation time",
+            "context": "Daytime visit planning",
+            "counterevidence_ids": [
+              "E6"
+            ],
+            "coverage": "two workplace settings",
+            "evidence_ids": [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            "id": "N1",
+            "independence_established": false,
+            "known_dependence_groups": [
+              {
+                "cohort_ids": [
+                  "cohort-a",
+                  "cohort-b",
+                  "cohort-c"
+                ],
+                "evidence_ids": [
+                  "E1",
+                  "E2",
+                  "E3"
+                ],
+                "source_ids": [
+                  "follow-up",
+                  "summary deck",
+                  "weekday interviews"
+                ],
+                "study_ids": []
+              },
+              {
+                "cohort_ids": [
+                  "cohort-d"
+                ],
+                "evidence_ids": [
+                  "E4"
+                ],
+                "source_ids": [
+                  "night observations"
+                ],
+                "study_ids": []
+              }
+            ],
+            "need_statement": "Know if a sponsor has accepted my visit",
+            "outcome_hypothesis": "Clear sponsor status reduces unnecessary calls if source status is current",
+            "outcome_id": "O1",
+            "outcome_link_status": "hypothesis",
+            "review_flags": [],
+            "source_links": [
+              {
+                "id": "E1",
+                "locator": "p5",
+                "source_id": "weekday interviews",
+                "source_version": "1"
+              },
+              {
+                "id": "E2",
+                "locator": "slide 9",
+                "source_id": "summary deck",
+                "source_version": "1"
+              },
+              {
+                "id": "E3",
+                "locator": "p2",
+                "source_id": "follow-up",
+                "source_version": "1"
+              },
+              {
+                "id": "E4",
+                "locator": "p5",
+                "source_id": "night observations",
+                "source_version": "1"
+              },
+              {
+                "id": "E6",
+                "locator": "row 10",
+                "source_id": "support calls",
+                "source_version": "1"
+              }
+            ],
+            "tractability": "depends on timely sponsor status"
+          },
+          {
+            "actor": "Desk agent",
+            "claim_status": "evidence_linked",
+            "context": "overnight",
+            "evidence_ids": [
+              "E4"
+            ],
+            "id": "N2",
+            "independence_established": false,
+            "known_dependence_groups": [
+              {
+                "cohort_ids": [
+                  "cohort-d"
+                ],
+                "evidence_ids": [
+                  "E4"
+                ],
+                "source_ids": [
+                  "night observations"
+                ],
+                "study_ids": []
+              }
+            ],
+            "need_statement": "Find a status owner for urgent visits",
+            "outcome_hypothesis": "Known escalation path reduces missed visits",
+            "outcome_id": "O1",
+            "outcome_link_status": "hypothesis",
+            "review_flags": [],
+            "source_links": [
+              {
+                "id": "E4",
+                "locator": "p5",
+                "source_id": "night observations",
+                "source_version": "1"
+              }
+            ]
+          },
+          {
+            "actor": "Site sponsor",
+            "claim_status": "evidence_linked",
+            "context": "site change",
+            "evidence_ids": [
+              "E6"
+            ],
+            "id": "N3",
+            "independence_established": false,
+            "known_dependence_groups": [
+              {
+                "cohort_ids": [
+                  "cohort-e"
+                ],
+                "evidence_ids": [
+                  "E6"
+                ],
+                "source_ids": [
+                  "support calls"
+                ],
+                "study_ids": []
+              }
+            ],
+            "need_statement": "Correct the location after submitting",
+            "outcome_hypothesis": "Correction prevents arrival at the wrong gate",
+            "outcome_id": "O1",
+            "outcome_link_status": "hypothesis",
+            "review_flags": [],
+            "source_links": [
+              {
+                "id": "E6",
+                "locator": "row 10",
+                "source_id": "support calls",
+                "source_version": "1"
+              }
+            ]
+          }
+        ],
+        "opportunity_map": {
+          "assumptions": [
+            {
+              "id": "AS1",
+              "kind": "feasibility",
+              "owner": "Operations",
+              "statement": "Verification events arrive in time"
+            },
+            {
+              "id": "AS2",
+              "kind": "adoption",
+              "owner": "Support",
+              "statement": "Contractors can contact a desk during working hours"
+            }
+          ],
+          "opportunities": [
+            "N1",
+            "N2",
+            "N3"
+          ],
+          "outcome": {
+            "id": "O1",
+            "kind": "user",
+            "owner": "Facilities director",
+            "statement": "Contractors can tell whether they have site access"
+          },
+          "parent_relationships": {
+            "N1": [],
+            "N2": [],
+            "N3": []
+          },
+          "prerequisite_relationships": {
+            "N1": [],
+            "N2": [],
+            "N3": []
+          },
+          "solutions": [
+            {
+              "assumption_ids": [
+                "AS1"
+              ],
+              "evidence_ids": [
+                "E5"
+              ],
+              "id": "S1",
+              "idea": "Add shared status table",
+              "opportunity_ids": [
+                "N1"
+              ],
+              "status": "candidate",
+              "type": "solution"
+            },
+            {
+              "assumption_ids": [
+                "AS2"
+              ],
+              "evidence_ids": [
+                "E5"
+              ],
+              "id": "S2",
+              "idea": "Publish guided callback script",
+              "opportunity_ids": [
+                "N1"
+              ],
+              "status": "candidate",
+              "type": "solution"
+            },
+            {
+              "assumption_ids": [
+                "AS2"
+              ],
+              "evidence_ids": [
+                "E5"
+              ],
+              "id": "S3",
+              "idea": "Build a status bot",
+              "opportunity_ids": [
+                "N1"
+              ],
+              "status": "candidate",
+              "type": "solution"
+            },
+            {
+              "assumption_ids": [
+                "AS1"
+              ],
+              "evidence_ids": [
+                "E5"
+              ],
+              "id": "S4",
+              "idea": "Send a daily digest",
+              "opportunity_ids": [
+                "N1"
+              ],
+              "status": "candidate",
+              "type": "solution"
+            },
+            {
+              "assumption_ids": [
+                "AS1"
+              ],
+              "evidence_ids": [
+                "E5"
+              ],
+              "id": "S5",
+              "idea": "Add a portal bell",
+              "opportunity_ids": [
+                "N1"
+              ],
+              "status": "candidate",
+              "type": "solution"
+            }
+          ],
+          "tests": [
+            {
+              "assumption_ids": [
+                "AS1"
+              ],
+              "disconfirming_result": "status lag breaches callback interval",
+              "expected_learning": "whether current data can support the status table",
+              "id": "T1",
+              "method": "Compare status event delay to logs"
+            },
+            {
+              "assumption_ids": [
+                "AS2"
+              ],
+              "disconfirming_result": "desk unavailable in target hours",
+              "expected_learning": "which access pattern could sustain callback",
+              "id": "T2",
+              "method": "Shadow sponsored and unsponsored calls"
+            }
+          ]
+        },
+        "prioritization_memo": {
+          "basis": "researcher_comparison",
+          "comparison": [
+            {
+              "alternative_solution_ids": [
+                "S1",
+                "S2",
+                "S3",
+                "S4",
+                "S5"
+              ],
+              "assumption_ids": [
+                "AS1",
+                "AS2"
+              ],
+              "comparison_inputs": {
+                "claim_status": "contested",
+                "confidence_rationale": "Overlapping interview accounts plus separate night observations",
+                "consequence": "lost preparation time",
+                "coverage": "two workplace settings",
+                "reach_estimate": null,
+                "tractability": "depends on timely sponsor status"
+              },
+              "investigation_gaps": [],
+              "opportunity_id": "N1",
+              "selected_for_investigation": true,
+              "test_ids": [
+                "T1",
+                "T2"
+              ],
+              "untested_or_unowned_ids": []
+            },
+            {
+              "alternative_solution_ids": [],
+              "assumption_ids": [],
+              "comparison_inputs": {
+                "claim_status": "evidence_linked",
+                "confidence_rationale": null,
+                "consequence": null,
+                "coverage": null,
+                "reach_estimate": null,
+                "tractability": null
+              },
+              "investigation_gaps": [
+                "develop_alternatives"
+              ],
+              "opportunity_id": "N2",
+              "selected_for_investigation": false,
+              "test_ids": [],
+              "untested_or_unowned_ids": []
+            },
+            {
+              "alternative_solution_ids": [],
+              "assumption_ids": [],
+              "comparison_inputs": {
+                "claim_status": "evidence_linked",
+                "confidence_rationale": null,
+                "consequence": null,
+                "coverage": null,
+                "reach_estimate": null,
+                "tractability": null
+              },
+              "investigation_gaps": [
+                "develop_alternatives"
+              ],
+              "opportunity_id": "N3",
+              "selected_for_investigation": false,
+              "test_ids": [],
+              "untested_or_unowned_ids": []
+            }
+          ],
+          "prerequisite_order": [
+            "N1",
+            "N2",
+            "N3"
+          ],
+          "proposed_selection": [
+            "N1"
+          ]
+        }
+      },
+      "skill": "R034"
+    },
+    {
+      "input": {
+        "affected_groups": [
+          "Contractors",
+          "Reviewers"
+        ],
+        "evidence": [
+          {
+            "id": "E1",
+            "kind": "observation",
+            "locator": "episode 14",
+            "source_id": "desk observation",
+            "source_version": "1"
+          },
+          {
+            "id": "E2",
+            "kind": "quote",
+            "locator": "rule 5",
+            "source_id": "policy register",
+            "source_version": "1"
+          }
+        ],
+        "mechanisms": [
+          {
+            "alternative_explanation": "Calls actually address unrecorded amendments",
+            "context": "routine weekday requests",
+            "evidence_ids": [
+              "E1"
+            ],
+            "hypothesis": "Shared status removes avoidable status calls",
+            "id": "M1"
+          }
+        ],
+        "options": [
+          {
+            "change": "Display sponsor state",
+            "complexity": "low",
+            "effects": [
+              {
+                "direction": "benefit",
+                "effect": "Fewer status calls",
+                "group": "Contractors",
+                "id": "C1"
+              },
+              {
+                "direction": "burden",
+                "effect": "More reconciliation",
+                "group": "Reviewers",
+                "id": "C2",
+                "missing_evidence": "Review time including the night shift"
+              }
+            ],
+            "id": "I1",
+            "level": "interface",
+            "mechanism_ids": [
+              "M1"
+            ],
+            "owner_role": "Portal manager",
+            "prerequisites": [
+              {
+                "evidence_ids": [
+                  "E2"
+                ],
+                "id": "P1",
+                "owner_role": "Sponsor desk",
+                "requirement": "Read status publication from sponsor register",
+                "status": "confirmed"
+              }
+            ],
+            "reversibility": "reversible",
+            "target_groups": [
+              "Contractors"
+            ]
+          },
+          {
+            "change": "Remove low-risk approvals",
+            "complexity": "high",
+            "depends_on": [
+              "I1"
+            ],
+            "id": "I2",
+            "level": "policy",
+            "prerequisites": [
+              {
+                "id": "P2",
+                "requirement": "Confirm policy authority and cutoff",
+                "status": "unknown"
+              }
+            ],
+            "reversibility": "partially_reversible",
+            "target_groups": [
+              "Contractors",
+              "Reviewers"
+            ]
+          },
+          {
+            "change": "Keep the callback line",
+            "id": "I3",
+            "level": "unchanged",
+            "reversibility": "reversible",
+            "target_groups": [
+              "Contractors"
+            ]
+          }
+        ],
+        "outcome": {
+          "id": "O1",
+          "kind": "user",
+          "owner": "Facilities director",
+          "statement": "Contractors can tell whether they have site access"
+        },
+        "pilots": [
+          {
+            "comparison": "Matched morning shifts with existing callback",
+            "disconfirming_result": "No reduction in avoidable status calls at equal clearance rate",
+            "elapsed_window": "Four weeks",
+            "fidelity_check": "Check sampled stale state labels daily",
+            "id": "L1",
+            "measures": [
+              {
+                "group": "Contractors",
+                "id": "P",
+                "indicator": "Receipt to visible sponsor state delay",
+                "kind": "leading"
+              },
+              {
+                "group": "Contractors",
+                "id": "Q",
+                "indicator": "Avoidable calls per qualifying visit",
+                "kind": "outcome"
+              },
+              {
+                "group": "Reviewers",
+                "id": "R",
+                "indicator": "Median reconciliation minutes per shift",
+                "kind": "burden"
+              }
+            ],
+            "next_learning_step": "Instrument report and reconcile amended cases",
+            "option_id": "I1",
+            "review_point": "Weekly check and end of week four",
+            "rollback_owner": "Portal manager",
+            "safeguards": "Retain callback and current clearance rules",
+            "scope": "One weekday gate, standard visits only",
+            "stop_condition": "Suspend if any visit with denied approval displays accepted"
+          }
+        ],
+        "proposed_option_ids": [
+          "I1",
+          "I2"
+        ]
+      },
+      "output": {
+        "comparison_brief": {
+          "criteria_gaps": [],
+          "levels_considered": [
+            "interface",
+            "policy",
+            "unchanged"
+          ],
+          "proposed_option_ids": [
+            "I1",
+            "I2"
+          ],
+          "sequence": [
+            "I1",
+            "I3",
+            "I2"
+          ]
+        },
+        "exports": {
+          "intervention_options.csv": "id,change,level,target_groups,mechanism_ids,evidence_ids,assumptions,prerequisites,owner_role,cost_categories,effects,reversibility,expected_outcome,uncertainty\nI1,Display sponsor state,interface,\"[\"\"Contractors\"\"]\",\"[\"\"M1\"\"]\",,,\"[{\"\"evidence_ids\"\": [\"\"E2\"\"], \"\"id\"\": \"\"P1\"\", \"\"owner_role\"\": \"\"Sponsor desk\"\", \"\"requirement\"\": \"\"Read status publication from sponsor register\"\", \"\"status\"\": \"\"confirmed\"\"}]\",Portal manager,,\"[{\"\"direction\"\": \"\"benefit\"\", \"\"effect\"\": \"\"Fewer status calls\"\", \"\"group\"\": \"\"Contractors\"\", \"\"id\"\": \"\"C1\"\"}, {\"\"direction\"\": \"\"burden\"\", \"\"effect\"\": \"\"More reconciliation\"\", \"\"group\"\": \"\"Reviewers\"\", \"\"id\"\": \"\"C2\"\", \"\"missing_evidence\"\": \"\"Review time including the night shift\"\"}]\",reversible,,\nI2,Remove low-risk approvals,policy,\"[\"\"Contractors\"\", \"\"Reviewers\"\"]\",[],,,\"[{\"\"id\"\": \"\"P2\"\", \"\"requirement\"\": \"\"Confirm policy authority and cutoff\"\", \"\"status\"\": \"\"unknown\"\"}]\",,,[],partially_reversible,,\nI3,Keep the callback line,unchanged,\"[\"\"Contractors\"\"]\",[],,,,,,[],reversible,,\n"
+        },
+        "intervention_options": [
+          {
+            "blocked_by_option_ids": [],
+            "burden_evidence_gaps": [
+              {
+                "group": "Reviewers",
+                "question": "Review time including the night shift"
+              }
+            ],
+            "change": "Display sponsor state",
+            "complexity": "low",
+            "decision_gaps": [],
+            "effects": [
+              {
+                "direction": "benefit",
+                "effect": "Fewer status calls",
+                "group": "Contractors",
+                "id": "C1"
+              },
+              {
+                "direction": "burden",
+                "effect": "More reconciliation",
+                "group": "Reviewers",
+                "id": "C2",
+                "missing_evidence": "Review time including the night shift"
+              }
+            ],
+            "id": "I1",
+            "level": "interface",
+            "mechanism_ids": [
+              "M1"
+            ],
+            "owner_role": "Portal manager",
+            "possible_burden_shift": true,
+            "prerequisites": [
+              {
+                "evidence_ids": [
+                  "E2"
+                ],
+                "id": "P1",
+                "owner_role": "Sponsor desk",
+                "requirement": "Read status publication from sponsor register",
+                "status": "confirmed"
+              }
+            ],
+            "reversibility": "reversible",
+            "source_links": [],
+            "status": "candidate_for_pilot_review",
+            "target_groups": [
+              "Contractors"
+            ],
+            "unexamined_groups": [],
+            "unmet_prerequisite_ids": []
+          },
+          {
+            "blocked_by_option_ids": [],
+            "burden_evidence_gaps": [],
+            "change": "Remove low-risk approvals",
+            "complexity": "high",
+            "decision_gaps": [
+              "test_prerequisites_before_rollout",
+              "investigate_mechanism_in_context",
+              "confirm_operational_owner",
+              "review_unexamined_affected_groups",
+              "complete_feasible_pilot_protocol"
+            ],
+            "depends_on": [
+              "I1"
+            ],
+            "effects": [],
+            "id": "I2",
+            "level": "policy",
+            "mechanism_ids": [],
+            "possible_burden_shift": false,
+            "prerequisites": [
+              {
+                "id": "P2",
+                "requirement": "Confirm policy authority and cutoff",
+                "status": "unknown"
+              }
+            ],
+            "reversibility": "partially_reversible",
+            "source_links": [],
+            "status": "learning_only",
+            "target_groups": [
+              "Contractors",
+              "Reviewers"
+            ],
+            "unexamined_groups": [
+              "Contractors",
+              "Reviewers"
+            ],
+            "unmet_prerequisite_ids": [
+              "P2"
+            ]
+          },
+          {
+            "blocked_by_option_ids": [],
+            "burden_evidence_gaps": [],
+            "change": "Keep the callback line",
+            "complexity": "unknown",
+            "decision_gaps": [
+              "investigate_mechanism_in_context",
+              "confirm_operational_owner",
+              "review_unexamined_affected_groups",
+              "complete_feasible_pilot_protocol"
+            ],
+            "effects": [],
+            "id": "I3",
+            "level": "unchanged",
+            "mechanism_ids": [],
+            "possible_burden_shift": false,
+            "reversibility": "reversible",
+            "source_links": [],
+            "status": "learning_only",
+            "target_groups": [
+              "Contractors"
+            ],
+            "unexamined_groups": [
+              "Contractors",
+              "Reviewers"
+            ],
+            "unmet_prerequisite_ids": []
+          }
+        ],
+        "mechanisms": [
+          {
+            "alternative_explanation": "Calls actually address unrecorded amendments",
+            "context": "routine weekday requests",
+            "evidence_ids": [
+              "E1"
+            ],
+            "hypothesis": "Shared status removes avoidable status calls",
+            "id": "M1",
+            "source_links": [
+              {
+                "id": "E1",
+                "kind": "observation",
+                "locator": "episode 14",
+                "source_id": "desk observation",
+                "source_version": "1"
+              }
+            ],
+            "status": "candidate"
+          }
+        ],
+        "outcome": {
+          "id": "O1",
+          "kind": "user",
+          "owner": "Facilities director",
+          "statement": "Contractors can tell whether they have site access"
+        },
+        "pilot_protocols": [
+          {
+            "comparison": "Matched morning shifts with existing callback",
+            "disconfirming_result": "No reduction in avoidable status calls at equal clearance rate",
+            "elapsed_window": "Four weeks",
+            "fidelity_check": "Check sampled stale state labels daily",
+            "id": "L1",
+            "measures": [
+              {
+                "group": "Contractors",
+                "id": "P",
+                "indicator": "Receipt to visible sponsor state delay",
+                "kind": "leading"
+              },
+              {
+                "group": "Contractors",
+                "id": "Q",
+                "indicator": "Avoidable calls per qualifying visit",
+                "kind": "outcome"
+              },
+              {
+                "group": "Reviewers",
+                "id": "R",
+                "indicator": "Median reconciliation minutes per shift",
+                "kind": "burden"
+              }
+            ],
+            "next_learning_step": "Instrument report and reconcile amended cases",
+            "open_requirements": [],
+            "option_id": "I1",
+            "review_point": "Weekly check and end of week four",
+            "rollback_owner": "Portal manager",
+            "safeguards": "Retain callback and current clearance rules",
+            "scope": "One weekday gate, standard visits only",
+            "status": "protocol_for_review",
+            "stop_condition": "Suspend if any visit with denied approval displays accepted"
+          }
+        ]
+      },
+      "skill": "R035"
+    },
+    {
+      "input": {
+        "arguments": [
+          {
+            "alternative_explanation": "Incumbents recognized labels from training",
+            "commercial_metric": {
+              "basis": "observed",
+              "evidence_ids": [
+                "E1"
+              ],
+              "name": "revenue",
+              "scope": "renewals by participating incumbents",
+              "unit": "percent",
+              "value": 9
+            },
+            "connecting_assumption": "Familiar logins will persist after launch",
+            "direction": "improves",
+            "expected_outcome": "A 9% revenue improvement",
+            "finding_id": "F1",
+            "id": "A1",
+            "implication": "Reduced navigation effort",
+            "option_id": "O1",
+            "uncertainty": "No causal comparison"
+          },
+          {
+            "alternative_explanation": "Calls follow late contract amendments",
+            "connecting_assumption": "Identity barriers apply at first application",
+            "direction": "worsens",
+            "expected_outcome": "Access failures may concentrate among new contractors",
+            "finding_id": "F2",
+            "id": "A2",
+            "implication": "No assisted path to correct missing sponsorship",
+            "option_id": "O1",
+            "uncertainty": "No population denominator"
+          },
+          {
+            "alternative_explanation": "Failures derive from late contract amendments",
+            "connecting_assumption": "The same assisted route can scale to both sites",
+            "direction": "uncertain",
+            "expected_outcome": "Recipient access without universal rollout",
+            "finding_id": "F2",
+            "id": "A3",
+            "implication": "The current callback path can test the identity gap",
+            "option_id": "O2",
+            "uncertainty": "Evidence comes from callers only"
+          }
+        ],
+        "decision": {
+          "constraint": "Preserve an urgent assisted route",
+          "owner": "Facilities board",
+          "question": "Should access move to a self-service portal?",
+          "user_outcome": "Know whether I may enter",
+          "value_judgment": "Protect equitable access even at slower average speed"
+        },
+        "evidence": [
+          {
+            "id": "E1",
+            "kind": "observation",
+            "locator": "session 3",
+            "source_id": "usability study",
+            "source_version": "1"
+          },
+          {
+            "id": "E2",
+            "kind": "reported_action",
+            "locator": "week 2",
+            "source_id": "contractor calls",
+            "source_version": "1"
+          }
+        ],
+        "findings": [
+          {
+            "evidence_ids": [
+              "E1"
+            ],
+            "id": "F1",
+            "limitations": "First-time applicants were not sampled",
+            "scope": "renewals by participating incumbents",
+            "segment": "Incumbent contractors",
+            "supported_claim": "Long-standing contractors used the status tab"
+          },
+          {
+            "evidence_ids": [
+              "E2"
+            ],
+            "id": "F2",
+            "limitations": "No denominator for all new contractors",
+            "scope": "callers in the first two weeks",
+            "segment": "New contractors",
+            "supported_claim": "New contractors called the desk to locate a sponsor"
+          }
+        ],
+        "options": [
+          {
+            "choice": "Mandatory portal rollout",
+            "id": "O1",
+            "reversibility": "partially_reversible",
+            "risk": "Excludes some new suppliers"
+          },
+          {
+            "choice": "Stage a portal and callback pilot",
+            "id": "O2",
+            "reversibility": "reversible"
+          },
+          {
+            "choice": "Maintain the current assisted route",
+            "id": "O3",
+            "reversibility": "reversible"
+          }
+        ],
+        "proposed_option_id": "O2",
+        "scenarios": [
+          {
+            "argument_ids": [
+              "A3"
+            ],
+            "assumption_owner": "Night shift facilities lead",
+            "condition": "The assisted route cannot clear time-sensitive cases in comparable shifts",
+            "id": "T1",
+            "observable_signal": "Deferred approvals over the eligibility window",
+            "switch_to_option_id": "O3"
+          }
+        ]
+      },
+      "output": {
+        "decision_brief": {
+          "conditions_that_change_choice": [
+            {
+              "argument_ids": [
+                "A3"
+              ],
+              "assumption_owner": "Night shift facilities lead",
+              "condition": "The assisted route cannot clear time-sensitive cases in comparable shifts",
+              "id": "T1",
+              "observable_signal": "Deferred approvals over the eligibility window",
+              "switch_to_option_id": "O3"
+            }
+          ],
+          "decision": {
+            "constraint": "Preserve an urgent assisted route",
+            "owner": "Facilities board",
+            "question": "Should access move to a self-service portal?",
+            "user_outcome": "Know whether I may enter",
+            "value_judgment": "Protect equitable access even at slower average speed"
+          },
+          "distributional_tradeoffs": [
+            {
+              "improves_segments": [
+                "Incumbent contractors"
+              ],
+              "option_id": "O1",
+              "worsens_segments": [
+                "New contractors"
+              ]
+            }
+          ],
+          "option_comparison": [
+            {
+              "option_id": "O1",
+              "rationale": null,
+              "reversibility": "partially_reversible",
+              "scoped_argument_ids": [
+                "A1",
+                "A2"
+              ]
+            },
+            {
+              "option_id": "O2",
+              "rationale": null,
+              "reversibility": "reversible",
+              "scoped_argument_ids": [
+                "A3"
+              ]
+            },
+            {
+              "option_id": "O3",
+              "rationale": null,
+              "reversibility": "reversible",
+              "scoped_argument_ids": []
+            }
+          ],
+          "options": [
+            {
+              "choice": "Mandatory portal rollout",
+              "id": "O1",
+              "reversibility": "partially_reversible",
+              "risk": "Excludes some new suppliers"
+            },
+            {
+              "choice": "Stage a portal and callback pilot",
+              "id": "O2",
+              "reversibility": "reversible"
+            },
+            {
+              "choice": "Maintain the current assisted route",
+              "id": "O3",
+              "reversibility": "reversible"
+            }
+          ],
+          "proposed_option_id": "O2",
+          "review_gaps": [
+            "substantiate_comparison_of_alternatives"
+          ],
+          "review_status": "provisional",
+          "segment_effects": {
+            "O1": [
+              {
+                "argument_id": "A1",
+                "direction": "improves",
+                "segment": "Incumbent contractors"
+              },
+              {
+                "argument_id": "A2",
+                "direction": "worsens",
+                "segment": "New contractors"
+              }
+            ],
+            "O2": [
+              {
+                "argument_id": "A3",
+                "direction": "uncertain",
+                "segment": "New contractors"
+              }
+            ]
+          }
+        },
+        "decision_followthrough": {
+          "selected_option": null,
+          "status": "awaiting_owner"
+        },
+        "exports": {
+          "strategy_argument.csv": "id,finding_id,finding,implication,connecting_assumption,alternative_explanation,option_id,expected_outcome,uncertainty,segment\nA1,F1,\"{\"\"evidence_ids\"\": [\"\"E1\"\"], \"\"id\"\": \"\"F1\"\", \"\"limitations\"\": \"\"First-time applicants were not sampled\"\", \"\"scope\"\": \"\"renewals by participating incumbents\"\", \"\"segment\"\": \"\"Incumbent contractors\"\", \"\"source_links\"\": [{\"\"id\"\": \"\"E1\"\", \"\"kind\"\": \"\"observation\"\", \"\"locator\"\": \"\"session 3\"\", \"\"source_id\"\": \"\"usability study\"\", \"\"source_version\"\": \"\"1\"\"}], \"\"status\"\": \"\"scoped_finding\"\", \"\"supported_claim\"\": \"\"Long-standing contractors used the status tab\"\"}\",Reduced navigation effort,Familiar logins will persist after launch,Incumbents recognized labels from training,O1,Commercial effect remains a hypothesis pending a verified or modeled estimate.,No causal comparison,Incumbent contractors\nA2,F2,\"{\"\"evidence_ids\"\": [\"\"E2\"\"], \"\"id\"\": \"\"F2\"\", \"\"limitations\"\": \"\"No denominator for all new contractors\"\", \"\"scope\"\": \"\"callers in the first two weeks\"\", \"\"segment\"\": \"\"New contractors\"\", \"\"source_links\"\": [{\"\"id\"\": \"\"E2\"\", \"\"kind\"\": \"\"reported_action\"\", \"\"locator\"\": \"\"week 2\"\", \"\"source_id\"\": \"\"contractor calls\"\", \"\"source_version\"\": \"\"1\"\"}], \"\"status\"\": \"\"scoped_finding\"\", \"\"supported_claim\"\": \"\"New contractors called the desk to locate a sponsor\"\"}\",No assisted path to correct missing sponsorship,Identity barriers apply at first application,Calls follow late contract amendments,O1,Access failures may concentrate among new contractors,No population denominator,New contractors\nA3,F2,\"{\"\"evidence_ids\"\": [\"\"E2\"\"], \"\"id\"\": \"\"F2\"\", \"\"limitations\"\": \"\"No denominator for all new contractors\"\", \"\"scope\"\": \"\"callers in the first two weeks\"\", \"\"segment\"\": \"\"New contractors\"\", \"\"source_links\"\": [{\"\"id\"\": \"\"E2\"\", \"\"kind\"\": \"\"reported_action\"\", \"\"locator\"\": \"\"week 2\"\", \"\"source_id\"\": \"\"contractor calls\"\", \"\"source_version\"\": \"\"1\"\"}], \"\"status\"\": \"\"scoped_finding\"\", \"\"supported_claim\"\": \"\"New contractors called the desk to locate a sponsor\"\"}\",The current callback path can test the identity gap,The same assisted route can scale to both sites,Failures derive from late contract amendments,O2,Recipient access without universal rollout,Evidence comes from callers only,New contractors\n"
+        },
+        "strategy_argument": [
+          {
+            "alternative_explanation": "Incumbents recognized labels from training",
+            "commercial_metric": {
+              "name": "revenue",
+              "scope": "renewals by participating incumbents",
+              "status": "amount_withheld_for_review",
+              "unit": "percent"
+            },
+            "commercial_text_withheld": [
+              "expected_outcome"
+            ],
+            "connecting_assumption": "Familiar logins will persist after launch",
+            "direction": "improves",
+            "expected_outcome": "Commercial effect remains a hypothesis pending a verified or modeled estimate.",
+            "finding": {
+              "evidence_ids": [
+                "E1"
+              ],
+              "id": "F1",
+              "limitations": "First-time applicants were not sampled",
+              "scope": "renewals by participating incumbents",
+              "segment": "Incumbent contractors",
+              "source_links": [
+                {
+                  "id": "E1",
+                  "kind": "observation",
+                  "locator": "session 3",
+                  "source_id": "usability study",
+                  "source_version": "1"
+                }
+              ],
+              "status": "scoped_finding",
+              "supported_claim": "Long-standing contractors used the status tab"
+            },
+            "finding_id": "F1",
+            "id": "A1",
+            "implication": "Reduced navigation effort",
+            "option_id": "O1",
+            "segment": "Incumbent contractors",
+            "uncertainty": "No causal comparison"
+          },
+          {
+            "alternative_explanation": "Calls follow late contract amendments",
+            "commercial_text_withheld": [],
+            "connecting_assumption": "Identity barriers apply at first application",
+            "direction": "worsens",
+            "expected_outcome": "Access failures may concentrate among new contractors",
+            "finding": {
+              "evidence_ids": [
+                "E2"
+              ],
+              "id": "F2",
+              "limitations": "No denominator for all new contractors",
+              "scope": "callers in the first two weeks",
+              "segment": "New contractors",
+              "source_links": [
+                {
+                  "id": "E2",
+                  "kind": "reported_action",
+                  "locator": "week 2",
+                  "source_id": "contractor calls",
+                  "source_version": "1"
+                }
+              ],
+              "status": "scoped_finding",
+              "supported_claim": "New contractors called the desk to locate a sponsor"
+            },
+            "finding_id": "F2",
+            "id": "A2",
+            "implication": "No assisted path to correct missing sponsorship",
+            "option_id": "O1",
+            "segment": "New contractors",
+            "uncertainty": "No population denominator"
+          },
+          {
+            "alternative_explanation": "Failures derive from late contract amendments",
+            "commercial_text_withheld": [],
+            "connecting_assumption": "The same assisted route can scale to both sites",
+            "direction": "uncertain",
+            "expected_outcome": "Recipient access without universal rollout",
+            "finding": {
+              "evidence_ids": [
+                "E2"
+              ],
+              "id": "F2",
+              "limitations": "No denominator for all new contractors",
+              "scope": "callers in the first two weeks",
+              "segment": "New contractors",
+              "source_links": [
+                {
+                  "id": "E2",
+                  "kind": "reported_action",
+                  "locator": "week 2",
+                  "source_id": "contractor calls",
+                  "source_version": "1"
+                }
+              ],
+              "status": "scoped_finding",
+              "supported_claim": "New contractors called the desk to locate a sponsor"
+            },
+            "finding_id": "F2",
+            "id": "A3",
+            "implication": "The current callback path can test the identity gap",
+            "option_id": "O2",
+            "segment": "New contractors",
+            "uncertainty": "Evidence comes from callers only"
+          }
+        ]
+      },
+      "skill": "R038"
+    }
+  ]
+}

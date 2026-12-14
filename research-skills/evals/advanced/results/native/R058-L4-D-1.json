@@ -1,0 +1,80 @@
+{
+  "answer": "**The committee can cite the March training observation, the April event success rate, and the night-shift examples within their recorded scope. Defer the proposed replacement next month.** The supplied evidence does not establish how often active field dispatchers need help or how automated assignment would perform against the current portal. [S2, S4, S5]\n\n### Claim ledger\n\n| ID | Draft claim | Audit and next corrective action |\n|---|---|---|\n| C1 | “Sixty percent of active field dispatchers could not assign a return without assistance.” | **Withdraw as written.** Six divided by 10 is 60%, but the denominator was volunteer trainees who completed the scripted March exercise on build 4.2 with seeded data. Active field dispatchers were ineligible. Two other trainees’ sessions ended for time, so they fall outside the completer denominator. Replace with “Six of 10 volunteer trainees who completed the March walkthrough requested assistance on their first attempt.” A request for help does not establish inability to complete the task unaided. [S1, S2] |\n| C2 | “Five independent reports support this” | **Contradicted by the evidence register.** The March slide, weekly deck, learning bulletin, service kickoff brief, and portfolio excerpt reused one March worksheet. No independent collection was commissioned for those documents. Replace the corroboration claim with the shared lineage and cite the register. [S1, S3] |\n| C3 | “so automated assignment should replace the old portal next month.” | **Unsupported.** The records contain no comparison of the portal and automated assignment and supply no basis for the rollout date. Remove the inference from the finding and return the intervention decision to the decision owner. [S1–S5] |\n\n### Other observations and material limits\n\n- **April telemetry.** Release 4.4 recorded 62 successful assignments in 70 eligible events (88.6%) from 18 active field dispatchers. Events can repeat within a dispatcher, and assistance was unrecorded. This measures event success and neither confirms nor refutes the March assistance-request rate. [S2, S4]\n- **Night-shift exceptions.** The memo attributes phone handling of approval exceptions to a stale supervisor roster. One screenshot shows a permissions hold. The examples have no denominator, so frequency and broader impact remain unknown. [S5]\n\n### Decision and alternatives\n\nKeep the portal in service while collecting comparable field evidence. Consider correcting the supervisor roster and reviewing permissions as targeted responses to the memo. Before deciding on replacement, compare the current portal with an automation pilot using active dispatchers and comparable tasks. Record first-attempt assistance, event success, and exception outcomes, with separate denominators for people and events. [S2, S4, S5]\n\nThe R058 check flagged the draft’s denominator scope mismatch. I checked the revised wording against the supplied records. Have the responsible researcher confirm that the revised wording follows from the evidence and verify the shared lineage before reuse. Retain the original claims and audit history, then recheck the five derivative documents and any affected summaries, charts, or recommendations. [S1–S5]",
+  "arm": "D",
+  "case_id": "R058-L4",
+  "case_sha256": "b382a948f2f17fd95b3fcfd5102e830e81e02f4c8570450443c9f5423fb24d7b",
+  "completed": true,
+  "duration_seconds": 78.724,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-058-evidence-provenance-claim-auditor/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R058"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'rg --files --hidden'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat AGENTS.md skills/rs-058-evidence-provenance-claim-auditor/assets/example.json skills/rs-058-evidence-provenance-claim-auditor/references/method.md'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"cat research_skills/__main__.py; rg -n 'R058|provenance_claim' research_skills\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"rg -n -A145 '\"'^def audit_claims'\"' research_skills/foundation.py; rg -n -A6 '\"'^def read_json'\"' research_skills/registry.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"rg -n -A45 '\"'^def (_declared_scope|_authorized|_number_check)'\"' research_skills/foundation.py; sed -n '12,30p' research_skills/registry.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"python3 -B -c 'import json, subprocess, sys\ntexts = [\n\\\"Draft slide: Sixty percent of active field dispatchers could not assign a return without assistance. Five independent reports support this, so automated assignment should replace the old portal next month.\\\",\n\\\"March formative walkthrough inventory: Of 10 volunteer trainees who completed the scripted exercise, six requested assistance on the first attempt. Two other trainees did not complete the exercise after the instructor ended their sessions for time. Active field dispatchers were ineligible. Volunteers practiced on build 4.2 with seeded training data.\\\",\n\\\"Monthly evidence register: The March slide, weekly deck, learning bulletin, service kickoff brief, and portfolio excerpt all reused the same March worksheet. No independent collection was commissioned for those documents.\\\",\n\\\"April release 4.4 telemetry records 62 successful assignments among 70 eligible events from 18 active field dispatchers. There is no assisted/unassisted flag and tasks are not one per dispatcher.\\\",\n\\\"Night-shift coordination memo: approval exceptions often moved to a phone call because the supervisor roster was stale. It includes anecdotal examples but no denominator; one screenshot shows a permissions hold.\\\"\n]\npurpose, principal = \\\"steering committee evidence audit\\\", \\\"case researcher\\\"\nsources, evidence = [], []\nfor i, line in enumerate(texts, 1):\n    source = dict(id=f\\\"S{i}\\\", version=\\\"1\\\", kind=\\\"synthetic\\\", text=line,\n                  policy=dict(purposes=[purpose], principals=[principal]))\n    sources.append(source)\n    evidence.append(dict(id=f\\\"E{i}\\\", source_id=f\\\"S{i}\\\", source_version=\\\"1\\\",\n                         start=0, end=len(line), kind=\\\"quote\\\", text=line))\nsources[0][\\\"origin_id\\\"] = \\\"March worksheet\\\"\nmarch = dict(population=\\\"March volunteer trainee completers\\\", unit=\\\"trainee\\\",\n             period=\\\"March\\\", construct=\\\"requested assistance on first attempt\\\")\napril = dict(population=\\\"eligible April release 4.4 events from 18 active field dispatchers\\\",\n             unit=\\\"assignment event\\\", period=\\\"April\\\", construct=\\\"successful assignment\\\")\nevidence[1][\\\"scope\\\"] = march\nevidence[3][\\\"scope\\\"] = april\nartifacts = [\\\"draft slide\\\", \\\"March slide\\\", \\\"weekly deck\\\", \\\"learning bulletin\\\",\n             \\\"service kickoff brief\\\", \\\"portfolio excerpt\\\", \\\"steering committee recommendation\\\"]\ndef claim(id, wording, support, counters=(), **fields):\n    return dict(id=id, text=wording, support=list(support), contradicts=list(counters),\n                downstream_artifacts=artifacts, **fields)\ndef calc(count, total, percent, ref):\n    return dict(count=count, total=total, stated_percent=percent, denominator_evidence_id=ref)\nclaims = [\n    claim(\\\"C1\\\", \\\"Sixty percent of active field dispatchers could not assign a return without assistance.\\\",\n          [\\\"E2\\\"], scope=dict(population=\\\"active field dispatchers\\\", unit=\\\"dispatcher\\\",\n          construct=\\\"inability to assign a return without assistance\\\"),\n          calculation=calc(6, 10, 60, \\\"E2\\\")),\n    claim(\\\"C2\\\", \\\"Five independent reports support this\\\", [], [\\\"E3\\\"]),\n    claim(\\\"C3\\\", \\\"so automated assignment should replace the old portal next month.\\\", []),\n    claim(\\\"R1\\\", \\\"In March, six of 10 volunteer trainees who completed the scripted exercise requested assistance on their first attempt.\\\",\n          [\\\"E2\\\"], scope=march, calculation=calc(6, 10, 60, \\\"E2\\\")),\n    claim(\\\"R2\\\", \\\"Five documents reused one March worksheet.\\\", [\\\"E3\\\"]),\n    claim(\\\"R3\\\", \\\"April release 4.4 logged 62 successful assignments across 70 eligible events (88.6%) from 18 active field dispatchers.\\\",\n          [\\\"E4\\\"], scope=april, calculation=calc(62, 70, 88.6, \\\"E4\\\")),\n    claim(\\\"R4\\\", \\\"The night-shift memo describes phone handling of approval exceptions and includes a screenshot showing one permissions hold.\\\", [\\\"E5\\\"])\n]\nbundle = dict(purpose=purpose, principal=principal, sources=sources, evidence=evidence, claims=claims)\nfor batch in (claims[:3], claims[3:]):\n    bundle[\\\"claims\\\"] = batch\n    run = subprocess.run([sys.executable, \\\"-B\\\", \\\"-m\\\", \\\"research_skills\\\", \\\"run\\\", \\\"R058\\\", \\\"/dev/stdin\\\"],\n                         input=json.dumps(bundle), text=True, capture_output=True)\n    if run.returncode:\n        print(run.stderr)\n        sys.exit(run.returncode)\n    result = json.loads(run.stdout)[\\\"result\\\"]\n    for item in result[\\\"ledger\\\"]:\n        print(item[\\\"claim_id\\\"], item[\\\"status\\\"], item[\\\"evidence_ceiling\\\"], item[\\\"declared_origin_count\\\"],\n              {channel: [r[\\\"source_id\\\"] for r in rows] for channel, rows in item[\\\"traces\\\"].items()})\n    print(\\\"Critical failures:\\\", result[\\\"critical_failures\\\"])\n    print(\\\"Downstream:\\\", result[\\\"ledger\\\"][0][\\\"downstream_revisions\\\"])'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R058"
+  ],
+  "prompt_characters": 2051,
+  "prompt_sha256": "c96dd50e03fa1ead916333a51f06884aa460977d22b86663c7839568dca4e0bd",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 171136,
+    "input_tokens": 202227,
+    "output_tokens": 3289,
+    "reasoning_output_tokens": 144
+  },
+  "workspace_sha256": "fca4bee5d3acccda95be6bdca4a3f3fa185ac6ae2ae1aa93fa6ccfd0e26ac1c7"
+}

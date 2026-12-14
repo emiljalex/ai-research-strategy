@@ -1,0 +1,44 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "ledger": [
+      {
+        "claim_id": "routing-pattern",
+        "original_text": "The surviving 2022 report attributes direct routing to routine requests. The 2025 pilot records supervisor review on a routine request.",
+        "traces": {
+          "support": [
+            {
+              "evidence_id": "historical-finding",
+              "source_id": "report",
+              "source_version": "1",
+              "start": 111,
+              "end": 167,
+              "source_kind": "historical_report"
+            }
+          ],
+          "contradicts": [
+            {
+              "evidence_id": "pilot-exception",
+              "source_id": "queue",
+              "source_version": "1",
+              "start": 35,
+              "end": 86,
+              "source_kind": "primary"
+            }
+          ]
+        },
+        "declared_origin_count": 1,
+        "declared_origins": [
+          "interview-2022"
+        ],
+        "independent_participant_count": null,
+        "evidence_ceiling": "report_only",
+        "status": "method_review_required",
+        "issues": [],
+        "downstream_revisions": []
+      }
+    ],
+    "critical_failures": [],
+    "human_review": "Check meaning, context, sampling, contrary evidence, and final wording."
+  }
+}

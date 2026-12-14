@@ -1,0 +1,127 @@
+{
+  "purpose": "method_check",
+  "principal": "local_reviewer",
+  "decision": "Choose support controls for dispatch handover.",
+  "population": "Synthetic regional dispatch teams.",
+  "approach": "archetypes",
+  "sample_type": "purposive",
+  "evidence": [
+    {
+      "id": "S1",
+      "case_id": "A",
+      "source_id": "source-S1",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode S1",
+      "text": "Using full permission, A signed once and closed the routine event.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    },
+    {
+      "id": "S2",
+      "case_id": "A",
+      "source_id": "source-S2",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode S2",
+      "text": "With read-only permission, A asked the duty lead to sign and waited.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    },
+    {
+      "id": "S3",
+      "case_id": "B",
+      "source_id": "source-S3",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode S3",
+      "text": "With full permission, B sent a high-risk request to duty lead for signoff.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "permission",
+      "kind": "observed"
+    },
+    {
+      "id": "route",
+      "kind": "observed"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "A1",
+      "case_id": "A",
+      "context": "routine full access",
+      "dimensions": {
+        "permission": "full",
+        "route": "direct"
+      },
+      "evidence_ids": [
+        "S1"
+      ]
+    },
+    {
+      "id": "A2",
+      "case_id": "A",
+      "context": "routine read only",
+      "dimensions": {
+        "permission": "read-only",
+        "route": "delegated"
+      },
+      "evidence_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "B1",
+      "case_id": "B",
+      "context": "high risk with full access",
+      "dimensions": {
+        "permission": "full",
+        "route": "delegated"
+      },
+      "evidence_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "direct",
+      "label": "Routine local close",
+      "conditions": {
+        "route": "direct"
+      },
+      "design_response": "Keep direct confirmation."
+    },
+    {
+      "id": "delegate",
+      "label": "Delegate and verify",
+      "conditions": {
+        "route": "delegated"
+      },
+      "design_response": "Show status and accountable approver."
+    }
+  ]
+}

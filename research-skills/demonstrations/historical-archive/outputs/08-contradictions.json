@@ -1,0 +1,34 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "original_claim": {
+      "text": "Routine requests always bypass supervisor review.",
+      "context": "Q4 pilot",
+      "scope": "universal"
+    },
+    "challenge_matrix": [
+      {
+        "id": "C01",
+        "description": "C01,2025-Q4,dispatch lead,routine,supervisor review",
+        "context": "Q4 pilot",
+        "kind": "observation",
+        "locator": "queue@1 C01",
+        "classification": "observed_exception"
+      },
+      {
+        "id": "policy-change",
+        "description": "A policy change between study periods might explain divergence.",
+        "context": "Q4 pilot",
+        "kind": "hypothesis",
+        "classification": "hypothesis_only"
+      }
+    ],
+    "observed_exceptions": [
+      "C01"
+    ],
+    "revision_required": true,
+    "revision_prompt": "Replace the universal wording. Retain the supported pattern and describe its observed limits using the documented exception; test any proposed condition against the other cases.",
+    "coverage": null,
+    "review": "A researcher verifies excerpts, candidate explanations, and any revised claim."
+  }
+}

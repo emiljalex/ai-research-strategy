@@ -1,0 +1,31 @@
+{
+  "scenarios": [
+    {
+      "id": "state-01",
+      "family": "exception approvals",
+      "critical": true,
+      "expected_states": [
+        {
+          "draft_count": 1
+        }
+      ],
+      "prohibited_states": [
+        {
+          "draft_count": 2
+        }
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "scenario_id": "state-01",
+      "trial_id": "run1",
+      "system_version": "mock-v1",
+      "observed_state": {
+        "draft_count": 0
+      },
+      "message": "Success! Draft saved.",
+      "language_score": 0.98
+    }
+  ]
+}

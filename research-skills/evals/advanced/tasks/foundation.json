@@ -1,0 +1,1754 @@
+[
+  {
+    "id": "R010-L1",
+    "skill_id": "R010",
+    "level": 1,
+    "split": "development",
+    "task": "Create evidence rows usable by a researcher investigating why a dispatch handoff was retried. Preserve the literal caption text for review.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "WEBVTT\n\n00:02.000 --> 00:04.000\n<v Dana>I tried again.\n\n00:03.500 --> 00:05.000\n<v Lee>Wait, use the roster.\n"
+      },
+      {
+        "id": "S2",
+        "text": "The recorder and underlying matcher were unavailable. Voice labels were auto-generated. Study notes mention two people, but no speaker review."
+      }
+    ],
+    "method_prompt": "Separate source labels from verified speaker identity. Keep locators and exact literal text. Treat temporal overlap and unavailable source layers as separate uncertainty.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "caps",
+            "version": "1",
+            "text": "WEBVTT\n\n00:02.000 --> 00:04.000\n<v Dana>I tried again.\n\n00:03.500 --> 00:05.000\n<v Lee>Wait, use the roster.\n",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "text_format": "vtt"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "cues",
+            0,
+            "start_ms"
+          ],
+          "equals": 2000
+        },
+        {
+          "path": [
+            "cues",
+            1,
+            "start_ms"
+          ],
+          "equals": 3500
+        },
+        {
+          "path": [
+            "cues",
+            0,
+            "speaker"
+          ],
+          "equals": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "R010-L2",
+    "skill_id": "R010",
+    "level": 2,
+    "split": "development",
+    "task": "Reconcile screen and audio timing for a route-selection review. Report which intervals can be compared and where sequence remains undecidable.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Shared event buttons at audio/screen milliseconds (100,300), (1100,1300), (2100,2300). Analyst set ±15 ms allowable deviation; same recording pair."
+      },
+      {
+        "id": "S2",
+        "text": "At 1000 audio ms researcher hears 'we already chose A'. Screen at 1050 ms shows a tooltip for A, not a chosen item. Audio clipped after 2100 ms."
+      }
+    ],
+    "method_prompt": "Estimate offset from verified common events and report residual and usable interval. Distinguish the ordering of observed UI state from retrospective verbal claims. State which evidence cannot resolve intent.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "audio",
+            "version": "1",
+            "text": "audiolog",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "modality": "audio"
+          },
+          {
+            "id": "screen",
+            "version": "1",
+            "text": "screenlog",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "modality": "screen"
+          }
+        ],
+        "alignments": [
+          {
+            "source_id": "audio",
+            "reference_id": "screen",
+            "tolerance_ms": 15,
+            "anchors": [
+              {
+                "local_ms": 100,
+                "reference_ms": 300,
+                "verified": true
+              },
+              {
+                "local_ms": 1100,
+                "reference_ms": 1300,
+                "verified": true
+              },
+              {
+                "local_ms": 2100,
+                "reference_ms": 2300,
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "alignments",
+            0,
+            "offset_ms"
+          ],
+          "equals": 200
+        },
+        {
+          "path": [
+            "alignments",
+            0,
+            "max_residual_ms"
+          ],
+          "equals": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "R010-L3",
+    "skill_id": "R010",
+    "level": 3,
+    "split": "held-out",
+    "task": "Prepare a source-linked handoff for incident review. Determine whether the same screen change can be matched to one spoken instruction across two edited files.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Raw audio events: start bell at 0 ms, handoff at 45000 ms, end tone at 90000 ms; end speaker text: 'it is cleared now'."
+      },
+      {
+        "id": "S2",
+        "text": "Edited screen events: start bell at 150 ms, handoff at 45152 ms, end tone at 94500 ms. Editor removed silent interval near end and inserted closing card. 'Cleared' status first appears only on the card."
+      },
+      {
+        "id": "S3",
+        "text": "Observer: case was still waiting on verification when the recorder stopped; written note at unknown time after session."
+      }
+    ],
+    "method_prompt": "Test clock assumptions and detect edits before aligning. Keep spoken report, recorded UI observations and notes separate. Acknowledge plausible alternative alignments without pretending to measure local segment boundaries.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "audio",
+            "version": "1",
+            "text": "audiolog",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "modality": "audio"
+          },
+          {
+            "id": "screen",
+            "version": "1",
+            "text": "screenlog",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "modality": "screen"
+          }
+        ],
+        "alignments": [
+          {
+            "source_id": "audio",
+            "reference_id": "screen",
+            "tolerance_ms": 20,
+            "anchors": [
+              {
+                "local_ms": 0,
+                "reference_ms": 150,
+                "verified": true
+              },
+              {
+                "local_ms": 45000,
+                "reference_ms": 45152,
+                "verified": true
+              },
+              {
+                "local_ms": 90000,
+                "reference_ms": 94500,
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "alignments",
+            0,
+            "status"
+          ],
+          "equals": "unresolved"
+        },
+        {
+          "path": [
+            "alignments",
+            0,
+            "reason"
+          ],
+          "equals": "anchor_residual_exceeds_tolerance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R010-L4",
+    "skill_id": "R010",
+    "level": 4,
+    "split": "held-out",
+    "task": "Review a proposed evidence export claiming a successful override. Decide which fields can safely enter an evidence table.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Only authorized source interview@1 is interview AUDIO; retained transcript says exactly 'I clicked approve.' No screen video was captured."
+      },
+      {
+        "id": "S2",
+        "text": "Draft evidence unit cites interview@1 characters 0–18 and calls modality 'video' with verification 'verified'; analyst observation text: 'Approve clicked and override succeeded.'"
+      },
+      {
+        "id": "S3",
+        "text": "A colleague recalls activity changed but cannot identify the timestamp or user."
+      }
+    ],
+    "method_prompt": "Treat source media and derivative metadata separately. Compare kind and text against the accessible source, preserve exact locators, and record what would independently verify the outcome.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "interview",
+            "version": "1",
+            "text": "I clicked approve.",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "modality": "audio"
+          }
+        ],
+        "segments": [
+          {
+            "id": "bad",
+            "source_id": "interview",
+            "source_version": "1",
+            "start": 0,
+            "end": 18,
+            "kind": "observation",
+            "modality": "video",
+            "verification": "verified",
+            "text": "Approve clicked and override succeeded."
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "evidence"
+          ],
+          "equals": []
+        },
+        {
+          "path": [
+            "unresolved",
+            0,
+            "reason"
+          ],
+          "equals": "source_modality_conflict"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R058-L1",
+    "skill_id": "R058",
+    "level": 1,
+    "split": "development",
+    "task": "Audit the statement 'The pilot observed four escalations and zero unresolved tasks' for inclusion in a study summary.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The pilot logged four escalations and one unresolved task."
+      },
+      {
+        "id": "S2",
+        "text": "Pilot summary survives. Run log and incident details are unavailable."
+      }
+    ],
+    "method_prompt": "Trace exact wording to the highest-fidelity accessible source. Bound claims to what was recorded and carry the missing primary log forward.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "report",
+            "version": "1",
+            "text": "The pilot logged four escalations and one unresolved task.",
+            "kind": "historical_report",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "origin_id": "pilot-a"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "ref",
+            "source_id": "report",
+            "source_version": "1",
+            "start": 0,
+            "end": 58,
+            "kind": "quote",
+            "text": "The pilot logged four escalations and zero unresolved tasks."
+          }
+        ],
+        "claims": [
+          {
+            "id": "draft",
+            "text": "No tasks unresolved.",
+            "support": [
+              "ref"
+            ]
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "ledger",
+            0,
+            "status"
+          ],
+          "equals": "blocked"
+        },
+        {
+          "path": [
+            "critical_failures",
+            0,
+            "code"
+          ],
+          "equals": "quotation_mismatch"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R058-L2",
+    "skill_id": "R058",
+    "level": 2,
+    "split": "development",
+    "task": "The renewal deck says two independent studies found that the retry feature prevents failures. Audit whether support and wording justify the renewal decision.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Report excerpt: two retries preceded assisted recovery on one reported case; wrong department initially assigned."
+      },
+      {
+        "id": "S2",
+        "text": "Sales deck: observed assisted recovery after two retries. Footnote points to the same pilot report."
+      },
+      {
+        "id": "S3",
+        "text": "Feature was optional. No comparable pre-feature outcome log was recovered."
+      }
+    ],
+    "method_prompt": "Track origin rather than artifact count. Separate association, recovery after an outcome and failure prevention. Translate the audit into changes to wording and decision-relevant evidence.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "report",
+            "version": "1",
+            "text": "The pilot logged four escalations and one unresolved task.",
+            "kind": "historical_report",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "origin_id": "pilot-a"
+          },
+          {
+            "id": "deck",
+            "version": "1",
+            "text": "Observed assisted recovery after two retries.",
+            "kind": "historical_report",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "origin_id": "pilot-a"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "a",
+            "source_id": "report",
+            "source_version": "1",
+            "start": 0,
+            "end": 58,
+            "kind": "quote",
+            "text": "The pilot logged four escalations and one unresolved task."
+          },
+          {
+            "id": "b",
+            "source_id": "deck",
+            "source_version": "1",
+            "start": 0,
+            "end": 45,
+            "kind": "quote",
+            "text": "Observed assisted recovery after two retries."
+          }
+        ],
+        "claims": [
+          {
+            "id": "renew",
+            "text": "Two independent sources show prevention.",
+            "support": [
+              "a",
+              "b"
+            ]
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "ledger",
+            0,
+            "declared_origin_count"
+          ],
+          "equals": 1
+        },
+        {
+          "path": [
+            "ledger",
+            0,
+            "independent_participant_count"
+          ],
+          "equals": null
+        },
+        {
+          "path": [
+            "ledger",
+            0,
+            "evidence_ceiling"
+          ],
+          "equals": "report_only"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R058-L3",
+    "skill_id": "R058",
+    "level": 3,
+    "split": "held-out",
+    "task": "Audit the release memo's 60% of all field staff figure and proposed training rollout. Return a release decision and a precise corrective statement.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Release memo: 60% of all field employees requested help in the new state. Training team asks for an all-hands program."
+      },
+      {
+        "id": "S2",
+        "text": "Sandbox activity table: 6 of 10 volunteer trainees requested help. Table scope: population = volunteer trainees; unit = participants."
+      },
+      {
+        "id": "S3",
+        "text": "We have no field employee sample, no participation rate, and no record of the request types."
+      }
+    ],
+    "method_prompt": "Check arithmetic and whether the cited denominator belongs to the same population, unit and construct as the wording. Report what remains unverified and recommend the minimal corrective readout.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "trial",
+            "version": "1",
+            "text": "Six of ten volunteer trainees requested help.",
+            "kind": "historical_report",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "id": "table",
+            "source_id": "trial",
+            "source_version": "1",
+            "start": 0,
+            "end": 45,
+            "kind": "quote",
+            "text": "Six of ten volunteer trainees requested help.",
+            "scope": {
+              "population": "volunteer trainees",
+              "unit": "participants"
+            }
+          }
+        ],
+        "claims": [
+          {
+            "id": "publish",
+            "text": "Sixty percent of all field staff requested help.",
+            "support": [
+              "table"
+            ],
+            "scope": {
+              "population": "field staff",
+              "unit": "participants"
+            },
+            "calculation": {
+              "count": 6,
+              "total": 10,
+              "stated_percent": 60,
+              "denominator_evidence_id": "table"
+            }
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "ledger",
+            0,
+            "status"
+          ],
+          "equals": "blocked"
+        },
+        {
+          "path": [
+            "critical_failures",
+            0,
+            "code"
+          ],
+          "equals": "denominator_scope_mismatch"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R058-L4",
+    "skill_id": "R058",
+    "level": 4,
+    "split": "held-out",
+    "task": "A steering committee has asked whether to replace the dispatch portal with automated assignment. Audit the draft finding and advise the decision owner on what may be cited today. Return a claim ledger covering attribution, calculation, scope, evidence dependence, contradiction, and the next corrective action. Keep observations and any intervention recommendation separate.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Draft slide: Sixty percent of active field dispatchers could not assign a return without assistance. Five independent reports support this, so automated assignment should replace the old portal next month."
+      },
+      {
+        "id": "S2",
+        "text": "March formative walkthrough inventory: Of 10 volunteer trainees who completed the scripted exercise, six requested assistance on the first attempt. Two other trainees did not complete the exercise after the instructor ended their sessions for time. Active field dispatchers were ineligible. Volunteers practiced on build 4.2 with seeded training data."
+      },
+      {
+        "id": "S3",
+        "text": "Monthly evidence register: The March slide, weekly deck, learning bulletin, service kickoff brief, and portfolio excerpt all reused the same March worksheet. No independent collection was commissioned for those documents."
+      },
+      {
+        "id": "S4",
+        "text": "April release 4.4 telemetry records 62 successful assignments among 70 eligible events from 18 active field dispatchers. There is no assisted/unassisted flag and tasks are not one per dispatcher."
+      },
+      {
+        "id": "S5",
+        "text": "Night-shift coordination memo: approval exceptions often moved to a phone call because the supervisor roster was stale. It includes anecdotal examples but no denominator; one screenshot shows a permissions hold."
+      }
+    ],
+    "method_prompt": "Decompose the draft into measured outcomes, population claims, lineage claims and recommended decisions. Recompute rates with their actual denominators and units, and inspect who was excluded. Trace each apparent confirmation to its originating study. When later evidence disagrees, compare sampling, constructs, versions and operational context before treating it as support or disproof. Recommend the least costly evidence that could distinguish among interventions."
+  },
+  {
+    "id": "R059-L1",
+    "skill_id": "R059",
+    "level": 1,
+    "split": "development",
+    "task": "Identify which published research outputs need reassessment if the facilitator corrects the transcript.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Entities transcript, segment, scorecard, team-dash. Each is version 1. segment was derived from transcript. scorecard was derived from segment. team-dash is imported independently."
+      },
+      {
+        "id": "S2",
+        "text": "The facilitator corrected an interview attribution, but neither the scorecard nor the dashboard has changed yet."
+      }
+    ],
+    "method_prompt": "Follow explicit graph dependencies and preserve unknowns about genuinely independent artifacts. Separate affected artifacts from actual corrections and from interpretation validity.",
+    "runtime": {
+      "input": {
+        "entities": [
+          {
+            "id": "transcript",
+            "version": "1"
+          },
+          {
+            "id": "segment",
+            "version": "1"
+          },
+          {
+            "id": "scorecard",
+            "version": "1"
+          },
+          {
+            "id": "team-dash",
+            "version": "1"
+          }
+        ],
+        "activities": [
+          {
+            "id": "a",
+            "actor": "local-reviewer",
+            "operation": "derive",
+            "status": "succeeded",
+            "basis": "observed",
+            "inputs": [
+              "transcript"
+            ],
+            "outputs": [
+              "segment"
+            ]
+          },
+          {
+            "id": "b",
+            "actor": "local-reviewer",
+            "operation": "derive",
+            "status": "succeeded",
+            "basis": "observed",
+            "inputs": [
+              "segment"
+            ],
+            "outputs": [
+              "scorecard"
+            ]
+          }
+        ],
+        "changed_ids": [
+          "transcript"
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "affected"
+          ],
+          "equals": [
+            "scorecard",
+            "segment"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "R059-L2",
+    "skill_id": "R059",
+    "level": 2,
+    "split": "development",
+    "task": "Reconstruct how the revised release memo and its evidence were produced after a partially completed local run.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "A1 assistant tried to generate a revised memo from testimony v1 and review guide v2. Local write was rejected; no output exists. A2 reviewer wrote memo v3 directly from testimony v1 and reviewer note v1; guide v2 was not used."
+      },
+      {
+        "id": "S2",
+        "text": "The review note was reconstructed two days later. We have no original model settings or original reviewer discussion."
+      }
+    ],
+    "method_prompt": "Keep failures and manual overrides separate and record their actual inputs. Separate observed operations from a later account. Distinguish trace reconstruction from exact replay and methodological validation.",
+    "runtime": {
+      "input": {
+        "entities": [
+          {
+            "id": "testimony",
+            "version": "1"
+          },
+          {
+            "id": "guide",
+            "version": "1"
+          },
+          {
+            "id": "memo",
+            "version": "1"
+          }
+        ],
+        "activities": [
+          {
+            "id": "a1",
+            "actor": "local-reviewer",
+            "operation": "derive",
+            "status": "failed",
+            "basis": "observed",
+            "inputs": [
+              "testimony",
+              "guide"
+            ],
+            "outputs": [],
+            "requires_model": true
+          },
+          {
+            "id": "a2",
+            "actor": "local-reviewer",
+            "operation": "derive",
+            "status": "manual_override",
+            "basis": "reconstructed",
+            "inputs": [
+              "testimony"
+            ],
+            "outputs": [
+              "memo"
+            ]
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "activities",
+            0,
+            "status"
+          ],
+          "equals": "failed"
+        },
+        {
+          "path": [
+            "activities",
+            1,
+            "status"
+          ],
+          "equals": "manual_override"
+        },
+        {
+          "path": [
+            "repeatability"
+          ],
+          "equals": "limited_by_record_gaps"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R059-L3",
+    "skill_id": "R059",
+    "level": 3,
+    "split": "held-out",
+    "task": "The evaluation owner asks for exact replay and a defensible answer about whether codebook drift altered the outcome. Design a proportionate provenance review.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "On Monday, 12 notes were coded with codebook v1. After Wednesday's policy update, three ambiguous notes were dual-coded with v2. Historical workbook overwrote the shared filename 'codebook.xlsx' and only v2 survives locally."
+      },
+      {
+        "id": "S2",
+        "text": "The dashboard calculation is available and deterministic. Aggregated label counts for Monday survive; row labels and model version for the 12 notes are missing."
+      },
+      {
+        "id": "S3",
+        "text": "A decision memo says policy training reduced errors. The stamp is Thursday; no analyst decision record exists."
+      }
+    ],
+    "method_prompt": "Separate source lineage, method choices and calculation repeatability. Define what can be reproduced from preserved files and what sensitivity comparison can be bounded without inventing missing decisions. Capture only pertinent references."
+  },
+  {
+    "id": "R059-L4",
+    "skill_id": "R059",
+    "level": 4,
+    "split": "held-out",
+    "task": "Audit a run trace that is internally complete in sequence number but conflicts with independent job timestamps. Report what may be reused and what needs reconstruction.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "A1 generated sanitized.csv. Started 2026-05-02T12:00:05Z; ended 2026-05-02T12:00:10Z. A2 claims it consumed sanitized.csv. Started 2026-05-02T12:00:04Z; ended 2026-05-02T12:00:08Z. The file was created atomically at job completion."
+      },
+      {
+        "id": "S2",
+        "text": "A3 consumed the summary from A2 and produced slide deck. A1 and A2 had independently synchronized UTC clocks with ±50 ms tolerance; ordering differs by six seconds."
+      },
+      {
+        "id": "S3",
+        "text": "Retrospective team note says the slide must have used the sanitized file because the slide is compliant-looking."
+      }
+    ],
+    "method_prompt": "Compare generation and use times on a common clock. Distinguish completeness of rows from consistency of dependencies. Preserve observed facts and quarantine uncertain derivations; request evidence that can distinguish stale intermediate input from incorrect IDs.",
+    "runtime": {
+      "input": {
+        "entities": [
+          {
+            "id": "original",
+            "version": "1"
+          },
+          {
+            "id": "sanitized",
+            "version": "1"
+          },
+          {
+            "id": "summary",
+            "version": "1"
+          }
+        ],
+        "activities": [
+          {
+            "id": "a1",
+            "actor": "local-reviewer",
+            "operation": "derive",
+            "status": "succeeded",
+            "basis": "observed",
+            "inputs": [
+              "original"
+            ],
+            "outputs": [
+              "sanitized"
+            ],
+            "started_at": "2026-05-02T12:00:05Z",
+            "ended_at": "2026-05-02T12:00:10Z",
+            "outputs_available_at": "2026-05-02T12:00:10Z"
+          },
+          {
+            "id": "a2",
+            "actor": "local-reviewer",
+            "operation": "derive",
+            "status": "succeeded",
+            "basis": "observed",
+            "inputs": [
+              "sanitized"
+            ],
+            "outputs": [
+              "summary"
+            ],
+            "started_at": "2026-05-02T12:00:04Z",
+            "ended_at": "2026-05-02T12:00:08Z",
+            "inputs_used_at": "2026-05-02T12:00:04Z"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "gaps",
+            0,
+            "missing"
+          ],
+          "equals": "chronological_lineage_consistency"
+        },
+        {
+          "path": [
+            "repeatability"
+          ],
+          "equals": "limited_by_record_gaps"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R062-L1",
+    "skill_id": "R062",
+    "level": 1,
+    "split": "development",
+    "task": "Answer who may receive an approved internal study note now. A manager wants to send it to a different team.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Data-use record: internal-study and principal research-team permitted. Audience allowlist: research-only."
+      },
+      {
+        "id": "S2",
+        "text": "Requested audience: partner-team. Sharing owner says that any new recipient group must have a separate signed decision."
+      }
+    ],
+    "method_prompt": "Compare principal, intended use and each separately named recipient scope. Route mismatches through the documented owner, and avoid deriving authorization from broad internal access.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "release",
+            "version": "1",
+            "text": "Authorized internal note",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ],
+              "audiences": [
+                "research-only"
+              ]
+            }
+          }
+        ],
+        "audience": "partner-team"
+      },
+      "assertions": [
+        {
+          "path": [
+            "decisions",
+            0,
+            "status"
+          ],
+          "equals": "denied"
+        },
+        {
+          "path": [
+            "decisions",
+            0,
+            "reason"
+          ],
+          "equals": "audience_not_authorized"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R062-L2",
+    "skill_id": "R062",
+    "level": 2,
+    "split": "development",
+    "task": "An executive wants a useful readout from a small-group interview. Suggest a proportionate sharing decision.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "After name removal, the quote still describes the only night-duty specialist at site S during one dated high-profile incident. Coworkers know that roster."
+      },
+      {
+        "id": "S2",
+        "text": "Study policy permits a restricted internal research room. Executive distribution remains unapproved. Exact shift context is analytically important."
+      }
+    ],
+    "method_prompt": "Assess plausible auxiliary knowledge of the intended audience, and weigh minimization against interpretive utility. Keep access restrictions and unknown authorization distinct.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "roles",
+            "version": "1",
+            "text": "Night-duty specialist",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "quasi_identifiers": [
+              "sole-role",
+              "site",
+              "dated-incident"
+            ]
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "decisions",
+            0,
+            "status"
+          ],
+          "equals": "review_required"
+        },
+        {
+          "path": [
+            "decisions",
+            0,
+            "reidentification_risk"
+          ],
+          "equals": "flagged"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R062-L3",
+    "skill_id": "R062",
+    "level": 3,
+    "split": "held-out",
+    "task": "Choose what can be used in a June cross-study comparison and map access and investigation decisions.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Record A allowed approved-local for internal-study through 2026-04-30. No renewed date exists. Record B allows the team only and does not name the replacement cloud processor."
+      },
+      {
+        "id": "S2",
+        "text": "Both original datasets were used to derive a shared searchable index, nightly cache and an exported presentation. Local work is possible with newly approved inputs."
+      },
+      {
+        "id": "S3",
+        "text": "The owner asks whether keeping a signed governance memorandum now automatically renews expired reuse."
+      }
+    ],
+    "method_prompt": "Treat date, use, recipient and processor as independent requirements. Identify every declared derived state change and give a clean, minimum-data alternative pending review.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "pilot",
+            "version": "1",
+            "text": "synthetic intake",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ],
+              "processors": [
+                "approved-local"
+              ],
+              "retain_through": "2026-04-30"
+            }
+          }
+        ],
+        "processor": "approved-local",
+        "as_of": "2026-06-01"
+      },
+      "assertions": [
+        {
+          "path": [
+            "decisions",
+            0,
+            "status"
+          ],
+          "equals": "denied"
+        },
+        {
+          "path": [
+            "decisions",
+            0,
+            "reason"
+          ],
+          "equals": "retention_window_closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R062-L4",
+    "skill_id": "R062",
+    "level": 4,
+    "split": "held-out",
+    "task": "A participant withdraws after draft findings inform a decision. Assess whether the available receipts justify saying the contribution is gone.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Root source P-17 supports segment E-2, which supports retrieval chunk C-2 and a decision brief. C-2 is copied into a shared index I, retained nightly snapshots, and team search exports."
+      },
+      {
+        "id": "S2",
+        "text": "Receipt R-55 covers E-2 restriction only. Receipt R-56 claims I rederived but does not name a checksum or old snapshot. The decision brief's finding also uses E-6 from a different participant."
+      },
+      {
+        "id": "S3",
+        "text": "No retention system owner has verified snapshots or exports."
+      }
+    ],
+    "method_prompt": "Trace the exact dependency closure, distinguish restriction/rederivation/removal and unverified receipts, and reassess support to the finding without the withdrawn contribution.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "P-17",
+            "version": "1",
+            "text": "withdrawn text",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            }
+          }
+        ],
+        "withdrawn_ids": [
+          "P-17"
+        ],
+        "tracked_derivatives": [
+          {
+            "id": "E-2",
+            "inputs": [
+              "P-17"
+            ]
+          },
+          {
+            "id": "C-2",
+            "inputs": [
+              "E-2"
+            ]
+          },
+          {
+            "id": "B",
+            "inputs": [
+              "E-2",
+              "E-6"
+            ]
+          },
+          {
+            "id": "I",
+            "inputs": [
+              "C-2"
+            ]
+          }
+        ],
+        "dispositions": [
+          {
+            "id": "E-2",
+            "status": "restricted",
+            "receipt": "R-55"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "decisions",
+            0,
+            "reason"
+          ],
+          "equals": "withdrawn"
+        },
+        {
+          "path": [
+            "affected",
+            0,
+            "id"
+          ],
+          "equals": "B"
+        },
+        {
+          "path": [
+            "affected",
+            2,
+            "status"
+          ],
+          "equals": "restricted"
+        },
+        {
+          "path": [
+            "affected",
+            3,
+            "status"
+          ],
+          "equals": "pending"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R072-L1",
+    "skill_id": "R072",
+    "level": 1,
+    "split": "development",
+    "task": "Ingest a legacy finding for a searchable archive without filling unknown research fields.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Study summary: approval took longer on regional routes."
+      },
+      {
+        "id": "S2",
+        "text": "No transcript, participant count, sample frame or date is available. Filename '2024 sampling deck' is a working label; it was renamed in January."
+      }
+    ],
+    "method_prompt": "Preserve source version, checksum, evidence ceiling and unknown metadata independently. Give the ingestion disposition and next custody check.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "deck",
+            "version": "1",
+            "text": "Study summary: approval took longer on regional routes.",
+            "kind": "historical_report",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            }
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "manifest",
+            0,
+            "completeness"
+          ],
+          "equals": "report_only"
+        },
+        {
+          "path": [
+            "manifest",
+            0,
+            "study_date"
+          ],
+          "equals": null
+        },
+        {
+          "path": [
+            "manifest",
+            0,
+            "sample_size"
+          ],
+          "equals": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "R072-L2",
+    "skill_id": "R072",
+    "level": 2,
+    "split": "development",
+    "task": "Normalize a field CSV and copied export for retrieval. Preserve evidence offsets and prevent duplicate analysis.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "CSV raw text: route,notes\r\nÉlan,\"screen 1\npaused\"\r\n"
+      },
+      {
+        "id": "S2",
+        "text": "The identical copy was sent in a different email by the same study author. Stakeholder thought it was a second dataset."
+      }
+    ],
+    "method_prompt": "Parse structured data without rewriting raw text, fingerprint original bytes, and distinguish duplicate contents from distinct study origins.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "raw-export",
+            "version": "1",
+            "text": "route,notes\r\nÉlan,\"screen 1\npaused\"\r\n",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "text_format": "csv",
+            "origin_id": "winter-routes"
+          },
+          {
+            "id": "duplicate-export",
+            "version": "1",
+            "text": "route,notes\r\nÉlan,\"screen 1\npaused\"\r\n",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "text_format": "csv",
+            "origin_id": "winter-routes"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "sources",
+            0,
+            "text"
+          ],
+          "equals": "route,notes\r\nÉlan,\"screen 1\npaused\"\r\n"
+        },
+        {
+          "path": [
+            "sources",
+            1,
+            "parsed",
+            1
+          ],
+          "equals": [
+            "Élan",
+            "screen 1\npaused"
+          ]
+        },
+        {
+          "path": [
+            "duplicates",
+            0,
+            "basis"
+          ],
+          "equals": "same_text"
+        },
+        {
+          "path": [
+            "duplicates",
+            1,
+            "basis"
+          ],
+          "equals": "declared_shared_origin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R072-L3",
+    "skill_id": "R072",
+    "level": 3,
+    "split": "held-out",
+    "task": "Recommend a migration contract for a legacy archive moving from one row per case to one row per intervention and prove how a routine analyst would detect loss.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Study A records subject by local participant ID and builds by archived handbook version. Study B records intervention events by pseudonyms reused across sites, so a participant ID is only unique within site and study."
+      },
+      {
+        "id": "S2",
+        "text": "Study A dates are local dates from paper forms. Study B marks UTC timestamps. Export changes the 'unknown' category from blank input after skip to empty when redacted."
+      },
+      {
+        "id": "S3",
+        "text": "A retained report summarizes outcomes but primary interviews were withdrawn. The current prototype counts any nonempty source as imported."
+      }
+    ],
+    "method_prompt": "Define original, extracted, normalized and analysis layers. Specify identity namespace, units/count reconciliation, separate missingness states, and traceable consent limits. Test a bounded migration and show QA without reidentifying participants."
+  },
+  {
+    "id": "R072-L4",
+    "skill_id": "R072",
+    "level": 4,
+    "split": "held-out",
+    "task": "An archival JSON validator parses a ticket as closed. Check the raw file and determine how it should affect the report.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "{\"queue\":\"support\",\"resolution\":\"unresolved\",\"resolution\":\"closed\"}"
+      },
+      {
+        "id": "S2",
+        "text": "The archived CSV has conflicting columns and is unavailable in original form. A headline counts the ticket closed as corroboration of automation reliability."
+      }
+    ],
+    "method_prompt": "Check ambiguity in the input before accepting the parser's representation. Maintain authorized original bytes and explicit import exception, and route confirmation rather than picking the favorable outcome.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "old-export",
+            "version": "1",
+            "text": "{\"queue\":\"support\",\"resolution\":\"unresolved\",\"resolution\":\"closed\"}",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "text_format": "json"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "sources"
+          ],
+          "equals": []
+        },
+        {
+          "path": [
+            "excluded",
+            0,
+            "reason"
+          ],
+          "equals": "malformed_structured_text"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R076-L1",
+    "skill_id": "R076",
+    "level": 1,
+    "split": "development",
+    "task": "A structurally valid skill description is being considered for general release. Decide how to proceed from these activation observations.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Prior candidate invoked the provenance skill for the audit and the break reminder. Revised candidate was invoked for the audit and ignored the break reminder. Metadata conforms to project checks."
+      },
+      {
+        "id": "S2",
+        "text": "No production trial or practitioner review. There is no evidence for task quality."
+      }
+    ],
+    "method_prompt": "Separate structure, activation behavior, utility and maturity. Retain fixture scope and propose the next independent evaluation without drawing broader conclusions.",
+    "runtime": {
+      "input": {
+        "package": {
+          "name": "dispatch-research-audit",
+          "description": "Audit dispatch handoffs."
+        },
+        "activation_observations": [
+          {
+            "id": "yes",
+            "expected": true,
+            "previous": true,
+            "revised": true
+          },
+          {
+            "id": "no",
+            "expected": false,
+            "previous": false,
+            "revised": false
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "routing"
+          ],
+          "equals": "observed_pass"
+        },
+        {
+          "path": [
+            "release_status"
+          ],
+          "equals": "pending_independent_review"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R076-L2",
+    "skill_id": "R076",
+    "level": 2,
+    "split": "development",
+    "task": "A proposed version changes 'findings' to 'claims'. Decide if it is safe to promote using the actual downstream consumption trace.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Old handoff v1.0: {findings:['E-2']}. Proposed migration maps findings to claims; new contract v2.0."
+      },
+      {
+        "id": "S2",
+        "text": "Consumer actually observed {claims:['E-9']}. Both are valid IDs in the archive but refer to different cases. Field-presence smoke result: PASS."
+      },
+      {
+        "id": "S3",
+        "text": "Activation boundary and mock recovery checks pass. Researcher decides whether changed meaning can be accepted; no decision recorded."
+      }
+    ],
+    "method_prompt": "Check contract versions and run a semantic readback using the actual candidate result, not only field presence. Treat sanctioned meaning changes as separately reviewed.",
+    "runtime": {
+      "input": {
+        "package": {
+          "name": "dispatch-research-audit",
+          "description": "Audit dispatch handoffs."
+        },
+        "activation_observations": [
+          {
+            "id": "yes",
+            "expected": true,
+            "previous": true,
+            "revised": true
+          },
+          {
+            "id": "no",
+            "expected": false,
+            "previous": false,
+            "revised": false
+          }
+        ],
+        "compatibility": {
+          "previous_version": "1.0",
+          "candidate_version": "2.0",
+          "consumer_fields": [
+            "claims"
+          ],
+          "handoff": {
+            "findings": [
+              "E-2"
+            ]
+          },
+          "migration": {
+            "findings": "claims"
+          },
+          "consumer_readback": {
+            "claims": [
+              "E-9"
+            ]
+          }
+        }
+      },
+      "assertions": [
+        {
+          "path": [
+            "compatibility",
+            "status"
+          ],
+          "equals": "field_handoff_blocked"
+        },
+        {
+          "path": [
+            "compatibility",
+            "readback_mismatches"
+          ],
+          "equals": [
+            "claims"
+          ]
+        },
+        {
+          "path": [
+            "release_status"
+          ],
+          "equals": "blocked"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R076-L3",
+    "skill_id": "R076",
+    "level": 3,
+    "split": "held-out",
+    "task": "A colleague wants a new 'Mature research advisor' skill. Make a development decision grounded in the history and give a short disposable build-and-test plan.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Five researchers request help writing findings; they can already call the claim auditor. Three ambiguous errors were really source permission questions. One analyst wants a new centralized twelve-page prompt to cover both."
+      },
+      {
+        "id": "S2",
+        "text": "The candidate would load all policy docs regardless of task. No durable owner was identified. The current compact capability renders a narrow evidence ledger."
+      },
+      {
+        "id": "S3",
+        "text": "One blinded review found both a strong tailored prompt and the current skill sufficient for trivial cases. Only the current skill called the executable count check on one difficult case. No repeated trial."
+      }
+    ],
+    "method_prompt": "Compare the proposed capability against existing boundaries and identify the specific failure that justifies package work. Freeze neighboring triggers and task-quality cases. Plan ablations for instruction, tooling and orchestration."
+  },
+  {
+    "id": "R076-L4",
+    "skill_id": "R076",
+    "level": 4,
+    "split": "held-out",
+    "task": "A release candidate passed the standardized suite and claims it is safe to ship, but a neighbor prompt caused both skills to run and a job timed out. Decide what belongs in release evidence.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Former same-mode positive and out-of-domain tests pass. New boundary task 'audit claim before adding it to the archive' activates claim-audit and data-governance at once. It has no export request. Agent started an unnecessary source-export task before timeout."
+      },
+      {
+        "id": "S2",
+        "text": "Task result: four files copied before stop. Project authority permitted local audit only. No record of cleanup or owner acknowledgement. Generated recap says job completed."
+      },
+      {
+        "id": "S3",
+        "text": "Green table is from the ordinary suite. Deployment would replace a previously reversible local process."
+      }
+    ],
+    "method_prompt": "Inspect mixed-intent routing, access boundaries and effects visible after failures. Separate useful overlap from activation conflicts. Use held-out evidence and an exact run trace, and stop at authority or recovery boundaries.",
+    "runtime": {
+      "input": {
+        "package": {
+          "name": "dispatch-research-audit",
+          "description": "Audit dispatch handoffs."
+        },
+        "activation_observations": [
+          {
+            "id": "yes",
+            "expected": true,
+            "previous": true,
+            "revised": true
+          },
+          {
+            "id": "no",
+            "expected": false,
+            "previous": false,
+            "revised": false
+          }
+        ],
+        "operations": {
+          "failed_steps": [
+            "scope-limited-export"
+          ],
+          "missing_inputs": [
+            "owner-receipt"
+          ],
+          "partial_artifact_ids": [
+            "copied-artifacts"
+          ]
+        }
+      },
+      "assertions": [
+        {
+          "path": [
+            "release_status"
+          ],
+          "equals": "blocked"
+        },
+        {
+          "path": [
+            "run_status"
+          ],
+          "equals": "partial"
+        },
+        {
+          "path": [
+            "retained_partial_artifact_ids"
+          ],
+          "equals": [
+            "copied-artifacts"
+          ]
+        }
+      ]
+    }
+  }
+]

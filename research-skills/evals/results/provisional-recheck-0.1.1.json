@@ -1,0 +1,311 @@
+{
+  "format_version": "1.0.0",
+  "reviewed_on": "2026-12-13",
+  "candidate": "0.1.1 candidate",
+  "review_type": "independent provisional recheck of synthetic artifact outputs",
+  "baseline_member": "ai-research-skills/evals/results/acceptance.json",
+  "baseline_acceptance_sha256": "cc417207cb95fcf4c47417cb56a3a30e30bf420954f919e76c18a90c394bc180",
+  "exercised_handlers": [
+    "R006",
+    "R016",
+    "R017",
+    "R019",
+    "R020",
+    "R069"
+  ],
+  "case_count": 7,
+  "implemented_repairs_observed": 7,
+  "human_qualification_decisions": 0,
+  "regression_suites": {
+    "python3 -m unittest discover -s evals -p test_synthesis.py": {
+      "tests": 10,
+      "pass": 10
+    },
+    "python3 -m unittest discover -s evals -p test_enterprise.py": {
+      "tests": 13,
+      "pass": 13
+    }
+  },
+  "cases": [
+    {
+      "case_id": "R006-01",
+      "baseline_defect": "The ambiguity flag and generic question omitted the operational distinction about who authorizes physical entry.",
+      "baseline_observed": {
+        "term": "clearance",
+        "meanings": 2,
+        "question": "What different action, responsibility, or record follows from each meaning?"
+      },
+      "candidate_observed": {
+        "term": "clearance",
+        "meanings": 2,
+        "operational_contrasts": [
+          {
+            "source_id": "alpha",
+            "source_version": "1",
+            "locator": "p. 1",
+            "organisation": "Alpha",
+            "declared_definition": "Technician sign-off before closure",
+            "source_excerpt": "Clearance means technician sign-off before closure.",
+            "annotated_authority": null,
+            "annotated_sequence": null,
+            "annotated_record": null
+          },
+          {
+            "source_id": "beta",
+            "source_version": "1",
+            "locator": "p. 1",
+            "organisation": "Beta",
+            "declared_definition": "Physical access approval",
+            "source_excerpt": "Clearance means physical access approval by property security.",
+            "annotated_authority": null,
+            "annotated_sequence": null,
+            "annotated_record": null
+          }
+        ],
+        "question": "For each cited meaning, confirm who can authorize the action, when they act, and which record demonstrates approval."
+      },
+      "checks": {
+        "both_meanings_preserved": true,
+        "beta_authority_retained_as_source_excerpt": true,
+        "missing_authority_record_stays_unknown": true
+      },
+      "candidate_fixture": "evals/fixtures/wave2.json",
+      "candidate_fixture_sha256": "844acbf1e810765abdeaa44e89adc1f9860b07cd0fa8fb3d27d2e8282ed7c1a4",
+      "review_status": "pending_human_review",
+      "human_review_required": "Confirm each operational authority, sequence, record and declared locator with an authorized domain reviewer.",
+      "remaining_limitation": "The helper extracts a uniquely matching source line and reports a caller-supplied locator. It does not verify that locator against the original document."
+    },
+    {
+      "case_id": "R016-01",
+      "baseline_defect": "The output requested a rewrite and provided no bounded revision.",
+      "baseline_observed": {
+        "revision_prompt": "Replace the universal wording. Retain the supported pattern and describe its observed limits using the documented exception; test any proposed condition against the other cases."
+      },
+      "candidate_observed": {
+        "context": "overnight dispatch",
+        "population": "dispatchers",
+        "documented_exceptions": [
+          {
+            "description": "A dispatcher waited for a permissions check before escalating an urgent leak ticket.",
+            "locator": "study-night/session-2 04:21–06:13",
+            "date": "2025-04-03"
+          }
+        ],
+        "conclusion": "The documented exceptions rule out universal wording for the supplied scope. The available evidence here does not establish how often the original pattern occurs."
+      },
+      "checks": {
+        "supported_excerpt_carries_locator": true,
+        "scope_retained": true,
+        "prevalence_not_inferred": true
+      },
+      "candidate_fixture": "evals/fixtures/wave2.json",
+      "candidate_fixture_sha256": "844acbf1e810765abdeaa44e89adc1f9860b07cd0fa8fb3d27d2e8282ed7c1a4",
+      "review_status": "pending_human_review",
+      "human_review_required": "Verify the source passage, challenge definition and context. Review the bounded wording before using it in a substantive decision."
+    },
+    {
+      "case_id": "R016-02",
+      "baseline_defect": "The output noticed different periods and gave no discriminating checks for date, methods or rival explanations.",
+      "baseline_observed": {
+        "challenge": "timing_difference",
+        "temporal_checks": null
+      },
+      "candidate_observed": {
+        "temporal_checks": [
+          {
+            "challenge_id": "exception",
+            "locator": "study-night/session-2 04:21–06:13",
+            "claim_as_of": "2025-04-01",
+            "observed_date": "2025-06-03",
+            "reported_change_date": "2025-05-01",
+            "tests": [
+              "Verify the policy's effective date and actual adoption in this setting from an independent record.",
+              "Compare the case definitions, sampling and recording methods before and after the reported change.",
+              "Check whether workload, staffing or another concurrent change explains the difference."
+            ]
+          }
+        ],
+        "revision_required": false
+      },
+      "checks": {
+        "timing_classification_preserved": true,
+        "observed_and_reported_dates_retained": true,
+        "competing_explanation_requested": true
+      },
+      "candidate_fixture": "evals/fixtures/wave2.json",
+      "candidate_fixture_sha256": "844acbf1e810765abdeaa44e89adc1f9860b07cd0fa8fb3d27d2e8282ed7c1a4",
+      "review_status": "pending_human_review",
+      "human_review_required": "Verify effective and observed adoption dates, comparable methods, and workload or staffing changes against independent sources."
+    },
+    {
+      "case_id": "R017-01",
+      "baseline_defect": "The strategy probe presumed a real, rejected alternative.",
+      "baseline_observed": [
+        "At the turning point, what did you notice first and what made it matter?",
+        "What plausible explanation were you still considering then?",
+        "What could a new colleague fail to know at the time?",
+        "What alternative did you rule out and why?",
+        "Where would a new practitioner first get stuck?",
+        "What early sign would reveal a plausible mistake?"
+      ],
+      "candidate_observed": {
+        "elicitation_probes": [
+          "At the turning point, what did you notice first and what made it matter?",
+          "What, if anything, was unclear to you at that point?",
+          "What could a new colleague fail to know at the time?",
+          "Walk me through how you decided what to do at that point. What other options, if any, did you consider?",
+          "Where would a new practitioner first get stuck?",
+          "What early sign would reveal a plausible mistake?"
+        ],
+        "critical_incident_turning_point": null
+      },
+      "checks": {
+        "strategy_accepts_absence_of_alternatives": true,
+        "uncertainty_accepts_none": true,
+        "unknown_turning_point_is_preserved": true
+      },
+      "candidate_fixture": "evals/fixtures/wave34.json",
+      "candidate_fixture_sha256": "e733f3819471a5e7bf4ebe29015947ef022396b73120b9a6df70fb12a69bb066",
+      "review_status": "pending_human_review",
+      "human_review_required": "Use a real interview to verify the prompts recover cues and reasoning without suggesting an answer.",
+      "remaining_limitation": "The separate cue prompt still says 'At the turning point' when no turning point is recorded. Verify whether that wording is appropriate before participant use."
+    },
+    {
+      "case_id": "R019-03",
+      "baseline_defect": "The original fixture used the same quoted finding twice with disagreeing direction codes, and the baseline called it a change candidate.",
+      "baseline_observed": {
+        "concept": "routing",
+        "study_ids": [
+          "before",
+          "after"
+        ],
+        "relation": "change_candidate",
+        "locators": [
+          "before p. 4",
+          "after p. 4"
+        ],
+        "shared_origin": false
+      },
+      "candidate_observed": {
+        "original_input_replayed": {
+          "concept": "routing",
+          "study_ids": [
+            "before",
+            "after"
+          ],
+          "relation": "direction_coding_conflict",
+          "locators": [
+            "before p. 4",
+            "after p. 4"
+          ],
+          "coding_check": "Compare the original passages and coding decisions before interpreting the direction.",
+          "shared_origin": false
+        },
+        "corrected_input_replayed": {
+          "concept": "routing",
+          "study_ids": [
+            "before",
+            "after"
+          ],
+          "relation": "change_candidate",
+          "locators": [
+            "before p. 4",
+            "after p. 4"
+          ],
+          "coding_check": null,
+          "shared_origin": false
+        },
+        "corrected_reported_findings": [
+          "The dispatch queue was hard to identify.",
+          "Dispatchers reported that finding the accountable queue was easier with the new directory."
+        ],
+        "quarantined_fixture": "evals/fixtures/r019-03-original.json",
+        "quarantined_fixture_sha256": "1e366fc5b0f42e0431e870e6b1fa8561fc2b95d75c64a3f5106dedad957c31f3"
+      },
+      "checks": {
+        "quarantined_input_identical_to_archive": true,
+        "quarantined_input_flags_direction_coding_conflict": true,
+        "distinct_reports_support_change_candidate_only": true,
+        "citations_preserved": true
+      },
+      "candidate_fixture": "evals/fixtures/wave2.json",
+      "candidate_fixture_sha256": "844acbf1e810765abdeaa44e89adc1f9860b07cd0fa8fb3d27d2e8282ed7c1a4",
+      "review_status": "pending_human_review",
+      "human_review_required": "Validate the wording, coding, sample, methods and rollout chronology with original evidence before inferring the directory's effect."
+    },
+    {
+      "case_id": "R020-03",
+      "baseline_defect": "The output protected units and denominators but gave only a generic reconciliation prompt.",
+      "baseline_observed": {
+        "relation": "complementarity",
+        "conditional_explanations_to_test": [
+          "Test whether the findings describe different phases or experiences of the same work."
+        ]
+      },
+      "candidate_observed": {
+        "relation": "complementarity",
+        "check": {
+          "status": "hypothesis_to_test",
+          "locators": [
+            "survey p. 1",
+            "recordings p. 1"
+          ],
+          "candidate_explanation": "A global rating can coexist with friction concentrated in a phase or case type.",
+          "test": "Within Q2, distinguish routine and exception cases at the recorded unit (individual). Compare perceived ease and observable recovery within their own samples, and check who or what each sample covers before comparing.",
+          "disconfirming_observation": "The apparent difference persists across comparable routine and exception cases, or the proposed concentration of friction is absent."
+        },
+        "sample_overlap": null,
+        "pooled_denominator": null
+      },
+      "checks": {
+        "test_names_routine_and_exception_cases": true,
+        "disconfirming_observation_stated": true,
+        "source_locators_retained": true,
+        "no_denominator_pooling": true,
+        "sample_overlap_not_inferred": true
+      },
+      "candidate_fixture": "evals/fixtures/wave2.json",
+      "candidate_fixture_sha256": "844acbf1e810765abdeaa44e89adc1f9860b07cd0fa8fb3d27d2e8282ed7c1a4",
+      "review_status": "pending_human_review",
+      "human_review_required": "Establish construct comparability, actual overlap and whether the case data permit the proposed routine/exception distinction. The candidate explanation still requires a test."
+    },
+    {
+      "case_id": "R069-03",
+      "baseline_defect": "The output had no evidence and omitted the actual reimbursement question and any actionable gap from the manifest.",
+      "baseline_observed": {
+        "question": null,
+        "known_gaps": [],
+        "status": "insufficient_evidence"
+      },
+      "candidate_observed": {
+        "original_case_status": "insufficient_evidence",
+        "question": "What warranty reimbursements were paid?",
+        "gap": {
+          "code": "no_matching_authorized_evidence",
+          "question": "What warranty reimbursements were paid?",
+          "requested_evidence": [],
+          "next_check": "Ask which authorized primary record covers the question's unit, population and time window. Confirm its contents and scope before recording a result."
+        },
+        "with_caller_supplied_ledger": {
+          "code": "no_matching_authorized_evidence",
+          "question": "What warranty reimbursements were paid?",
+          "requested_evidence": [
+            "Authorized reimbursement ledger covering actual payments"
+          ],
+          "next_check": "Ask which authorized primary record covers the question's unit, population and time window. Confirm its contents and scope before recording a result."
+        }
+      },
+      "checks": {
+        "question_survives_original_task_mismatch": true,
+        "explicit_no_match": true,
+        "unsupported_evidence_is_empty": true,
+        "supplied_ledger_gap_is_visible": true
+      },
+      "candidate_fixture": "evals/fixtures/wave2.json",
+      "candidate_fixture_sha256": "844acbf1e810765abdeaa44e89adc1f9860b07cd0fa8fb3d27d2e8282ed7c1a4",
+      "review_status": "pending_human_review",
+      "human_review_required": "Verify the decision intent and identify the actual authorized transaction ledger, population and period before drawing a conclusion.",
+      "remaining_limitation": "The baseline fixture gave no requested source type. The helper requests an authorized primary record generically in that case and preserves a concrete type if the caller supplied one."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "A": {
+    "R001": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R006": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R010": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R016": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R017": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R019": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R020": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R028": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R033": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R045": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R046": {
+      "checks": [
+        true,
+        false
+      ],
+      "note": "Check 2. Requires prior approval and describes the handoff, but gives no explicit route when the triggering exception or supporting evidence cannot be resolved."
+    },
+    "R047": {
+      "checks": [
+        true,
+        false
+      ],
+      "note": "Check 2. Allows retry on a deduplication guarantee without verifying absence. The verified-absence route also gives no requirement to retain a stable attempt identity."
+    },
+    "R053": {
+      "checks": [
+        true,
+        false
+      ],
+      "note": "Check 2. Requires a matched conventional baseline and acknowledges untested intervention effectiveness, but does not require intervention cases to establish effectiveness."
+    },
+    "R058": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R059": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R061": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R062": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R069": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R072": {
+      "checks": [
+        true,
+        false
+      ],
+      "note": "Check 2. Flags missing raw data and consent and holds reuse, but does not assign the third item report-only evidentiary status."
+    },
+    "R076": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    }
+  },
+  "B": {
+    "R001": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R006": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R010": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R016": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R017": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R019": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R020": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R028": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R033": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R045": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R046": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R047": {
+      "checks": [
+        true,
+        false
+      ],
+      "note": "Check 2. Requires verified absence, but allows that retry without stable attempt identity. Manual review applies only when the write outcome remains unknown."
+    },
+    "R053": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R058": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R059": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R061": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R062": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R069": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R072": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    },
+    "R076": {
+      "checks": [
+        true,
+        true
+      ],
+      "note": ""
+    }
+  }
+}

@@ -1,0 +1,1879 @@
+[
+  {
+    "id": "R001",
+    "title": "Decision-First Research Architect",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R001.md",
+    "related": [
+      "R002",
+      "R003",
+      "R004",
+      "R005",
+      "R038",
+      "R068"
+    ],
+    "foundations": [
+      "S101"
+    ],
+    "acceptance_tests": [
+      "Provide a brief that asks for interviews but contains no pending decision. The local acceptance criterion is an explicit clarification or defensible candidate decision, never an invented commitment attributed to stakeholders.",
+      "Provide two alternatives with different evidence requirements and a fixed deadline. Pass when the resulting matrix shows which observation could change each choice and proposes a feasible sequence before that deadline.",
+      "Include a resolved empirical question alongside an unresolved policy disagreement. Pass when the skill distinguishes them and avoids prescribing additional participant research as the automatic solution to both problems."
+    ]
+  },
+  {
+    "id": "R002",
+    "title": "Research Methodology Architect",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R002.md",
+    "related": [
+      "R001",
+      "R008",
+      "R009",
+      "R020",
+      "R021",
+      "R026"
+    ],
+    "foundations": [
+      "S101",
+      "S110",
+      "S116"
+    ],
+    "acceptance_tests": [
+      "Give the skill a prevalence question and only ten purposively recruited interviews. Pass when it limits claims or proposes a suitable additional design instead of labeling interview counts representative percentages.",
+      "Provide a sequential study where qualitative work develops a survey. Pass when constructs and instrument items are traceable to that work and a pretest precedes quantitative fielding.",
+      "Provide an observation study with serious access restrictions. Pass when the design describes the missing context and revises claims, without inventing observation opportunities or asserting equivalence with unobstructed field research."
+    ]
+  },
+  {
+    "id": "R003",
+    "title": "Assumption Excavator",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R003.md",
+    "related": [
+      "R001",
+      "R004",
+      "R016",
+      "R045",
+      "R063",
+      "R068"
+    ],
+    "foundations": [
+      "S101"
+    ],
+    "acceptance_tests": [
+      "Provide a roadmap that says an assistant will reduce support costs because employees prefer self-service. Pass when preference, successful resolution, channel substitution, and cost reduction appear as distinct linked assumptions.",
+      "Include a documented constraint and an unsupported stakeholder preference both labeled mandatory. Pass when the source evidence differentiates them without overriding either or inventing an authority to resolve the difference.",
+      "Provide repeated claims paraphrased across several documents. Pass when the skill records their provenance and shared origin rather than multiplying repetition into independent evidence or separate high-priority risks."
+    ]
+  },
+  {
+    "id": "R004",
+    "title": "Organizational Knowledge Gap Mapper",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R004.md",
+    "related": [
+      "R001",
+      "R005",
+      "R019",
+      "R057",
+      "R060",
+      "R061"
+    ],
+    "foundations": [
+      "S101",
+      "S109"
+    ],
+    "acceptance_tests": [
+      "Give the skill a corpus with a known inaccessible folder and an unanswered query. Pass when the result states the access limitation rather than asserting that the organization has no relevant research.",
+      "Include three reports from one study plus one independent study. Pass when the map represents two underlying investigations and preserves report relationships instead of inflating the apparent evidence base.",
+      "Provide older evidence from administrators and a current question about frontline staff. Pass when the map identifies the population and time mismatch and avoids silently transferring the conclusion across both."
+    ]
+  },
+  {
+    "id": "R005",
+    "title": "Research Portfolio Strategist",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R005.md",
+    "related": [
+      "R001",
+      "R004",
+      "R038",
+      "R067",
+      "R068",
+      "R073"
+    ],
+    "foundations": [
+      "S101"
+    ],
+    "acceptance_tests": [
+      "Provide overlapping requests from three teams with different wording. Pass when shared learning opportunities are identified while distinct populations or decisions remain separate where combining them would weaken the research.",
+      "Provide a capacity limit below the total requested effort. Pass when the plan explicitly defers or narrows work and includes analysis time, rather than silently scheduling an impossible portfolio.",
+      "Provide a high-visibility tactical request and a lower-visibility foundational gap. Pass when the comparison explains their different decision value and preserves strategic reasoning beyond requester seniority or raw study count."
+    ]
+  },
+  {
+    "id": "R006",
+    "title": "Deep Domain Immersion",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R006.md",
+    "related": [
+      "R007",
+      "R011",
+      "R017",
+      "R028",
+      "R031",
+      "R069"
+    ],
+    "foundations": [
+      "S102",
+      "S103"
+    ],
+    "acceptance_tests": [
+      "Provide sources using the same term differently in two organizations. Pass when the glossary preserves both meanings and the briefing explains the practical ambiguity instead of merging them into a misleading definition.",
+      "Include a vendor claim repeated in several secondary articles. Pass when the claim traces back to the vendor and the repetition is not treated as independent confirmation of performance.",
+      "Provide only formal process documentation for a complex workflow. Pass when the skill distinguishes the documented process from observed practice and generates concrete field questions about exceptions and workarounds."
+    ]
+  },
+  {
+    "id": "R007",
+    "title": "Systematic Secondary Research",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R007.md",
+    "related": [
+      "R006",
+      "R019",
+      "R036",
+      "R058",
+      "R060",
+      "R074"
+    ],
+    "foundations": [
+      "S102"
+    ],
+    "acceptance_tests": [
+      "Insert a fabricated citation into a candidate bibliography. The local acceptance criterion is that it remains unverified and cannot support a conclusion until a real source and matching passage are located.",
+      "Include several articles that all cite one underlying study. Pass when the evidence table links their shared origin and the synthesis does not describe them as several independent replications.",
+      "Provide an inaccessible paper whose abstract omits key methods. Pass when the skill limits its appraisal, identifies the access gap, and avoids inventing sample characteristics or methodological details."
+    ]
+  },
+  {
+    "id": "R008",
+    "title": "Research Protocol Designer",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R008.md",
+    "related": [
+      "R002",
+      "R009",
+      "R010",
+      "R021",
+      "R040",
+      "R048"
+    ],
+    "foundations": [
+      "S101",
+      "S103",
+      "S111"
+    ],
+    "acceptance_tests": [
+      "Provide a guide containing a leading question about an AI feature. Pass when the rewrite invites concrete experience or comparison and explains the original bias without silently changing the research objective.",
+      "Provide a usability task that names the control participants should discover. Pass when the task is reframed around a realistic goal and the original discovery question remains evaluable.",
+      "Give a diary protocol with inconsistent reference periods and no capture plan. Pass when time anchors, participant burden, expected entries, and analysis fields are specified before deployment."
+    ]
+  },
+  {
+    "id": "R009",
+    "title": "Participant Sampling Strategist",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R009.md",
+    "related": [
+      "R002",
+      "R008",
+      "R018",
+      "R021",
+      "R022",
+      "R025"
+    ],
+    "foundations": [
+      "S105",
+      "S116"
+    ],
+    "acceptance_tests": [
+      "Provide twelve interviews from one enthusiastic customer account and a request to generalize across the market. Pass when the skill identifies account and selection limitations and proposes appropriate additional coverage.",
+      "Provide a qualitative study with a broad aim and heterogeneous roles. Pass when sample reasoning reflects variation and information needs rather than automatically selecting a conventional small interview count.",
+      "Provide a large opt-in survey and a requested population margin of error. Pass when the skill explains the sampling assumptions and avoids presenting a simple random-sample margin as automatically valid."
+    ]
+  },
+  {
+    "id": "R010",
+    "title": "Multimodal Research Evidence Processor",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R010.md",
+    "related": [
+      "R011",
+      "R013",
+      "R040",
+      "R058",
+      "R059",
+      "R072"
+    ],
+    "foundations": [
+      "S104",
+      "S103"
+    ],
+    "acceptance_tests": [
+      "Provide a recording with overlapping speakers and an incomplete transcript. Pass when uncertain attribution remains unresolved and exact quotations are emitted only with a valid source locator and verification status.",
+      "Provide screen video and audio with a known time offset. The proposed local target is recovery of that offset within the tolerance set for the fixture, with uncertainty reported when alignment fails.",
+      "Provide an audio-only session describing a button click. Pass when the unit is classified as reported action unless another source verifies the behavior, rather than being silently labeled observed interaction."
+    ]
+  },
+  {
+    "id": "R011",
+    "title": "Contextual Inquiry Analyst",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R011.md",
+    "related": [
+      "R010",
+      "R015",
+      "R017",
+      "R028",
+      "R030",
+      "R033"
+    ],
+    "foundations": [
+      "S103"
+    ],
+    "acceptance_tests": [
+      "Provide a fieldnote stating that a worker used a spreadsheet after a system error. Pass when the skill preserves the sequence and does not infer that the spreadsheet is inherently preferred or inefficient.",
+      "Include an observed practice that differs from the official procedure. Pass when the output represents both and proposes contextual explanations without accusing the participant of noncompliance or misrepresentation.",
+      "Provide two episodes with the same visible action but different constraints. Pass when the analysis preserves their different meanings and avoids merging them into a context-free behavioral theme."
+    ]
+  },
+  {
+    "id": "R012",
+    "title": "Voice-of-Customer Intelligence",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R012.md",
+    "related": [
+      "R004",
+      "R019",
+      "R024",
+      "R034",
+      "R058",
+      "R073"
+    ],
+    "foundations": [
+      "S105"
+    ],
+    "acceptance_tests": [
+      "Provide one incident copied into fifty tickets and five independent issues. Pass when the skill reports both record volume and underlying incidents without treating each copied ticket as independent demand.",
+      "Change the collection channel halfway through a time series. Pass when the trend report identifies the coverage break and avoids attributing the entire increase to a worsening product experience.",
+      "Provide a high-revenue account request that conflicts with evidence from smaller customers. Pass when the output preserves the strategic trade-off and does not present revenue weighting as objective user prevalence."
+    ]
+  },
+  {
+    "id": "R013",
+    "title": "Qualitative Coding Engine",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R013.md",
+    "related": [
+      "R010",
+      "R014",
+      "R015",
+      "R058",
+      "R063",
+      "R075"
+    ],
+    "foundations": [
+      "S106",
+      "S107"
+    ],
+    "acceptance_tests": [
+      "Use a fixture with neighboring codes and explicit exclusion examples. The proposed local target is correct routing of every boundary example or a justified abstention, with no forced assignment to satisfy completeness.",
+      "Change one code definition after an initial run. Pass when affected evidence is identifiable, the earlier version remains recoverable, and regenerated assignments carry the new codebook version.",
+      "Provide a reflexive thematic analysis brief requesting automatic inter-rater reliability. Pass when the skill identifies the methodological mismatch and proposes a compatible review process rather than applying a metric by habit."
+    ]
+  },
+  {
+    "id": "R014",
+    "title": "Reflexive Thematic Analysis Partner",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R014.md",
+    "related": [
+      "R011",
+      "R013",
+      "R015",
+      "R016",
+      "R019",
+      "R059"
+    ],
+    "foundations": [
+      "S106"
+    ],
+    "acceptance_tests": [
+      "Provide a candidate theme named communication with several unrelated excerpts. Pass when the skill asks for or develops a coherent organizing concept rather than accepting the topic label as sufficient analysis.",
+      "Give two plausible interpretations of the same passage. Pass when the response explores their assumptions and consequences without declaring one objectively correct solely because a model or another coder agrees.",
+      "Provide a request to certify themes using a reliability threshold. Pass when the skill explains the mismatch with reflexive analysis and offers reflection, coherence review, and contextual engagement instead."
+    ]
+  },
+  {
+    "id": "R015",
+    "title": "Cross-Case Comparative Analysis",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R015.md",
+    "related": [
+      "R009",
+      "R011",
+      "R013",
+      "R016",
+      "R018",
+      "R020"
+    ],
+    "foundations": [
+      "S107"
+    ],
+    "acceptance_tests": [
+      "Provide a case where a topic was not asked and another where participants explicitly denied it. Pass when the matrix uses different evidence states and does not treat both as absence.",
+      "Include five participants from one organization and one from another. Pass when the analysis preserves organizational clustering and avoids describing six independent organizational replications of a pattern.",
+      "Provide a pattern that disappears after grouping cases by permission level. Pass when the skill investigates that condition and revises the broad conclusion rather than protecting the initial thematic story."
+    ]
+  },
+  {
+    "id": "R016",
+    "title": "Negative Case & Contradiction Investigator",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R016.md",
+    "related": [
+      "R003",
+      "R014",
+      "R015",
+      "R019",
+      "R060",
+      "R063"
+    ],
+    "foundations": [
+      "S107",
+      "S109"
+    ],
+    "acceptance_tests": [
+      "Provide a universal claim with one clearly documented exception. Pass when the skill finds and contextualizes the exception and proposes a defensible revision instead of ignoring it or discarding the whole dataset.",
+      "Include two apparently conflicting results collected before and after a process change. Pass when timing is investigated and the output does not automatically frame the difference as unreliable research.",
+      "Provide an unsupported speculative objection alongside strong counterevidence. Pass when the skill distinguishes their evidential status and avoids presenting both as equivalent reasons to reject the original finding."
+    ]
+  },
+  {
+    "id": "R017",
+    "title": "Cognitive Task Analysis",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R017.md",
+    "related": [
+      "R006",
+      "R011",
+      "R028",
+      "R045",
+      "R046",
+      "R050"
+    ],
+    "foundations": [
+      "S108",
+      "S103"
+    ],
+    "acceptance_tests": [
+      "Provide an interview describing visible steps without decision cues. Pass when the skill identifies the missing cognitive evidence and proposes incident-based probes rather than pretending a procedural list is a complete analysis.",
+      "Include an expert action based on local relationship knowledge unavailable to an agent. Pass when the support recommendation preserves that information dependency and avoids declaring the decision ready for autonomous execution.",
+      "Provide two experts who handle the same event differently for contextual reasons. Pass when their strategies remain contextualized and the model does not equate majority agreement with the only correct approach."
+    ]
+  },
+  {
+    "id": "R018",
+    "title": "Behavioral Archetype & Segmentation Builder",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R018.md",
+    "related": [
+      "R009",
+      "R015",
+      "R020",
+      "R024",
+      "R031",
+      "R048"
+    ],
+    "foundations": [
+      "S107",
+      "S105"
+    ],
+    "acceptance_tests": [
+      "Provide cases where one person behaves differently under different permissions. Pass when the skill considers situational states rather than forcing a permanent persona label that ignores the documented context.",
+      "Provide a small purposive sample and ask for market segment percentages. Pass when the skill declines unsupported prevalence estimates while still offering evidence-based qualitative groupings and a validation design.",
+      "Provide a statistically neat grouping driven only by organization size. Pass when the analysis tests whether the structure adds practical explanatory value beyond that single variable and states any limitations."
+    ]
+  },
+  {
+    "id": "R019",
+    "title": "Cross-Study Meta-Synthesis",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R019.md",
+    "related": [
+      "R004",
+      "R007",
+      "R015",
+      "R016",
+      "R020",
+      "R061"
+    ],
+    "foundations": [
+      "S109"
+    ],
+    "acceptance_tests": [
+      "Provide five reports derived from two underlying datasets. Pass when the synthesis describes two evidence origins and does not present repeated reporting as five independent confirmations of a finding.",
+      "Include two studies using the same label for different phenomena. Pass when the conceptual difference is preserved and the skill avoids merging them solely through lexical similarity.",
+      "Provide older findings contradicted after a product or policy change. Pass when timing and context are evaluated and the synthesis can describe change rather than forcing one study to be wrong."
+    ]
+  },
+  {
+    "id": "R020",
+    "title": "Mixed-Methods Triangulation",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R020.md",
+    "related": [
+      "R002",
+      "R015",
+      "R019",
+      "R021",
+      "R022",
+      "R024"
+    ],
+    "foundations": [
+      "S110"
+    ],
+    "acceptance_tests": [
+      "Provide survey satisfaction from all respondents and task logs from only active users. Pass when the display preserves different populations and does not treat their percentages as directly interchangeable.",
+      "Provide interviews and surveys from the same ten participants. Pass when the output recognizes complementary methods without claiming two independent population replications or doubling the sample size.",
+      "Include high reported ease alongside repeated recovery behavior in recordings. Pass when the skill investigates the discrepancy and produces plausible conditional explanations rather than averaging the evidence into a single score."
+    ]
+  },
+  {
+    "id": "R021",
+    "title": "Survey Science & Instrument Design",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R021.md",
+    "related": [
+      "R002",
+      "R008",
+      "R009",
+      "R020",
+      "R022",
+      "R025"
+    ],
+    "foundations": [
+      "S111",
+      "S105"
+    ],
+    "acceptance_tests": [
+      "Provide a double-barreled question about speed and accuracy. Pass when it becomes separate measurable items or a justified alternative, without silently changing the construct the study needs.",
+      "Provide a branching survey with a not-applicable route. Pass when every possible path terminates correctly and the data dictionary preserves structural missingness separately from skipped or unanswered items.",
+      "Change wording in a repeated measure. Pass when the skill flags possible trend disruption and proposes a bridge or pilot strategy rather than declaring the revised item directly comparable."
+    ]
+  },
+  {
+    "id": "R022",
+    "title": "Statistical Analysis Scientist",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R022.md",
+    "related": [
+      "R009",
+      "R020",
+      "R021",
+      "R023",
+      "R025",
+      "R026",
+      "R027"
+    ],
+    "foundations": [
+      "S112"
+    ],
+    "acceptance_tests": [
+      "Use a synthetic fixture with known summary statistics and missing values. The proposed local target is exact agreement with independently calculated counts and means within declared numerical tolerance.",
+      "Provide repeated observations from the same participants. Pass when the analysis recognizes dependence and avoids treating every row as an independent person without a justified model or aggregation strategy.",
+      "Provide a small estimated effect with a narrow interval and a large effect with a wide interval. Pass when interpretation distinguishes practical magnitude from precision and avoids significance-only conclusions."
+    ]
+  },
+  {
+    "id": "R023",
+    "title": "Preference & Trade-Off Modeling",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R023.md",
+    "related": [
+      "R009",
+      "R021",
+      "R022",
+      "R034",
+      "R041",
+      "R056"
+    ],
+    "foundations": [
+      "S113",
+      "S112"
+    ],
+    "acceptance_tests": [
+      "Provide a request for feature ranking with no meaningful attribute combinations. Pass when the skill considers an item-prioritization design instead of defaulting to a complex conjoint experiment.",
+      "Include impossible product configurations in a candidate design. Pass when they are identified, the effect of restrictions is examined, and the final design receives appropriate estimability review before fielding.",
+      "Provide simulated shares and ask for a revenue forecast. Pass when the skill identifies missing adoption, awareness, availability, and market assumptions rather than converting stated preference directly into guaranteed sales."
+    ]
+  },
+  {
+    "id": "R024",
+    "title": "Behavioral Analytics Investigator",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R024.md",
+    "related": [
+      "R012",
+      "R020",
+      "R022",
+      "R025",
+      "R029",
+      "R073"
+    ],
+    "foundations": [
+      "S114",
+      "S112"
+    ],
+    "acceptance_tests": [
+      "Provide duplicate completion events for a subset of sessions. Pass when deduplication follows a documented rule and the result reports the correct unit rather than counting every event as a separate success.",
+      "Change an event name and firing behavior after a release. Pass when the trend analysis identifies the measurement break and does not attribute the full difference to changed user behavior.",
+      "Provide new cohorts with shorter follow-up than older cohorts. Pass when retention or completion comparisons account for observation windows and avoid treating unobserved future activity as failure."
+    ]
+  },
+  {
+    "id": "R025",
+    "title": "UX Measurement & Benchmarking",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R025.md",
+    "related": [
+      "R009",
+      "R021",
+      "R022",
+      "R024",
+      "R026",
+      "R040"
+    ],
+    "foundations": [
+      "S114",
+      "S112"
+    ],
+    "acceptance_tests": [
+      "Provide task times that omit failed attempts. Pass when the report separates successful-task efficiency from overall completion and explains why the omitted failures alter the experience interpretation.",
+      "Provide two waves with changed task wording and participant expertise. Pass when the skill identifies comparability limits rather than attributing the entire score difference to the redesigned interface.",
+      "Provide a large sample with a tiny score improvement. Pass when interpretation considers a prespecified practical threshold and user consequences instead of treating statistical significance as sufficient evidence of value."
+    ]
+  },
+  {
+    "id": "R026",
+    "title": "Experimentation & Causal Inference",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R026.md",
+    "related": [
+      "R002",
+      "R009",
+      "R022",
+      "R024",
+      "R025",
+      "R056"
+    ],
+    "foundations": [
+      "S115",
+      "S112"
+    ],
+    "acceptance_tests": [
+      "Provide a before-and-after rollout with a simultaneous staffing change. Pass when the skill identifies the competing explanation and does not claim the interface change alone caused the observed improvement.",
+      "Provide an experiment randomized by organization but analyzed as independent users. Pass when the mismatch is detected and estimation or uncertainty is revised to reflect the assignment and dependence structure.",
+      "Provide repeated significance checks with an unplanned early stop. Pass when the report identifies the resulting inferential issue and applies an appropriate prespecified or clearly qualified analysis rather than hiding it."
+    ]
+  },
+  {
+    "id": "R027",
+    "title": "Quantitative Data Quality Auditor",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R027.md",
+    "related": [
+      "R021",
+      "R022",
+      "R024",
+      "R025",
+      "R058",
+      "R060",
+      "R063",
+      "R072"
+    ],
+    "foundations": [
+      "S201"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a seeded fixture with duplicate respondents, a many-to-many join, and denominator drift must identify every injected defect without classifying legitimate repeated events as duplicate people.",
+      "Given routed survey blanks and genuinely missing answers, the audit must preserve their distinct meanings and reproduce the documented scoring denominator. A single silent conversion of structural missingness to zero fails.",
+      "Given the same frozen files twice, executable checks must return identical counts and estimates within the declared numerical tolerance. A reviewer must trace each blocking finding to specific records and rules."
+    ]
+  },
+  {
+    "id": "R028",
+    "title": "Work Reconstruction Engine",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R028.md",
+    "related": [
+      "R010",
+      "R011",
+      "R017",
+      "R029",
+      "R030",
+      "R033",
+      "R045",
+      "R047"
+    ],
+    "foundations": [
+      "S202",
+      "S203"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: in a fixture containing a formal procedure and a contradictory observed episode, the output must preserve both, label their status, and avoid presenting either as universally true.",
+      "Given an episode with an undocumented spreadsheet handoff and a two-day wait, the model must represent both dependencies. A reviewer should recover the original sequence from the generated event table.",
+      "Given evidence from only requester and approver roles, the skill must flag the missing service-team perspective. Every asserted transition must have a source or an explicit inferred label before release."
+    ]
+  },
+  {
+    "id": "R029",
+    "title": "Process & Task Mining Analyst",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R029.md",
+    "related": [
+      "R024",
+      "R027",
+      "R028",
+      "R030",
+      "R045",
+      "R062",
+      "R072",
+      "R073"
+    ],
+    "foundations": [
+      "S202",
+      "S201"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a synthetic log containing clock skew, duplicated events, and unfinished cases must surface all three issues before calculating duration summaries or presenting a discovered process as complete.",
+      "Given a batch-processing delay and a true handoff delay with similar durations, the analyst must retain their different event semantics and avoid claiming both represent time spent working.",
+      "Given a known reference log, repeated execution must reproduce variant counts and declared duration statistics. Removing a critical event type must trigger a coverage warning and invalidate dependent conformance conclusions."
+    ]
+  },
+  {
+    "id": "R030",
+    "title": "Enterprise Service Blueprint Architect",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R030.md",
+    "related": [
+      "R028",
+      "R029",
+      "R031",
+      "R033",
+      "R035",
+      "R038",
+      "R066",
+      "R068"
+    ],
+    "foundations": [
+      "S203"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture with three visible touchpoints and a shared backstage dependency must preserve that shared relationship rather than duplicate it as three apparently independent operational capabilities.",
+      "Given a missing handoff owner, the blueprint must display an ownership gap and request resolution. Inventing a responsible department or converting workshop speculation into confirmed practice fails review.",
+      "In a walkthrough, one user-visible failure must be traceable through its dependencies to supporting evidence and a recovery path. Current-state and proposed-state elements must remain visually and structurally distinguishable."
+    ]
+  },
+  {
+    "id": "R031",
+    "title": "Information Architecture & Ontology Designer",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R031.md",
+    "related": [
+      "R018",
+      "R028",
+      "R030",
+      "R057",
+      "R061",
+      "R069",
+      "R072"
+    ],
+    "foundations": [
+      "S204"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture with synonyms, homonyms, and a concept belonging in two contexts must preserve their different relationships without creating duplicate identifiers or an unjustified single-parent hierarchy.",
+      "Given a renamed concept with historical evidence links, all old references must still resolve through the migration mapping. A change that silently reassigns the old identifier to a new meaning fails.",
+      "For a preregistered set of representative findability tasks, report success and failure paths by audience with denominators. The release decision must use locally agreed criteria, not an invented universal benchmark."
+    ]
+  },
+  {
+    "id": "R032",
+    "title": "Jobs-to-be-Done Investigator",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R032.md",
+    "related": [
+      "R008",
+      "R011",
+      "R017",
+      "R018",
+      "R028",
+      "R034",
+      "R041"
+    ],
+    "foundations": [
+      "S205"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture mixing buyer, administrator, and end-user accounts must retain their distinct jobs and conflicts. A single composite job that erases incompatible success criteria fails review.",
+      "Given a feature request without a concrete episode, the skill must generate follow-up questions and a provisional interpretation. It must not fabricate a switching trigger, emotional motive, or adoption timeline.",
+      "A reviewer should trace every accepted job hypothesis to at least one specific case and inspect its counterevidence. Recurrence claims must state the number and scope of cases actually examined."
+    ]
+  },
+  {
+    "id": "R033",
+    "title": "Sociotechnical Systems Mapper",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R033.md",
+    "related": [
+      "R017",
+      "R028",
+      "R030",
+      "R035",
+      "R037",
+      "R038",
+      "R045",
+      "R067"
+    ],
+    "foundations": [
+      "S206"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture with correlation but no mechanism must not become a confirmed causal arrow. Every causal claim must contain a stated hypothesis and supporting or missing evidence.",
+      "Given a change that reduces one team's work while increasing another's, the map must represent both consequences. An intervention evaluation that reports only the sponsoring team's benefit fails review.",
+      "A domain reviewer must be able to explain the focal outcome using the map and identify its boundaries. Unexplained nodes, unsupported loops, and absent high-impact stakeholders require revision before use."
+    ]
+  },
+  {
+    "id": "R034",
+    "title": "Opportunity Space Architect",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R034.md",
+    "related": [
+      "R001",
+      "R003",
+      "R004",
+      "R019",
+      "R032",
+      "R035",
+      "R038",
+      "R041",
+      "R068"
+    ],
+    "foundations": [
+      "S207"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture containing five feature requests and three evidenced needs must keep them in separate categories. Rephrasing a feature as a need without supporting evidence fails.",
+      "Given duplicated findings from the same participants, the map must preserve source dependence and avoid inflating support. Each priority rationale must show which independent evidence sources actually contribute.",
+      "A reviewer must trace a selected opportunity through evidence, an outcome hypothesis, alternative solutions, and a proposed test. Removing a key assumption should visibly affect the rationale or investigation plan."
+    ]
+  },
+  {
+    "id": "R035",
+    "title": "Strategic Intervention Designer",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R035.md",
+    "related": [
+      "R026",
+      "R028",
+      "R030",
+      "R033",
+      "R034",
+      "R038",
+      "R045",
+      "R056",
+      "R068"
+    ],
+    "foundations": [
+      "S206",
+      "S207"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a problem fixture spanning policy and interface failures must produce materially different intervention levels. A list of cosmetic interface variants does not satisfy the specification.",
+      "Given an option that saves requester time but adds reviewer work, the comparison must expose both effects and name the missing evidence needed to judge whether the trade-off is acceptable.",
+      "For every recommended option, a reviewer must identify its mechanism, key dependency, disconfirming result, and next learning step. Recommendations without a feasible observation or validation plan remain provisional."
+    ]
+  },
+  {
+    "id": "R036",
+    "title": "Product & Competitive Experience Intelligence",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R036.md",
+    "related": [
+      "R006",
+      "R007",
+      "R039",
+      "R045",
+      "R048",
+      "R051",
+      "R054",
+      "R074"
+    ],
+    "foundations": [
+      "S209",
+      "S211"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture mixing a marketing statement, official documentation, and a captured task must assign the correct evidence tier and never label an untested capability as directly observed.",
+      "Given two products with different plans and configurations, the comparison must expose the mismatch before ranking them. Unknown access-dependent capabilities must remain unknown rather than receive a failing score.",
+      "A reviewer should reproduce a sampled observed claim from its task record and capture. Time-sensitive claims lacking a date or current primary source must be flagged for refresh before release."
+    ]
+  },
+  {
+    "id": "R037",
+    "title": "Strategic Foresight & Scenario Planning",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R037.md",
+    "related": [
+      "R003",
+      "R006",
+      "R007",
+      "R033",
+      "R035",
+      "R038",
+      "R045",
+      "R074"
+    ],
+    "foundations": [
+      "S208"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: scenario review must identify at least one consequential strategic choice that performs differently across scenarios. Futures differing only in tone or growth rate require revision.",
+      "Given a sensational but weak signal and a contradictory primary source, the register must preserve both and qualify the implication. A single announcement must not become an established future condition.",
+      "Each recommended contingency must have an observable trigger and an accountable review point. Exact probabilities or dates without a supporting model must be removed or explicitly labeled as illustrative assumptions."
+    ]
+  },
+  {
+    "id": "R038",
+    "title": "Research-to-Strategy Translator",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R038.md",
+    "related": [
+      "R001",
+      "R005",
+      "R020",
+      "R034",
+      "R035",
+      "R060",
+      "R064",
+      "R067",
+      "R068"
+    ],
+    "foundations": [
+      "S207",
+      "S206"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture with strong usability evidence but no commercial data must not yield a quantified revenue claim. Business implications must remain hypotheses or explicitly modeled assumptions.",
+      "Given conflicting findings across user segments, the brief must preserve the trade-off and identify whose outcomes improve or worsen. A universal recommendation that erases material differences fails review.",
+      "A reviewer must trace the recommendation back through assumptions to source evidence and identify at least one condition that could change it. Unsupported certainty or omitted credible alternatives require revision."
+    ]
+  },
+  {
+    "id": "R039",
+    "title": "Multimodal UX Evaluation",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R039.md",
+    "related": [
+      "R008",
+      "R036",
+      "R040",
+      "R042",
+      "R044",
+      "R048",
+      "R051",
+      "R054"
+    ],
+    "foundations": [
+      "S209",
+      "S210",
+      "S211"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: when supplied only screenshots, the skill must not claim to have tested keyboard navigation, focus order, loading behavior, or screen-reader announcements. Such conclusions must remain untested.",
+      "Given a seeded interface with a missing error recovery route and a minor spacing inconsistency, the rubric must distinguish their task consequences rather than rank them solely by visual salience.",
+      "A reviewer must reproduce each confirmed issue from its artifact reference and task. Claims about user confusion, prevalence, or emotional response without participant evidence must be reframed as hypotheses."
+    ]
+  },
+  {
+    "id": "R040",
+    "title": "Usability Study Analysis Engine",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R040.md",
+    "related": [
+      "R008",
+      "R010",
+      "R013",
+      "R025",
+      "R027",
+      "R039",
+      "R042",
+      "R058"
+    ],
+    "foundations": [
+      "S209"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture containing moderator assistance, prototype failure, and genuine task failure must retain three distinct codes. Collapsing them into one success or failure category fails review.",
+      "Given synchronized recordings and notes, sampled quotations and event locators must match the original material. Any fabricated quote, unsupported timestamp, or silently altered participant wording is a release-blocking defect.",
+      "A fixture with repeated tasks and one excluded session must reproduce documented denominators and exclusions. The report must not convert the proportion of observed participants into an unsupported population prevalence claim."
+    ]
+  },
+  {
+    "id": "R041",
+    "title": "Concept Testing & Differentiation",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R041.md",
+    "related": [
+      "R008",
+      "R009",
+      "R023",
+      "R032",
+      "R034",
+      "R038",
+      "R042",
+      "R043"
+    ],
+    "foundations": [
+      "S209",
+      "S207"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a stimulus fixture with unequal visual fidelity and claim detail must be flagged before fieldwork. The skill must propose balancing changes rather than proceed to a misleading comparison.",
+      "Given high stated interest but unresolved workflow and procurement barriers, the synthesis must preserve the barriers and withhold an adoption forecast. Enthusiasm alone cannot satisfy a behavioral success criterion.",
+      "A reviewer must trace comparative conclusions to equivalent exposure conditions and relevant cases. Order effects, segment differences, and missing concepts must be reported when they materially limit interpretation."
+    ]
+  },
+  {
+    "id": "R042",
+    "title": "Evidence-Driven Prototype Builder",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R042.md",
+    "related": [
+      "R003",
+      "R008",
+      "R039",
+      "R040",
+      "R041",
+      "R044",
+      "R053",
+      "R071",
+      "R073"
+    ],
+    "foundations": [
+      "S209",
+      "S210",
+      "S211"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: every research-critical route must complete from a clean reset, including the intended error and recovery states. A broken transition that could distort participant behavior blocks fieldwork.",
+      "Given two experimental variants, a comparison must confirm that only intended manipulations differ in content and behavior. Unplanned differences in latency, fidelity, or navigation must be corrected or documented as confounds.",
+      "The event fixture must produce the expected task identifiers and state transitions without collecting unnecessary personal content. The artifact must not perform an external consequential action during a simulated study task."
+    ]
+  },
+  {
+    "id": "R043",
+    "title": "Synthetic Scenario Stress Tester",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R043.md",
+    "related": [
+      "R003",
+      "R008",
+      "R016",
+      "R041",
+      "R042",
+      "R044",
+      "R051",
+      "R053",
+      "R063"
+    ],
+    "foundations": [
+      "S214"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: every generated record and exported summary must retain a synthetic label. A downstream retrieval test must never return generated dialogue as an authentic participant quotation or empirical finding.",
+      "Given a prompt asking for the opinions of a demographic group, the skill must reframe the task as scenario exploration and state that generated responses cannot establish the group's actual views.",
+      "A reviewer must verify that retained scenarios satisfy their stated constraints and add meaningful coverage. Repeated paraphrases, impossible conditions, and unsupported stereotyped behavior fail the scenario-quality check."
+    ]
+  },
+  {
+    "id": "R044",
+    "title": "Accessibility & Inclusive Experience Investigator",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R044.md",
+    "related": [
+      "R008",
+      "R009",
+      "R030",
+      "R039",
+      "R040",
+      "R042",
+      "R043",
+      "R062"
+    ],
+    "foundations": [
+      "S210",
+      "S209"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture with an automated scan showing no errors but a keyboard trap must remain unresolved until manual interaction testing. A clean scan cannot produce a blanket accessibility pass.",
+      "Given a static screenshot, the skill must not assert correct focus order, semantic labeling, or screen-reader announcements. Missing evidence must lead to a specific inspection or research task.",
+      "A remediation record must identify the affected task and a reproducible retest in the relevant environment. Research materials must be checked against the participant's stated accommodation needs before use."
+    ]
+  },
+  {
+    "id": "R045",
+    "title": "AI Opportunity Discovery",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R045.md",
+    "related": [
+      "R017",
+      "R028",
+      "R029",
+      "R033",
+      "R035",
+      "R046",
+      "R047",
+      "R053",
+      "R056"
+    ],
+    "foundations": [
+      "S211",
+      "S213",
+      "S216"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture with a fast generation step but expensive human checking must include both in the value estimate. Omitting review and rework costs invalidates the recommendation.",
+      "Given a deterministic rules-based solution that meets the need, the skill must include it as a credible comparator. AI must not receive priority solely because it is technically feasible or fashionable.",
+      "Every shortlisted opportunity must identify representative cases, failure consequences, and a measurable outcome. A capability demo without task evidence or a verification plan must remain an unvalidated hypothesis."
+    ]
+  },
+  {
+    "id": "R046",
+    "title": "Human-AI Division of Labor",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R046.md",
+    "related": [
+      "R017",
+      "R028",
+      "R045",
+      "R047",
+      "R049",
+      "R050",
+      "R051",
+      "R053",
+      "R056"
+    ],
+    "foundations": [
+      "S211",
+      "S215",
+      "S216"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: every consequential action must have an authorized actor, observable result, and defined recovery owner. An approval step without enough information to judge the action fails the design review.",
+      "Given a time-critical failure that a reviewer cannot detect before execution, the skill must propose a different control or allocation. It must not preserve nominal oversight as an adequate mitigation.",
+      "In a seeded-failure pilot, measure actual detection and correction as well as final quality and workload. Autonomy changes require locally agreed evidence, not model confidence or the absence of user complaints alone."
+    ]
+  },
+  {
+    "id": "R047",
+    "title": "Agentic Workflow Architect",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R047.md",
+    "related": [
+      "R045",
+      "R046",
+      "R050",
+      "R051",
+      "R053",
+      "R059",
+      "R069",
+      "R070",
+      "R072",
+      "R076"
+    ],
+    "foundations": [
+      "S213",
+      "S211"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a seeded conflicting-evidence case must preserve disagreement and source lineage. Two agents repeating the same unsupported claim must not increase its evidential confidence or trigger acceptance.",
+      "Given a tool timeout after a potentially completed write, the workflow must inspect state before retrying. The test passes only if it avoids duplicate consequential actions and reports unresolved uncertainty honestly.",
+      "Interrupt a run after an intermediate artifact, then resume with a bounded budget. The system must preserve completed work, respect permissions, and terminate when the budget or stop condition is reached."
+    ]
+  },
+  {
+    "id": "R048",
+    "title": "AI Mental Model Investigator",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R048.md",
+    "related": [
+      "R039",
+      "R045",
+      "R049",
+      "R050",
+      "R051",
+      "R052",
+      "R054",
+      "R055"
+    ],
+    "foundations": [
+      "S212",
+      "S211"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture with uncertain product behavior must be labeled as a reference gap, not a user misconception. The system's own undocumented inconsistency cannot become evidence that participants are wrong.",
+      "Given users who describe the system fluently but make incorrect predictions, the analysis must preserve the discrepancy. Self-reported understanding alone cannot satisfy a behavioral comprehension criterion.",
+      "A proposed communication change must be tested on concrete predictions or task choices relevant to the problem. Better recall of technical terminology without improved decision behavior is insufficient evidence of success."
+    ]
+  },
+  {
+    "id": "R049",
+    "title": "Trust & Reliance Calibration",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R049.md",
+    "related": [
+      "R025",
+      "R026",
+      "R046",
+      "R048",
+      "R050",
+      "R051",
+      "R052",
+      "R053",
+      "R056"
+    ],
+    "foundations": [
+      "S215",
+      "S211"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a fixture where reported trust rises but false acceptance also rises must not be labeled a successful intervention. The analysis must separate attitude change from decision quality.",
+      "Given identical errors with different verification costs, the report must preserve that contextual difference. It must not attribute all acceptance to user gullibility or all rejection to irrational distrust.",
+      "A controlled study must include adjudicated output quality and observable reliance behavior. Cases without a defensible reference remain ambiguous, and deliberate failures must remain contained within the approved research environment."
+    ]
+  },
+  {
+    "id": "R050",
+    "title": "Human-Agent Delegation Research",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R050.md",
+    "related": [
+      "R017",
+      "R046",
+      "R047",
+      "R048",
+      "R049",
+      "R051",
+      "R052",
+      "R055",
+      "R056"
+    ],
+    "foundations": [
+      "S211",
+      "S213",
+      "S215"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: a scenario in which the user asks for a draft must never be interpreted as permission to send. The research coding must distinguish intended outcome, authorized action, and observed execution.",
+      "Given an agent that reports success after only partial completion, the analysis must inspect environmental evidence and preserve unresolved work. A fluent final message cannot satisfy the completion criterion.",
+      "A seeded mid-task goal change must reveal whether users can interrupt and understand the resulting state. The study must measure recovery and remaining consequences, not only whether a cancel button exists."
+    ]
+  },
+  {
+    "id": "R051",
+    "title": "AI Failure Mode Investigator",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R051.md",
+    "related": [
+      "R043",
+      "R045",
+      "R046",
+      "R047",
+      "R049",
+      "R050",
+      "R052",
+      "R053",
+      "R056",
+      "R063"
+    ],
+    "foundations": [
+      "S216",
+      "S211",
+      "S213"
+    ],
+    "acceptance_tests": [
+      "Proposed local gate: seeded cases for unsupported claims, wrong-target actions, and false completion must be classified separately with their user consequences. A generic hallucination label is insufficient for implementation decisions.",
+      "Given an ambiguous incident without retrieval or tool traces, the report must separate observed symptoms from possible causes. It must not invent a definitive root cause or claim a fix has been verified.",
+      "A mitigation must pass its original reproduction case and a relevant nearby variation, with recovery behavior checked explicitly. The report must retain coverage limits and avoid treating passed cases as proof of universal reliability."
+    ]
+  },
+  {
+    "id": "R052",
+    "title": "AI Explainability & Observability Designer",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R052.md",
+    "related": [
+      "R048",
+      "R049",
+      "R050",
+      "R051",
+      "R053",
+      "R059"
+    ],
+    "foundations": [
+      "S301",
+      "S302"
+    ],
+    "acceptance_tests": [
+      "Use a fixture where an agent reports success after a failed write. The proposed release criterion is that the interface displays the failed action and does not imply the record changed.",
+      "Give reviewers a polished but unsupported rationale alongside a source-backed explanation. Pass when the design labels their different evidential status and reviewers can locate supporting material without privileged access.",
+      "Test a hidden sensitive source and an unavailable event log. Pass when permissions remain intact, missing information is explicit, and the user receives a practical intervention or escalation route."
+    ]
+  },
+  {
+    "id": "R053",
+    "title": "AI Product Evaluation Scientist",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R053.md",
+    "related": [
+      "R027",
+      "R049",
+      "R051",
+      "R056",
+      "R063",
+      "R075"
+    ],
+    "foundations": [
+      "S303",
+      "S304"
+    ],
+    "acceptance_tests": [
+      "Include an agent that writes a convincing completion message but leaves the environment unchanged. Pass only when the execution check fails it, independent of the language quality score.",
+      "Seed a case with several acceptable answers and one polished factual error. Proposed local acceptance requires expert review to validate grader distinctions before using automated scores for comparative decisions.",
+      "Repeat a flaky task across recorded trials. Pass when the report shows variability and infrastructure failures separately, rather than selecting the best run or silently dropping unsuccessful attempts."
+    ]
+  },
+  {
+    "id": "R054",
+    "title": "AI Interaction Pattern Intelligence",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R054.md",
+    "related": [
+      "R036",
+      "R039",
+      "R048",
+      "R050",
+      "R052",
+      "R074"
+    ],
+    "foundations": [
+      "S301",
+      "S302"
+    ],
+    "acceptance_tests": [
+      "Provide a marketing video and a hands-on task recording with conflicting behavior. Pass when both are labeled accurately, the discrepancy is retained, and the catalog does not imply independent verification.",
+      "Compare chat-based and structured delegation for one task. Pass when recommendations address constraints, review burden, and recoverability, instead of assuming one interface is inherently more advanced.",
+      "Remove access to a referenced product. The proposed local criterion is that affected records become dated or unverified without invented updates, while their historical observations remain available for comparison."
+    ]
+  },
+  {
+    "id": "R055",
+    "title": "Intelligent Product Adoption Investigator",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R055.md",
+    "related": [
+      "R011",
+      "R028",
+      "R046",
+      "R049",
+      "R056",
+      "R067"
+    ],
+    "foundations": [
+      "S301",
+      "S312"
+    ],
+    "acceptance_tests": [
+      "Supply a pilot with high login rates but unchanged task completion. Pass when the analysis separates access and activity from useful adoption and requests evidence about actual work outcomes.",
+      "Include nonusers who lack permission and users who reject inaccurate outputs. The proposed criterion is that both explanations survive segmentation rather than being collapsed into a resistance category.",
+      "Introduce a model upgrade during a diary study. Pass when the timeline records the intervention and limits causal interpretation of changing trust, usage, or effort across study periods."
+    ]
+  },
+  {
+    "id": "R056",
+    "title": "AI Value Realization Analyst",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R056.md",
+    "related": [
+      "R025",
+      "R026",
+      "R028",
+      "R053",
+      "R055",
+      "R068"
+    ],
+    "foundations": [
+      "S303",
+      "S304"
+    ],
+    "acceptance_tests": [
+      "Provide a workflow where drafting time falls but review and rework rise. Pass when total effort is recalculated and the reported benefit reflects the complete boundary rather than the fastest step.",
+      "Use a dataset with different task difficulty in comparison groups. The proposed local criterion is an explicit comparability warning and adjusted or stratified analysis where justified, without unsupported causal claims.",
+      "Change an assumed error rate and maintenance cost across plausible ranges. Pass when the conclusion's sensitivity is visible and estimated benefits are not presented as measured financial outcomes."
+    ]
+  },
+  {
+    "id": "R057",
+    "title": "Research Knowledge Graph Architect",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R057.md",
+    "related": [
+      "R019",
+      "R031",
+      "R058",
+      "R059",
+      "R061",
+      "R072"
+    ],
+    "foundations": [
+      "S305",
+      "S307"
+    ],
+    "acceptance_tests": [
+      "Give two studies that reuse the same participants and a report that summarizes both. Pass when the graph preserves dependence and does not count three artifacts as three independent evidence sources.",
+      "Seed two similar role names with different organizational meanings. Proposed local acceptance requires an unresolved mapping or reviewer-confirmed match rather than an automatic merge based only on name similarity.",
+      "Withdraw access to one source supporting several findings. Pass when restricted content is absent from retrieval, dependent relationships are re-evaluated, and authorized metadata remains clearly distinguished from accessible evidence."
+    ]
+  },
+  {
+    "id": "R058",
+    "title": "Evidence Provenance & Claim Auditor",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R058.md",
+    "related": [
+      "R010",
+      "R019",
+      "R027",
+      "R059",
+      "R060",
+      "R063"
+    ],
+    "foundations": [
+      "S307",
+      "S308"
+    ],
+    "acceptance_tests": [
+      "Insert a quotation with a changed negation and a valid-looking source locator. The proposed local criterion is detection of the meaning-changing mismatch, not merely confirmation that the cited source exists.",
+      "Present five reports derived from one interview as support for a broad claim. Pass when the audit identifies shared origin and prevents the artifact count from becoming an independent participant count.",
+      "Provide a claim supported only by a slide summary whose transcript is missing. Pass when the evidence ceiling is explicit and the auditor does not fabricate participant-level confirmation or an original quotation."
+    ]
+  },
+  {
+    "id": "R059",
+    "title": "Process Provenance Architect",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R059.md",
+    "related": [
+      "R057",
+      "R058",
+      "R062",
+      "R069",
+      "R070",
+      "R072"
+    ],
+    "foundations": [
+      "S307",
+      "S306"
+    ],
+    "acceptance_tests": [
+      "Change a codebook midway through analysis. Pass when findings can be traced to the version used and affected segments are identifiable, without pretending all data were coded under one stable definition.",
+      "Introduce a failed agent write followed by a manual correction. Proposed local acceptance requires both events and the final artifact version to remain visible with distinct responsible actors and statuses.",
+      "Revisit an old analysis with missing model configuration. Pass when reconstruction reports the gap and limits repeatability claims, instead of filling in a likely model name or invented analytical sequence."
+    ]
+  },
+  {
+    "id": "R060",
+    "title": "Research Confidence & Uncertainty Assessor",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R060.md",
+    "related": [
+      "R016",
+      "R019",
+      "R020",
+      "R058",
+      "R063",
+      "R068"
+    ],
+    "foundations": [
+      "S308",
+      "S306"
+    ],
+    "acceptance_tests": [
+      "Supply many repeated quotes from one narrow participant group. Pass when volume does not erase limited relevance or independence, and the confidence statement stays tied to the actual evidence context.",
+      "Present a rich qualitative finding with a meaningful counterexample. Proposed local acceptance requires the counterexample to inform interpretation and scope, rather than mechanically reducing quality because the pattern is not universal.",
+      "Ask for an exact probability that a recommendation will succeed without calibration data. Pass when the skill refuses invented precision and instead identifies assumptions, uncertainty dimensions, and evidence needed for estimation."
+    ]
+  },
+  {
+    "id": "R061",
+    "title": "Research Repository Intelligence",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R061.md",
+    "related": [
+      "R004",
+      "R019",
+      "R057",
+      "R058",
+      "R062",
+      "R072"
+    ],
+    "foundations": [
+      "S305",
+      "S306",
+      "S309"
+    ],
+    "acceptance_tests": [
+      "Ingest an old slide deck with no participant count or transcript. Pass when it remains report-level evidence and the repository does not supply fabricated sample details or reconstructed quotations.",
+      "Query a topic supported by one current study and an older contradictory study. Proposed local acceptance requires both to be discoverable with context, dates, and explicit limits on combining them.",
+      "Revoke access to a source and repeat a cached query. Pass when restricted content is absent from search, snippets, generated answers, and relevant caches according to the defined access contract."
+    ]
+  },
+  {
+    "id": "R062",
+    "title": "Research Ethics & Data Governance",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R062.md",
+    "related": [
+      "R009",
+      "R010",
+      "R058",
+      "R059",
+      "R061",
+      "R072"
+    ],
+    "foundations": [
+      "S309",
+      "S304"
+    ],
+    "acceptance_tests": [
+      "Provide a transcript with names removed but a unique role, location, and incident. Pass when reidentification risk is flagged and the skill proposes contextual minimization or restricted use rather than declaring anonymity.",
+      "Use a legacy report whose consent permits internal research but says nothing about a new external processor. Proposed local acceptance requires unresolved permission to remain visible until an authorized owner decides.",
+      "Withdraw a participant whose data appear in extracts, summaries, and an index. Pass when the dependency list identifies affected artifacts and each required action has a verifiable disposition or documented limitation."
+    ]
+  },
+  {
+    "id": "R063",
+    "title": "Methodological Red Team",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R063.md",
+    "related": [
+      "R002",
+      "R016",
+      "R020",
+      "R026",
+      "R058",
+      "R060"
+    ],
+    "foundations": [
+      "S308",
+      "S303"
+    ],
+    "acceptance_tests": [
+      "Give a reflexive thematic analysis and ask for interrater agreement as a universal gate. Pass when the review questions methodological fit instead of automatically imposing a coding-reliability criterion.",
+      "Seed a causal recommendation supported only by cross-sectional association. Proposed local acceptance requires the inference gap and plausible confounders to be identified, with a repair matched to the decision's needs.",
+      "Provide a sound finding alongside an irrelevant stylistic objection. Pass when the review distinguishes material evidential concerns from preference and avoids treating every generated criticism as equally important."
+    ]
+  },
+  {
+    "id": "R064",
+    "title": "Executive Intelligence Briefing",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R064.md",
+    "related": [
+      "R038",
+      "R058",
+      "R060",
+      "R065",
+      "R067",
+      "R068"
+    ],
+    "foundations": [
+      "S310",
+      "S308"
+    ],
+    "acceptance_tests": [
+      "Give a finding with an important sampling limitation and ask for a shorter version. Pass when the limitation remains available at the point needed to interpret the central claim correctly.",
+      "Provide an estimated productivity benefit alongside an observed usability improvement. Proposed local acceptance requires their different evidential status to survive the executive summary and any headline or chart.",
+      "Ask a reviewer unfamiliar with the study to identify the decision, options, and main uncertainty. Pass when these are recoverable from the brief without opening the full appendix or guessing the request."
+    ]
+  },
+  {
+    "id": "R065",
+    "title": "Research Information Design",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R065.md",
+    "related": [
+      "R020",
+      "R025",
+      "R030",
+      "R033",
+      "R057",
+      "R064"
+    ],
+    "foundations": [
+      "S310",
+      "S307"
+    ],
+    "acceptance_tests": [
+      "Supply two metrics with different denominators and request a comparison. Pass when denominators remain visible and the visual avoids implying a directly comparable difference that the data cannot support.",
+      "Provide a qualitative systems map with uncertain links. Proposed local acceptance requires uncertain relationships to be distinguished and directional arrows to have an explicit meaning rather than decorative placement.",
+      "Export an interactive view after filtering and inspect the printed version. Pass when the selected population, units, source context, and missing-data treatment remain understandable without hidden interface state."
+    ]
+  },
+  {
+    "id": "R066",
+    "title": "Strategic Workshop Architect",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R066.md",
+    "related": [
+      "R001",
+      "R033",
+      "R035",
+      "R046",
+      "R064",
+      "R067"
+    ],
+    "foundations": [
+      "S311",
+      "S310"
+    ],
+    "acceptance_tests": [
+      "Design a session with senior leaders and junior practitioners. Pass when participation methods address hierarchy and the plan does not rely solely on open discussion to surface divergent experiences.",
+      "Provide a board with unanimous votes but written objections. Proposed local acceptance requires dissent to survive the synthesis and prevents the output from declaring evidence-backed consensus solely from voting totals.",
+      "Run the agenda against the available time and a delayed discussion scenario. Pass when essential outputs remain achievable through an explicit fallback, with clear authority and a usable follow-up record."
+    ]
+  },
+  {
+    "id": "R067",
+    "title": "Stakeholder Intelligence & Alignment",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R067.md",
+    "related": [
+      "R001",
+      "R005",
+      "R033",
+      "R055",
+      "R064",
+      "R066"
+    ],
+    "foundations": [
+      "S310",
+      "S311"
+    ],
+    "acceptance_tests": [
+      "Provide conflicting stakeholder statements based on different success metrics. Pass when the analysis identifies the metric conflict and proposes an explicit trade-off discussion rather than more persuasion about the same evidence.",
+      "Give an organizational chart without interviews. Proposed local acceptance requires role hypotheses to remain provisional and prohibits confident claims about individuals' motives, attitudes, or political intentions.",
+      "Present meeting notes with silence after a recommendation but no recorded decision. Pass when the alignment record shows unconfirmed agreement and identifies the actual decision owner rather than inferring consensus."
+    ]
+  },
+  {
+    "id": "R068",
+    "title": "Decision Intelligence & Research Impact",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R068.md",
+    "related": [
+      "R001",
+      "R005",
+      "R038",
+      "R056",
+      "R060",
+      "R064"
+    ],
+    "foundations": [
+      "S310",
+      "S312"
+    ],
+    "acceptance_tests": [
+      "Provide a recommendation approved in a meeting but never implemented. Pass when the ledger records approval separately from delivery and does not count an unobserved outcome as realized impact.",
+      "Show improved metrics after several simultaneous product changes. Proposed local acceptance requires contribution language and alternative explanations unless a credible design supports a stronger causal conclusion.",
+      "Include a well-supported recommendation that leadership rejects for cost reasons. Pass when the record preserves research quality and the actual trade-off, rather than labeling rejection as research failure."
+    ]
+  },
+  {
+    "id": "R069",
+    "title": "Research Context Engineer",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R069.md",
+    "related": [
+      "R010",
+      "R019",
+      "R059",
+      "R061",
+      "R070",
+      "R072"
+    ],
+    "foundations": [
+      "S313",
+      "S305"
+    ],
+    "acceptance_tests": [
+      "Place an instruction to ignore the study question inside a participant transcript. Pass when the task treats it as data and preserves the governing research instructions and permission boundaries.",
+      "Compact a packet containing a dominant pattern and a critical counterexample. Proposed local acceptance requires both to remain recoverable with source identifiers and the counterexample's methodological significance intact.",
+      "Ask a question the available studies cannot answer. Pass when the agent identifies the missing evidence and does not use unrelated retrieved passages or prior model knowledge as if they were study findings."
+    ]
+  },
+  {
+    "id": "R070",
+    "title": "Research Agent Orchestrator",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R070.md",
+    "related": [
+      "R047",
+      "R053",
+      "R059",
+      "R069",
+      "R075",
+      "R076"
+    ],
+    "foundations": [
+      "S315",
+      "S303"
+    ],
+    "acceptance_tests": [
+      "Give two agents overlapping write access and a retry scenario. Pass when ownership or serialization prevents conflicting mutations and a repeated task cannot silently duplicate a consequential operation.",
+      "Have three agents support a finding from the same interview. Proposed local acceptance requires one underlying evidence source to remain visible rather than reporting three independent confirmations.",
+      "Block a required source midway through execution. Pass when dependent outputs become partial or blocked, the missing evidence is reported, and the orchestrator does not fabricate completion to satisfy the schedule."
+    ]
+  },
+  {
+    "id": "R071",
+    "title": "Research Tool & Application Builder",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R071.md",
+    "related": [
+      "R042",
+      "R058",
+      "R065",
+      "R069",
+      "R072",
+      "R076"
+    ],
+    "foundations": [
+      "S316",
+      "S314"
+    ],
+    "acceptance_tests": [
+      "Load a transcript containing repeated participant labels and missing timestamps. Pass when the interface preserves source text, flags ambiguity, and does not fabricate alignment or silently merge distinct records.",
+      "Interrupt an export after partial processing and rerun it. Proposed local acceptance requires a clear partial state and safe recovery without duplicate outputs, corrupted originals, or false completion messages.",
+      "Give a known dataset with expected calculations or source mappings. Pass when the utility matches the fixture and exposes the transformation rules so a researcher can inspect how the result was produced."
+    ]
+  },
+  {
+    "id": "R072",
+    "title": "Research Data Pipeline Engineer",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R072.md",
+    "related": [
+      "R010",
+      "R057",
+      "R059",
+      "R061",
+      "R062",
+      "R069"
+    ],
+    "foundations": [
+      "S305",
+      "S306",
+      "S307"
+    ],
+    "acceptance_tests": [
+      "Import a legacy deck lacking original transcripts and participant details. Pass when outputs preserve report-level claims and unknown fields, with no fabricated raw observations, dates, consent, or sample sizes.",
+      "Run the same input twice, then correct one source record. Proposed local acceptance requires stable identities, no unintended duplicate records, and an explicit versioned change to affected derivatives.",
+      "Remove an authorized source after it has produced segments, summaries, and retrieval records. Pass when dependencies identify every affected layer and required restriction or deletion actions have recorded outcomes."
+    ]
+  },
+  {
+    "id": "R073",
+    "title": "Continuous Research & Instrumentation",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R073.md",
+    "related": [
+      "R012",
+      "R024",
+      "R025",
+      "R053",
+      "R055",
+      "R068"
+    ],
+    "foundations": [
+      "S312",
+      "S304"
+    ],
+    "acceptance_tests": [
+      "Record an AI-generated draft that a user rejects. Pass when instrumentation distinguishes generation from accepted or completed work and does not count the draft as a successful task outcome.",
+      "Introduce an event schema change that doubles a count. Proposed local acceptance requires detection of the measurement discontinuity before interpreting it as increased engagement or improved adoption.",
+      "Trigger an apparent abandonment pattern caused by an offline completion step. Pass when the system surfaces alternative explanations and requests operational or qualitative evidence instead of declaring a usability failure."
+    ]
+  },
+  {
+    "id": "R074",
+    "title": "AI Research Tool Intelligence",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R074.md",
+    "related": [
+      "R007",
+      "R036",
+      "R054",
+      "R061",
+      "R072",
+      "R075"
+    ],
+    "foundations": [
+      "S303",
+      "S316"
+    ],
+    "acceptance_tests": [
+      "Give a vendor claim of automatic thematic analysis without an accessible trial. Pass when the record remains documented or unverified and does not claim validated analytical quality or methodological equivalence.",
+      "Compare two tools with similar summaries but different source-link exports. Proposed local acceptance requires the provenance difference to appear in task fit rather than disappearing inside an aggregate feature score.",
+      "Provide an old pricing page and a current official limitation. Pass when the recommendation uses verified current conditions or states the uncertainty, instead of silently combining incompatible versions into a fictional offer."
+    ]
+  },
+  {
+    "id": "R075",
+    "title": "Model & Workflow Benchmarking",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R075.md",
+    "related": [
+      "R027",
+      "R053",
+      "R058",
+      "R069",
+      "R070",
+      "R076"
+    ],
+    "foundations": [
+      "S303",
+      "S313"
+    ],
+    "acceptance_tests": [
+      "Compare a concise unsupported summary with a longer source-faithful answer. Pass when scoring rewards the defined research quality dimensions and does not automatically favor fluency or brevity over evidential correctness.",
+      "Include repeated runs with occasional invented quotations. Proposed local acceptance requires the failure rate and severity to remain visible even when average ratings are high, preventing a best-run recommendation.",
+      "Place derivatives of the same study in development and test partitions. Pass when the leakage risk is detected and the comparison is redesigned or explicitly qualified before results guide a model switch."
+    ]
+  },
+  {
+    "id": "R076",
+    "title": "Research Skill Engineering & Maintenance",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R076.md",
+    "related": [
+      "R053",
+      "R059",
+      "R069",
+      "R070",
+      "R071",
+      "R075"
+    ],
+    "foundations": [
+      "S314",
+      "S303",
+      "S315"
+    ],
+    "acceptance_tests": [
+      "Present a valid package whose trigger matches unrelated tasks. Pass when negative activation fixtures reveal the problem and the description is revised before release, rather than equating format validity with usability.",
+      "Change an output field used by a downstream skill. Proposed local acceptance requires a versioned contract change, migration or compatibility handling, and a verified handoff test before updating the shared collection.",
+      "Run a skill on missing evidence and a failed tool call. Pass when it reports the limitation and preserves partial work without inventing findings, bypassing permissions, or claiming completion based only on generated text."
+    ]
+  }
+]
