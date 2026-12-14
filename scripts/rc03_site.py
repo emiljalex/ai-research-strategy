@@ -94,7 +94,9 @@ def page(shell, path, route, title, description, production):
         '<meta property="og:type" content="website">\n'
         '<meta http-equiv="Content-Security-Policy" content="default-src &apos;self&apos;; '
         'img-src &apos;self&apos; data:; style-src &apos;self&apos; &apos;unsafe-inline&apos;; '
-        'script-src &apos;self&apos;; object-src &apos;none&apos;; base-uri &apos;none&apos;; '
+        'script-src &apos;self&apos; https://static.cloudflareinsights.com/beacon.min.js '
+        'https://static.cloudflareinsights.com/beacon.min.js/; '
+        'object-src &apos;none&apos;; base-uri &apos;none&apos;; '
         'form-action &apos;self&apos;">\n'
     )
     if production:
