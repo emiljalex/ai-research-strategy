@@ -26,6 +26,8 @@ class Rc03PublicationTest(unittest.TestCase):
             self.assertIn('content="https://airesearchstrategy.com/"', site)
             self.assertNotIn("noindex", site)
             self.assertNotIn("Assemblies study", site)
+            self.assertIn("https://static.cloudflareinsights.com/beacon.min.js/", site)
+            self.assertNotIn("script-src &apos;self&apos; &apos;unsafe-inline&apos;", site)
             manifest = ROOT / "research-skills/catalog/website-integration.json"
             data = json.loads((dist / "assets/rc03/release.json").read_text())
             self.assertEqual(data["approved_source_sha256"], APPROVED_SOURCE_SHA256)

@@ -14,3 +14,5 @@ For an incident that requires immediate reversal, select the prior successful pr
 ## Release checks
 
 Before changing main, build from the reviewed integration commit, run the regression suite and browser smoke checks, and verify the Pages preview where available. After promotion, compare the public `/assets/rc03/release.json` receipt against the expected approval and manifest digests. Check the public homepage, representative mobile navigation, exact skill downloads, Tools comparison, worked example and older permanent routes.
+
+The public domain's existing Cloudflare Web Analytics beacon is injected by Pages in production. RC03's content security policy allows its documented script and versioned subpath. Application scripts and the proxied analytics endpoint retain same-origin checks. No Cloudflare account settings were changed. [Cloudflare Web Analytics data collection](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/)
