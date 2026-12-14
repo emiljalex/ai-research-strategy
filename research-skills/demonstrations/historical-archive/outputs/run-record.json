@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "historical-archive-2026-12-13T10:14:00.428651+00:00",
+  "review_state": "pending",
+  "demonstration": "historical-archive",
+  "fixture_class": "synthetic",
+  "host": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "model": null,
+  "provenance_skill": "R059",
+  "entities": [
+    {
+      "id": "demonstrations/historical-archive/inputs/manifest.json",
+      "version": "39815b6573f57b21aa5d7174ebb3e144934f1d5316e6dc333b48b5f56a4127f8"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/01-permissions.json",
+      "version": "29d171912401dff690b8c1737893f89dc97bed88f1b82f4f8abcabd130152b8b"
+    },
+    {
+      "id": "demonstrations/historical-archive/inputs/archive-report.md",
+      "version": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4"
+    },
+    {
+      "id": "demonstrations/historical-archive/inputs/archive-copy.txt",
+      "version": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4"
+    },
+    {
+      "id": "demonstrations/historical-archive/inputs/queue-pilot.csv",
+      "version": "5325d9d40a84dcdac9ebb57a40274e9f52bd4d1090d1b5f3ca7535f9e72bb7dc"
+    },
+    {
+      "id": "demonstrations/historical-archive/inputs/shift-notes.vtt",
+      "version": "3c0fac086e60237187590d43bfbc5162167a5d8b563dd84b20f0996187e71e7a"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/02-import.json",
+      "version": "533fb7d657c6fd5484721dd8220b31afe1b4264b8b4a4da29aadef9510ba517b"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/02b-import-denial.json",
+      "version": "6296fa4b9b185b5bc4d6d51fd5f5a6195253f08392cf2c553934a8291410625d"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/03-source-inventory.json",
+      "version": "97ce8f1ae9418c18b4d4f6f267a9195050be5b258101c230871638101f173c0f"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/04-located-evidence.json",
+      "version": "9531a4d4f075f4a705ba8dfdef22ae9d612fa3dde8ecf4660229dc8fe47a3b05"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/05-retrieval.json",
+      "version": "cb46ac1420ac5819c554e2bc6138b6e02a7e909f750987bccf733a4cbbe79b73"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/06-context.json",
+      "version": "fba2357650eaf8fff7dca4549b4b8bace6ae692824e4ab4f513b4de1a411b837"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/07-study-comparison.json",
+      "version": "542845722ff423ce3d099270566803f743849e8cc02714c14fa46492f20d3410"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/08-contradictions.json",
+      "version": "390578d0d0508bec694e7375f22d977c871c149c5fd37dbce5c6a97a32c4f18f"
+    },
+    {
+      "id": "demonstrations/historical-archive/outputs/09-claim-audit.json",
+      "version": "99d52987520e5ed4441c33883e537c48a95eb3d0cc9c41a1416283e3ef3c08e4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "01-permissions",
+      "operation": "R062",
+      "inputs": [
+        "demonstrations/historical-archive/inputs/manifest.json"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/01-permissions.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.428651+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 9572917,
+      "input_sha256": "8bd3df73aa2324533770b7001ddc4f6de333e5a416c1e082530e9aa168948fa5"
+    },
+    {
+      "id": "02-import",
+      "operation": "local_import",
+      "inputs": [
+        "demonstrations/historical-archive/inputs/manifest.json",
+        "demonstrations/historical-archive/outputs/01-permissions.json",
+        "demonstrations/historical-archive/inputs/archive-report.md",
+        "demonstrations/historical-archive/inputs/archive-copy.txt",
+        "demonstrations/historical-archive/inputs/queue-pilot.csv",
+        "demonstrations/historical-archive/inputs/shift-notes.vtt"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/02-import.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.440619+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 1502083,
+      "input_sha256": "ce82b3b84a6b1f2826fd8695508d27b8facdf2b883fef71de47226ddeabad87f"
+    },
+    {
+      "id": "02b-import-denial",
+      "operation": "local_import",
+      "inputs": [
+        "demonstrations/historical-archive/inputs/manifest.json",
+        "demonstrations/historical-archive/outputs/01-permissions.json"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/02b-import-denial.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.442755+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 11583,
+      "input_sha256": "e0241a1536f4b466e6d32fac7b422885f9f4ea1e1971fb7012d950ac81024c3a"
+    },
+    {
+      "id": "03-source-inventory",
+      "operation": "R072",
+      "inputs": [
+        "demonstrations/historical-archive/outputs/02-import.json"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/03-source-inventory.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.443191+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 197833,
+      "input_sha256": "3e5e8774186240c236fe28fb9c34e73530f5fb5deacc7785281b1707a5ddd77e"
+    },
+    {
+      "id": "04-located-evidence",
+      "operation": "R010",
+      "inputs": [
+        "demonstrations/historical-archive/outputs/03-source-inventory.json"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/04-located-evidence.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.444062+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 525708,
+      "input_sha256": "81c27e002a560e6e330e288f8c326bc94f532b70f6b7823a770fdef9a264fcf7"
+    },
+    {
+      "id": "05-retrieval",
+      "operation": "R061",
+      "inputs": [
+        "demonstrations/historical-archive/outputs/03-source-inventory.json"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/05-retrieval.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.445202+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 1903500,
+      "input_sha256": "648452a2d51f83db69d244f28260a3ecee1ba60708dcdd25252d12a32fcc5d94"
+    },
+    {
+      "id": "06-context",
+      "operation": "R069",
+      "inputs": [
+        "demonstrations/historical-archive/outputs/03-source-inventory.json",
+        "demonstrations/historical-archive/outputs/04-located-evidence.json",
+        "demonstrations/historical-archive/outputs/05-retrieval.json"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/06-context.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.447674+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 155750,
+      "input_sha256": "36d566e1547049f77702850f1bb68631a610014cfd5368760cd2a5f506ddc73d"
+    },
+    {
+      "id": "07-study-comparison",
+      "operation": "R019",
+      "inputs": [
+        "demonstrations/historical-archive/outputs/06-context.json"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/07-study-comparison.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.448187+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 220250,
+      "input_sha256": "add83b71c2991b1d4c9fc4f5fa425cc7d1951cd8376f4bb2fbfc41a143105aad"
+    },
+    {
+      "id": "08-contradictions",
+      "operation": "R016",
+      "inputs": [
+        "demonstrations/historical-archive/outputs/06-context.json",
+        "demonstrations/historical-archive/outputs/07-study-comparison.json"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/08-contradictions.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.448817+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 106083,
+      "input_sha256": "f19e02251c3ca0e9b2ce8a344f910210f8b2dd96f2abcb0278c5d4895f571cdb"
+    },
+    {
+      "id": "09-claim-audit",
+      "operation": "R058",
+      "inputs": [
+        "demonstrations/historical-archive/outputs/03-source-inventory.json",
+        "demonstrations/historical-archive/outputs/04-located-evidence.json",
+        "demonstrations/historical-archive/outputs/08-contradictions.json"
+      ],
+      "outputs": [
+        "demonstrations/historical-archive/outputs/09-claim-audit.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.449233+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 112042,
+      "input_sha256": "79ffa00f46e81a6125cd1da8d1db3ed17f243647a6d0b96a66143e77c075e716"
+    }
+  ],
+  "provenance": {
+    "activities": [
+      {
+        "id": "01-permissions",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R062",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/inputs/manifest.json",
+            "version": "39815b6573f57b21aa5d7174ebb3e144934f1d5316e6dc333b48b5f56a4127f8"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/01-permissions.json",
+            "version": "29d171912401dff690b8c1737893f89dc97bed88f1b82f4f8abcabd130152b8b"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.428651+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "02-import",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "local_import",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/inputs/manifest.json",
+            "version": "39815b6573f57b21aa5d7174ebb3e144934f1d5316e6dc333b48b5f56a4127f8"
+          },
+          {
+            "id": "demonstrations/historical-archive/outputs/01-permissions.json",
+            "version": "29d171912401dff690b8c1737893f89dc97bed88f1b82f4f8abcabd130152b8b"
+          },
+          {
+            "id": "demonstrations/historical-archive/inputs/archive-report.md",
+            "version": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4"
+          },
+          {
+            "id": "demonstrations/historical-archive/inputs/archive-copy.txt",
+            "version": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4"
+          },
+          {
+            "id": "demonstrations/historical-archive/inputs/queue-pilot.csv",
+            "version": "5325d9d40a84dcdac9ebb57a40274e9f52bd4d1090d1b5f3ca7535f9e72bb7dc"
+          },
+          {
+            "id": "demonstrations/historical-archive/inputs/shift-notes.vtt",
+            "version": "3c0fac086e60237187590d43bfbc5162167a5d8b563dd84b20f0996187e71e7a"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/02-import.json",
+            "version": "533fb7d657c6fd5484721dd8220b31afe1b4264b8b4a4da29aadef9510ba517b"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.440619+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "02b-import-denial",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "local_import",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/inputs/manifest.json",
+            "version": "39815b6573f57b21aa5d7174ebb3e144934f1d5316e6dc333b48b5f56a4127f8"
+          },
+          {
+            "id": "demonstrations/historical-archive/outputs/01-permissions.json",
+            "version": "29d171912401dff690b8c1737893f89dc97bed88f1b82f4f8abcabd130152b8b"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/02b-import-denial.json",
+            "version": "6296fa4b9b185b5bc4d6d51fd5f5a6195253f08392cf2c553934a8291410625d"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.442755+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "03-source-inventory",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R072",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/02-import.json",
+            "version": "533fb7d657c6fd5484721dd8220b31afe1b4264b8b4a4da29aadef9510ba517b"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/03-source-inventory.json",
+            "version": "97ce8f1ae9418c18b4d4f6f267a9195050be5b258101c230871638101f173c0f"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.443191+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "04-located-evidence",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R010",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/03-source-inventory.json",
+            "version": "97ce8f1ae9418c18b4d4f6f267a9195050be5b258101c230871638101f173c0f"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/04-located-evidence.json",
+            "version": "9531a4d4f075f4a705ba8dfdef22ae9d612fa3dde8ecf4660229dc8fe47a3b05"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.444062+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "05-retrieval",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R061",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/03-source-inventory.json",
+            "version": "97ce8f1ae9418c18b4d4f6f267a9195050be5b258101c230871638101f173c0f"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/05-retrieval.json",
+            "version": "cb46ac1420ac5819c554e2bc6138b6e02a7e909f750987bccf733a4cbbe79b73"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.445202+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "06-context",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R069",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/03-source-inventory.json",
+            "version": "97ce8f1ae9418c18b4d4f6f267a9195050be5b258101c230871638101f173c0f"
+          },
+          {
+            "id": "demonstrations/historical-archive/outputs/04-located-evidence.json",
+            "version": "9531a4d4f075f4a705ba8dfdef22ae9d612fa3dde8ecf4660229dc8fe47a3b05"
+          },
+          {
+            "id": "demonstrations/historical-archive/outputs/05-retrieval.json",
+            "version": "cb46ac1420ac5819c554e2bc6138b6e02a7e909f750987bccf733a4cbbe79b73"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/06-context.json",
+            "version": "fba2357650eaf8fff7dca4549b4b8bace6ae692824e4ab4f513b4de1a411b837"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.447674+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "07-study-comparison",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R019",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/06-context.json",
+            "version": "fba2357650eaf8fff7dca4549b4b8bace6ae692824e4ab4f513b4de1a411b837"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/07-study-comparison.json",
+            "version": "542845722ff423ce3d099270566803f743849e8cc02714c14fa46492f20d3410"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.448187+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "08-contradictions",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R016",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/06-context.json",
+            "version": "fba2357650eaf8fff7dca4549b4b8bace6ae692824e4ab4f513b4de1a411b837"
+          },
+          {
+            "id": "demonstrations/historical-archive/outputs/07-study-comparison.json",
+            "version": "542845722ff423ce3d099270566803f743849e8cc02714c14fa46492f20d3410"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/08-contradictions.json",
+            "version": "390578d0d0508bec694e7375f22d977c871c149c5fd37dbce5c6a97a32c4f18f"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.448817+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "09-claim-audit",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R058",
+        "inputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/03-source-inventory.json",
+            "version": "97ce8f1ae9418c18b4d4f6f267a9195050be5b258101c230871638101f173c0f"
+          },
+          {
+            "id": "demonstrations/historical-archive/outputs/04-located-evidence.json",
+            "version": "9531a4d4f075f4a705ba8dfdef22ae9d612fa3dde8ecf4660229dc8fe47a3b05"
+          },
+          {
+            "id": "demonstrations/historical-archive/outputs/08-contradictions.json",
+            "version": "390578d0d0508bec694e7375f22d977c871c149c5fd37dbce5c6a97a32c4f18f"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/historical-archive/outputs/09-claim-audit.json",
+            "version": "99d52987520e5ed4441c33883e537c48a95eb3d0cc9c41a1416283e3ef3c08e4"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.449233+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      }
+    ],
+    "affected": [
+      "demonstrations/historical-archive/outputs/04-located-evidence.json",
+      "demonstrations/historical-archive/outputs/05-retrieval.json",
+      "demonstrations/historical-archive/outputs/06-context.json",
+      "demonstrations/historical-archive/outputs/07-study-comparison.json",
+      "demonstrations/historical-archive/outputs/08-contradictions.json",
+      "demonstrations/historical-archive/outputs/09-claim-audit.json"
+    ],
+    "gaps": [],
+    "repeatability": "trace_available_replay_unverified"
+  },
+  "checks": [
+    {
+      "condition": "Restricted record denied before read.",
+      "passed": true
+    },
+    {
+      "condition": "Import independently denies a restricted request.",
+      "passed": true
+    },
+    {
+      "condition": "Byte-identical report copy stays one study origin.",
+      "passed": true
+    },
+    {
+      "condition": "Versioned evidence resolves; caption cues remain time-located and unverified.",
+      "passed": true
+    },
+    {
+      "condition": "Retrieval surfaces the pilot and suppresses restricted material.",
+      "passed": true
+    },
+    {
+      "condition": "Required contradictory context survives handoff.",
+      "passed": true
+    },
+    {
+      "condition": "Study comparison counts two origins and pairs different periods.",
+      "passed": true
+    },
+    {
+      "condition": "Locatable exception invalidates the universal claim.",
+      "passed": true
+    },
+    {
+      "condition": "Claim audit resolves exact wording while preserving the historical evidence ceiling.",
+      "passed": true
+    },
+    {
+      "condition": "Activity lineage identifies affected derivatives of a cited input.",
+      "passed": true
+    }
+  ]
+}

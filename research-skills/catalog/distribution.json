@@ -1,0 +1,1339 @@
+{
+  "schema_version": "1.0.0",
+  "skills": [
+    {
+      "id": "R001",
+      "name": "rs-001-decision-first-research-architect",
+      "title": "Decision-First Research Architect",
+      "description": "Frame an unresolved organizational decision, viable alternatives, and evidence that could change action before commissioning research.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-001-decision-first-research-architect-0.2.0.zip",
+      "sha256": "fedfec82514d723a585baf2729a6d2b4020cd5b6d8f5c90920b0aada4cff49f3"
+    },
+    {
+      "id": "R002",
+      "name": "rs-002-research-methodology-architect",
+      "title": "Research Methodology Architect",
+      "description": "Design a research protocol that fits the requested inference, population, feasible access, and evidence. Use for choosing methods or sequencing studies after the decision is established.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R001"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-002-research-methodology-architect-0.3.0.zip",
+      "sha256": "212bcb9efe964ef80037dd71a22a8f03f9d4ad90f1dd666ccddfd6b29911a163"
+    },
+    {
+      "id": "R003",
+      "name": "rs-003-assumption-excavator",
+      "title": "Assumption Excavator",
+      "description": "Expose and prioritize the decision-critical assumptions in a roadmap, requirement, or proposal. Trace quotations, inferred premises, shared origins, and circular dependencies.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R001"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-003-assumption-excavator-0.3.0.zip",
+      "sha256": "e133c85c34a08059de064b3b54dcfa177f93f1c1865eff54f88c9a3591bb4d9f"
+    },
+    {
+      "id": "R004",
+      "name": "rs-004-organizational-knowledge-gap-mapper",
+      "title": "Organizational Knowledge Gap Mapper",
+      "description": "Map decision-linked evidence coverage in an approved research archive. Distinguish no retrieved match, inaccessible sources, changed context, missing metadata, and conflicting findings.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R061"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-004-organizational-knowledge-gap-mapper-0.3.0.zip",
+      "sha256": "81f82c695c6a73a3a4e2769415006aeee66f9cadf8a6ff19b318b103b929fe59"
+    },
+    {
+      "id": "R006",
+      "name": "rs-006-deep-domain-immersion",
+      "title": "Deep Domain Immersion",
+      "description": "Prepare for enterprise research in an unfamiliar domain by mapping terminology, authority, domain evidence, and questions for practitioners.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R001"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-006-deep-domain-immersion-0.2.0.zip",
+      "sha256": "0388cf715afa1dd5333084773c8456e0584d10b3caf7119380eb573dd6216ee8"
+    },
+    {
+      "id": "R007",
+      "name": "rs-007-systematic-secondary-research",
+      "title": "Systematic Secondary Research",
+      "description": "Plan and audit repeatable secondary evidence research. Verify source passages, document screening and search limits, and distinguish bounded scans, scoping reviews, and systematic reviews.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R002",
+        "R062"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-007-systematic-secondary-research-0.3.0.zip",
+      "sha256": "80cd0974b2ed1d62f8da2199d0ce67c97c9279e88034005d8b6d4894fe1fe51c"
+    },
+    {
+      "id": "R010",
+      "name": "rs-010-multimodal-research-evidence-processor",
+      "title": "Multimodal Research Evidence Processor",
+      "description": "Convert authorized transcripts, screen observations, and media-derived notes into source-located evidence. Use for evidence units, speaker uncertainty, timestamp alignment, or distinguishing actions described in audio from observed behavior.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R072"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-010-multimodal-research-evidence-processor-0.3.0.zip",
+      "sha256": "57a1c26f5bd2eb28c0499043cad605dbf92f2dc48d25164a288d4670063ea43e"
+    },
+    {
+      "id": "R013",
+      "name": "rs-013-qualitative-coding-engine",
+      "title": "Qualitative Coding Engine",
+      "description": "Apply or revise a maintained qualitative codebook for deductive coding, descriptive content analysis, or team framework analysis. Calibrate close boundaries, preserve abstentions, and reprocess affected material without losing earlier coding.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R010"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-013-qualitative-coding-engine-0.3.0.zip",
+      "sha256": "94e55934acfb968f466c5f7a1a0c326d197eeb0c1d92e1b676e3eb1425619458"
+    },
+    {
+      "id": "R014",
+      "name": "rs-014-reflexive-thematic-analysis-partner",
+      "title": "Reflexive Thematic Analysis Partner",
+      "description": "Discuss developing reflexive thematic analysis, re-engage with whole qualitative accounts, develop themes around organizing concepts, and explore rival interpretations with the researcher.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R010"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-014-reflexive-thematic-analysis-partner-0.3.0.zip",
+      "sha256": "c3b1760dfbb5009473e8231e61ad0ef2a78ce89579281282d56e68177e6b2f64"
+    },
+    {
+      "id": "R015",
+      "name": "rs-015-cross-case-comparative-analysis",
+      "title": "Cross-Case Comparative Analysis",
+      "description": "Compare bounded qualitative cases, preserve within-case context and organizational clustering, distinguish explicit absence from missingness, and test conditional patterns across meaningful comparators.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R010"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-015-cross-case-comparative-analysis-0.3.0.zip",
+      "sha256": "ba3bbdf7e4ca981b7703d2ae02c98a242862fc24e0f8a8d6f6c5d6487840647c"
+    },
+    {
+      "id": "R016",
+      "name": "rs-016-negative-case-contradiction-investigator",
+      "title": "Negative Case & Contradiction Investigator",
+      "description": "Investigate an emerging claim against documented exceptions, context changes, measurement differences, and competing explanations.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R058"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-016-negative-case-contradiction-investigator-0.2.0.zip",
+      "sha256": "03e9ca46471e81e767c3167da2ab9dac11ca52a077e4b2c29e16900c17224868"
+    },
+    {
+      "id": "R017",
+      "name": "rs-017-cognitive-task-analysis",
+      "title": "Cognitive Task Analysis",
+      "description": "Investigate cues, judgment, expertise and exceptions within specific incidents of skilled work. Use for critical incident elicitation, cognitive demands and novice difficulty, especially before delegating judgment.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R010",
+        "R006"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-017-cognitive-task-analysis-0.2.0.zip",
+      "sha256": "d6184c98bf75c9235c27180163e8b278188a84599dc621ff9fd05e62be4e2d11"
+    },
+    {
+      "id": "R018",
+      "name": "rs-018-behavioral-archetype-segmentation-builder",
+      "title": "Behavioral Archetype & Segmentation Builder",
+      "description": "Develop decision-relevant behavioral archetypes, examine descriptive or statistical segments, and model temporary states using observed evidence, provisional membership and contextual transitions.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R015"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-018-behavioral-archetype-segmentation-builder-0.3.0.zip",
+      "sha256": "fcabb7504fa035cc0869b19352d25623604aea9a85942c84beb575d2f5e6cb15"
+    },
+    {
+      "id": "R019",
+      "name": "rs-019-cross-study-meta-synthesis",
+      "title": "Cross-Study Meta-Synthesis",
+      "description": "Compare research findings across studies while retaining data dependence, non-equivalent concepts, evidence layers, and contexts.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R061",
+        "R016"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-019-cross-study-meta-synthesis-0.3.0.zip",
+      "sha256": "3d5a46e3e580139f7b6b822f13a84a9506242564503ed07d9ba5c25a9cf7611e"
+    },
+    {
+      "id": "R020",
+      "name": "rs-020-mixed-methods-triangulation",
+      "title": "Mixed-Methods Triangulation",
+      "description": "Integrate qualitative, quantitative, and behavioral evidence through a joint display with explicit compatibility and sample-overlap rules.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R019"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-020-mixed-methods-triangulation-0.2.0.zip",
+      "sha256": "61a3d63a4a21132f8c2b98d91e1bd67ed1e706ed167101b4ba690ffd833a937c"
+    },
+    {
+      "id": "R028",
+      "name": "rs-028-work-reconstruction",
+      "title": "Work Reconstruction Engine",
+      "description": "Reconstruct actual enterprise work across episodes, roles, artifacts and systems. Use to preserve differences between policy and practice, undocumented handoffs, waiting, repair and contested sequences.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R010",
+        "R017"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-028-work-reconstruction-0.2.0.zip",
+      "sha256": "6cc98d377cc834cd5feaee23265f0cce3c012d88f8eed1145067738082e8be5e"
+    },
+    {
+      "id": "R030",
+      "name": "rs-030-enterprise-service-blueprint-architect",
+      "title": "Enterprise Service Blueprint Architect",
+      "description": "Build and audit a service blueprint for a bounded employee or customer journey across teams, channels and systems. Use when user-visible failures depend on backstage handoffs, ownership or recovery.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R028"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-030-enterprise-service-blueprint-architect-0.3.0.zip",
+      "sha256": "e07b31c4d825c2004dff9a93fe11f349a670a2fa0b7ca3704ae390dda4dd2351"
+    },
+    {
+      "id": "R031",
+      "name": "rs-031-information-architecture-ontology-designer",
+      "title": "Information Architecture & Ontology Designer",
+      "description": "Design and test enterprise navigation, controlled vocabularies and domain concept relations. Use for findability, conflicting terminology, stable concept identity or governed semantic mappings.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R006"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-031-information-architecture-ontology-designer-0.3.0.zip",
+      "sha256": "105ca442257fe68528f0e56c9887259bd94ba5c0e96382ebdd87cdbb7d6d03e0"
+    },
+    {
+      "id": "R033",
+      "name": "rs-033-sociotechnical-systems-mapping",
+      "title": "Sociotechnical Systems Mapper",
+      "description": "Map interacting roles, technologies, policies, resource flows and incentives around a focal enterprise outcome. Use when persistent problems and proposed interventions cross team boundaries or redistribute burden.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R028"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-033-sociotechnical-systems-mapping-0.2.0.zip",
+      "sha256": "fafdabadf2d7bf0dbc9eddb1943ac00bb87e8a0f2c5719a8d12caf4f2d1c10cb"
+    },
+    {
+      "id": "R034",
+      "name": "rs-034-opportunity-space-architect",
+      "title": "Opportunity Space Architect",
+      "description": "Organize evidenced user opportunities around an owned outcome and compare branches, alternatives and tests. Use after discovery when stakeholders need focus or preferred features lack an evidenced need.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R019"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-034-opportunity-space-architect-0.3.0.zip",
+      "sha256": "84e4a375f9c298790d9d3664826338d1985bd38127be6c8761d71b18d0531511"
+    },
+    {
+      "id": "R035",
+      "name": "rs-035-strategic-intervention-designer",
+      "title": "Strategic Intervention Designer",
+      "description": "Compare process, product, policy and organizational interventions for an evidenced problem. Use when the correct level of change is unclear or a consequential change needs a reversible pilot.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R034"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-035-strategic-intervention-designer-0.3.0.zip",
+      "sha256": "99230e6bdd6d2ca3fecba2d77497e0eb3e18621632f6822687526c931370e20d"
+    },
+    {
+      "id": "R038",
+      "name": "rs-038-research-to-strategy-translator",
+      "title": "Research-to-Strategy Translator",
+      "description": "Translate bounded research findings into a traceable strategic choice with alternatives, distributional effects and switching conditions. Use for investment, roadmap, positioning or organizational decisions.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R035",
+        "R019"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-038-research-to-strategy-translator-0.3.0.zip",
+      "sha256": "08066e5eef09e88be9caedba2df91302304dc97fa14020f37518476da08f5179"
+    },
+    {
+      "id": "R045",
+      "name": "rs-045-ai-opportunity-discovery",
+      "title": "AI Opportunity Discovery",
+      "description": "Identify evidence-backed AI opportunities in a known workflow and compare them with conventional alternatives. Use to test outcome value, supervision effort, data readiness and downstream rework before prioritizing investment.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R028",
+        "R033"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-045-ai-opportunity-discovery-0.2.0.zip",
+      "sha256": "6ccba41283b5c93284cafd550644737bd524c8559eff88f9059acad94f68aa8f"
+    },
+    {
+      "id": "R046",
+      "name": "rs-046-human-ai-division-of-labor",
+      "title": "Human-AI Division of Labor",
+      "description": "Allocate information gathering, decisions, action, verification and recovery between people and AI. Use to evaluate whether oversight is observable, timely and authorized for consequential work.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R045"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-046-human-ai-division-of-labor-0.2.0.zip",
+      "sha256": "f8aaea7efd10bc51b59d178bf06598c59717d46b08e6c13dc7ab82cba5a28eff"
+    },
+    {
+      "id": "R047",
+      "name": "rs-047-agentic-workflow-architecture",
+      "title": "Agentic Workflow Architect",
+      "description": "Design an evidence-aware research or enterprise workflow with explicit handoffs, responsibilities, permission boundaries and failure recovery. Use for architecture and mock state tests before choosing orchestration.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R046",
+        "R059"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-047-agentic-workflow-architecture-0.2.0.zip",
+      "sha256": "d718702576d73b3a8fc34010f623c3b0b71a92dcb4329902260fca805f195994"
+    },
+    {
+      "id": "R053",
+      "name": "rs-053-ai-product-evaluation",
+      "title": "AI Product Evaluation Scientist",
+      "description": "Design and score versioned evaluations of intelligent workflows using observed state, repeated trials, failure severity and conventional baselines. Use to examine reliability before increasing deployment scope.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R047"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-053-ai-product-evaluation-0.2.0.zip",
+      "sha256": "9ffaefd59cf9cf0669426b2c488d105fe4f7246c530656362759914ba667e9e5"
+    },
+    {
+      "id": "R057",
+      "name": "rs-057-research-knowledge-graph-architect",
+      "title": "Research Knowledge Graph Architect",
+      "description": "Design or query a permission-scoped research knowledge graph with typed evidence lineage, unresolved entity matches, and downstream correction impact. Use for recurring relationship questions across studies and decisions.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R031",
+        "R059"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-057-research-knowledge-graph-architect-0.3.0.zip",
+      "sha256": "ac707a16058854be4ece1afdf48180b6a56d8b73518335c1456ab40108776698"
+    },
+    {
+      "id": "R058",
+      "name": "rs-058-evidence-provenance-claim-auditor",
+      "title": "Evidence Provenance & Claim Auditor",
+      "description": "Audit draft research findings, quotations, calculations, and their source lineage before reuse or publication. Use to detect altered quotes, evidence dependence, inaccessible originals, or claim scope that needs review.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R010"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-058-evidence-provenance-claim-auditor-0.2.0.zip",
+      "sha256": "24d4d85b136858b92e8e084449798b5e9e42efddcc9cfec04578a0cf2ea69fec"
+    },
+    {
+      "id": "R059",
+      "name": "rs-059-process-provenance-architect",
+      "title": "Process Provenance Architect",
+      "description": "Build or audit a versioned research run trace that explains transformations, responsible actors, failures, corrections, and downstream impacts. Use when a reviewer needs to reconstruct how a research artifact was produced.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-059-process-provenance-architect-0.2.0.zip",
+      "sha256": "d3da1d43e2d630c4a69b143236549772ae671eb318c3cf4f963bbee9c55faf08"
+    },
+    {
+      "id": "R061",
+      "name": "rs-061-research-repository-intelligence",
+      "title": "Research Repository Intelligence",
+      "description": "Find authorized versioned research excerpts, expose report-only and stale evidence, and diagnose archival retrieval gaps.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R072",
+        "R062"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-061-research-repository-intelligence-0.3.0.zip",
+      "sha256": "a0feb16aa1dc6a85644d805d854bd101b7f9e673c349923462ab9f3d368beaf4"
+    },
+    {
+      "id": "R062",
+      "name": "rs-062-research-ethics-data-governance",
+      "title": "Research Ethics & Data Governance",
+      "description": "Assess reuse authority, research data minimization, contextual reidentification, processor permission, or participant withdrawal across derived artifacts. Use when proposed processing or release depends on data governance.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-062-research-ethics-data-governance-0.2.0.zip",
+      "sha256": "d946a8dfcdddf5166ae7f7169e1d5f0b2463c3b6d118ce716bc7ca29a887bd4d"
+    },
+    {
+      "id": "R063",
+      "name": "rs-063-methodological-red-team",
+      "title": "Methodological Red Team",
+      "description": "Independently challenge consequential research designs, interpretations, and recommendations. Match objections to the study's methodological stance, supporting evidence, and decision risk.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R058"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-063-methodological-red-team-0.3.0.zip",
+      "sha256": "05a2d4cf87491f80ebb9a744f1523a7c6a6533d716d0c1c6b23c21088c7c2384"
+    },
+    {
+      "id": "R069",
+      "name": "rs-069-research-context-engineer",
+      "title": "Research Context Engineer",
+      "description": "Prepare a bounded, versioned research task brief and authorized evidence packet with explicit counterexamples and missing data.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R061"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-069-research-context-engineer-0.2.0.zip",
+      "sha256": "f9b5bd817bc437e45e89f5639f90818185e058f1530ec847814af74f63c4f078"
+    },
+    {
+      "id": "R070",
+      "name": "rs-070-research-agent-orchestrator",
+      "title": "Research Agent Orchestrator",
+      "description": "Route a research investigation, coordinate authorized research skill stages, verify handoffs, and resume partial work while preserving evidence dependence and human decisions.",
+      "version": "0.3.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R069",
+        "R063"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-070-research-agent-orchestrator-0.3.0.zip",
+      "sha256": "1003a67244f164613a10dffebbffc17fe248712073f4af7f2a39422cac69fb4c"
+    },
+    {
+      "id": "R072",
+      "name": "rs-072-research-data-pipeline-engineer",
+      "title": "Research Data Pipeline Engineer",
+      "description": "Normalize authorized legacy research or new study artifacts into a versioned source manifest, preserve missing metadata, detect duplicates, and trace change impact. Use for repeatable ingestion or source correction before downstream research analysis.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [
+        "R062"
+      ],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-072-research-data-pipeline-engineer-0.2.0.zip",
+      "sha256": "89127758099086b79b5b0b5804675a2b7816c88def22917fab36dac324b5da9d"
+    },
+    {
+      "id": "R076",
+      "name": "rs-076-research-skill-engineering-maintenance",
+      "title": "Research Skill Engineering & Maintenance",
+      "description": "Specify, build, evaluate, or maintain research skill packages, including activation fixtures, schema migrations, failed-run recovery, and evidence-based maturity and release decisions.",
+      "version": "0.2.0",
+      "maturity": "Prototyped",
+      "dependencies": [],
+      "platforms": {
+        "codex": {
+          "structure": "agent_skills",
+          "install_path": ".agents/skills",
+          "host_installation": "collection_discovered",
+          "companion": "requires_full_collection"
+        },
+        "claude_code": {
+          "structure": "agent_skills",
+          "install_path": ".claude/skills",
+          "host_installation": "local_links_verified",
+          "companion": "requires_full_collection"
+        },
+        "claude": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        },
+        "chatgpt": {
+          "structure": "folder_zip",
+          "host_installation": "untested",
+          "companion": "not_bundled"
+        }
+      },
+      "archive": "rs-076-research-skill-engineering-maintenance-0.2.0.zip",
+      "sha256": "78ce9b4dabaf67f9547c3e8ea0fb8c11f94ce4a61556404b1b9db2c8277532f3"
+    }
+  ]
+}

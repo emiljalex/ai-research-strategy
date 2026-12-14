@@ -1,0 +1,52 @@
+{
+  "answer": "The committee can cite the March training observation, the April event success rate, and the night-shift memo’s examples with their original scope. The evidence does not support the draft’s active-dispatcher statistic, its claim of five independent reports, or its proposed replacement timeline. [S1–S5]\n\n### Claim ledger\n\n| ID and draft wording | Evidence and audit finding | Citation decision and next corrective action |\n|---|---|---|\n| C1 — “Sixty percent of active field dispatchers could not assign a return without assistance.” | **Support for a narrower observation** [S2]. Six of 10 volunteer trainees who completed the March scripted exercise requested assistance on their first attempt (60%). Two additional trainees were stopped by the instructor for time and excluded from the completer denominator. **Direct contradiction** [S2]. Active field dispatchers were ineligible. Requesting help does not establish inability to complete independently. **Related evidence** [S4]. April telemetry measures event success and cannot resolve whether dispatchers needed help. | **Replace.** Cite “Six of 10 volunteer trainees who completed the March scripted exercise requested assistance on their first attempt.” Include the two time-stopped sessions, build 4.2, and seeded training data when reporting the result. [S2] |\n| C2 — “Five independent reports support this,” | **Support for document count and direct contradiction of independence** [S3]. The March slide, weekly deck, learning bulletin, service kickoff brief, and portfolio excerpt all reused one March worksheet. No independent collection was commissioned for these documents. | **Correct.** Cite five documents drawing on one worksheet. Have the responsible researcher confirm the lineage and correct each affected summary and chart. [S3] |\n| C3 — “so automated assignment should replace the old portal next month.” | **Direct support or contradiction of automation’s effect** none supplied. [S2] observed training, [S4] recorded field events, and [S5] described approval exceptions. None compared automated assignment with the portal or established a replacement date. | **Withdraw the recommendation from the finding.** Review the steering slide and downstream recommendations for the same inference. [S1–S5] |\n\n### Additional citable observations\n\n- April release 4.4 recorded 62 successful assignments in 70 eligible events (88.6%) from 18 active field dispatchers. This is an event-level rate. Dispatchers could contribute multiple events, and telemetry did not record assistance. [S4]\n- The night-shift memo reports that approval exceptions often moved to phone calls because the supervisor roster was stale. It offers anecdotal examples and one screenshot of a permissions hold, with no denominator for estimating frequency. [S5]\n\n### Advice to the decision owner\n\nDefer the replacement decision. Compare the current portal with automated assignment in a field evaluation that records assistance and approval exceptions and reports outcomes by event and by dispatcher. Check whether updating the supervisor roster addresses the phone-call workaround as a separate intervention. [S2, S4, S5]\n\n### Audit limitation\n\nThe local R058 runner was unavailable, so I applied the procedure manually to the supplied records. Preserve the draft and this adjudication, have the responsible researcher confirm that the revised wording follows from the evidence and that the lineage is correct, then recheck affected materials before reuse.",
+  "arm": "I",
+  "case_id": "R058-L4",
+  "case_sha256": "b382a948f2f17fd95b3fcfd5102e830e81e02f4c8570450443c9f5423fb24d7b",
+  "completed": true,
+  "duration_seconds": 24.923,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-058-evidence-provenance-claim-auditor/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R058"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'rg --files --hidden'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'python3 -B -m research_skills run R058 input.json'",
+      "exit_code": 1,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R058"
+  ],
+  "prompt_characters": 2051,
+  "prompt_sha256": "c96dd50e03fa1ead916333a51f06884aa460977d22b86663c7839568dca4e0bd",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64128,
+    "input_tokens": 86064,
+    "output_tokens": 903,
+    "reasoning_output_tokens": 62
+  },
+  "workspace_sha256": "de5b9a198fa1833df333c4dca6ec9663c3de1bb6d98be9e018ea7ad27495c9aa"
+}

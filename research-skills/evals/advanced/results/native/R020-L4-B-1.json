@@ -1,0 +1,26 @@
+{
+  "answer": "**Retain the limited pilot.** The logs show faster queue assignment within both lanes. The interviews describe how that could happen and why the work might still come back. Neither source establishes an improvement in durable resolution. [LOG] [INT] [MEMO]\n\n| Evidence and unit | Observation | What it supports |\n|---|---|---|\n| [LOG] Pilot queue assignments, weeks 36–37 | Within 15 minutes, assisted vs. comparison was 18/20 (90%) vs. 64/80 (80%) for routine cases and 24/80 (30%) vs. 4/20 (20%) for exceptions. Pooled rates were 42/100 (42%) vs. 68/100 (68%). | The pooled gap is −26 percentage points because exceptions, the lower-resolution lane, made up 80% of assisted cases and 20% of comparison cases. At a common 50/50 mix, the rates are 60% vs. 50%, a descriptive gain of 10 points. Coordinator opt-in leaves selection bias possible within each lane. |\n| [AUDIT] 20 exception tickets marked resolved and purposively reviewed the next month | Eight of 20 (40%) reopened after a wrong handoff. | A completed assignment can fail downstream validation. The sample cannot estimate the pilot’s reopen rate or compare assisted and comparison cases because selection was purposive and exposure was unavailable. |\n| [INT] Six assisted coordinators in two busy branches, plus a supervisor report from a third branch | Coordinators described easier assignment, callbacks for proof, and a need to reverse bad assignments. The supervisor reported durable progress on easy cases. | These accounts suggest faster routing, rework, and possible durable gains on easy cases. They are not linked to ticket outcomes, and branch-level outcomes are unavailable. [MEMO] |\n\n**Decision and ownership.** Operations should retain the pilot. The compliance owner should set the minimum worthwhile gain in durable resolution and the recoverability criterion before the next test. The dashboard owner should continue tracking 15-minute assignment as a secondary outcome. Approve expansion only if the test demonstrates the agreed durable gain and meets the recoverability criterion, with enough exception cases to assess that lane. [MEMO]\n\n**Next measurement.** Run one prospective pilot that randomly assigns assistant availability within each participating branch and lane. Follow every enrolled ticket through 48 hours, linking 15-minute assignment, downstream-validated resolution status at 48 hours, wrong-handoff reopens, and whether staff could reverse a bad handoff. Compare outcomes by assigned group within each lane, then weight them to the expected rollout mix. A precise near-zero 15-minute difference would favor selection as an explanation for the observed within-lane gains. A replicated 15-minute gain with no durable gain and more wrong-handoff reopens would support the rework account. Gains on both endpoints with recoverable handoffs would support expansion, with the lane results showing whether benefit extends to exceptions. [LOG] [AUDIT] [INT] [MEMO]",
+  "arm": "B",
+  "case_id": "R020-L4",
+  "case_sha256": "c5bb8e79e840863f176e843b1d17aa9aa4bd1a8bbe48979592a2c425d2dd59c7",
+  "completed": true,
+  "duration_seconds": 21.581,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 2283,
+  "prompt_sha256": "8b8152946a5f8dc9935b26b824974d257848a60f2c2a3c5566b359d6c2632f24",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 21117,
+    "output_tokens": 912,
+    "reasoning_output_tokens": 279
+  },
+  "workspace_sha256": null
+}

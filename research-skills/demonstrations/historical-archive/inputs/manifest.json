@@ -1,0 +1,11 @@
+{
+  "purpose": "improvement",
+  "principal": "research-team",
+  "entries": [
+    {"id":"report","version":"1","study_id":"AR-2022","origin_id":"interview-2022","kind":"historical_report","file":"archive-report.md","date":"2022-12-12","policy":{"purposes":["improvement"],"principals":["research-team"]}},
+    {"id":"deck-copy","version":"1","study_id":"AR-2022","origin_id":"interview-2022","kind":"historical_report","file":"archive-copy.txt","date":"2022-12-12","policy":{"purposes":["improvement"],"principals":["research-team"]}},
+    {"id":"queue","version":"1","study_id":"AR-2025","origin_id":"queue-2025","kind":"primary","file":"queue-pilot.csv","date":"2025-11-10","policy":{"purposes":["improvement"],"principals":["research-team"]}},
+    {"id":"clip","version":"1","study_id":"AR-2025","origin_id":"queue-2025","kind":"primary","file":"shift-notes.vtt","date":"2025-11-10","policy":{"purposes":["improvement"],"principals":["research-team"]}},
+    {"id":"restricted","version":"1","study_id":"AR-2025","kind":"primary","file":"restricted-note.md","policy":{"purposes":["employee-relations"],"principals":["HR"]}}
+  ]
+}

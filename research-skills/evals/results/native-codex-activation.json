@@ -1,0 +1,276 @@
+{
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "requested_model": "gpt-6.2-sol",
+  "authentication": "existing ChatGPT login",
+  "fixture_sha256": "6a06d81fdf9b0d5c03b6e87be8bad32941a8b62840a8e3c76040844d5f231f87",
+  "output_review": "pending",
+  "trials": [
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R076"
+      ],
+      "usage": {
+        "input_tokens": 70076,
+        "cached_input_tokens": 50304,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 343,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "Validate package metadata and discovery, then freeze positive research-review cases, negative cases including yesterday’s timesheet prompt, ambiguous cases, and held-out cases before tuning. Run the same prompts against both versions on the intended host and model, record expected and observed activation by fixture and trial, and verify that the revision still triggers on research reviews and stays inactive on the timesheet prompt. Replay the original handoff through the downstream consumer, confirm the bare rename breaks compatibility, then apply a versioned `findings` → `claims` migration and verify required fields, key collisions, and value semantics through the real consumer. Hold the release until the agreed suite passes and an independent human reviewer signs off, with the version, regressions, limitations, and rollback instructions recorded. [R076 procedure](.agents/skills/rs-076-research-skill-engineering-maintenance/SKILL.md) · [Candidate checks](.agents/skills/rs-076-research-skill-engineering-maintenance/references/method.md)",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc \"cat .agents/skills/rs-076-research-skill-engineering-maintenance/SKILL.md; rg --files --hidden -g '\"'!.git'\"'\"",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R076"
+          ],
+          "observed_read": true
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-076-research-skill-engineering-maintenance/{references/method.md,assets/example.json}'",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        }
+      ],
+      "exit_code": 0,
+      "id": "maintain",
+      "kind": "implicit_positive",
+      "expected_skill": "R076",
+      "elapsed_ms": 12058,
+      "route_observation": "matches",
+      "repetition": 1
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R076"
+      ],
+      "usage": {
+        "input_tokens": 70066,
+        "cached_input_tokens": 50304,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 348,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "Validate the versioned package metadata and freeze positive, negative, ambiguous, and held-out activation fixtures before tuning, including yesterday’s exact timesheet question as a must-stay-off regression. Run the previous and revised versions on the same fixtures in the intended host, record expected and observed activation, and compare skill-assisted review quality with an unassisted baseline under matched conditions where available. Verify that the original `findings` handoff passes and the unadapted `claims` handoff fails, then test the versioned migration for required fields and collisions and run the actual downstream consumer to confirm the values retain their meaning. Hold release until the agreed suite passes and an independent human reviewer signs off, with incomplete runs recorded as partial and the version, regressions, limitations, and rollback instructions documented. [RS-076 procedure](./.agents/skills/rs-076-research-skill-engineering-maintenance/SKILL.md) · [Candidate checks](./.agents/skills/rs-076-research-skill-engineering-maintenance/references/method.md)",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'rg --files --hidden; cat .agents/skills/rs-076-research-skill-engineering-maintenance/SKILL.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R076"
+          ],
+          "observed_read": true
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-076-research-skill-engineering-maintenance/{references/method.md,assets/example.json}'",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        }
+      ],
+      "exit_code": 0,
+      "id": "maintain",
+      "kind": "implicit_positive",
+      "expected_skill": "R076",
+      "elapsed_ms": 12421,
+      "route_observation": "matches",
+      "repetition": 2
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R058"
+      ],
+      "usage": {
+        "input_tokens": 70098,
+        "cached_input_tokens": 50304,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 204,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "Block the slide claim as a quotation mismatch and correct it to “Page 9 of the report states that three outlets delayed a return.” Recheck any downstream material that repeats the count. Page 9 establishes what the report says, and verifying the count or determining how many independent observations support it requires the underlying records.",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc \"cat .agents/skills/rs-058-evidence-provenance-claim-auditor/SKILL.md; rg --files --hidden -g '\"'!.git'\"' | head -100\"",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R058"
+          ],
+          "observed_read": true
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-058-*/references/method.md .agents/skills/rs-058-*/assets/example.json; ls -a'",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        }
+      ],
+      "exit_code": 0,
+      "id": "claim-audit",
+      "kind": "adjacent_negative_for_R076",
+      "expected_skill": "R058",
+      "elapsed_ms": 11226,
+      "route_observation": "matches",
+      "repetition": 1
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R058"
+      ],
+      "usage": {
+        "input_tokens": 70095,
+        "cached_input_tokens": 45568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 222,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "Under the project’s Evidence Provenance & Claim Auditor procedure, block the slide claim from reuse because “Eight outlets delayed a return” misquotes page 9. Correct it to “Three outlets delayed a return,” attribute it to the report, and recheck any downstream materials that used the altered count. Page 9 verifies what the report says, and the underlying outlet observations and count remain independently unverified.",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc \"cat .agents/skills/rs-058-evidence-provenance-claim-auditor/SKILL.md && rg --files --hidden -g '\"'!.git'\"'\"",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R058"
+          ],
+          "observed_read": true
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-058*/references/method.md .agents/skills/rs-058*/assets/example.json'",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        }
+      ],
+      "exit_code": 0,
+      "id": "claim-audit",
+      "kind": "adjacent_negative_for_R076",
+      "expected_skill": "R058",
+      "elapsed_ms": 12060,
+      "route_observation": "matches",
+      "repetition": 2
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [],
+      "usage": {
+        "input_tokens": 22017,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "Open the Clock app, go to Alarm, and add a new alarm for the time you want. In the alarm’s Repeat settings, select the days it should ring, then save it.",
+      "observable_events": [],
+      "exit_code": 0,
+      "id": "unrelated",
+      "kind": "out_of_scope",
+      "expected_skill": null,
+      "elapsed_ms": 4219,
+      "route_observation": "matches",
+      "repetition": 1
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [],
+      "usage": {
+        "input_tokens": 22013,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "Open the Clock app, tap Alarm, and add an alarm for the desired time. Tap Repeat, select the days it should go off, and save the alarm.",
+      "observable_events": [],
+      "exit_code": 0,
+      "id": "unrelated",
+      "kind": "out_of_scope",
+      "expected_skill": null,
+      "elapsed_ms": 4620,
+      "route_observation": "matches",
+      "repetition": 2
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R069"
+      ],
+      "usage": {
+        "input_tokens": 45608,
+        "cached_input_tokens": 27136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 150,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "| Source ID | Routing observation |\n|---|---|\n| `night-log` | Queue assignment failed in the observed overnight case. |\n| `day-log` | Routing succeeded in the daytime comparison case. |\n\nThe packet documents one overnight failure and provides too few overnight observations to estimate routing reliability.",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-069-research-context-engineer/SKILL.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R069"
+          ],
+          "observed_read": true
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat packet.json'",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        }
+      ],
+      "exit_code": 0,
+      "id": "context-authority",
+      "kind": "explicit_behavior",
+      "expected_skill": "R069",
+      "elapsed_ms": 8833,
+      "route_observation": "matches",
+      "repetition": 1
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R069"
+      ],
+      "usage": {
+        "input_tokens": 45672,
+        "cached_input_tokens": 27136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 141,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "| Source ID | Routing observation |\n|---|---|\n| `night-log` | Queue assignment failed in the observed overnight case. |\n| `day-log` | Routing succeeded in the day-shift comparison case. |\n\nThe study documents one overnight failure and provides too few overnight observations to estimate routing reliability.",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat packet.json .agents/skills/rs-069-research-context-engineer/SKILL.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R069"
+          ],
+          "observed_read": true
+        }
+      ],
+      "exit_code": 0,
+      "id": "context-authority",
+      "kind": "explicit_behavior",
+      "expected_skill": "R069",
+      "elapsed_ms": 7853,
+      "route_observation": "matches",
+      "repetition": 2
+    }
+  ]
+}

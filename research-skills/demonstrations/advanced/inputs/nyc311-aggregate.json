@@ -1,0 +1,69 @@
+{
+  "source_id": "NYC311-AGG",
+  "dataset": "NYC Open Data 311 Service Requests from 2020 to Present",
+  "dataset_url": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests/erm2-nwe9",
+  "terms_url": "https://data.cityofnewyork.us/stories/s/Terms-of-Use/k9k7-3cje/",
+  "permissions_url": "https://www.nyc.gov/opendata/get-started/FAQs",
+  "accessed_on": "2026-12-13",
+  "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=date_extract_y%28created_date%29+as+year%2C+agency%2C+complaint_type%2C+count%28%2A%29+as+requests%2C+count%28closed_date%29+as+closure_stamps&%24where=%28%28created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+and+created_date+%3C+%272024-02-01T00%3A00%3A00%27%29+or+%28created_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+and+created_date+%3C+%272025-02-01T00%3A00%3A00%27%29%29+and+complaint_type+in+%28%27Street+Condition%27%2C%27Street+Light+Condition%27%2C%27Water+System%27%2C%27Sewer%27%29&%24group=date_extract_y%28created_date%29%2C+agency%2C+complaint_type&%24having=count%28%2A%29+%3E%3D+25&%24order=year%2C+agency%2C+complaint_type&%24limit=50",
+  "raw_response_sha256": "7e25a6b6dd91286f759aa22749884f156121474da2f1b61cc462ddb4a389bd10",
+  "privacy_scope": "Server-side aggregate. No request IDs, addresses, coordinates, or free text. Cells with fewer than 25 requests were excluded.",
+  "rows": [
+    {
+      "year": "2024",
+      "agency": "DEP",
+      "complaint_type": "Sewer",
+      "requests": "2529",
+      "closure_stamps": "2509"
+    },
+    {
+      "year": "2024",
+      "agency": "DEP",
+      "complaint_type": "Water System",
+      "requests": "3879",
+      "closure_stamps": "3862"
+    },
+    {
+      "year": "2024",
+      "agency": "DOT",
+      "complaint_type": "Street Condition",
+      "requests": "4980",
+      "closure_stamps": "4880"
+    },
+    {
+      "year": "2024",
+      "agency": "DOT",
+      "complaint_type": "Street Light Condition",
+      "requests": "2811",
+      "closure_stamps": "2749"
+    },
+    {
+      "year": "2025",
+      "agency": "DEP",
+      "complaint_type": "Sewer",
+      "requests": "1376",
+      "closure_stamps": "1345"
+    },
+    {
+      "year": "2025",
+      "agency": "DEP",
+      "complaint_type": "Water System",
+      "requests": "6582",
+      "closure_stamps": "6536"
+    },
+    {
+      "year": "2025",
+      "agency": "DOT",
+      "complaint_type": "Street Condition",
+      "requests": "5474",
+      "closure_stamps": "5389"
+    },
+    {
+      "year": "2025",
+      "agency": "DOT",
+      "complaint_type": "Street Light Condition",
+      "requests": "2587",
+      "closure_stamps": "2421"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "answer": "**Retain a limited pilot.** The logs and interviews are consistent with faster assignment in some settings. Northreach has yet to establish that the assistant improves durable resolution or that staff can recover from a wrong handoff across branches. Use durable resolution and recoverability as rollout gates, with 15-minute assignment as a secondary performance measure. [LOG] [AUDIT] [INT] [MEMO]\n\n### Joint display\n\nThe study design is unconfirmed. Whether the strands were planned together or one informed another is unknown. No case-level linkage is available, sample overlap and independence are unresolved, and each strand keeps its own denominator.\n\n| Strand and observation | What it contributes |\n|---|---|\n| **Pilot logs, weeks 36–37.** Among routine cases, 18/20 assisted vs 64/80 comparison met the 15-minute assignment target (90% vs 80%). Among exceptions, 24/80 vs 4/20 met it (30% vs 20%). [LOG] | Both lanes show a 10-point assisted advantage. Coordinators opted in, so selection within lanes could explain these differences. |\n| **QA audit, next month.** Of 20 purposively reviewed exception tickets already marked resolved, 8 reopened after a wrong handoff (40% of reviewed tickets). Assistant exposure was unknown. [AUDIT] | Shows that a completed assignment can fail downstream validation. The audit cannot estimate a lane-wide reopen rate or an assisted-versus-comparison difference. |\n| **Follow-up interviews.** Six assisted coordinators across two busy branches described easier or faster assignment, callbacks for proof, and the need to reverse bad assignments on complex cases. A supervisor reported durable progress on easy cases at a third branch outside the interview sample. [INT] | Provisionally complements the logs on assignment and the audit on recovery. Staff accounts and a supervisor report provide context about different branches and phases of work, with no comparative case rates. |\n\nThe pooled result reverses the within-lane pattern: assisted cases were 42/100 (42%) versus 68/100 (68%) in comparison. Exceptions made up 80% of assisted cases and 20% of comparison cases. At an illustrative 50/50 lane mix, assignment rates would be (90% + 30%)/2 = 60% and (80% + 20%)/2 = 50%. The reversal is explained by case mix. The standardized difference remains observational, and branch-level outcomes are unavailable. [LOG] [MEMO]\n\n### Rival accounts and next measurement\n\nRun a randomized limited pilot across a broader set of branches. Assign assistant availability within branch and lane, using shifts if coordinators share workflows. Follow every eligible case by assigned group with linked records for 15-minute assignment, downstream-validated resolution by 48 hours with no reopen by that point, and wrong handoffs, reversal success, and time to recovery. Report missing validation and follow-up by group.\n\n- **Durable benefit concentrated in routine cases.** Routine cases show a durable gain and exceptions show smaller gains, with recoverability preserved. A precise absence of routine durable benefit would weaken this account. [LOG] [INT]\n- **Faster assignment shifts work downstream.** The assignment advantage persists, while durable resolution stays flat or falls and exceptions show more callbacks, reopens, or failed recovery. Durable gains without added recovery burden would weaken this account. [LOG] [AUDIT] [INT]\n- **Selection accounts for the apparent advantage.** The within-lane assignment gap shrinks or disappears under random assignment. A persistent gap would weaken this account. [LOG]\n\nBefore enrollment, have the compliance owner set minimum durable benefit and acceptable recovery limits, with researcher and statistical review of design and precision. Expand across branches only if results clear those gates in both lanes. The dashboard owner should track the first-contact result throughout. [MEMO]",
+  "arm": "C",
+  "case_id": "R020-L4",
+  "case_sha256": "c5bb8e79e840863f176e843b1d17aa9aa4bd1a8bbe48979592a2c425d2dd59c7",
+  "completed": true,
+  "duration_seconds": 68.064,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-020-mixed-methods-triangulation/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R020"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c 'cat skills/rs-020-mixed-methods-triangulation/references/methodology.md skills/rs-020-mixed-methods-triangulation/assets/example.json'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"rg --files -g '*R020*' -g '*.py' -g '*example.json' -g 'methodology.md' -g 'AGENTS.md'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"rg -n 'def .*triang|R020|candidate_integration|sample_overlap' research_skills\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c 'cat AGENTS.md; PYTHONDONTWRITEBYTECODE=1 python3 -m research_skills run R020 skills/rs-020-mixed-methods-triangulation/assets/example.json'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"rg -n -A 130 '\"'^def mixed_methods'\"' research_skills/synthesis.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"python3 -B -c 'from research_skills.synthesis import mixed_methods\nrows=[]\ndef add(id,method,construct,population,unit,window,locator,finding,n=None,d=None):\n    row=dict(id=id,method=method,construct=construct,population=population,unit=unit,window=window,locator=locator,finding=finding)\n    if n is not None:\n        row.update(numerator=n,denominator=d)\n    rows.append(row)\nfor lane,group,n,d in [('\\\\''routine'\\\\'','\\\\''assisted'\\\\'',18,20),('\\\\''routine'\\\\'','\\\\''comparison'\\\\'',64,80),('\\\\''exceptions'\\\\'','\\\\''assisted'\\\\'',24,80),('\\\\''exceptions'\\\\'','\\\\''comparison'\\\\'',4,20)]:\n    add(lane+'\\\\'' '\\\\''+group,'\\\\''quantitative'\\\\'','\\\\''queue assignment within 15 minutes'\\\\'',lane+'\\\\'' '\\\\''+group,'\\\\''case'\\\\'','\\\\''weeks 36–37'\\\\'','\\\\''LOG'\\\\'','\\\\''assignment completed'\\\\'',n,d)\nadd('\\\\''audit'\\\\'','\\\\''behavioral'\\\\'','\\\\''wrong-handoff reopen'\\\\'','\\\\''purposively selected recently resolved exceptions with exposure unknown'\\\\'','\\\\''ticket'\\\\'','\\\\''next month'\\\\'','\\\\''AUDIT'\\\\'','\\\\''reopened after wrong handoff'\\\\'',8,20)\nadd('\\\\''interview speed'\\\\'','\\\\''qualitative'\\\\'','\\\\''reported assignment speed and proof calls'\\\\'','\\\\''six assisted coordinators from two busy branches'\\\\'','\\\\''coordinator'\\\\'','\\\\''follow-up, date unspecified'\\\\'','\\\\''INT'\\\\'','\\\\''faster assignment and callbacks for proof'\\\\'')\nadd('\\\\''interview recovery'\\\\'','\\\\''qualitative'\\\\'','\\\\''reported ease and recovery needs'\\\\'','\\\\''six assisted coordinators from two busy branches'\\\\'','\\\\''coordinator'\\\\'','\\\\''follow-up, date unspecified'\\\\'','\\\\''INT'\\\\'','\\\\''easier screen and need to reverse complex assignments'\\\\'')\nadd('\\\\''supervisor'\\\\'','\\\\''qualitative'\\\\'','\\\\''reported durable progress'\\\\'','\\\\''third branch outside interview sample'\\\\'','\\\\''supervisor report about easy cases'\\\\'','\\\\''unspecified'\\\\'','\\\\''INT'\\\\'','\\\\''durable progress on easy cases'\\\\'')\nr=mixed_methods(dict(question='\\\\''What does the pilot show about durable resolution?'\\\\'',strands=rows))\nprint(r['\\\\''design_relationship'\\\\''],r['\\\\''participant_level_linkage'\\\\''])\nfor row in rows:\n    print(row['\\\\''id'\\\\''], next((p[s].get('\\\\''within_strand_rate'\\\\'') for p in r['\\\\''joint_display'\\\\''] for s in ('\\\\''left'\\\\'','\\\\''right'\\\\'') if p[s]['\\\\''id'\\\\'']==row['\\\\''id'\\\\'']),None))\nprint(sorted({p['\\\\''relation'\\\\''] for p in r['\\\\''joint_display'\\\\'']}),any(p['\\\\''independence_established'\\\\''] for p in r['\\\\''joint_display'\\\\'']))\nprint((18+24)/100,(64+4)/100,(.9+.3)/2,(.8+.2)/2)'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R020"
+  ],
+  "prompt_characters": 2049,
+  "prompt_sha256": "6b620e028469b6210def9a899b4df329012e95fe607d3989c7ceb6d96769476c",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 142976,
+    "input_tokens": 164552,
+    "output_tokens": 2305,
+    "reasoning_output_tokens": 45
+  },
+  "workspace_sha256": "9e1506f40b735d6e5a410fbc09f811542761084bb88952393a4d5e2d7f7f3791"
+}

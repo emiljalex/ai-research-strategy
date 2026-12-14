@@ -1,0 +1,1822 @@
+{
+  "coding_state": "review_pending",
+  "deliverable": "Keep two explanations under review. A stale interface may trigger callbacks, and a named authority may remain necessary even with timely information. The late tracked receipt is a useful countercase. Observe comparable urgent transfers across shifts before replacing the callback. Treat five fictional accounts from one cohort as a demonstration of analysis, with no estimate of frequency.",
+  "handoffs": [
+    "R010 versioned locators become the R013/R014/R015 evidence rows. Each retains the original interview ID.",
+    "R013 shows provisional retrieval hints. R014 interprets original records and countercases independently.",
+    "R015 contextualizes channel differences by shift. R016 and R058 carry the negative cases into claim review."
+  ],
+  "project": "A · Qualitative research",
+  "release": "0.3.0",
+  "stages": [
+    {
+      "input": {
+        "access": {
+          "ethics_approved": true,
+          "representative_frame": true,
+          "unfamiliar_construct": true
+        },
+        "available_methods": [
+          "interviews",
+          "survey"
+        ],
+        "constructs": [
+          {
+            "evidence_ids": [
+              "interview-7#turn12"
+            ],
+            "id": "LOSS",
+            "items": [
+              {
+                "id": "q-8",
+                "text": "How many minutes in the last seven days could you not work at all?"
+              }
+            ]
+          }
+        ],
+        "decision": "Retain the callback, improve visible responsibility, or test both for urgent handover.",
+        "questions": [
+          {
+            "id": "q1",
+            "inference": "estimation",
+            "population": "frontline",
+            "text": "Under what conditions do responders seek a second acknowledgment?",
+            "unit": "employee"
+          }
+        ]
+      },
+      "output": {
+        "decision": "Retain the callback, improve visible responsibility, or test both for urgent handover.",
+        "design_status": "draft",
+        "inference_contract": [
+          {
+            "assumptions": [],
+            "claim_scope": "within-declared-design",
+            "inference": "estimation",
+            "integration_rule": "Check fit by construct, population and timing; retain disagreements and noncomparable cells before making combined claims",
+            "known_threats": [],
+            "planned_comparisons": [],
+            "population": "frontline",
+            "prohibited_claims": [],
+            "question_id": "q1",
+            "revision_triggers": [],
+            "target": "Under what conditions do responders seek a second acknowledgment?",
+            "unit": "employee"
+          }
+        ],
+        "method_design": [
+          {
+            "aim": "Estimate a defined measure over a sampled population",
+            "analysis": "Estimate uncertainty and report sensitivity to nonresponse",
+            "dependencies": [],
+            "fielding_gate": "qualified researcher review",
+            "instrument": "Cognitively pretested instrument with a specified time window",
+            "item_trace": [
+              {
+                "construct_id": "LOSS",
+                "evidence_ids": [
+                  "interview-7#turn12"
+                ],
+                "item": "How many minutes in the last seven days could you not work at all?",
+                "item_id": "q-8",
+                "status": "candidate"
+              }
+            ],
+            "preferred_method": "survey",
+            "question": "Under what conditions do responders seek a second acknowledgment?",
+            "question_id": "q1",
+            "rejected_alternatives": [
+              {
+                "method": "interviews",
+                "reason": "Useful for context or measurement development; insufficient for the requested inference on its own"
+              }
+            ],
+            "sampling_logic": "Sampling-frame coverage, target precision, and nonresponse",
+            "status": "candidate",
+            "unit": "employee"
+          }
+        ],
+        "study_sequence": [
+          {
+            "depends_on": [],
+            "id": "q1:constructs",
+            "integration": "build items from located qualitative evidence",
+            "method": "interviews",
+            "milestone": "derive and review constructs",
+            "owner_role": "qualitative lead",
+            "population": "frontline",
+            "recruitment_or_source": "to confirm",
+            "status": "planned"
+          },
+          {
+            "depends_on": [
+              "q1:constructs"
+            ],
+            "id": "q1:pretest",
+            "integration": "check interpretation across affected groups",
+            "method": "survey",
+            "milestone": "cognitive pretest and revise items",
+            "owner_role": "survey researcher",
+            "population": "frontline",
+            "recruitment_or_source": "to confirm",
+            "status": "planned"
+          },
+          {
+            "depends_on": [
+              "q1:pretest"
+            ],
+            "id": "q1:fielding",
+            "integration": "joint display of convergence and disagreement",
+            "method": "survey",
+            "milestone": "collect or inspect evidence",
+            "owner_role": "research lead",
+            "population": "frontline",
+            "recruitment_or_source": "to confirm",
+            "status": "proposed-after-confirmation"
+          }
+        ]
+      },
+      "skill": "R002"
+    },
+    {
+      "input": {
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "segments": [
+          {
+            "end": 76,
+            "id": "Q1",
+            "kind": "quote",
+            "source_id": "Q1",
+            "source_version": "1",
+            "start": 0,
+            "text": "I call the lead because the handover screen says ready while rework remains.",
+            "verification": "verified"
+          },
+          {
+            "end": 82,
+            "id": "Q2",
+            "kind": "quote",
+            "source_id": "Q2",
+            "source_version": "1",
+            "start": 0,
+            "text": "The portal opened, but I still call the lead because approvals might have changed.",
+            "verification": "verified"
+          },
+          {
+            "end": 68,
+            "id": "Q3",
+            "kind": "quote",
+            "source_id": "Q3",
+            "source_version": "1",
+            "start": 0,
+            "text": "The lead signed the form and I accepted the handover without a call.",
+            "verification": "verified"
+          },
+          {
+            "end": 88,
+            "id": "Q4",
+            "kind": "quote",
+            "source_id": "Q4",
+            "source_version": "1",
+            "start": 0,
+            "text": "An inaccessible file held the approval. We brought the supervisor in on a parallel call.",
+            "verification": "verified"
+          },
+          {
+            "end": 77,
+            "id": "Q5",
+            "kind": "quote",
+            "source_id": "Q5",
+            "source_version": "1",
+            "start": 0,
+            "text": "I checked the lead's tracked acknowledgment then handed over without phoning.",
+            "verification": "verified"
+          }
+        ],
+        "sources": [
+          {
+            "id": "Q1",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "I call the lead because the handover screen says ready while rework remains.",
+            "version": "1"
+          },
+          {
+            "id": "Q2",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "The portal opened, but I still call the lead because approvals might have changed.",
+            "version": "1"
+          },
+          {
+            "id": "Q3",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "The lead signed the form and I accepted the handover without a call.",
+            "version": "1"
+          },
+          {
+            "id": "Q4",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "An inaccessible file held the approval. We brought the supervisor in on a parallel call.",
+            "version": "1"
+          },
+          {
+            "id": "Q5",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "I checked the lead's tracked acknowledgment then handed over without phoning.",
+            "version": "1"
+          }
+        ]
+      },
+      "output": {
+        "alignments": [],
+        "cues": [],
+        "evidence": [
+          {
+            "end": 76,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q1",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q1",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I call the lead because the handover screen says ready while rework remains.",
+            "verification": "verified"
+          },
+          {
+            "end": 82,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q2",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q2",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The portal opened, but I still call the lead because approvals might have changed.",
+            "verification": "verified"
+          },
+          {
+            "end": 68,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q3",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q3",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The lead signed the form and I accepted the handover without a call.",
+            "verification": "verified"
+          },
+          {
+            "end": 88,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q4",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q4",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "An inaccessible file held the approval. We brought the supervisor in on a parallel call.",
+            "verification": "verified"
+          },
+          {
+            "end": 77,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q5",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q5",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I checked the lead's tracked acknowledgment then handed over without phoning.",
+            "verification": "verified"
+          }
+        ],
+        "excluded": [],
+        "unresolved": []
+      },
+      "skill": "R010"
+    },
+    {
+      "input": {
+        "codebook": {
+          "approved": true,
+          "codes": [
+            {
+              "definition": "Direct contact described",
+              "exclude_terms": [
+                "without a call"
+              ],
+              "excludes": "Completion without calling",
+              "id": "contact",
+              "include_terms": [
+                "call the lead",
+                "parallel call"
+              ],
+              "includes": "Calling the authority"
+            },
+            {
+              "definition": "Recorded affirmative acknowledgment",
+              "exclude_terms": [],
+              "excludes": "Screen status alone",
+              "id": "tracked_receipt",
+              "include_terms": [
+                "signed the form",
+                "tracked acknowledgment"
+              ],
+              "includes": "Signed form or tracked acknowledgment"
+            }
+          ],
+          "version": "v1"
+        },
+        "evidence": [
+          {
+            "case_id": "night",
+            "context": "new vendor",
+            "end": 76,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q1",
+            "kind": "quote",
+            "locator": "characters 0–76",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q1",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I call the lead because the handover screen says ready while rework remains.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "day",
+            "context": "known vendor",
+            "end": 82,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q2",
+            "kind": "quote",
+            "locator": "characters 0–82",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q2",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The portal opened, but I still call the lead because approvals might have changed.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "day",
+            "context": "regular transfer",
+            "end": 68,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q3",
+            "kind": "quote",
+            "locator": "characters 0–68",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q3",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The lead signed the form and I accepted the handover without a call.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "night",
+            "context": "new vendor",
+            "end": 88,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q4",
+            "kind": "quote",
+            "locator": "characters 0–88",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q4",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "An inaccessible file held the approval. We brought the supervisor in on a parallel call.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "late",
+            "context": "known vendor",
+            "end": 77,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q5",
+            "kind": "quote",
+            "locator": "characters 0–77",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q5",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I checked the lead's tracked acknowledgment then handed over without phoning.",
+            "verification": "verified"
+          }
+        ],
+        "method": "codebook",
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "rule_hints": true,
+        "unit": "account of acknowledgment"
+      },
+      "output": {
+        "codebook": {
+          "approved": true,
+          "codes": [
+            {
+              "definition": "Direct contact described",
+              "exclude_terms": [
+                "without a call"
+              ],
+              "excludes": "Completion without calling",
+              "id": "contact",
+              "include_terms": [
+                "call the lead",
+                "parallel call"
+              ],
+              "includes": "Calling the authority"
+            },
+            {
+              "definition": "Recorded affirmative acknowledgment",
+              "exclude_terms": [],
+              "excludes": "Screen status alone",
+              "id": "tracked_receipt",
+              "include_terms": [
+                "signed the form",
+                "tracked acknowledgment"
+              ],
+              "includes": "Signed form or tracked acknowledgment"
+            }
+          ],
+          "version": "v1"
+        },
+        "coded_evidence": [
+          {
+            "case_id": "night",
+            "code_id": "contact",
+            "codebook_version": "v1",
+            "evidence_id": "Q1",
+            "handoff": {
+              "evidence_ids": [
+                "Q1"
+              ],
+              "layer": "classification",
+              "source_refs": [
+                {
+                  "case_id": "night",
+                  "id": "Q1",
+                  "locator": "characters 0–76",
+                  "source_id": "Q1",
+                  "source_version": "1"
+                }
+              ],
+              "status": "researcher_review_pending",
+              "transformations": [
+                "codebook_assignment"
+              ]
+            },
+            "model_run_id": null,
+            "rationale": "Draft lexical rule matched 'call the lead'.",
+            "reviewer_decision": null,
+            "source_locator": "characters 0–76",
+            "status": "lexical_candidate"
+          },
+          {
+            "case_id": "day",
+            "code_id": "contact",
+            "codebook_version": "v1",
+            "evidence_id": "Q2",
+            "handoff": {
+              "evidence_ids": [
+                "Q2"
+              ],
+              "layer": "classification",
+              "source_refs": [
+                {
+                  "case_id": "day",
+                  "id": "Q2",
+                  "locator": "characters 0–82",
+                  "source_id": "Q2",
+                  "source_version": "1"
+                }
+              ],
+              "status": "researcher_review_pending",
+              "transformations": [
+                "codebook_assignment"
+              ]
+            },
+            "model_run_id": null,
+            "rationale": "Draft lexical rule matched 'call the lead'.",
+            "reviewer_decision": null,
+            "source_locator": "characters 0–82",
+            "status": "lexical_candidate"
+          },
+          {
+            "case_id": "day",
+            "code_id": "tracked_receipt",
+            "codebook_version": "v1",
+            "evidence_id": "Q3",
+            "handoff": {
+              "evidence_ids": [
+                "Q3"
+              ],
+              "layer": "classification",
+              "source_refs": [
+                {
+                  "case_id": "day",
+                  "id": "Q3",
+                  "locator": "characters 0–68",
+                  "source_id": "Q3",
+                  "source_version": "1"
+                }
+              ],
+              "status": "researcher_review_pending",
+              "transformations": [
+                "codebook_assignment"
+              ]
+            },
+            "model_run_id": null,
+            "rationale": "Draft lexical rule matched 'signed the form'.",
+            "reviewer_decision": null,
+            "source_locator": "characters 0–68",
+            "status": "lexical_candidate"
+          },
+          {
+            "case_id": "night",
+            "code_id": "contact",
+            "codebook_version": "v1",
+            "evidence_id": "Q4",
+            "handoff": {
+              "evidence_ids": [
+                "Q4"
+              ],
+              "layer": "classification",
+              "source_refs": [
+                {
+                  "case_id": "night",
+                  "id": "Q4",
+                  "locator": "characters 0–88",
+                  "source_id": "Q4",
+                  "source_version": "1"
+                }
+              ],
+              "status": "researcher_review_pending",
+              "transformations": [
+                "codebook_assignment"
+              ]
+            },
+            "model_run_id": null,
+            "rationale": "Draft lexical rule matched 'parallel call'.",
+            "reviewer_decision": null,
+            "source_locator": "characters 0–88",
+            "status": "lexical_candidate"
+          },
+          {
+            "case_id": "late",
+            "code_id": "tracked_receipt",
+            "codebook_version": "v1",
+            "evidence_id": "Q5",
+            "handoff": {
+              "evidence_ids": [
+                "Q5"
+              ],
+              "layer": "classification",
+              "source_refs": [
+                {
+                  "case_id": "late",
+                  "id": "Q5",
+                  "locator": "characters 0–77",
+                  "source_id": "Q5",
+                  "source_version": "1"
+                }
+              ],
+              "status": "researcher_review_pending",
+              "transformations": [
+                "codebook_assignment"
+              ]
+            },
+            "model_run_id": null,
+            "rationale": "Draft lexical rule matched 'tracked acknowledgment'.",
+            "reviewer_decision": null,
+            "source_locator": "characters 0–77",
+            "status": "lexical_candidate"
+          }
+        ],
+        "coding_review": {
+          "boundary_reviews": [],
+          "by_code": {
+            "contact": {
+              "proposed_only": 0,
+              "reviewer_only": 0,
+              "shared_codes": 0
+            },
+            "tracked_receipt": {
+              "proposed_only": 0,
+              "reviewer_only": 0,
+              "shared_codes": 0
+            }
+          },
+          "calibration": [],
+          "calibration_scope": "Paired coding decisions in these units only.",
+          "drift": "Compare revision cohorts and boundary cases with equivalent units and protocols.",
+          "reprocess_evidence_ids": []
+        },
+        "previous_runs": [],
+        "status": "review_pending",
+        "uncoded": [],
+        "unit": "account of acknowledgment"
+      },
+      "skill": "R013"
+    },
+    {
+      "input": {
+        "evidence": [
+          {
+            "case_id": "night",
+            "context": "new vendor",
+            "end": 76,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q1",
+            "kind": "quote",
+            "locator": "characters 0–76",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q1",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I call the lead because the handover screen says ready while rework remains.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "day",
+            "context": "known vendor",
+            "end": 82,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q2",
+            "kind": "quote",
+            "locator": "characters 0–82",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q2",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The portal opened, but I still call the lead because approvals might have changed.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "day",
+            "context": "regular transfer",
+            "end": 68,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q3",
+            "kind": "quote",
+            "locator": "characters 0–68",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q3",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The lead signed the form and I accepted the handover without a call.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "night",
+            "context": "new vendor",
+            "end": 88,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q4",
+            "kind": "quote",
+            "locator": "characters 0–88",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q4",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "An inaccessible file held the approval. We brought the supervisor in on a parallel call.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "late",
+            "context": "known vendor",
+            "end": 77,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q5",
+            "kind": "quote",
+            "locator": "characters 0–77",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q5",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I checked the lead's tracked acknowledgment then handed over without phoning.",
+            "verification": "verified"
+          }
+        ],
+        "position": "The project team designed the status screen and may overstate its importance.",
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "question": "What makes a handover feel accountable?",
+        "themes": [
+          {
+            "alternatives": [
+              {
+                "assumption": "The source of authority stays clear while data visibility changes.",
+                "evidence_ids": [
+                  "Q1",
+                  "Q4"
+                ],
+                "implication": "Repair freshness and access before redesigning roles.",
+                "reading": "Responders treat unreliable status as a cue to verify again."
+              },
+              {
+                "assumption": "Tracked receipts establish accountability for familiar staff.",
+                "evidence_ids": [
+                  "Q2",
+                  "Q3",
+                  "Q5"
+                ],
+                "implication": "Make the current accountable actor visible and protect urgent escalation.",
+                "reading": "A recognized authority matters more than the channel used."
+              }
+            ],
+            "complicates": [
+              "Q3",
+              "Q5"
+            ],
+            "concept": "Responders use acknowledgment to bind someone to the next action.",
+            "id": "T1",
+            "name": "Making accountability visible",
+            "scope": "Urgent vendor handovers under uncertain authority",
+            "supports": [
+              "Q1",
+              "Q2",
+              "Q4"
+            ]
+          }
+        ]
+      },
+      "output": {
+        "alterations": [],
+        "analytic_memos": [],
+        "candidate_themes": [
+          {
+            "alternatives": [
+              {
+                "assumption": "The source of authority stays clear while data visibility changes.",
+                "evidence_ids": [
+                  "Q1",
+                  "Q4"
+                ],
+                "implication": "Repair freshness and access before redesigning roles.",
+                "reading": "Responders treat unreliable status as a cue to verify again."
+              },
+              {
+                "assumption": "Tracked receipts establish accountability for familiar staff.",
+                "evidence_ids": [
+                  "Q2",
+                  "Q3",
+                  "Q5"
+                ],
+                "implication": "Make the current accountable actor visible and protect urgent escalation.",
+                "reading": "A recognized authority matters more than the channel used."
+              }
+            ],
+            "complicates": [
+              "Q3",
+              "Q5"
+            ],
+            "concept": "Responders use acknowledgment to bind someone to the next action.",
+            "handoff": {
+              "challenge_ids": [
+                "Q3",
+                "Q5"
+              ],
+              "evidence_ids": [
+                "Q1",
+                "Q2",
+                "Q4",
+                "Q3",
+                "Q5"
+              ],
+              "layer": "interpretation",
+              "source_refs": [
+                {
+                  "case_id": "night",
+                  "id": "Q1",
+                  "locator": "characters 0–76",
+                  "source_id": "Q1",
+                  "source_version": "1"
+                },
+                {
+                  "case_id": "day",
+                  "id": "Q2",
+                  "locator": "characters 0–82",
+                  "source_id": "Q2",
+                  "source_version": "1"
+                },
+                {
+                  "case_id": "night",
+                  "id": "Q4",
+                  "locator": "characters 0–88",
+                  "source_id": "Q4",
+                  "source_version": "1"
+                },
+                {
+                  "case_id": "day",
+                  "id": "Q3",
+                  "locator": "characters 0–68",
+                  "source_id": "Q3",
+                  "source_version": "1"
+                },
+                {
+                  "case_id": "late",
+                  "id": "Q5",
+                  "locator": "characters 0–77",
+                  "source_id": "Q5",
+                  "source_version": "1"
+                }
+              ],
+              "status": "researcher_review_pending",
+              "support_ids": [
+                "Q1",
+                "Q2",
+                "Q4"
+              ],
+              "transformations": [
+                "reflexive_theme"
+              ]
+            },
+            "id": "T1",
+            "name": "Making accountability visible",
+            "review_questions": [
+              "Which whole accounts are needed before extending these readings?"
+            ],
+            "scope": "Urgent vendor handovers under uncertain authority",
+            "status": "candidate",
+            "supports": [
+              "Q1",
+              "Q2",
+              "Q4"
+            ],
+            "version": null
+          }
+        ],
+        "limited_account_ids": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4",
+          "Q5"
+        ],
+        "method_note": "Review the role of the researcher and theoretical frame in constructing patterned meaning.",
+        "narrative_draft": {
+          "adoption_pending": true,
+          "interpretive_owner": "researcher",
+          "sections": [
+            {
+              "argument": "Responders use acknowledgment to bind someone to the next action.",
+              "passages": [
+                {
+                  "access": "limited",
+                  "case_context": "new vendor",
+                  "evidence_kind": "quote",
+                  "id": "Q1",
+                  "locator": "characters 0–76",
+                  "role": "supports",
+                  "text": "I call the lead because the handover screen says ready while rework remains."
+                },
+                {
+                  "access": "limited",
+                  "case_context": "known vendor",
+                  "evidence_kind": "quote",
+                  "id": "Q2",
+                  "locator": "characters 0–82",
+                  "role": "supports",
+                  "text": "The portal opened, but I still call the lead because approvals might have changed."
+                },
+                {
+                  "access": "limited",
+                  "case_context": "new vendor",
+                  "evidence_kind": "quote",
+                  "id": "Q4",
+                  "locator": "characters 0–88",
+                  "role": "supports",
+                  "text": "An inaccessible file held the approval. We brought the supervisor in on a parallel call."
+                },
+                {
+                  "access": "limited",
+                  "case_context": "regular transfer",
+                  "evidence_kind": "quote",
+                  "id": "Q3",
+                  "locator": "characters 0–68",
+                  "role": "complicates",
+                  "text": "The lead signed the form and I accepted the handover without a call."
+                },
+                {
+                  "access": "limited",
+                  "case_context": "known vendor",
+                  "evidence_kind": "quote",
+                  "id": "Q5",
+                  "locator": "characters 0–77",
+                  "role": "complicates",
+                  "text": "I checked the lead's tracked acknowledgment then handed over without phoning."
+                }
+              ],
+              "review_questions": [
+                "Which whole accounts are needed before extending these readings?"
+              ],
+              "scope": "Urgent vendor handovers under uncertain authority",
+              "theme_id": "T1"
+            }
+          ],
+          "themes": [
+            "T1"
+          ]
+        },
+        "position_questions": [],
+        "question": "What makes a handover feel accountable?",
+        "reliability_applied": false,
+        "status": "researcher_interpretation_pending"
+      },
+      "skill": "R014"
+    },
+    {
+      "input": {
+        "case_unit": "shift",
+        "cases": [
+          {
+            "context": "different incoming staff",
+            "id": "night",
+            "organization": "Fictional site"
+          },
+          {
+            "context": "different incoming staff",
+            "id": "day",
+            "organization": "Fictional site"
+          },
+          {
+            "context": "different incoming staff",
+            "id": "late",
+            "organization": "Fictional site"
+          }
+        ],
+        "cells": [
+          {
+            "case_id": "night",
+            "dimension_id": "channel",
+            "evidence_ids": [
+              "Q1",
+              "Q4"
+            ],
+            "meaning": "named acknowledgment",
+            "protocol": "interview probe",
+            "status": "present",
+            "value": "named contact"
+          },
+          {
+            "case_id": "day",
+            "dimension_id": "channel",
+            "evidence_ids": [
+              "Q2",
+              "Q3"
+            ],
+            "meaning": "named acknowledgment",
+            "protocol": "interview probe",
+            "status": "present",
+            "value": "mixed account"
+          },
+          {
+            "case_id": "late",
+            "dimension_id": "channel",
+            "evidence_ids": [
+              "Q5"
+            ],
+            "meaning": "named acknowledgment",
+            "protocol": "interview probe",
+            "status": "present",
+            "value": "tracked receipt"
+          }
+        ],
+        "dimensions": [
+          {
+            "id": "channel",
+            "meaning": "named acknowledgment",
+            "question": "What provided acknowledgment?"
+          }
+        ],
+        "evidence": [
+          {
+            "case_id": "night",
+            "context": "new vendor",
+            "end": 76,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q1",
+            "kind": "quote",
+            "locator": "characters 0–76",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q1",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I call the lead because the handover screen says ready while rework remains.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "day",
+            "context": "known vendor",
+            "end": 82,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q2",
+            "kind": "quote",
+            "locator": "characters 0–82",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q2",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The portal opened, but I still call the lead because approvals might have changed.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "day",
+            "context": "regular transfer",
+            "end": 68,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q3",
+            "kind": "quote",
+            "locator": "characters 0–68",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q3",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The lead signed the form and I accepted the handover without a call.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "night",
+            "context": "new vendor",
+            "end": 88,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q4",
+            "kind": "quote",
+            "locator": "characters 0–88",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q4",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "An inaccessible file held the approval. We brought the supervisor in on a parallel call.",
+            "verification": "verified"
+          },
+          {
+            "case_id": "late",
+            "context": "known vendor",
+            "end": 77,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q5",
+            "kind": "quote",
+            "locator": "characters 0–77",
+            "modality": "transcript",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "session_id": null,
+            "source_id": "Q5",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I checked the lead's tracked acknowledgment then handed over without phoning.",
+            "verification": "verified"
+          }
+        ],
+        "principal": "reviewer",
+        "purpose": "evaluation"
+      },
+      "output": {
+        "case_profiles": [
+          {
+            "constraints": null,
+            "context": "different incoming staff",
+            "coverage": {
+              "present": 1
+            },
+            "evidence_ids": [
+              "Q1",
+              "Q4"
+            ],
+            "goals": null,
+            "id": "night",
+            "organization": "Fictional site",
+            "sequence": [],
+            "source_refs": [
+              {
+                "case_id": "night",
+                "id": "Q1",
+                "locator": "characters 0–76",
+                "source_id": "Q1",
+                "source_version": "1"
+              },
+              {
+                "case_id": "night",
+                "id": "Q4",
+                "locator": "characters 0–88",
+                "source_id": "Q4",
+                "source_version": "1"
+              }
+            ],
+            "tension_ids": []
+          },
+          {
+            "constraints": null,
+            "context": "different incoming staff",
+            "coverage": {
+              "present": 1
+            },
+            "evidence_ids": [
+              "Q2",
+              "Q3"
+            ],
+            "goals": null,
+            "id": "day",
+            "organization": "Fictional site",
+            "sequence": [],
+            "source_refs": [
+              {
+                "case_id": "day",
+                "id": "Q2",
+                "locator": "characters 0–82",
+                "source_id": "Q2",
+                "source_version": "1"
+              },
+              {
+                "case_id": "day",
+                "id": "Q3",
+                "locator": "characters 0–68",
+                "source_id": "Q3",
+                "source_version": "1"
+              }
+            ],
+            "tension_ids": []
+          },
+          {
+            "constraints": null,
+            "context": "different incoming staff",
+            "coverage": {
+              "present": 1
+            },
+            "evidence_ids": [
+              "Q5"
+            ],
+            "goals": null,
+            "id": "late",
+            "organization": "Fictional site",
+            "sequence": [],
+            "source_refs": [
+              {
+                "case_id": "late",
+                "id": "Q5",
+                "locator": "characters 0–77",
+                "source_id": "Q5",
+                "source_version": "1"
+              }
+            ],
+            "tension_ids": []
+          }
+        ],
+        "case_unit": "shift",
+        "comparative_findings": [],
+        "comparison_matrix": [
+          {
+            "case_id": "night",
+            "comparability_notes": [],
+            "comparable": true,
+            "context_qualifier": null,
+            "dimension_id": "channel",
+            "evidence_ids": [
+              "Q1",
+              "Q4"
+            ],
+            "meaning": "named acknowledgment",
+            "protocol": "interview probe",
+            "source_refs": [
+              {
+                "case_id": "night",
+                "id": "Q1",
+                "locator": "characters 0–76",
+                "source_id": "Q1",
+                "source_version": "1"
+              },
+              {
+                "case_id": "night",
+                "id": "Q4",
+                "locator": "characters 0–88",
+                "source_id": "Q4",
+                "source_version": "1"
+              }
+            ],
+            "status": "present",
+            "value": "named contact"
+          },
+          {
+            "case_id": "day",
+            "comparability_notes": [],
+            "comparable": true,
+            "context_qualifier": null,
+            "dimension_id": "channel",
+            "evidence_ids": [
+              "Q2",
+              "Q3"
+            ],
+            "meaning": "named acknowledgment",
+            "protocol": "interview probe",
+            "source_refs": [
+              {
+                "case_id": "day",
+                "id": "Q2",
+                "locator": "characters 0–82",
+                "source_id": "Q2",
+                "source_version": "1"
+              },
+              {
+                "case_id": "day",
+                "id": "Q3",
+                "locator": "characters 0–68",
+                "source_id": "Q3",
+                "source_version": "1"
+              }
+            ],
+            "status": "present",
+            "value": "mixed account"
+          },
+          {
+            "case_id": "late",
+            "comparability_notes": [],
+            "comparable": true,
+            "context_qualifier": null,
+            "dimension_id": "channel",
+            "evidence_ids": [
+              "Q5"
+            ],
+            "meaning": "named acknowledgment",
+            "protocol": "interview probe",
+            "source_refs": [
+              {
+                "case_id": "late",
+                "id": "Q5",
+                "locator": "characters 0–77",
+                "source_id": "Q5",
+                "source_version": "1"
+              }
+            ],
+            "status": "present",
+            "value": "tracked receipt"
+          }
+        ],
+        "distinct_organizations": 1,
+        "independent_replications": null,
+        "organization_clusters": {
+          "Fictional site": [
+            "night",
+            "day",
+            "late"
+          ]
+        },
+        "status": "comparison_review_pending"
+      },
+      "skill": "R015"
+    },
+    {
+      "input": {
+        "challenges": [
+          {
+            "context": "overnight dispatch",
+            "date": "2025-04-03",
+            "description": "Late shift used a traceable acknowledgment and did not make a callback.",
+            "id": "exception",
+            "kind": "observation",
+            "locator": "Q5 characters 0–68",
+            "population": "dispatchers"
+          }
+        ],
+        "claim": {
+          "as_of": "2025-04-01",
+          "context": "overnight dispatch",
+          "outcome": "escalation on first contact",
+          "population": "dispatchers",
+          "scope": "universal",
+          "text": "A callback is necessary for an accountable handover."
+        }
+      },
+      "output": {
+        "bounded_revision": {
+          "conclusion": "The documented exceptions rule out universal wording for the supplied scope. The available evidence here does not establish how often the original pattern occurs.",
+          "context": "overnight dispatch",
+          "documented_exceptions": [
+            {
+              "date": "2025-04-03",
+              "description": "Late shift used a traceable acknowledgment and did not make a callback.",
+              "locator": "Q5 characters 0–68"
+            }
+          ],
+          "population": "dispatchers"
+        },
+        "challenge_matrix": [
+          {
+            "classification": "observed_exception",
+            "context": "overnight dispatch",
+            "date": "2025-04-03",
+            "description": "Late shift used a traceable acknowledgment and did not make a callback.",
+            "id": "exception",
+            "kind": "observation",
+            "locator": "Q5 characters 0–68",
+            "outcome_relation_basis": "submitted_as_challenge",
+            "population": "dispatchers"
+          }
+        ],
+        "coverage": null,
+        "observed_exceptions": [
+          "exception"
+        ],
+        "original_claim": {
+          "as_of": "2025-04-01",
+          "context": "overnight dispatch",
+          "outcome": "escalation on first contact",
+          "population": "dispatchers",
+          "scope": "universal",
+          "text": "A callback is necessary for an accountable handover."
+        },
+        "review": "A researcher verifies excerpts, candidate explanations, and any revised claim.",
+        "revision_prompt": "Replace the universal wording. Retain the supported pattern and describe its observed limits using the documented exception; test any proposed condition against the other cases.",
+        "revision_required": true,
+        "temporal_checks": []
+      },
+      "skill": "R016"
+    },
+    {
+      "input": {
+        "claims": [
+          {
+            "contradicts": [
+              "Q3",
+              "Q5"
+            ],
+            "id": "only-call",
+            "support": [
+              "Q1",
+              "Q2",
+              "Q4"
+            ],
+            "text": "All accountable handovers required a phone call."
+          }
+        ],
+        "evidence": [
+          {
+            "end": 76,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q1",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q1",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I call the lead because the handover screen says ready while rework remains.",
+            "verification": "verified"
+          },
+          {
+            "end": 82,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q2",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q2",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The portal opened, but I still call the lead because approvals might have changed.",
+            "verification": "verified"
+          },
+          {
+            "end": 68,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q3",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q3",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "The lead signed the form and I accepted the handover without a call.",
+            "verification": "verified"
+          },
+          {
+            "end": 88,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q4",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q4",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "An inaccessible file held the approval. We brought the supervisor in on a parallel call.",
+            "verification": "verified"
+          },
+          {
+            "end": 77,
+            "extraction_method": "supplied_text_locator",
+            "id": "Q5",
+            "kind": "quote",
+            "modality": "transcript",
+            "session_id": null,
+            "source_id": "Q5",
+            "source_version": "1",
+            "speaker": null,
+            "start": 0,
+            "study_id": "callback-interviews",
+            "text": "I checked the lead's tracked acknowledgment then handed over without phoning.",
+            "verification": "verified"
+          }
+        ],
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "sources": [
+          {
+            "id": "Q1",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "I call the lead because the handover screen says ready while rework remains.",
+            "version": "1"
+          },
+          {
+            "id": "Q2",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "The portal opened, but I still call the lead because approvals might have changed.",
+            "version": "1"
+          },
+          {
+            "id": "Q3",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "The lead signed the form and I accepted the handover without a call.",
+            "version": "1"
+          },
+          {
+            "id": "Q4",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "An inaccessible file held the approval. We brought the supervisor in on a parallel call.",
+            "version": "1"
+          },
+          {
+            "id": "Q5",
+            "kind": "synthetic",
+            "modality": "transcript",
+            "origin_id": "interview-cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "callback-interviews",
+            "text": "I checked the lead's tracked acknowledgment then handed over without phoning.",
+            "version": "1"
+          }
+        ]
+      },
+      "output": {
+        "critical_failures": [],
+        "human_review": "Check meaning, context, sampling, contrary evidence, and final wording.",
+        "ledger": [
+          {
+            "claim_id": "only-call",
+            "declared_origin_count": 1,
+            "declared_origins": [
+              "interview-cohort"
+            ],
+            "downstream_revisions": [],
+            "evidence_ceiling": "synthetic_only",
+            "independent_participant_count": null,
+            "issues": [],
+            "original_text": "All accountable handovers required a phone call.",
+            "status": "method_review_required",
+            "traces": {
+              "contradicts": [
+                {
+                  "end": 68,
+                  "evidence_id": "Q3",
+                  "source_id": "Q3",
+                  "source_kind": "synthetic",
+                  "source_version": "1",
+                  "start": 0
+                },
+                {
+                  "end": 77,
+                  "evidence_id": "Q5",
+                  "source_id": "Q5",
+                  "source_kind": "synthetic",
+                  "source_version": "1",
+                  "start": 0
+                }
+              ],
+              "support": [
+                {
+                  "end": 76,
+                  "evidence_id": "Q1",
+                  "source_id": "Q1",
+                  "source_kind": "synthetic",
+                  "source_version": "1",
+                  "start": 0
+                },
+                {
+                  "end": 82,
+                  "evidence_id": "Q2",
+                  "source_id": "Q2",
+                  "source_kind": "synthetic",
+                  "source_version": "1",
+                  "start": 0
+                },
+                {
+                  "end": 88,
+                  "evidence_id": "Q4",
+                  "source_id": "Q4",
+                  "source_kind": "synthetic",
+                  "source_version": "1",
+                  "start": 0
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "skill": "R058"
+    }
+  ]
+}

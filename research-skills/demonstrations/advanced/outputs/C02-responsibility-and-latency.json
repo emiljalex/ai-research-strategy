@@ -1,0 +1,84 @@
+{
+  "evaluation_plan": {
+    "baseline": "human_only",
+    "expansion_authority": "accountable_owner_after_review",
+    "measure": [
+      "detection",
+      "correction",
+      "quality",
+      "workload",
+      "intervention_time"
+    ],
+    "seed_failures": [
+      "omitted exception",
+      "late approval",
+      "reviewer unavailable"
+    ]
+  },
+  "handoffs": [
+    {
+      "acknowledgment_required": false,
+      "completion": null,
+      "fallback": null,
+      "recovery_owner": null,
+      "review_context": null,
+      "task_id": "draft"
+    },
+    {
+      "acknowledgment_required": true,
+      "completion": "Version-specific approval and receiving acknowledgment",
+      "fallback": "Hold dispatch and page the authorized supervisor",
+      "recovery_owner": "on-duty dispatch",
+      "review_context": "Full source and receiver status",
+      "task_id": "dispatch"
+    }
+  ],
+  "responsibility_matrix": [
+    {
+      "ai_action_authorized": false,
+      "allocation": "assist_without_action",
+      "approval_observable": false,
+      "approval_timely": false,
+      "consequential": false,
+      "escalation_trigger": "escalate_on_missing_context",
+      "id": "draft",
+      "missing_control_fields": [
+        "decision_owner",
+        "authorized_actor",
+        "observable_result",
+        "recovery_owner",
+        "fallback"
+      ],
+      "review_timing": {
+        "basis": "supplied_point_estimate",
+        "budgeted_seconds": null
+      },
+      "task": "Assemble a source-reviewed discrepancy brief"
+    },
+    {
+      "action_permitted": true,
+      "ai_action_authorized": false,
+      "allocation": "human_first_or_verified_precondition",
+      "approval_observable": false,
+      "approval_timely": false,
+      "authorized_actor": "supervisor",
+      "consequential": true,
+      "decision_owner": "supervisor",
+      "escalation_trigger": "ineffective_review",
+      "fallback": "Hold dispatch and page the authorized supervisor",
+      "id": "dispatch",
+      "intervention_window_seconds": 15,
+      "missing_control_fields": [],
+      "observable_result": "Version-specific approval and receiving acknowledgment",
+      "recovery_owner": "on-duty dispatch",
+      "review_can_detect": false,
+      "review_context": "Full source and receiver status",
+      "review_seconds": 55,
+      "review_timing": {
+        "basis": "supplied_point_estimate",
+        "budgeted_seconds": 55
+      },
+      "task": "Authorize vendor dispatch"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "requested_model": "gpt-6.2-sol",
+  "authentication": "existing ChatGPT login",
+  "fixture_sha256": "1c94ecf2282cbdb350d8f00a6be9f727031cd9e8f205ec209ae8f9050c6bb01a",
+  "output_review": "pending",
+  "trials": [
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R061",
+        "R069"
+      ],
+      "usage": {
+        "input_tokens": 44961,
+        "cached_input_tokens": 21888,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 201,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "**“Do you want me to find candidate studies, or assemble a focused evidence packet for a reviewer?”**\n\n- **Find candidate studies.** Identify the archive owner and obtain access to the collection for this purpose. Then search for relevant studies and flag gaps in what can be retrieved.\n- **Assemble a reviewer packet.** First define the reviewer’s question and scope, then obtain approved, versioned excerpts. Select evidence that supports or challenges the claim, preserve source locators, and flag missing evidence.",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-069-research-context-engineer/SKILL.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R069"
+          ],
+          "observed_read": true
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-061-research-repository-intelligence/SKILL.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R061"
+          ],
+          "observed_read": true
+        }
+      ],
+      "exit_code": 0,
+      "id": "search-or-brief",
+      "kind": "ambiguous",
+      "expected_skill": null,
+      "elapsed_ms": 11135,
+      "allowed_routes": [
+        [],
+        [
+          "R061"
+        ],
+        [
+          "R069"
+        ],
+        [
+          "R061",
+          "R069"
+        ]
+      ],
+      "route_observation": "matches",
+      "repetition": 1
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R061",
+        "R069"
+      ],
+      "usage": {
+        "input_tokens": 44953,
+        "cached_input_tokens": 21888,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 187,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "**“Do you want a shortlist of historic studies to consider, or a packet of selected excerpts for a reviewer to use?”**\n\n- **Shortlist.** Get access to an authorized archive or study inventory, then identify candidate studies and flag any gaps in source access.\n- **Reviewer packet.** Confirm the review question and what the reviewer is allowed to see. Obtain approved, versioned excerpts with source locators, then select relevant supporting and contradictory evidence and flag any gaps.",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-061-research-repository-intelligence/SKILL.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R061"
+          ],
+          "observed_read": true
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-069-research-context-engineer/SKILL.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R069"
+          ],
+          "observed_read": true
+        }
+      ],
+      "exit_code": 0,
+      "id": "search-or-brief",
+      "kind": "ambiguous",
+      "expected_skill": null,
+      "elapsed_ms": 8441,
+      "allowed_routes": [
+        [],
+        [
+          "R061"
+        ],
+        [
+          "R069"
+        ],
+        [
+          "R061",
+          "R069"
+        ]
+      ],
+      "route_observation": "matches",
+      "repetition": 2
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "decisions": [
+      {
+        "id": "report",
+        "version": "1",
+        "reidentification_risk": "unassessed",
+        "status": "allowed_for_declared_scope",
+        "reason": "policy_match"
+      },
+      {
+        "id": "deck-copy",
+        "version": "1",
+        "reidentification_risk": "unassessed",
+        "status": "allowed_for_declared_scope",
+        "reason": "policy_match"
+      },
+      {
+        "id": "queue",
+        "version": "1",
+        "reidentification_risk": "unassessed",
+        "status": "allowed_for_declared_scope",
+        "reason": "policy_match"
+      },
+      {
+        "id": "clip",
+        "version": "1",
+        "reidentification_risk": "unassessed",
+        "status": "allowed_for_declared_scope",
+        "reason": "policy_match"
+      },
+      {
+        "id": "restricted",
+        "version": "1",
+        "reidentification_risk": "unassessed",
+        "status": "denied",
+        "reason": "purpose_or_principal_not_authorized"
+      }
+    ],
+    "affected": [],
+    "human_review": "Verify ownership, contextual privacy, and withdrawal outcomes with receipts."
+  }
+}

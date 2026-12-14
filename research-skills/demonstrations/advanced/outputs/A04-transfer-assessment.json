@@ -1,0 +1,91 @@
+{
+  "approach": "structured_cross_study_comparison",
+  "comparisons": [
+    {
+      "coding_check": null,
+      "concept": "service completion",
+      "locators": [
+        "nyc311-aggregate.json rows",
+        "A02 receipt rate"
+      ],
+      "relation": "noncomparable_definition",
+      "sample_relationship": null,
+      "scope_differences": [
+        "population",
+        "context",
+        "method"
+      ],
+      "scope_unverified": [],
+      "shared_origin": false,
+      "study_ids": [
+        "city",
+        "alder"
+      ]
+    }
+  ],
+  "coverage": {
+    "alder": "findings_supplied",
+    "city": "findings_supplied"
+  },
+  "cross_study_matrix": [
+    {
+      "availability": "primary",
+      "concept": "service completion",
+      "content": "8 cells record requests and closure stamps.",
+      "context": "municipal January 2024 and 2025",
+      "date": null,
+      "definition": "closed-date field present",
+      "direction": "administrative status only",
+      "layer": "observation",
+      "limitations": null,
+      "locator": "nyc311-aggregate.json rows",
+      "method": "administrative counts",
+      "origin_id": "public-aggregate",
+      "population": "city service requests across four categories",
+      "study_id": "city",
+      "version": null
+    },
+    {
+      "availability": "synthetic",
+      "concept": "service completion",
+      "content": "Case receipt measured separately",
+      "context": "planning windows",
+      "date": null,
+      "definition": "receiver acknowledgment verified",
+      "direction": "receipt variable",
+      "layer": "simulation",
+      "limitations": null,
+      "locator": "A02 receipt rate",
+      "method": "fictional service log",
+      "origin_id": "fictional-queue",
+      "population": "fictional dispatch queue cases",
+      "study_id": "alder",
+      "version": null
+    }
+  ],
+  "excluded_studies": [],
+  "identified_origin_count": 1,
+  "question": "Can city service closure counts confirm Alder's handoff outcomes?",
+  "review": "Verify independence, semantic equivalence, source access and limits before higher-order synthesis.",
+  "study_registry": [
+    {
+      "availability": "primary",
+      "context": "municipal January 2024 and 2025",
+      "id": "city",
+      "method": "administrative counts",
+      "origin_id": "public-aggregate",
+      "origin_status": "identified",
+      "population": "city service requests across four categories"
+    },
+    {
+      "availability": "synthetic",
+      "context": "planning windows",
+      "id": "alder",
+      "method": "fictional service log",
+      "origin_id": "fictional-queue",
+      "origin_status": "identified",
+      "population": "fictional dispatch queue cases"
+    }
+  ],
+  "synthetic_origin_count": 1
+}

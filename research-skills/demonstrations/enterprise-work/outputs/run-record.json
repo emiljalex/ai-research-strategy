@@ -1,0 +1,382 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "enterprise-work-2026-12-13T10:14:00.471338+00:00",
+  "review_state": "pending",
+  "demonstration": "enterprise-work",
+  "fixture_class": "synthetic",
+  "host": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "model": null,
+  "provenance_skill": "R059",
+  "entities": [
+    {
+      "id": "demonstrations/enterprise-work/inputs/case-log.md",
+      "version": "8dfb30a8c48c33d353638725b7707dec48e987837af7a2b732433afb7d0028ff"
+    },
+    {
+      "id": "demonstrations/enterprise-work/inputs/events.json",
+      "version": "40780069bc9e646c8089c76c3f9aa0a4a2812e940626e49835d8563a95f9b846"
+    },
+    {
+      "id": "demonstrations/enterprise-work/outputs/01-decision.json",
+      "version": "83d1681c7b0ae26943af568bc5b1f07c6da275fc71b82949e2744c46e2824a59"
+    },
+    {
+      "id": "demonstrations/enterprise-work/outputs/02-evidence.json",
+      "version": "74f3436cc3ef7d82331c7eb0d51497ca3552b340210e39b058361efae12d7bf8"
+    },
+    {
+      "id": "demonstrations/enterprise-work/outputs/03-domain-brief.json",
+      "version": "24efe01ac46f924ffe5b2dcd2b229353fcdec52b576762b0ba5ed1d9d483ec81"
+    },
+    {
+      "id": "demonstrations/enterprise-work/outputs/04-cognitive-demands.json",
+      "version": "5c8bfd1cc2e8bbab26b8419d04a02ef211c0fc3fb0e9acb761dc6938e28ce3a5"
+    },
+    {
+      "id": "demonstrations/enterprise-work/outputs/05-work-reconstruction.json",
+      "version": "567f0be1b2f32b96eac459b870f0bd8f51cf47683bc14e596a0d447a5cfaddb3"
+    },
+    {
+      "id": "demonstrations/enterprise-work/outputs/06-system-map.json",
+      "version": "c3b91010337415d20376eb8f8ede2a27e21b1bcdce2c8f13e9ddff7de96aa9ef"
+    }
+  ],
+  "activities": [
+    {
+      "id": "01-decision",
+      "operation": "R001",
+      "inputs": [
+        "demonstrations/enterprise-work/inputs/case-log.md"
+      ],
+      "outputs": [
+        "demonstrations/enterprise-work/outputs/01-decision.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.471338+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 215333,
+      "input_sha256": "aa1088fd474204a10d8c18f1687995b3d95c86d3f0b1ce52c2d51ed89fcbd1d7"
+    },
+    {
+      "id": "02-evidence",
+      "operation": "R010",
+      "inputs": [
+        "demonstrations/enterprise-work/inputs/case-log.md",
+        "demonstrations/enterprise-work/outputs/01-decision.json"
+      ],
+      "outputs": [
+        "demonstrations/enterprise-work/outputs/02-evidence.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.471918+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 197542,
+      "input_sha256": "5e341f1d4b0088a662325a5168c261af3f9aff8bd93dca9bb33180ec27b98ecd"
+    },
+    {
+      "id": "03-domain-brief",
+      "operation": "R006",
+      "inputs": [
+        "demonstrations/enterprise-work/inputs/case-log.md",
+        "demonstrations/enterprise-work/outputs/02-evidence.json"
+      ],
+      "outputs": [
+        "demonstrations/enterprise-work/outputs/03-domain-brief.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.472496+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 157708,
+      "input_sha256": "3f04c0b936e34b1a630d7d30f0ae4108278bf6e90d431a6294271ed3d04368fc"
+    },
+    {
+      "id": "04-cognitive-demands",
+      "operation": "R017",
+      "inputs": [
+        "demonstrations/enterprise-work/outputs/02-evidence.json",
+        "demonstrations/enterprise-work/outputs/03-domain-brief.json"
+      ],
+      "outputs": [
+        "demonstrations/enterprise-work/outputs/04-cognitive-demands.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.472994+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 697292,
+      "input_sha256": "70fd4517fb68da43fd33788e2fcdbe1631847249cc99e2dbd547ee60a93f509b"
+    },
+    {
+      "id": "05-work-reconstruction",
+      "operation": "R028",
+      "inputs": [
+        "demonstrations/enterprise-work/inputs/case-log.md",
+        "demonstrations/enterprise-work/inputs/events.json",
+        "demonstrations/enterprise-work/outputs/04-cognitive-demands.json"
+      ],
+      "outputs": [
+        "demonstrations/enterprise-work/outputs/05-work-reconstruction.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.474149+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 237458,
+      "input_sha256": "867cd47b40314c5db224ef93a29980b28bb6600d8d394d1128d2fb5cd055ddcf"
+    },
+    {
+      "id": "06-system-map",
+      "operation": "R033",
+      "inputs": [
+        "demonstrations/enterprise-work/outputs/01-decision.json",
+        "demonstrations/enterprise-work/outputs/05-work-reconstruction.json"
+      ],
+      "outputs": [
+        "demonstrations/enterprise-work/outputs/06-system-map.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.474925+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 135666,
+      "input_sha256": "6a20324b7b51e605e906f49863588e9a225517ba3ebcdbe6edc4f172dab81e38"
+    }
+  ],
+  "provenance": {
+    "activities": [
+      {
+        "id": "01-decision",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R001",
+        "inputs": [
+          {
+            "id": "demonstrations/enterprise-work/inputs/case-log.md",
+            "version": "8dfb30a8c48c33d353638725b7707dec48e987837af7a2b732433afb7d0028ff"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/enterprise-work/outputs/01-decision.json",
+            "version": "83d1681c7b0ae26943af568bc5b1f07c6da275fc71b82949e2744c46e2824a59"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.471338+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "02-evidence",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R010",
+        "inputs": [
+          {
+            "id": "demonstrations/enterprise-work/inputs/case-log.md",
+            "version": "8dfb30a8c48c33d353638725b7707dec48e987837af7a2b732433afb7d0028ff"
+          },
+          {
+            "id": "demonstrations/enterprise-work/outputs/01-decision.json",
+            "version": "83d1681c7b0ae26943af568bc5b1f07c6da275fc71b82949e2744c46e2824a59"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/enterprise-work/outputs/02-evidence.json",
+            "version": "74f3436cc3ef7d82331c7eb0d51497ca3552b340210e39b058361efae12d7bf8"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.471918+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "03-domain-brief",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R006",
+        "inputs": [
+          {
+            "id": "demonstrations/enterprise-work/inputs/case-log.md",
+            "version": "8dfb30a8c48c33d353638725b7707dec48e987837af7a2b732433afb7d0028ff"
+          },
+          {
+            "id": "demonstrations/enterprise-work/outputs/02-evidence.json",
+            "version": "74f3436cc3ef7d82331c7eb0d51497ca3552b340210e39b058361efae12d7bf8"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/enterprise-work/outputs/03-domain-brief.json",
+            "version": "24efe01ac46f924ffe5b2dcd2b229353fcdec52b576762b0ba5ed1d9d483ec81"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.472496+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "04-cognitive-demands",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R017",
+        "inputs": [
+          {
+            "id": "demonstrations/enterprise-work/outputs/02-evidence.json",
+            "version": "74f3436cc3ef7d82331c7eb0d51497ca3552b340210e39b058361efae12d7bf8"
+          },
+          {
+            "id": "demonstrations/enterprise-work/outputs/03-domain-brief.json",
+            "version": "24efe01ac46f924ffe5b2dcd2b229353fcdec52b576762b0ba5ed1d9d483ec81"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/enterprise-work/outputs/04-cognitive-demands.json",
+            "version": "5c8bfd1cc2e8bbab26b8419d04a02ef211c0fc3fb0e9acb761dc6938e28ce3a5"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.472994+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "05-work-reconstruction",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R028",
+        "inputs": [
+          {
+            "id": "demonstrations/enterprise-work/inputs/case-log.md",
+            "version": "8dfb30a8c48c33d353638725b7707dec48e987837af7a2b732433afb7d0028ff"
+          },
+          {
+            "id": "demonstrations/enterprise-work/inputs/events.json",
+            "version": "40780069bc9e646c8089c76c3f9aa0a4a2812e940626e49835d8563a95f9b846"
+          },
+          {
+            "id": "demonstrations/enterprise-work/outputs/04-cognitive-demands.json",
+            "version": "5c8bfd1cc2e8bbab26b8419d04a02ef211c0fc3fb0e9acb761dc6938e28ce3a5"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/enterprise-work/outputs/05-work-reconstruction.json",
+            "version": "567f0be1b2f32b96eac459b870f0bd8f51cf47683bc14e596a0d447a5cfaddb3"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.474149+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "06-system-map",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R033",
+        "inputs": [
+          {
+            "id": "demonstrations/enterprise-work/outputs/01-decision.json",
+            "version": "83d1681c7b0ae26943af568bc5b1f07c6da275fc71b82949e2744c46e2824a59"
+          },
+          {
+            "id": "demonstrations/enterprise-work/outputs/05-work-reconstruction.json",
+            "version": "567f0be1b2f32b96eac459b870f0bd8f51cf47683bc14e596a0d447a5cfaddb3"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/enterprise-work/outputs/06-system-map.json",
+            "version": "c3b91010337415d20376eb8f8ede2a27e21b1bcdce2c8f13e9ddff7de96aa9ef"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.474925+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      }
+    ],
+    "affected": [
+      "demonstrations/enterprise-work/outputs/01-decision.json",
+      "demonstrations/enterprise-work/outputs/02-evidence.json",
+      "demonstrations/enterprise-work/outputs/03-domain-brief.json",
+      "demonstrations/enterprise-work/outputs/04-cognitive-demands.json",
+      "demonstrations/enterprise-work/outputs/05-work-reconstruction.json",
+      "demonstrations/enterprise-work/outputs/06-system-map.json"
+    ],
+    "gaps": [],
+    "repeatability": "trace_available_replay_unverified"
+  },
+  "checks": [
+    {
+      "condition": "Empirical and policy work stay separate.",
+      "passed": true
+    },
+    {
+      "condition": "Logs and reported cue excerpts resolve.",
+      "passed": true
+    },
+    {
+      "condition": "Formal and observed practices remain distinct.",
+      "passed": true
+    },
+    {
+      "condition": "Both retrospective cues survive without being treated as verified causes.",
+      "passed": true
+    },
+    {
+      "condition": "Missing recipient perspective and sequence uncertainty survive reconstruction.",
+      "passed": true
+    },
+    {
+      "condition": "Competing explanations are retained as a contested transition.",
+      "passed": true
+    },
+    {
+      "condition": "System map preserves causal uncertainty and intervention burden by role.",
+      "passed": true
+    },
+    {
+      "condition": "Activity lineage identifies affected derivatives of a cited input.",
+      "passed": true
+    }
+  ]
+}

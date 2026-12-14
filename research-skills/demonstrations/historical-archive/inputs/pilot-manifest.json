@@ -1,0 +1,188 @@
+{
+  "purpose": "improvement",
+  "principal": "research-team",
+  "entries": [
+    {
+      "id": "report",
+      "version": "1",
+      "study_id": "AR-2022",
+      "origin_id": "interview-2022",
+      "kind": "historical_report",
+      "file": "archive-report.md",
+      "date": "2022-12-12",
+      "policy": {
+        "purposes": [
+          "improvement"
+        ],
+        "principals": [
+          "research-team"
+        ]
+      },
+      "expected_original_sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4",
+      "method": "surviving report of interviews",
+      "population": "dispatch leads",
+      "participant_count": 3,
+      "limitations": "Raw field material and recruitment details unavailable. Winter surge context."
+    },
+    {
+      "id": "deck-copy",
+      "version": "1",
+      "study_id": "AR-2022",
+      "origin_id": "interview-2022",
+      "kind": "historical_report",
+      "file": "archive-copy.txt",
+      "date": "2022-12-12",
+      "policy": {
+        "purposes": [
+          "improvement"
+        ],
+        "principals": [
+          "research-team"
+        ]
+      },
+      "expected_original_sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4",
+      "method": "surviving report of interviews",
+      "population": "dispatch leads",
+      "participant_count": 3,
+      "limitations": "Raw field material and recruitment details unavailable. Winter surge context."
+    },
+    {
+      "id": "queue",
+      "version": "1",
+      "study_id": "AR-2025",
+      "origin_id": "queue-2025",
+      "kind": "primary",
+      "file": "queue-pilot.csv",
+      "date": "2025-11-10",
+      "policy": {
+        "purposes": [
+          "improvement"
+        ],
+        "principals": [
+          "research-team"
+        ]
+      },
+      "expected_original_sha256": "5325d9d40a84dcdac9ebb57a40274e9f52bd4d1090d1b5f3ca7535f9e72bb7dc",
+      "method": "Q4 pilot queue log",
+      "population": "dispatch leads and a warehouse clerk in the supplied rows",
+      "limitations": "Three supplied rows. Wider population and denominator are unknown."
+    },
+    {
+      "id": "clip",
+      "version": "1",
+      "study_id": "AR-2025",
+      "origin_id": "queue-2025",
+      "kind": "primary",
+      "file": "shift-notes.vtt",
+      "date": "2025-11-10",
+      "policy": {
+        "purposes": [
+          "improvement"
+        ],
+        "principals": [
+          "research-team"
+        ]
+      },
+      "expected_original_sha256": "3c0fac086e60237187590d43bfbc5162167a5d8b563dd84b20f0996187e71e7a",
+      "method": "pilot log and notes"
+    },
+    {
+      "id": "restricted",
+      "version": "1",
+      "study_id": "AR-2025",
+      "kind": "primary",
+      "file": "../outside-this-pilot.txt",
+      "policy": {
+        "purposes": [
+          "employee-relations"
+        ],
+        "principals": [
+          "HR"
+        ]
+      }
+    }
+  ],
+  "pilot_id": "archive-routing-dry-run",
+  "dataset_class": "synthetic",
+  "task": "Prepare historical evidence on whether to pilot a supervisor-review step for routine routing.",
+  "question": "Were routine requests routed without supervisor review in comparable settings?",
+  "search_query": "routine supervisor review",
+  "radius": 65,
+  "decision": {
+    "start_date": "2026-12-13",
+    "decision": {
+      "id": "pilot-routing",
+      "owner": "synthetic process owner",
+      "choice": "Keep current routing or pilot a review step",
+      "deadline": "2026-12-20",
+      "population": "synthetic dispatch team",
+      "reference": "dry-run brief",
+      "alternatives": [
+        "Keep current routing",
+        "Pilot supervisor review"
+      ]
+    }
+  },
+  "studies": [
+    {
+      "id": "AR-2022"
+    },
+    {
+      "id": "AR-2025"
+    }
+  ],
+  "required": [
+    {
+      "source_id": "report",
+      "source_version": "1",
+      "start": 111,
+      "end": 167,
+      "role": "support"
+    },
+    {
+      "source_id": "queue",
+      "source_version": "1",
+      "start": 35,
+      "end": 86,
+      "role": "challenge",
+      "significance": "The pilot registered review on a routine request."
+    }
+  ],
+  "segments": [
+    {
+      "source_id": "report",
+      "source_version": "1",
+      "start": 111,
+      "end": 167,
+      "id": "reported-bypass",
+      "kind": "quote",
+      "text": "routine requests consistently bypassed supervisor review",
+      "verification": "verified"
+    },
+    {
+      "source_id": "queue",
+      "source_version": "1",
+      "start": 35,
+      "end": 86,
+      "id": "pilot-counterexample",
+      "kind": "quote",
+      "text": "C01,2025-Q4,dispatch lead,routine,supervisor review",
+      "verification": "verified"
+    }
+  ],
+  "needed_evidence": [
+    "Comparable review and rework records from the same shift and volume strata."
+  ],
+  "claims": [
+    {
+      "id": "routing-context",
+      "text": "Routine routing bypassed supervisor review in all comparable settings.",
+      "support": [
+        "reported-bypass"
+      ],
+      "contradicts": [
+        "pilot-counterexample"
+      ]
+    }
+  ]
+}

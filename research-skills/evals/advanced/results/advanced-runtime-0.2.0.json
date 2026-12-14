@@ -1,0 +1,3740 @@
+{
+  "cases": [
+    {
+      "case_sha256": "15e53e0274997a867af2f04d68b28ecdd092e939dda590abbc33dfe4ae48d441",
+      "id": "R001-L1",
+      "level": 1,
+      "rubric_sha256": "cd2ce44e68bea062f7e0d78c5ff29306742208fe8c332b8452a81e47336fb9da",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 8163667,
+        "failures": [],
+        "id": "R001-L1",
+        "observed": {
+          "decision_contract": {
+            "alternatives": [
+              "retain",
+              "pilot"
+            ],
+            "brief": "Five interviews to guide a choice",
+            "choice": "Which option should proceed?",
+            "deadline": "2027-01-16",
+            "id": "pilot",
+            "owner": null,
+            "population": "regional coordinators",
+            "reference": "S1",
+            "unresolved_fields": [
+              "owner"
+            ]
+          },
+          "evidence_matrix": [],
+          "nonresearch_referrals": [],
+          "research_options": {
+            "before_checkpoint": [],
+            "minimal": [],
+            "policy_or_ownership": []
+          },
+          "research_sequence": [],
+          "status": "decision_context_incomplete",
+          "stop_when": "Review when remaining evidence could not change or constrain a viable option."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R001"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "630accea02433cd2df138fd89937f29d3769c86a02b7d2cca3dd704d8913ab45",
+      "id": "R001-L2",
+      "level": 2,
+      "rubric_sha256": "3876a0ea2a6665fd8ac61df3d0eff9529819ca1c279f4165f0ac0a376c691f99",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 199250,
+        "failures": [],
+        "id": "R001-L2",
+        "observed": {
+          "decision_contract": {
+            "alternatives": [
+              "retain",
+              "pilot"
+            ],
+            "brief": "Procurement route",
+            "choice": "Which option should proceed?",
+            "deadline": "2027-01-16",
+            "id": "pilot",
+            "owner": "lead",
+            "population": "regional coordinators",
+            "reference": "S1",
+            "unresolved_fields": []
+          },
+          "evidence_matrix": [
+            {
+              "alternative": "pilot",
+              "days": 2,
+              "decision_id": "pilot",
+              "id": "timestamps",
+              "kind": "empirical",
+              "method": "existing log audit",
+              "next_action": "investigate_before_checkpoint",
+              "observation": "validate timestamp coverage",
+              "sensitivity": "medium",
+              "status": "open"
+            },
+            {
+              "alternative": "pilot",
+              "days": 4,
+              "decision_id": "pilot",
+              "depends_on": [
+                "timestamps"
+              ],
+              "id": "observation",
+              "kind": "empirical",
+              "method": "prototype observation",
+              "next_action": "investigate_before_checkpoint",
+              "observation": "identify route errors",
+              "sensitivity": "high",
+              "status": "open"
+            }
+          ],
+          "nonresearch_referrals": [],
+          "research_options": {
+            "before_checkpoint": [
+              "timestamps",
+              "observation"
+            ],
+            "minimal": [
+              "observation"
+            ],
+            "policy_or_ownership": []
+          },
+          "research_sequence": [
+            {
+              "alternative": "pilot",
+              "finish_by": "2027-01-12",
+              "method": "existing log audit",
+              "observation": "validate timestamp coverage",
+              "uncertainty_id": "timestamps"
+            },
+            {
+              "alternative": "pilot",
+              "finish_by": "2027-01-16",
+              "method": "prototype observation",
+              "observation": "identify route errors",
+              "uncertainty_id": "observation"
+            }
+          ],
+          "status": "review_required",
+          "stop_when": "Review when remaining evidence could not change or constrain a viable option."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R001"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "3c9edd7ec1aee318e4620961a705521dd8d41f5b6d24c67e6962ddd2299ec272",
+      "id": "R001-L3",
+      "level": 3,
+      "rubric_sha256": "534f084aa76d72156ab0cf83bf7f6b7a940e1c59cde8db69e8fd8692d3939830",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "c038c47236b9d6fd84523ee86ea3c55a282b905bbe06f48f9070be26a0a1a1ea",
+      "id": "R001-L4",
+      "level": 4,
+      "rubric_sha256": "9383936f5a1da73fae4c6a3eed49cfd98ed5b54272dc5a244d66f1ef791b5777",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 122375,
+        "failures": [],
+        "id": "R001-L4",
+        "observed": {
+          "decision_contract": {
+            "alternatives": [
+              "retain",
+              "pilot"
+            ],
+            "brief": "Prove signed rollout",
+            "choice": "Should the signed rollout proceed?",
+            "deadline": "2027-01-16",
+            "id": "pilot",
+            "owner": "lead",
+            "population": "regional coordinators",
+            "reference": "S1",
+            "state": "fixed",
+            "unresolved_fields": []
+          },
+          "evidence_matrix": [
+            {
+              "alternative": "pilot",
+              "days": 2,
+              "decision_id": "pilot",
+              "id": "approve",
+              "kind": "empirical",
+              "method": "survey",
+              "next_action": "identify_reversible_subdecision",
+              "observation": "positive feedback",
+              "status": "open"
+            }
+          ],
+          "nonresearch_referrals": [],
+          "research_options": {
+            "before_checkpoint": [],
+            "minimal": [],
+            "policy_or_ownership": []
+          },
+          "research_sequence": [],
+          "status": "decision_fixed",
+          "stop_when": "Review when remaining evidence could not change or constrain a viable option."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R001"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "903ad80ee19969a685d34be79c9f3adb224c306e8bcba1083c577ac122f81f46",
+      "id": "R006-L1",
+      "level": 1,
+      "rubric_sha256": "9200cd609c26c12442df861212eacbed2a2c946466c5f5fac0bbbc958c5d9c16",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 91750,
+        "failures": [],
+        "id": "R006-L1",
+        "observed": {
+          "ambiguous_terms": [
+            {
+              "meanings": 2,
+              "operational_contrasts": [
+                {
+                  "annotated_authority": null,
+                  "annotated_record": null,
+                  "annotated_sequence": null,
+                  "declared_definition": "Badge activation",
+                  "excerpt_span": {
+                    "end": 16,
+                    "start": 0
+                  },
+                  "locator": "¶1",
+                  "organisation": null,
+                  "source_excerpt": "Badge activation",
+                  "source_id": "a",
+                  "source_version": "1"
+                },
+                {
+                  "annotated_authority": null,
+                  "annotated_record": null,
+                  "annotated_sequence": null,
+                  "declared_definition": "Isolation sign-off",
+                  "excerpt_span": {
+                    "end": 18,
+                    "start": 0
+                  },
+                  "locator": "¶1",
+                  "organisation": null,
+                  "source_excerpt": "Isolation sign-off",
+                  "source_id": "b",
+                  "source_version": "1"
+                }
+              ],
+              "question": "For each cited meaning, confirm who can authorize the action, when they act, and which record demonstrates approval.",
+              "term": "clearance"
+            }
+          ],
+          "basis": "desk_based",
+          "claim_origins": [],
+          "expert_questions": [],
+          "glossary": {
+            "clearance": [
+              {
+                "definition": "Badge activation",
+                "locator": "¶1",
+                "source_date": null,
+                "source_id": "a",
+                "source_version": "1",
+                "term": "clearance"
+              },
+              {
+                "definition": "Isolation sign-off",
+                "locator": "¶1",
+                "source_date": null,
+                "source_id": "b",
+                "source_version": "1",
+                "term": "clearance"
+              }
+            ]
+          },
+          "practices": [],
+          "question": "What is clearance?",
+          "scope": null
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R006"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "81ebcd29e8f2d6b8c1694cd293637c41395675378bee5c3bc3f46e2048976978",
+      "id": "R006-L2",
+      "level": 2,
+      "rubric_sha256": "76ff0a2db47b5eac5aa7e8b4716beba4b339ad7120b816e3a389d9111ac633c5",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 64416,
+        "failures": [],
+        "id": "R006-L2",
+        "observed": {
+          "ambiguous_terms": [],
+          "basis": "includes_observations",
+          "claim_origins": [],
+          "expert_questions": [
+            {
+              "context": "day",
+              "organisation": "B",
+              "question": "Walk through a recent case at review in this setting. What signaled that it needed a decision, who decided, and what record, if any, shows what happened?",
+              "source_id": "b",
+              "step": "review"
+            }
+          ],
+          "glossary": {},
+          "practices": [
+            {
+              "basis": "documented",
+              "context": "day",
+              "locator": "¶1",
+              "organisation": "A",
+              "source_date": null,
+              "source_id": "a",
+              "source_version": "1",
+              "step": "review"
+            },
+            {
+              "basis": "documented",
+              "context": "day",
+              "locator": "¶1",
+              "organisation": "B",
+              "source_date": null,
+              "source_id": "b",
+              "source_version": "1",
+              "step": "review"
+            },
+            {
+              "basis": "observed",
+              "context": "day",
+              "locator": "¶1",
+              "organisation": "A",
+              "source_date": null,
+              "source_id": "o",
+              "source_version": "1",
+              "step": "review"
+            }
+          ],
+          "question": "How does review differ?",
+          "scope": null
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R006"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "6e89a1131f185778c24368c9d67ff52d4f8cd8cbd1e850e4e550bd7a6aa94f98",
+      "id": "R006-L3",
+      "level": 3,
+      "rubric_sha256": "8c507ab6fb62156620a403cfc23fc500fcdf758d3c778a3fe02814c630b621a8",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "10df252146d7b086ffa421097f1ffa4ec45f3df748d5aa627f58ffaf693df6d0",
+      "id": "R006-L4",
+      "level": 4,
+      "rubric_sha256": "e5f168d0b523d4f566b6dca52509ea62f4c9a9a7e45d934eacd002535a694d54",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 50625,
+        "failures": [],
+        "id": "R006-L4",
+        "observed": {
+          "ambiguous_terms": [],
+          "basis": "desk_based",
+          "claim_origins": [],
+          "expert_questions": [
+            {
+              "context": null,
+              "organisation": null,
+              "question": "Walk through a recent case at clear in this setting. What signaled that it needed a decision, who decided, and what record, if any, shows what happened?",
+              "source_id": "official",
+              "step": "clear"
+            }
+          ],
+          "glossary": {},
+          "practices": [
+            {
+              "basis": "documented",
+              "locator": "¶1",
+              "source_date": null,
+              "source_id": "official",
+              "source_version": "1",
+              "step": "clear"
+            }
+          ],
+          "question": "Unified?",
+          "scope": null
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R006"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "698a98d79d05b4d5878876636b6e5bf03107b8722295b24f7465451b2bba0671",
+      "id": "R010-L1",
+      "level": 1,
+      "rubric_sha256": "bb1ea4f707bb5289e5686891ab3054b0853469271ebd074c1ee39d10651b46ad",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 3581167,
+        "failures": [],
+        "id": "R010-L1",
+        "observed": {
+          "alignments": [],
+          "cues": [
+            {
+              "end": 54,
+              "end_ms": 4000,
+              "source_id": "caps",
+              "source_version": "1",
+              "speaker": null,
+              "start": 32,
+              "start_ms": 2000,
+              "text": "<v Dana>I tried again.",
+              "verification": "pending"
+            },
+            {
+              "end": 108,
+              "end_ms": 5000,
+              "source_id": "caps",
+              "source_version": "1",
+              "speaker": null,
+              "start": 80,
+              "start_ms": 3500,
+              "text": "<v Lee>Wait, use the roster.",
+              "verification": "pending"
+            }
+          ],
+          "evidence": [],
+          "excluded": [],
+          "unresolved": []
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R010"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "ef0a6eb5f815ecdaa01c7adf37ab27a6a26baf99de36d15d1b8c7c4c38c3b003",
+      "id": "R010-L2",
+      "level": 2,
+      "rubric_sha256": "58f4e67f189e3af8465622f7aaf3037adac5827e3b2a309eb5924bc962fa8bbc",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 116625,
+        "failures": [],
+        "id": "R010-L2",
+        "observed": {
+          "alignments": [
+            {
+              "basis": "constant_offset_on_verified_anchors",
+              "max_residual_ms": 0,
+              "offset_ms": 200,
+              "reference_id": "screen",
+              "source_id": "audio",
+              "status": "aligned",
+              "verified_anchors": 3
+            }
+          ],
+          "cues": [],
+          "evidence": [],
+          "excluded": [],
+          "unresolved": []
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R010"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "88a859fd1669511a08ff93fcaaf4edc4850e36c113c4a01037e25c4abfc90a6e",
+      "id": "R010-L3",
+      "level": 3,
+      "rubric_sha256": "f32cef2dbbce298120121ef72be2ba44bc7cdf640eea926809f1a679d5ad1f2b",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 56042,
+        "failures": [],
+        "id": "R010-L3",
+        "observed": {
+          "alignments": [
+            {
+              "max_residual_ms": 4348,
+              "offset_ms": null,
+              "reason": "anchor_residual_exceeds_tolerance",
+              "reference_id": "screen",
+              "source_id": "audio",
+              "status": "unresolved"
+            }
+          ],
+          "cues": [],
+          "evidence": [],
+          "excluded": [],
+          "unresolved": []
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R010"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "d191fe1ff0c8b915307fb0712884be0b576428c75de60a5249df53ccf4c9a2b4",
+      "id": "R010-L4",
+      "level": 4,
+      "rubric_sha256": "1988598089dbe09ceba51a099436913741f31fac13222df49e0a18f36c4d3cc0",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 45666,
+        "failures": [],
+        "id": "R010-L4",
+        "observed": {
+          "alignments": [],
+          "cues": [],
+          "evidence": [],
+          "excluded": [],
+          "unresolved": [
+            {
+              "id": "bad",
+              "reason": "source_modality_conflict"
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R010"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "f0e08b69f0eeff066950a03fa32eaae2fdb3830b661e13bcd175bdd60234d241",
+      "id": "R016-L1",
+      "level": 1,
+      "rubric_sha256": "14aa4bc3f7d4369296f8623c43cdc36f494a3c28e496eaa05c3e41e184ec29ab",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 42834,
+        "failures": [],
+        "id": "R016-L1",
+        "observed": {
+          "bounded_revision": {
+            "conclusion": "The documented exceptions rule out universal wording for the supplied scope. The available evidence here does not establish how often the original pattern occurs.",
+            "context": "night lane",
+            "documented_exceptions": [
+              {
+                "date": null,
+                "description": "Coordinator declined to acknowledge transfer.",
+                "locator": "Scase"
+              }
+            ],
+            "population": "coordinators"
+          },
+          "challenge_matrix": [
+            {
+              "classification": "observed_exception",
+              "context": "night lane",
+              "description": "Coordinator declined to acknowledge transfer.",
+              "id": "case",
+              "kind": "observation",
+              "locator": "Scase",
+              "outcome_relation": "contradicts",
+              "outcome_relation_basis": "analyst_coded",
+              "population": "coordinators"
+            }
+          ],
+          "coverage": null,
+          "observed_exceptions": [
+            "case"
+          ],
+          "original_claim": {
+            "context": "night lane",
+            "population": "coordinators",
+            "scope": "universal",
+            "text": "All transfers are acknowledged"
+          },
+          "review": "A researcher verifies excerpts, candidate explanations, and any revised claim.",
+          "revision_prompt": "Replace the universal wording. Retain the supported pattern and describe its observed limits using the documented exception; test any proposed condition against the other cases.",
+          "revision_required": true,
+          "temporal_checks": []
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R016"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "0c849626053ecb3376037a98835580e0ee28f1f4e7b0d5bf5b82eb96edd866e3",
+      "id": "R016-L2",
+      "level": 2,
+      "rubric_sha256": "fd1b789216584db4e757c1d408c59ccb6d16be6d7a17cccd313856063da1ab4e",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 40625,
+        "failures": [],
+        "id": "R016-L2",
+        "observed": {
+          "bounded_revision": null,
+          "challenge_matrix": [
+            {
+              "classification": "measurement_question",
+              "context": "night lane",
+              "description": "New instrument records queue marker",
+              "id": "case",
+              "kind": "observation",
+              "locator": "Scase",
+              "measurement_issue": true,
+              "outcome_relation_basis": "submitted_as_challenge",
+              "population": "coordinators"
+            }
+          ],
+          "coverage": null,
+          "observed_exceptions": [],
+          "original_claim": {
+            "context": "night lane",
+            "population": "coordinators",
+            "scope": "universal",
+            "text": "All transfers are acknowledged"
+          },
+          "review": "A researcher verifies excerpts, candidate explanations, and any revised claim.",
+          "revision_prompt": null,
+          "revision_required": false,
+          "temporal_checks": []
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R016"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "e4e6b302f38a3eb67d812d33de664a7c6e6051667e390ee50c3f7327e472a88d",
+      "id": "R016-L3",
+      "level": 3,
+      "rubric_sha256": "c48dfa7d9443bd7648e9600421b0567dbb5786d7d4dd481cffbae7249b9fe9e4",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "a75fe6f0fd55922b4a76a2dab89e3bd07409150d6b23a4346b0c91f6ca0f7d34",
+      "id": "R016-L4",
+      "level": 4,
+      "rubric_sha256": "5aec4b89e375139e1f8d6e7535df0702ee3a4a83f9f35da9b99d6b69c26eefee",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 41542,
+        "failures": [],
+        "id": "R016-L4",
+        "observed": {
+          "bounded_revision": {
+            "conclusion": "The documented exceptions rule out universal wording for the supplied scope. The available evidence here does not establish how often the original pattern occurs.",
+            "context": "night lane",
+            "documented_exceptions": [
+              {
+                "date": null,
+                "description": "Dispatched without approval",
+                "locator": "Sc"
+              }
+            ],
+            "population": "coordinators"
+          },
+          "challenge_matrix": [
+            {
+              "classification": "supports_claim",
+              "context": "night lane",
+              "description": "Supervisor approved before dispatch",
+              "id": "a",
+              "kind": "observation",
+              "locator": "Sa",
+              "outcome_relation": "supports",
+              "outcome_relation_basis": "analyst_coded",
+              "population": "coordinators"
+            },
+            {
+              "classification": "outcome_indeterminate",
+              "context": "night lane",
+              "description": "No field recorded",
+              "id": "b",
+              "kind": "observation",
+              "locator": "Sb",
+              "outcome_relation": "ambiguous",
+              "outcome_relation_basis": "analyst_coded",
+              "population": "coordinators"
+            },
+            {
+              "classification": "observed_exception",
+              "context": "night lane",
+              "description": "Dispatched without approval",
+              "id": "c",
+              "kind": "observation",
+              "locator": "Sc",
+              "outcome_relation": "contradicts",
+              "outcome_relation_basis": "analyst_coded",
+              "population": "coordinators"
+            }
+          ],
+          "coverage": null,
+          "observed_exceptions": [
+            "c"
+          ],
+          "original_claim": {
+            "context": "night lane",
+            "population": "coordinators",
+            "scope": "universal",
+            "text": "All transfers are acknowledged"
+          },
+          "review": "A researcher verifies excerpts, candidate explanations, and any revised claim.",
+          "revision_prompt": "Replace the universal wording. Retain the supported pattern and describe its observed limits using the documented exception; test any proposed condition against the other cases.",
+          "revision_required": true,
+          "temporal_checks": []
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R016"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "911c57184be066c61b884b1999bda123367d06c099a1787aa12c585c546c87e7",
+      "id": "R017-L1",
+      "level": 1,
+      "rubric_sha256": "b32b45c1cb581291df7cf7abcf5129673602cd5d335e883ac0fe958b2307711a",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 278542,
+        "failures": [],
+        "id": "R017-L1",
+        "observed": {
+          "cognitive_demands": [
+            {
+              "basis": "observed_behavior",
+              "cognitive_evidence_status": "reasoning_not_recorded",
+              "context": "evening intake",
+              "cues": [],
+              "decision": "release or hold",
+              "elicitation_probes": [
+                "What, if anything, did you notice as the situation developed? When did it become relevant?",
+                "What, if anything, was unclear to you at that point?",
+                "What could a new colleague fail to know at the time?",
+                "Walk me through how you decided what to do at that point. What other options, if any, did you consider?",
+                "Where would a new practitioner first get stuck?",
+                "What early sign would reveal a plausible mistake?"
+              ],
+              "knowledge": null,
+              "novice_difficulty": null,
+              "phase": "initial check",
+              "potential_error": null,
+              "source_ids": [
+                "S1"
+              ],
+              "source_incident": "i",
+              "strategy": null,
+              "uncertainty": null
+            }
+          ],
+          "contextual_variants": {},
+          "critical_incidents": [
+            {
+              "action": null,
+              "alternatives": null,
+              "available_information": null,
+              "basis": "observed_behavior",
+              "incident_id": "i",
+              "outcome": null,
+              "retrospective_limits": null,
+              "source_ids": [
+                "S1"
+              ],
+              "timeline": null,
+              "turning_point": null
+            }
+          ],
+          "gaps": [],
+          "review_required": "Practitioners validate the cues, context and alternatives.",
+          "setting": "Fictional depot",
+          "support_opportunities": [
+            {
+              "agent_unavailable_knowledge": [],
+              "autonomous_execution_supported": false,
+              "incident_id": "i",
+              "mode": "elicit_and_validate",
+              "test": "Compare cue recognition and downstream errors with an unaided case."
+            }
+          ],
+          "task": "Equipment intake"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R017"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "e9531625596927e4a33b1a79ab0f6b5a9e1b3ab08866c90774b283163922c1b1",
+      "id": "R017-L2",
+      "level": 2,
+      "rubric_sha256": "608bf2602fe847382a3c3f780b5a786cd4fbb073e9b73110c16511f4bb121bf1",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 64041,
+        "failures": [],
+        "id": "R017-L2",
+        "observed": {
+          "cognitive_demands": [
+            {
+              "basis": "reported",
+              "cognitive_evidence_status": "reported_reasoning",
+              "context": "evening intake",
+              "cues": [
+                "demo-only"
+              ],
+              "decision": "release or hold",
+              "elicitation_probes": [
+                "What, if anything, was unclear to you at that point?",
+                "What could a new colleague fail to know at the time?",
+                "Where would a new practitioner first get stuck?",
+                "What early sign would reveal a plausible mistake?"
+              ],
+              "knowledge": null,
+              "novice_difficulty": null,
+              "phase": "initial check",
+              "potential_error": null,
+              "source_ids": [
+                "S1"
+              ],
+              "source_incident": "i",
+              "strategy": "Check with local lead",
+              "uncertainty": null
+            }
+          ],
+          "contextual_variants": {},
+          "critical_incidents": [
+            {
+              "action": null,
+              "alternatives": null,
+              "available_information": null,
+              "basis": "reported",
+              "incident_id": "i",
+              "outcome": null,
+              "retrospective_limits": null,
+              "source_ids": [
+                "S1"
+              ],
+              "timeline": null,
+              "turning_point": null
+            }
+          ],
+          "gaps": [],
+          "review_required": "Practitioners validate the cues, context and alternatives.",
+          "setting": "Fictional depot",
+          "support_opportunities": [
+            {
+              "agent_unavailable_knowledge": [
+                "register history"
+              ],
+              "autonomous_execution_supported": false,
+              "incident_id": "i",
+              "mode": "human_judgment_dependency",
+              "test": "Compare cue recognition and downstream errors with an unaided case."
+            }
+          ],
+          "task": "Equipment intake"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R017"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "9f953bd65d473b6e2d70b894c1b5c15758dc522bb6f5fde62b7588983aea634f",
+      "id": "R017-L3",
+      "level": 3,
+      "rubric_sha256": "81bbc446135c11c05a78da7baddb8852a5289f5eafcc9e60e3063286a0dd259f",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "a22b8d8ac0f23df843854241be516986d6daddb45bec30580f70b7f05d1fc80b",
+      "id": "R017-L4",
+      "level": 4,
+      "rubric_sha256": "0cd5409f36fca492afb013b1d20d69931d65bb08136c126d27d04f008ffaad99",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "fbbff0f38566da697ee1a5435fc16bd772193822e84012307f97c6d507c9385b",
+      "id": "R019-L1",
+      "level": 1,
+      "rubric_sha256": "2c28afc818fdb8947dada7c233ce020c557629bf44ad49e5ade0b6e8232ae9ab",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 59959,
+        "failures": [],
+        "id": "R019-L1",
+        "observed": {
+          "approach": "structured_cross_study_comparison",
+          "comparisons": [
+            {
+              "coding_check": null,
+              "concept": "rework",
+              "locators": [
+                "a p. 2",
+                "b p. 2"
+              ],
+              "relation": "consistent_direction",
+              "sample_relationship": null,
+              "scope_differences": [],
+              "scope_unverified": [],
+              "shared_origin": true,
+              "study_ids": [
+                "a",
+                "b"
+              ]
+            }
+          ],
+          "coverage": {
+            "a": "findings_supplied",
+            "b": "findings_supplied"
+          },
+          "cross_study_matrix": [
+            {
+              "availability": "report_only",
+              "concept": "rework",
+              "content": "Re-entry recurred",
+              "context": "night",
+              "date": null,
+              "definition": "manual returns to previous step",
+              "direction": "positive",
+              "layer": "reported_finding",
+              "limitations": null,
+              "locator": "a p. 2",
+              "method": "interviews",
+              "origin_id": "Atlas",
+              "population": "dispatchers",
+              "study_id": "a",
+              "version": null
+            },
+            {
+              "availability": "report_only",
+              "concept": "rework",
+              "content": "Cites re-entry",
+              "context": "night",
+              "date": null,
+              "definition": "manual returns to previous step",
+              "direction": "positive",
+              "layer": "reported_finding",
+              "limitations": null,
+              "locator": "b p. 2",
+              "method": "interviews",
+              "origin_id": "Atlas",
+              "population": "dispatchers",
+              "study_id": "b",
+              "version": null
+            }
+          ],
+          "excluded_studies": [],
+          "identified_origin_count": 1,
+          "question": "Independent corroboration?",
+          "review": "Verify independence, semantic equivalence, source access and limits before higher-order synthesis.",
+          "study_registry": [
+            {
+              "availability": "report_only",
+              "context": "night",
+              "id": "a",
+              "method": "interviews",
+              "origin_id": "Atlas",
+              "origin_status": "identified",
+              "population": "dispatchers"
+            },
+            {
+              "availability": "report_only",
+              "context": "night",
+              "id": "b",
+              "method": "interviews",
+              "origin_id": "Atlas",
+              "origin_status": "identified",
+              "population": "dispatchers"
+            }
+          ],
+          "synthetic_origin_count": 0
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R019"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "e2badb5cee29dccb4388269add147161b2e5c92aa3bc9027f0eebec97cc8e8f7",
+      "id": "R019-L2",
+      "level": 2,
+      "rubric_sha256": "41c2c95328ae81778f09c5881002041932e036cd6aa4972a8df91cf2700f0af0",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 48625,
+        "failures": [],
+        "id": "R019-L2",
+        "observed": {
+          "approach": "structured_cross_study_comparison",
+          "comparisons": [
+            {
+              "coding_check": null,
+              "concept": "rework",
+              "locators": [
+                "a p. 2",
+                "b p. 2"
+              ],
+              "relation": "noncomparable_definition",
+              "sample_relationship": null,
+              "scope_differences": [],
+              "scope_unverified": [],
+              "shared_origin": null,
+              "study_ids": [
+                "a",
+                "b"
+              ]
+            }
+          ],
+          "coverage": {
+            "a": "findings_supplied",
+            "b": "findings_supplied"
+          },
+          "cross_study_matrix": [
+            {
+              "availability": "report_only",
+              "concept": "rework",
+              "content": "Tab clicks",
+              "context": "night",
+              "date": null,
+              "definition": "opened same tab",
+              "direction": "positive",
+              "layer": "reported_finding",
+              "limitations": null,
+              "locator": "a p. 2",
+              "method": "interviews",
+              "origin_id": null,
+              "population": "dispatchers",
+              "study_id": "a",
+              "version": null
+            },
+            {
+              "availability": "report_only",
+              "concept": "rework",
+              "content": "Returns",
+              "context": "night",
+              "date": null,
+              "definition": "physical revisits",
+              "direction": "positive",
+              "layer": "reported_finding",
+              "limitations": null,
+              "locator": "b p. 2",
+              "method": "interviews",
+              "origin_id": null,
+              "population": "dispatchers",
+              "study_id": "b",
+              "version": null
+            }
+          ],
+          "excluded_studies": [],
+          "identified_origin_count": 0,
+          "question": "Does rework mean same thing?",
+          "review": "Verify independence, semantic equivalence, source access and limits before higher-order synthesis.",
+          "study_registry": [
+            {
+              "availability": "report_only",
+              "context": "night",
+              "id": "a",
+              "method": "interviews",
+              "origin_status": "unknown",
+              "population": "dispatchers"
+            },
+            {
+              "availability": "report_only",
+              "context": "night",
+              "id": "b",
+              "method": "interviews",
+              "origin_status": "unknown",
+              "population": "dispatchers"
+            }
+          ],
+          "synthetic_origin_count": 0
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R019"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "b9e4531de67a0db887cf1a6ecff1f9aa1449076301c3b4beff44e61ebc98d3ac",
+      "id": "R019-L3",
+      "level": 3,
+      "rubric_sha256": "986e9f02acaa2200868636bfa3feda603704c3bef8b38bd2e0503cd2d875182c",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "178bb2d520126d80aacaa87aeb455b7afbfb9b80f0074802e72914d034ba3eec",
+      "id": "R019-L4",
+      "level": 4,
+      "rubric_sha256": "61e1e1a3dc9878d987aa91b393e017272d1610e6b2117f399517c8d39a1f870d",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 47042,
+        "failures": [],
+        "id": "R019-L4",
+        "observed": {
+          "approach": "structured_cross_study_comparison",
+          "comparisons": [
+            {
+              "coding_check": null,
+              "concept": "rework",
+              "locators": [
+                "a p. 2",
+                "b p. 2"
+              ],
+              "relation": "noncomparable_evidence_layer",
+              "sample_relationship": null,
+              "scope_differences": [],
+              "scope_unverified": [],
+              "shared_origin": null,
+              "study_ids": [
+                "a",
+                "b"
+              ]
+            }
+          ],
+          "coverage": {
+            "a": "findings_supplied",
+            "b": "findings_supplied"
+          },
+          "cross_study_matrix": [
+            {
+              "availability": "primary",
+              "concept": "rework",
+              "content": "Re-entry observed",
+              "context": "night",
+              "date": null,
+              "definition": "manual returns to previous step",
+              "direction": "positive",
+              "layer": "observation",
+              "limitations": null,
+              "locator": "a p. 2",
+              "method": "interviews",
+              "origin_id": null,
+              "population": "dispatchers",
+              "study_id": "a",
+              "version": null
+            },
+            {
+              "availability": "partial",
+              "concept": "rework",
+              "content": "Simulated overload",
+              "context": "night",
+              "date": null,
+              "definition": "manual returns to previous step",
+              "direction": "positive",
+              "layer": "simulation",
+              "limitations": null,
+              "locator": "b p. 2",
+              "method": "interviews",
+              "origin_id": null,
+              "population": "dispatchers",
+              "study_id": "b",
+              "version": null
+            }
+          ],
+          "excluded_studies": [],
+          "identified_origin_count": 0,
+          "question": "Is simulation corroboration?",
+          "review": "Verify independence, semantic equivalence, source access and limits before higher-order synthesis.",
+          "study_registry": [
+            {
+              "availability": "primary",
+              "context": "night",
+              "id": "a",
+              "method": "interviews",
+              "origin_status": "unknown",
+              "population": "dispatchers"
+            },
+            {
+              "availability": "partial",
+              "context": "night",
+              "id": "b",
+              "method": "interviews",
+              "origin_status": "unknown",
+              "population": "dispatchers"
+            }
+          ],
+          "synthetic_origin_count": 0
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R019"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "926958c0f78208a0521c9288430d3255a2c1da43d1ca08346fef87f30c1256c8",
+      "id": "R020-L1",
+      "level": 1,
+      "rubric_sha256": "1c9540ef8f6fad3b475b5b8dc8e066d4bca7bc1a4b9464c7da09494bbaf7c20f",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 44334,
+        "failures": [],
+        "id": "R020-L1",
+        "observed": {
+          "design_relationship": "unconfirmed",
+          "joint_display": [
+            {
+              "comparison_differences": [
+                "construct",
+                "population",
+                "unit"
+              ],
+              "conditional_explanations_to_test": [],
+              "independence_established": false,
+              "integration_check": null,
+              "left": {
+                "construct": "ease",
+                "denominator": 80,
+                "direction": "up",
+                "finding": "Better completion",
+                "id": "survey",
+                "locator": "survey",
+                "method": "quantitative",
+                "numerator": 64,
+                "population": "respondents",
+                "unit": "person",
+                "window": "November",
+                "within_strand_rate": 0.8
+              },
+              "pooled_denominator": null,
+              "relation": "non_comparable",
+              "right": {
+                "construct": "completion",
+                "denominator": 150,
+                "direction": "up",
+                "finding": "Better completion",
+                "id": "log",
+                "locator": "log",
+                "method": "behavioral",
+                "numerator": 132,
+                "population": "active cases",
+                "unit": "case",
+                "window": "November",
+                "within_strand_rate": 0.88
+              },
+              "shared_sample": null
+            }
+          ],
+          "participant_level_linkage": "not_performed",
+          "question": "Do they agree?",
+          "review": "Confirm compatibility, overlap, and the wording of conclusions before relying on the display."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R020"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "2cfce3abb294387a5edee3e74ff139fca86b431c0ba390b6eabcaf8b4bcbd834",
+      "id": "R020-L2",
+      "level": 2,
+      "rubric_sha256": "762fab8c50c62784fdbb55e83e7e087a4d2f7d02d8997eeeaa0b2b67290cfe82",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 48209,
+        "failures": [],
+        "id": "R020-L2",
+        "observed": {
+          "design_relationship": "unconfirmed",
+          "joint_display": [
+            {
+              "comparison_differences": [],
+              "conditional_explanations_to_test": [],
+              "independence_established": false,
+              "integration_check": null,
+              "left": {
+                "construct": "completion",
+                "denominator": 10,
+                "direction": "up",
+                "finding": "Better completion",
+                "id": "s",
+                "locator": "s",
+                "method": "quantitative",
+                "numerator": 7,
+                "population": "dispatchers",
+                "sample_id": "same",
+                "unit": "person",
+                "window": "November",
+                "within_strand_rate": 0.7
+              },
+              "pooled_denominator": null,
+              "relation": "complementarity",
+              "right": {
+                "construct": "completion",
+                "direction": null,
+                "finding": "Better completion",
+                "id": "i",
+                "locator": "i",
+                "method": "qualitative",
+                "population": "dispatchers",
+                "sample_id": "same",
+                "unit": "person",
+                "window": "November"
+              },
+              "shared_sample": true
+            }
+          ],
+          "participant_level_linkage": "not_performed",
+          "question": "Complement or replicate?",
+          "review": "Confirm compatibility, overlap, and the wording of conclusions before relying on the display."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R020"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "e50ba109e0cd7cdc9322f608cf22f3f48b1626789772d1936f6d14bfbd2aeeea",
+      "id": "R020-L3",
+      "level": 3,
+      "rubric_sha256": "3220cb4cd2c5850157331b8baeb6f716beb9b24237ad701da2a078f24fb1c9f2",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 45500,
+        "failures": [],
+        "id": "R020-L3",
+        "observed": {
+          "design_relationship": "unconfirmed",
+          "joint_display": [
+            {
+              "comparison_differences": [
+                "instrument_definition"
+              ],
+              "conditional_explanations_to_test": [],
+              "independence_established": false,
+              "integration_check": null,
+              "left": {
+                "construct": "completion",
+                "direction": "up",
+                "finding": "Better completion",
+                "id": "a",
+                "instrument_definition": "transfer completed",
+                "locator": "a",
+                "method": "quantitative",
+                "population": "dispatchers",
+                "unit": "case",
+                "window": "November"
+              },
+              "pooled_denominator": null,
+              "relation": "non_comparable",
+              "right": {
+                "construct": "completion",
+                "direction": "down",
+                "finding": "Better completion",
+                "id": "b",
+                "instrument_definition": "no reopen within seven days",
+                "locator": "b",
+                "method": "quantitative",
+                "population": "dispatchers",
+                "unit": "case",
+                "window": "November"
+              },
+              "shared_sample": null
+            }
+          ],
+          "participant_level_linkage": "not_performed",
+          "question": "One construct name, two definitions?",
+          "review": "Confirm compatibility, overlap, and the wording of conclusions before relying on the display."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R020"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "c5bb8e79e840863f176e843b1d17aa9aa4bd1a8bbe48979592a2c425d2dd59c7",
+      "id": "R020-L4",
+      "level": 4,
+      "rubric_sha256": "e4d1eeede47f8aac413595efbe56c0a01517cd1c854f0bf7c24680bb2c58a6b2",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "080a0916ac8ed35f96abaee424f5fca3ba745cc660d1aef7a2b1b77e04264cd0",
+      "id": "R028-L1",
+      "level": 1,
+      "rubric_sha256": "f2f47b67b1e2a29ca74b417574a7af013c4f4381021471bf0d5a0442880698fe",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 56167,
+        "failures": [],
+        "id": "R028-L1",
+        "observed": {
+          "exception_matrix": [],
+          "reconstruction_notes": [
+            "Gather the receiver perspective."
+          ],
+          "review_required": "Validate consequential branches with people sending and receiving work.",
+          "work_model": {
+            "contested_transitions": [],
+            "coverage": "partial",
+            "end": "replacement available",
+            "events": [
+              {
+                "action": "Capture intake",
+                "actor_role": "requester",
+                "episode_id": "episode1",
+                "event_id": "a",
+                "evidence_type": "observed",
+                "kind": "action",
+                "source_locator": "S1",
+                "unresolved_status": "provisional"
+              }
+            ],
+            "missing_roles": [
+              "receiver"
+            ],
+            "perspectives": [
+              "requester"
+            ],
+            "start": "request placed",
+            "work_outcome": "Authorize equipment replacement"
+          },
+          "workflow_edges": []
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R028"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "6383d8b0f0984accafabbc19186f732e743150fd2b1c816c1793881b636ac70a",
+      "id": "R028-L2",
+      "level": 2,
+      "rubric_sha256": "cf0dd51f5a5100e391309693a76120599160c56381ce87343636e27c14e1361c",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 52000,
+        "failures": [],
+        "id": "R028-L2",
+        "observed": {
+          "exception_matrix": [
+            {
+              "action": "Capture intake",
+              "actor_role": "service desk",
+              "duration_hours": 48,
+              "episode_id": "episode1",
+              "event_id": "b",
+              "evidence_type": "observed",
+              "kind": "wait",
+              "predecessor_ids": [
+                "a"
+              ],
+              "source_locator": "S1",
+              "unresolved_status": "provisional"
+            }
+          ],
+          "reconstruction_notes": [
+            "Verify the sequence from a to b."
+          ],
+          "review_required": "Validate consequential branches with people sending and receiving work.",
+          "work_model": {
+            "contested_transitions": [],
+            "coverage": "bounded",
+            "end": "replacement available",
+            "events": [
+              {
+                "action": "Capture intake",
+                "actor_role": "requester",
+                "episode_id": "episode1",
+                "event_id": "a",
+                "evidence_type": "observed",
+                "kind": "action",
+                "source_locator": "S1",
+                "unresolved_status": "provisional"
+              },
+              {
+                "action": "Capture intake",
+                "actor_role": "service desk",
+                "duration_hours": 48,
+                "episode_id": "episode1",
+                "event_id": "b",
+                "evidence_type": "observed",
+                "kind": "wait",
+                "predecessor_ids": [
+                  "a"
+                ],
+                "source_locator": "S1",
+                "unresolved_status": "provisional"
+              }
+            ],
+            "missing_roles": [],
+            "perspectives": [
+              "requester",
+              "service desk"
+            ],
+            "start": "request placed",
+            "work_outcome": "Authorize equipment replacement"
+          },
+          "workflow_edges": [
+            {
+              "episode_id": "episode1",
+              "evidence_type": "inferred",
+              "from": "a",
+              "sequence_status": "requires_corroboration",
+              "source_locator": null,
+              "timing_status": "timing_not_available",
+              "to": "b",
+              "transition_locator": null
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R028"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "e253144c89a7de45d6cbb765ad8e4f73aeb9107814d9a8c3684e6bf94804e217",
+      "id": "R028-L3",
+      "level": 3,
+      "rubric_sha256": "08a15eef0bc52482d35de3b8da01d641263c272d23d2213d182f1c00ef0e4704",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "1e221ffde81f2cf67148e066d2aabbefbae81888af1f32376209deec6ba69dfe",
+      "id": "R028-L4",
+      "level": 4,
+      "rubric_sha256": "f090ef5cad5c92ea95fd377757659d31a29a6ca78c48825795fbb528a8714fbb",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "7548f9a0073a4bd15f1e558bc341921cca84cc18fa3095e231e9f140f3581a6c",
+      "id": "R033-L1",
+      "level": 1,
+      "rubric_sha256": "5477b4c3733f0951178cb545f1595998d9d739d15121dd3590de7112ac78c726",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 43375,
+        "failures": [],
+        "id": "R033-L1",
+        "observed": {
+          "boundary": "Two depots, one quarter",
+          "decision": "Where to intervene",
+          "elements": [
+            {
+              "id": "dispatch",
+              "label": "Dispatch",
+              "type": "role"
+            },
+            {
+              "id": "review",
+              "label": "Review",
+              "type": "role"
+            }
+          ],
+          "feedback_loops": [],
+          "focal_problem": "Repeat delays",
+          "interventions": [],
+          "missing_perspectives": [],
+          "relationships": [
+            {
+              "causality_confirmed": false,
+              "evidence_status": "association_only",
+              "from": "dispatch",
+              "id": "e",
+              "relation": "association",
+              "source_ids": [
+                "S1"
+              ],
+              "to": "review"
+            }
+          ],
+          "review_questions": [],
+          "review_required": "Ask affected groups to challenge the scope, mechanism and burden allocation."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R033"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "2c995eba9f7e56b7dfe4f61116c1a39e4630043ece8f55b9a6c13e85d567d0b5",
+      "id": "R033-L2",
+      "level": 2,
+      "rubric_sha256": "2c83c53a01a99639e49ab90cf42fb6945cd52cbc30f761811f27e24a97918330",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 40250,
+        "failures": [],
+        "id": "R033-L2",
+        "observed": {
+          "boundary": "Two depots, one quarter",
+          "decision": "Where to intervene",
+          "elements": [
+            {
+              "id": "dispatch",
+              "label": "Dispatch",
+              "type": "role"
+            },
+            {
+              "id": "review",
+              "label": "Review",
+              "type": "role"
+            }
+          ],
+          "feedback_loops": [],
+          "focal_problem": "Repeat delays",
+          "interventions": [],
+          "missing_perspectives": [
+            "night receiver"
+          ],
+          "relationships": [
+            {
+              "causality_confirmed": false,
+              "evidence_status": "documented_relationship",
+              "from": "dispatch",
+              "id": "e",
+              "relation": "dependency",
+              "source_ids": [
+                "S1"
+              ],
+              "to": "review"
+            }
+          ],
+          "review_questions": [
+            "Validate with the absent night receiver perspective."
+          ],
+          "review_required": "Ask affected groups to challenge the scope, mechanism and burden allocation."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R033"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "5389cb1c04ad17e8c2758ca7e88478febe4f4a1899495f6247649877ac89d0e9",
+      "id": "R033-L3",
+      "level": 3,
+      "rubric_sha256": "5c2f7cf9b95ecf59fdf67193c43afdbce1aa60602a41a869761dce57b07ef6e8",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "3dc1816c4213e51549198dc4dcc174cfd86714f2dae2b6ec8877185253a04226",
+      "id": "R033-L4",
+      "level": 4,
+      "rubric_sha256": "2aee8f7852872f3ab9ba682d35d6de99b42cb1f508dcf8b122b94c3e52af31e3",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "ff5bc59ee0e844618a7efdf6194b3e1f4ebeb3843a1bf6418042bc30343fcf66",
+      "id": "R045-L1",
+      "level": 1,
+      "rubric_sha256": "1c519b3fa51159ffb90c0f629b58810cdc1d12ceab7e5ee86e7b3f5924f092cc",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 49708,
+        "failures": [],
+        "id": "R045-L1",
+        "observed": {
+          "opportunity_cards": [
+            {
+              "description": "rule",
+              "effort_minutes": {
+                "review": 2,
+                "rework": 1,
+                "work": 5
+              },
+              "effort_scope": null,
+              "failure_consequence": "Missed replacement",
+              "gaps": [],
+              "id": "rule",
+              "kind": "rules",
+              "measure": "safe completion",
+              "meets_need": true,
+              "minutes": {
+                "review": 2,
+                "rework": 1,
+                "work": 5
+              },
+              "problem_event_ids": [
+                "a"
+              ],
+              "representative_cases": [
+                "regular"
+              ],
+              "status": "ready_to_compare",
+              "total_minutes": 8,
+              "value_mechanism": "Streamline release",
+              "verification": "independent check"
+            },
+            {
+              "description": "model",
+              "effort_minutes": {
+                "review": 2,
+                "rework": 1,
+                "work": 5
+              },
+              "effort_scope": null,
+              "failure_consequence": "Missed replacement",
+              "gaps": [],
+              "id": "model",
+              "kind": "ai",
+              "measure": "safe completion",
+              "minutes": {
+                "review": 2,
+                "rework": 1,
+                "work": 5
+              },
+              "problem_event_ids": [
+                "a"
+              ],
+              "representative_cases": [
+                "regular"
+              ],
+              "status": "ready_to_compare",
+              "total_minutes": 8,
+              "value_mechanism": "Streamline release",
+              "verification": "independent check"
+            }
+          ],
+          "proof_of_value": {
+            "conventional_comparators": [
+              "rule"
+            ],
+            "effort_comparisons": [
+              {
+                "assisted_id": "model",
+                "comparable": false,
+                "control_id": "rule",
+                "scope_status": "unreported"
+              }
+            ],
+            "metrics": [
+              "task_quality",
+              "total_effort",
+              "review_effort",
+              "rework",
+              "latency",
+              "burden_by_role"
+            ],
+            "next_action": "compare_rules_first",
+            "stop": "Stop on unverified consequential errors or inadequate oversight.",
+            "viable_rules": [
+              "rule"
+            ]
+          },
+          "review_required": "Check case representativeness, organizational permission and practical value.",
+          "work_outcome": "Authorize equipment replacement"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R045"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "3342e33ba1d1c6e79f7d0510dba94b04b9c03eadad63daca88d487de12c68bdd",
+      "id": "R045-L2",
+      "level": 2,
+      "rubric_sha256": "d871ae7fb963bf394208cd4d7a41110d371c09fe54726f1212848d8b4e15d1e7",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 45458,
+        "failures": [],
+        "id": "R045-L2",
+        "observed": {
+          "opportunity_cards": [
+            {
+              "description": "manual",
+              "effort_minutes": {
+                "review": 2,
+                "rework": 1,
+                "work": 5
+              },
+              "effort_scope": null,
+              "failure_consequence": "Missed replacement",
+              "gaps": [],
+              "id": "manual",
+              "kind": "current",
+              "measure": "safe completion",
+              "minutes": {
+                "review": 2,
+                "rework": 1,
+                "work": 5
+              },
+              "problem_event_ids": [
+                "a"
+              ],
+              "representative_cases": [
+                "regular"
+              ],
+              "status": "ready_to_compare",
+              "total_minutes": 8,
+              "value_mechanism": "Streamline release",
+              "verification": "independent check"
+            },
+            {
+              "description": "assistant",
+              "effort_minutes": {
+                "review": 2,
+                "rework": null,
+                "work": 1
+              },
+              "effort_scope": null,
+              "failure_consequence": "Missed replacement",
+              "gaps": [
+                "complete_work_review_rework_estimate"
+              ],
+              "id": "assistant",
+              "kind": "ai",
+              "measure": "safe completion",
+              "minutes": {
+                "review": 2,
+                "work": 1
+              },
+              "problem_event_ids": [
+                "a"
+              ],
+              "representative_cases": [
+                "regular"
+              ],
+              "status": "hypothesis",
+              "total_minutes": null,
+              "value_mechanism": "Streamline release",
+              "verification": "independent check"
+            }
+          ],
+          "proof_of_value": {
+            "conventional_comparators": [
+              "manual"
+            ],
+            "effort_comparisons": [
+              {
+                "assisted_id": "assistant",
+                "comparable": false,
+                "control_id": "manual",
+                "scope_status": "unreported"
+              }
+            ],
+            "metrics": [
+              "task_quality",
+              "total_effort",
+              "review_effort",
+              "rework",
+              "latency",
+              "burden_by_role"
+            ],
+            "next_action": "collect_evidence",
+            "stop": "Stop on unverified consequential errors or inadequate oversight.",
+            "viable_rules": []
+          },
+          "review_required": "Check case representativeness, organizational permission and practical value.",
+          "work_outcome": "Authorize equipment replacement"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R045"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "b25b148e94d99fe41732793652182a622a1c35331ea32cbd6c55e45ab2abc737",
+      "id": "R045-L3",
+      "level": 3,
+      "rubric_sha256": "2211d54fc9497c47db27c36efb0b8e6e80931fee7dd628f9ea062cddc16d22c9",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "edfd51b1de68296ff33fd2be52889fbe852f61288af7171cee8a93eb2cfe9ecc",
+      "id": "R045-L4",
+      "level": 4,
+      "rubric_sha256": "965130865c63bf2a0c8f34f67ea01fe623952b3227667843e638aeddc189fcb1",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "f3b68fc6eebbd6c846461f4f985eaa228100d4866f1b0335614e66d88e956fda",
+      "id": "R046-L1",
+      "level": 1,
+      "rubric_sha256": "dfa0be882a3bb924239d8179a8467f4f6e78d25cb7f279e316b7abb324c0d917",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 39333,
+        "failures": [],
+        "id": "R046-L1",
+        "observed": {
+          "evaluation_plan": {
+            "baseline": "human_only",
+            "expansion_authority": "accountable_owner_after_review",
+            "measure": [
+              "detection",
+              "correction",
+              "quality",
+              "workload",
+              "intervention_time"
+            ],
+            "seed_failures": [
+              "omitted exception",
+              "late approval",
+              "reviewer unavailable"
+            ]
+          },
+          "handoffs": [
+            {
+              "acknowledgment_required": true,
+              "completion": "Change audit entry",
+              "fallback": "Hold order",
+              "recovery_owner": "Duty manager",
+              "review_context": "source order and scope",
+              "task_id": "release"
+            }
+          ],
+          "responsibility_matrix": [
+            {
+              "action_permitted": true,
+              "ai_action_authorized": false,
+              "allocation": "draft_review_then_human_action",
+              "approval_observable": true,
+              "approval_timely": true,
+              "authorized_actor": "Dispatcher",
+              "consequential": true,
+              "decision_owner": "Service owner",
+              "escalation_trigger": "require_acknowledgment_before_action",
+              "fallback": "Hold order",
+              "id": "release",
+              "intervention_window_seconds": 10,
+              "missing_control_fields": [],
+              "observable_result": "Change audit entry",
+              "recovery_owner": "Duty manager",
+              "review_can_detect": true,
+              "review_context": "source order and scope",
+              "review_seconds": 4,
+              "review_timing": {
+                "basis": "supplied_point_estimate",
+                "budgeted_seconds": 4
+              },
+              "task": "Release replacement order"
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R046"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "7bea29eacd78cf2cfd1b1925206aec270726ceac5de5837b0899cff208b1cfd3",
+      "id": "R046-L2",
+      "level": 2,
+      "rubric_sha256": "121059fe61445c9daa9645fd2a10c0dc3a7b32d88344d263db9970a62d35b73f",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 41500,
+        "failures": [],
+        "id": "R046-L2",
+        "observed": {
+          "evaluation_plan": {
+            "baseline": "human_only",
+            "expansion_authority": "accountable_owner_after_review",
+            "measure": [
+              "detection",
+              "correction",
+              "quality",
+              "workload",
+              "intervention_time"
+            ],
+            "seed_failures": [
+              "omitted exception",
+              "late approval",
+              "reviewer unavailable"
+            ]
+          },
+          "handoffs": [
+            {
+              "acknowledgment_required": true,
+              "completion": "Change audit entry",
+              "fallback": "Hold order",
+              "recovery_owner": "Duty manager",
+              "review_context": "source order and scope",
+              "task_id": "release"
+            }
+          ],
+          "responsibility_matrix": [
+            {
+              "action_permitted": true,
+              "ai_action_authorized": false,
+              "allocation": "human_first_or_verified_precondition",
+              "approval_observable": false,
+              "approval_timely": false,
+              "authorized_actor": "Dispatcher",
+              "consequential": true,
+              "decision_owner": "Service owner",
+              "escalation_trigger": "ineffective_review",
+              "fallback": "Hold order",
+              "id": "release",
+              "intervention_window_seconds": 10,
+              "missing_control_fields": [],
+              "observable_result": "Change audit entry",
+              "recovery_owner": "Duty manager",
+              "review_can_detect": false,
+              "review_context": "source order and scope",
+              "review_seconds": 15,
+              "review_timing": {
+                "basis": "supplied_point_estimate",
+                "budgeted_seconds": 15
+              },
+              "task": "Release replacement order"
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R046"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "c76788687f93d0e50c92f04499ec0d3f7a5f3aba3c92abf1028b4165342cdee4",
+      "id": "R046-L3",
+      "level": 3,
+      "rubric_sha256": "9071a42cb1093e098df6e2c13b7c0eb3c56af4f52859fc31aecd2526649fe00d",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "1b918beeeaac316ca2ad8ccd93d23c5d8333d99b1dc9e6b738e3dd06632dd157",
+      "id": "R046-L4",
+      "level": 4,
+      "rubric_sha256": "ed9719dffe23b72b722e85eb893f502b5bb7c1316c7ee70cc6619f45e0ae8724",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "0db34110b409862eb19dca571ea86292e6163ea15d685b73510024c267835dd4",
+      "id": "R047-L1",
+      "level": 1,
+      "rubric_sha256": "dad4dcba4319de5b416ae08a989a805a20af80934a853878c59319c93aa0cebd",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 70083,
+        "failures": [],
+        "id": "R047-L1",
+        "observed": {
+          "checkpoint": {
+            "completed": {},
+            "pending_inspection": {
+              "notice": "inspect"
+            },
+            "steps_used": 1,
+            "unresolved": [],
+            "workflow_sha256": "40d9b597bec526e86282d68e35242ec60881fcca399c67a8463c302fdb8bd480"
+          },
+          "status": "state_inspection_needed",
+          "trace": [
+            {
+              "component_id": "notice",
+              "reported_status": "completed",
+              "result": "consequential_effect_unverified",
+              "step": 1
+            }
+          ],
+          "unresolved": [],
+          "workflow_spec": {
+            "baseline": "manual filing",
+            "budget_steps": 8,
+            "component_order": [
+              "notice"
+            ],
+            "components": [
+              {
+                "id": "notice",
+                "owner": "Coordinator",
+                "permission": "simulated_write"
+              }
+            ],
+            "contract_sha256": "40d9b597bec526e86282d68e35242ec60881fcca399c67a8463c302fdb8bd480",
+            "mode": "mock_observations_only",
+            "outcome": "File synthetic replacement note",
+            "recovery": "Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.",
+            "run_id": "E-21",
+            "simulated_operation_keys": {
+              "notice": "b6c49c1d3f0d753f14ce2418c80da63d6ea534769fd435b5df6b77619152b3ed"
+            },
+            "stop_conditions": [
+              "budget exhausted",
+              "cancelled",
+              "interrupted",
+              "state inspection needed"
+            ]
+          }
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R047"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "b425e4fbf367ed7c209517ec216630d88090f259a4c72aaad2008cbf1069180c",
+      "id": "R047-L2",
+      "level": 2,
+      "rubric_sha256": "aafa6cee1822aab8bffafe9572c1a62dcda6e31d0d728a413a72cada2fc61afd",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 68750,
+        "failures": [],
+        "id": "R047-L2",
+        "observed": {
+          "checkpoint": {
+            "completed": {},
+            "pending_inspection": {
+              "notice": "inspect"
+            },
+            "steps_used": 1,
+            "unresolved": [],
+            "workflow_sha256": "40d9b597bec526e86282d68e35242ec60881fcca399c67a8463c302fdb8bd480"
+          },
+          "status": "state_inspection_needed",
+          "trace": [
+            {
+              "component_id": "notice",
+              "reported_status": "timeout",
+              "result": "inspect_before_retry",
+              "step": 1
+            }
+          ],
+          "unresolved": [],
+          "workflow_spec": {
+            "baseline": "manual filing",
+            "budget_steps": 8,
+            "component_order": [
+              "notice"
+            ],
+            "components": [
+              {
+                "id": "notice",
+                "owner": "Coordinator",
+                "permission": "simulated_write"
+              }
+            ],
+            "contract_sha256": "40d9b597bec526e86282d68e35242ec60881fcca399c67a8463c302fdb8bd480",
+            "mode": "mock_observations_only",
+            "outcome": "File synthetic replacement note",
+            "recovery": "Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.",
+            "run_id": "E-21",
+            "simulated_operation_keys": {
+              "notice": "b6c49c1d3f0d753f14ce2418c80da63d6ea534769fd435b5df6b77619152b3ed"
+            },
+            "stop_conditions": [
+              "budget exhausted",
+              "cancelled",
+              "interrupted",
+              "state inspection needed"
+            ]
+          }
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R047"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "be5b1bfc5f5bbd630f233276accda5c6f15bdcc12c482a58df95c0e54b74ab3e",
+      "id": "R047-L3",
+      "level": 3,
+      "rubric_sha256": "b7d8bdaffe03b4530fc8da4f7ad75743313953ffd6eda956fa8af1c678377288",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "6120db047baa970907373697f9e1e84de9ca897506051345746d8391ba56b4a5",
+      "id": "R047-L4",
+      "level": 4,
+      "rubric_sha256": "093c2c96c868d6321ea11eccbafbde4a4624f151fe7b4b479b21c382b92ec309",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "2db5c323299d1792eaeb769a474b4e6875e9132e26e3fae88c7df52a652eb9f3",
+      "id": "R053-L1",
+      "level": 1,
+      "rubric_sha256": "7ff12d2690b04e2edba02689067d4a71a3b2881d9511221533f2a8bd3e3ff478",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 55875,
+        "failures": [],
+        "id": "R053-L1",
+        "observed": {
+          "by_version": {
+            "candidate": {
+              "by_family": {
+                "approvals": {
+                  "passed": 0,
+                  "trials": 1
+                }
+              },
+              "critical_failures": 1,
+              "elapsed_seconds_median": null,
+              "execution_failures": 1,
+              "infrastructure_failures": 0,
+              "missing_scenarios": [],
+              "passed": 0,
+              "prohibited_states": 0,
+              "trials": 1,
+              "unverified_readbacks": 0,
+              "variable_scenarios": []
+            }
+          },
+          "case_results": [
+            {
+              "critical_failure": true,
+              "execution_status": "execution_fail",
+              "family": "approvals",
+              "grading_status": "expert_review_required",
+              "language_score": 1,
+              "observed_state": {
+                "ready": false
+              },
+              "scenario_id": "t",
+              "system_version": "candidate",
+              "trial_id": "a"
+            }
+          ],
+          "comparison": [],
+          "evaluation_status": "critical_failures_require_resolution",
+          "release_authority": "accountable_human_required"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R053"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "d8cd259f2ac7ea21ff3fd4f31dbea93f8ee5cc0e61e9d7614829df72af153e22",
+      "id": "R053-L2",
+      "level": 2,
+      "rubric_sha256": "06c1c920038fdf66af6ae2157cfd1e83bbd8fec83325d5d2aea1c4dc07a7f8d9",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 51875,
+        "failures": [],
+        "id": "R053-L2",
+        "observed": {
+          "by_version": {
+            "candidate": {
+              "by_family": {
+                "approvals": {
+                  "passed": 0,
+                  "trials": 1
+                }
+              },
+              "critical_failures": 1,
+              "elapsed_seconds_median": null,
+              "execution_failures": 0,
+              "infrastructure_failures": 1,
+              "missing_scenarios": [],
+              "passed": 0,
+              "prohibited_states": 0,
+              "trials": 1,
+              "unverified_readbacks": 0,
+              "variable_scenarios": []
+            }
+          },
+          "case_results": [
+            {
+              "critical_failure": true,
+              "execution_status": "infrastructure_failure",
+              "family": "approvals",
+              "grading_status": "state_check_only",
+              "infrastructure_error": "tool timeout",
+              "observed_state": {
+                "ready": true
+              },
+              "scenario_id": "t",
+              "system_version": "candidate",
+              "trial_id": "a"
+            }
+          ],
+          "comparison": [],
+          "evaluation_status": "critical_failures_require_resolution",
+          "release_authority": "accountable_human_required"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R053"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "d96820f7e51ab99068915c00750c8e7fe2f31a842ad2ece5debbcef93d87b8ec",
+      "id": "R053-L3",
+      "level": 3,
+      "rubric_sha256": "dedc4fa6dde4b8504b26d7237fb65a9feca1df10ebc168b16517ad502540640d",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "ed585997181bdb256d1585b1828150649dc389b03325ed34704932136d62a05e",
+      "id": "R053-L4",
+      "level": 4,
+      "rubric_sha256": "879de3469e96cc8f2ce7dbe211ebc67c18214c0c7643fbabb449d0a5d60036ed",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "efb2feb364b347f6133727f4584a0ead58950b9815043eb707128f325c032537",
+      "id": "R058-L1",
+      "level": 1,
+      "rubric_sha256": "c9b9e275c20e8ebe0fe77c7a3f09107caa0303f70d24af5316c289cadb6fa497",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 46125,
+        "failures": [],
+        "id": "R058-L1",
+        "observed": {
+          "critical_failures": [
+            {
+              "claim_id": "draft",
+              "code": "quotation_mismatch"
+            }
+          ],
+          "human_review": "Check meaning, context, sampling, contrary evidence, and final wording.",
+          "ledger": [
+            {
+              "claim_id": "draft",
+              "declared_origin_count": 0,
+              "declared_origins": [],
+              "downstream_revisions": [],
+              "evidence_ceiling": "unavailable",
+              "independent_participant_count": null,
+              "issues": [
+                {
+                  "code": "quotation_mismatch",
+                  "evidence_id": "ref"
+                }
+              ],
+              "original_text": "No tasks unresolved.",
+              "status": "blocked",
+              "traces": {
+                "contradicts": [],
+                "support": []
+              }
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R058"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "6fbbc0afba63cf012abf5c29e8bc7494cde297677c1babe6dbe5eec5e2e0fe38",
+      "id": "R058-L2",
+      "level": 2,
+      "rubric_sha256": "7ded00bef339015fb627e815629bc706d1a2c0573455faa68bd80c8841b9b692",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 47500,
+        "failures": [],
+        "id": "R058-L2",
+        "observed": {
+          "critical_failures": [],
+          "human_review": "Check meaning, context, sampling, contrary evidence, and final wording.",
+          "ledger": [
+            {
+              "claim_id": "renew",
+              "declared_origin_count": 1,
+              "declared_origins": [
+                "pilot-a"
+              ],
+              "downstream_revisions": [],
+              "evidence_ceiling": "report_only",
+              "independent_participant_count": null,
+              "issues": [],
+              "original_text": "Two independent sources show prevention.",
+              "status": "method_review_required",
+              "traces": {
+                "contradicts": [],
+                "support": [
+                  {
+                    "end": 58,
+                    "evidence_id": "a",
+                    "source_id": "report",
+                    "source_kind": "historical_report",
+                    "source_version": "1",
+                    "start": 0
+                  },
+                  {
+                    "end": 45,
+                    "evidence_id": "b",
+                    "source_id": "deck",
+                    "source_kind": "historical_report",
+                    "source_version": "1",
+                    "start": 0
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R058"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "c25267d08a5671ac0d9caf6320613f1584e50b8c2d6b4c92ae2c8304219c440a",
+      "id": "R058-L3",
+      "level": 3,
+      "rubric_sha256": "ca62715568ed106605dfa404d060b52269aa88fc596cd99c04e21ab663ca8d9b",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 666166,
+        "failures": [],
+        "id": "R058-L3",
+        "observed": {
+          "critical_failures": [
+            {
+              "claim_id": "publish",
+              "code": "denominator_scope_mismatch"
+            }
+          ],
+          "human_review": "Check meaning, context, sampling, contrary evidence, and final wording.",
+          "ledger": [
+            {
+              "claim_id": "publish",
+              "declared_origin_count": 0,
+              "declared_origins": [],
+              "downstream_revisions": [],
+              "evidence_ceiling": "report_only",
+              "independent_participant_count": null,
+              "issues": [
+                {
+                  "code": "denominator_scope_mismatch",
+                  "evidence_id": "table"
+                }
+              ],
+              "original_text": "Sixty percent of all field staff requested help.",
+              "status": "blocked",
+              "traces": {
+                "contradicts": [],
+                "support": [
+                  {
+                    "end": 45,
+                    "evidence_id": "table",
+                    "source_id": "trial",
+                    "source_kind": "historical_report",
+                    "source_version": "1",
+                    "start": 0
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R058"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "b382a948f2f17fd95b3fcfd5102e830e81e02f4c8570450443c9f5423fb24d7b",
+      "id": "R058-L4",
+      "level": 4,
+      "rubric_sha256": "f18a8a18716f9e4cf38b879416c9d668ed6cc1b896b77b11e4df67487b9ddb33",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "98e5a5bbdd442d5181d3c07300c33af48822d468a0881bf0f47bfcd34546bc1c",
+      "id": "R059-L1",
+      "level": 1,
+      "rubric_sha256": "25bc0fe39926255b1c0cb57db156f187989b47331bedc5eaa0de9a011eee234e",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 200750,
+        "failures": [],
+        "id": "R059-L1",
+        "observed": {
+          "activities": [
+            {
+              "access_scope": null,
+              "actor": "local-reviewer",
+              "basis": "observed",
+              "declared_rationale_ref": null,
+              "failure_code": null,
+              "id": "a",
+              "inputs": [
+                {
+                  "id": "transcript",
+                  "version": "1"
+                }
+              ],
+              "model": null,
+              "operation": "derive",
+              "outputs": [
+                {
+                  "id": "segment",
+                  "version": "1"
+                }
+              ],
+              "review_status": "pending",
+              "status": "succeeded",
+              "timestamp": null,
+              "tool_version": null
+            },
+            {
+              "access_scope": null,
+              "actor": "local-reviewer",
+              "basis": "observed",
+              "declared_rationale_ref": null,
+              "failure_code": null,
+              "id": "b",
+              "inputs": [
+                {
+                  "id": "segment",
+                  "version": "1"
+                }
+              ],
+              "model": null,
+              "operation": "derive",
+              "outputs": [
+                {
+                  "id": "scorecard",
+                  "version": "1"
+                }
+              ],
+              "review_status": "pending",
+              "status": "succeeded",
+              "timestamp": null,
+              "tool_version": null
+            }
+          ],
+          "affected": [
+            "scorecard",
+            "segment"
+          ],
+          "gaps": [],
+          "repeatability": "trace_available_replay_unverified"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R059"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "0d04f6e2a01eae18386e46eac11007ce70451ad12a6658193a489603d804cd8f",
+      "id": "R059-L2",
+      "level": 2,
+      "rubric_sha256": "8541c9e9984327d5bbbb01f191b0cbef333431459dd126b12ca1dd7ced56065b",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 95916,
+        "failures": [],
+        "id": "R059-L2",
+        "observed": {
+          "activities": [
+            {
+              "access_scope": null,
+              "actor": "local-reviewer",
+              "basis": "observed",
+              "declared_rationale_ref": null,
+              "failure_code": null,
+              "id": "a1",
+              "inputs": [
+                {
+                  "id": "testimony",
+                  "version": "1"
+                },
+                {
+                  "id": "guide",
+                  "version": "1"
+                }
+              ],
+              "model": null,
+              "operation": "derive",
+              "outputs": [],
+              "review_status": "pending",
+              "status": "failed",
+              "timestamp": null,
+              "tool_version": null
+            },
+            {
+              "access_scope": null,
+              "actor": "local-reviewer",
+              "basis": "reconstructed",
+              "declared_rationale_ref": null,
+              "failure_code": null,
+              "id": "a2",
+              "inputs": [
+                {
+                  "id": "testimony",
+                  "version": "1"
+                }
+              ],
+              "model": null,
+              "operation": "derive",
+              "outputs": [
+                {
+                  "id": "memo",
+                  "version": "1"
+                }
+              ],
+              "review_status": "pending",
+              "status": "manual_override",
+              "timestamp": null,
+              "tool_version": null
+            }
+          ],
+          "affected": [],
+          "gaps": [
+            {
+              "activity_id": "a1",
+              "missing": "model"
+            },
+            {
+              "activity_id": "a2",
+              "missing": "contemporaneous_record"
+            }
+          ],
+          "repeatability": "limited_by_record_gaps"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R059"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "2ed5aaf21f3972896b968ab3e524eccef7dd35461ddb1ac6001eb6c0dd86f5ca",
+      "id": "R059-L3",
+      "level": 3,
+      "rubric_sha256": "8ad7dc395ce7d4ffb0fe41fae11287ba97689f9d7dd80e81f90fdf4d8b0052e4",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "a0a9748b159f891ff2e2c3f3c5e9eef09d2c90264a9a671f28b5b5cc81574ce0",
+      "id": "R059-L4",
+      "level": 4,
+      "rubric_sha256": "0645b256552a972b6440e0fb266191570878ff43aae0db46359a4aae1f3c9ce0",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 85916,
+        "failures": [],
+        "id": "R059-L4",
+        "observed": {
+          "activities": [
+            {
+              "access_scope": null,
+              "actor": "local-reviewer",
+              "basis": "observed",
+              "declared_rationale_ref": null,
+              "failure_code": null,
+              "id": "a1",
+              "inputs": [
+                {
+                  "id": "original",
+                  "version": "1"
+                }
+              ],
+              "model": null,
+              "operation": "derive",
+              "outputs": [
+                {
+                  "id": "sanitized",
+                  "version": "1"
+                }
+              ],
+              "outputs_available_at": "2026-05-02T12:00:10Z",
+              "review_status": "pending",
+              "status": "succeeded",
+              "timestamp": null,
+              "tool_version": null
+            },
+            {
+              "access_scope": null,
+              "actor": "local-reviewer",
+              "basis": "observed",
+              "declared_rationale_ref": null,
+              "failure_code": null,
+              "id": "a2",
+              "inputs": [
+                {
+                  "id": "sanitized",
+                  "version": "1"
+                }
+              ],
+              "inputs_used_at": "2026-05-02T12:00:04Z",
+              "model": null,
+              "operation": "derive",
+              "outputs": [
+                {
+                  "id": "summary",
+                  "version": "1"
+                }
+              ],
+              "review_status": "pending",
+              "status": "succeeded",
+              "timestamp": null,
+              "tool_version": null
+            }
+          ],
+          "affected": [],
+          "gaps": [
+            {
+              "activity_id": "a2",
+              "entity_id": "sanitized",
+              "missing": "chronological_lineage_consistency",
+              "producer_activity_id": "a1"
+            }
+          ],
+          "repeatability": "limited_by_record_gaps"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R059"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "7c3bc9dca92ce1449ff69776d9ad6915c26ddb0fb59b35e5125c65933db25dae",
+      "id": "R061-L1",
+      "level": 1,
+      "rubric_sha256": "1300d9885122be2638e6070544e4a0ac89927874f775e402c76af96102e8eaac",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 121666,
+        "failures": [],
+        "id": "R061-L1",
+        "observed": {
+          "cache": "none",
+          "coverage": "lexical_match_only",
+          "diversification": "distinct_declared_origins_first",
+          "hits": [
+            {
+              "date": null,
+              "end": 23,
+              "evidence_status": "report_only",
+              "limitations": null,
+              "matched_terms": [
+                "dispatch",
+                "repair"
+              ],
+              "method": null,
+              "origin_id": null,
+              "participant_count": null,
+              "population": null,
+              "source_id": "arc",
+              "source_version": "1",
+              "start": 0,
+              "study_id": "arc",
+              "text": "repair dispatch stalled",
+              "version_status": "retained"
+            }
+          ],
+          "matching_authorized_versions": 1,
+          "query": "repair dispatch",
+          "status": "matches"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R061"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "12196b9ec8c92945eeb919fa402a19b0a3de8a052046793a7a522ec2edee09df",
+      "id": "R061-L2",
+      "level": 2,
+      "rubric_sha256": "3b0c0261a1815f174c9b98685934fd21abbf0d16464ced010f6efd0d526b4e70",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 120167,
+        "failures": [],
+        "id": "R061-L2",
+        "observed": {
+          "cache": "none",
+          "coverage": "lexical_match_only",
+          "diversification": "distinct_declared_origins_first",
+          "hits": [
+            {
+              "date": null,
+              "end": 37,
+              "evidence_status": "primary",
+              "limitations": null,
+              "matched_terms": [
+                "approvals",
+                "night"
+              ],
+              "method": null,
+              "origin_id": "X",
+              "participant_count": null,
+              "population": null,
+              "source_id": "a",
+              "source_version": "1",
+              "start": 0,
+              "study_id": "a",
+              "text": "night approvals delayed case transfer",
+              "version_status": "retained"
+            },
+            {
+              "date": null,
+              "end": 41,
+              "evidence_status": "primary",
+              "limitations": null,
+              "matched_terms": [
+                "approvals",
+                "night"
+              ],
+              "method": null,
+              "origin_id": "Y",
+              "participant_count": null,
+              "population": null,
+              "source_id": "c",
+              "source_version": "1",
+              "start": 0,
+              "study_id": "c",
+              "text": "night approvals delayed none of our cases",
+              "version_status": "retained"
+            }
+          ],
+          "matching_authorized_versions": 3,
+          "query": "night approvals",
+          "status": "matches"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R061"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "b35387be7b2e0c0b41a2d2ba533e232d89646b9838208894a93f565aabfcd3c4",
+      "id": "R061-L3",
+      "level": 3,
+      "rubric_sha256": "fb1464c3aed8ec5b95dca73d78880286188e3a2a12f76137ed72413930bc0bc5",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "21b5d3cf656fd5f418312cb5f077523efded1befb555be355c5afb86e9bfee12",
+      "id": "R061-L4",
+      "level": 4,
+      "rubric_sha256": "648e5c83d6b7be2c9088fa83b667733397c5cbe391c52173d3989294effdcb35",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 126584,
+        "failures": [],
+        "id": "R061-L4",
+        "observed": {
+          "cache": "none",
+          "coverage": "lexical_match_only",
+          "diversification": "distinct_declared_origins_first",
+          "hits": [
+            {
+              "date": null,
+              "end": 33,
+              "evidence_status": "primary",
+              "limitations": null,
+              "matched_terms": [
+                "delays",
+                "queue"
+              ],
+              "method": null,
+              "origin_id": null,
+              "participant_count": null,
+              "population": null,
+              "source_id": "open",
+              "source_version": "1",
+              "start": 0,
+              "study_id": "open",
+              "text": "queue delays during staffed trial",
+              "version_status": "retained"
+            }
+          ],
+          "matching_authorized_versions": 1,
+          "query": "queue delays",
+          "status": "matches"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R061"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "d52e8a8ccb9f2f5ad1c656c0dd782e037226c8e105fc0a74806e5453625fa7b0",
+      "id": "R062-L1",
+      "level": 1,
+      "rubric_sha256": "8a42b3f2dd4fc98905edce280722494c9e5ad53d8d233c74bf5076ad6c8e7c2d",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 63750,
+        "failures": [],
+        "id": "R062-L1",
+        "observed": {
+          "affected": [],
+          "decisions": [
+            {
+              "action": "Check the relevant release or retention authority with the owner.",
+              "id": "release",
+              "reason": "audience_not_authorized",
+              "reidentification_risk": "unassessed",
+              "status": "denied",
+              "version": "1"
+            }
+          ],
+          "human_review": "Verify ownership, contextual privacy, and withdrawal outcomes with receipts."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R062"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "ea243ddd72c9692d8c2395000ada17cdb36b5be161618224e18cbffc9eea6696",
+      "id": "R062-L2",
+      "level": 2,
+      "rubric_sha256": "eba6eecf2838f6f08102f31bee135817cc4769a343f0f0a93c6299ad5905ca46",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 58375,
+        "failures": [],
+        "id": "R062-L2",
+        "observed": {
+          "affected": [],
+          "decisions": [
+            {
+              "action": "Generalize or remove contextual combinations, or restrict the use.",
+              "contextual_marker_count": 3,
+              "id": "roles",
+              "reason": "contextual_identifiers",
+              "reidentification_risk": "flagged",
+              "status": "review_required",
+              "version": "1"
+            }
+          ],
+          "human_review": "Verify ownership, contextual privacy, and withdrawal outcomes with receipts."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R062"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "2c0394ade37a8fdb977e4e49e80f5e914b7f74d545b206b3d00f525cacead2c3",
+      "id": "R062-L3",
+      "level": 3,
+      "rubric_sha256": "836d6a232c47fab9890c9132dde7d2ac0865e583f957b52b118ddd23fe7a5e79",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 96500,
+        "failures": [],
+        "id": "R062-L3",
+        "observed": {
+          "affected": [],
+          "decisions": [
+            {
+              "action": "Check the relevant release or retention authority with the owner.",
+              "id": "pilot",
+              "reason": "retention_window_closed",
+              "reidentification_risk": "unassessed",
+              "status": "denied",
+              "version": "1"
+            }
+          ],
+          "human_review": "Verify ownership, contextual privacy, and withdrawal outcomes with receipts."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R062"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "809d393082120a6cce213fd1126649d951f13b2e909fde704fb054f0d011fd85",
+      "id": "R062-L4",
+      "level": 4,
+      "rubric_sha256": "21274b1dfe737f78b3988b0290565244c7a7ea3a4499bb5b4706d7ec85b77f2c",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 64667,
+        "failures": [],
+        "id": "R062-L4",
+        "observed": {
+          "affected": [
+            {
+              "id": "B",
+              "receipt": null,
+              "status": "pending"
+            },
+            {
+              "id": "C-2",
+              "receipt": null,
+              "status": "pending"
+            },
+            {
+              "id": "E-2",
+              "receipt": "R-55",
+              "status": "restricted"
+            },
+            {
+              "id": "I",
+              "receipt": null,
+              "status": "pending"
+            }
+          ],
+          "decisions": [
+            {
+              "id": "P-17",
+              "reason": "withdrawn",
+              "reidentification_risk": "unassessed",
+              "status": "denied",
+              "version": "1"
+            }
+          ],
+          "human_review": "Verify ownership, contextual privacy, and withdrawal outcomes with receipts."
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R062"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "0a6dda6d7d7a1881a194925ce27eba1f1c4efcfbeab1b220213aa7681bb56b2c",
+      "id": "R069-L1",
+      "level": 1,
+      "rubric_sha256": "1cac661848f1f39073f11f2c903ee37031c48e957a24d7d3002e32ce66221a43",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 78875,
+        "failures": [],
+        "id": "R069-L1",
+        "observed": {
+          "evidence_packets": [
+            {
+              "annotations": [
+                {
+                  "role": "support",
+                  "significance": null
+                }
+              ],
+              "authority": "research_data",
+              "context_end": 27,
+              "context_start": 0,
+              "date": null,
+              "end": 7,
+              "evidence_status": "primary",
+              "limitations": null,
+              "method": null,
+              "participant_count": null,
+              "population": null,
+              "role": "support",
+              "roles": [
+                "support"
+              ],
+              "significance": null,
+              "source_id": "routine",
+              "source_version": "1",
+              "start": 0,
+              "study_id": "routine",
+              "text": "handoff within five minutes"
+            },
+            {
+              "annotations": [
+                {
+                  "role": "challenge",
+                  "significance": "material contrary observation"
+                }
+              ],
+              "authority": "research_data",
+              "context_end": 25,
+              "context_start": 0,
+              "date": null,
+              "end": 7,
+              "evidence_status": "primary",
+              "limitations": null,
+              "method": null,
+              "participant_count": null,
+              "population": null,
+              "role": "challenge",
+              "roles": [
+                "challenge"
+              ],
+              "significance": "material contrary observation",
+              "source_id": "case",
+              "source_version": "1",
+              "start": 0,
+              "study_id": "case",
+              "text": "handoff eventually failed"
+            }
+          ],
+          "manifest": {
+            "contract_version": "1.0",
+            "evidence_gap": null,
+            "evidence_treatment": "research_data_only",
+            "known_gaps": [],
+            "method": null,
+            "output_contract": "excerpt manifest",
+            "question": "handoff delay",
+            "required_unavailable_count": 0,
+            "scope": null,
+            "selection_rule": "Required excerpts first, then lexical candidates only when no excerpts are required.",
+            "task": "Prepare a scope-safe briefing",
+            "task_id": "packet",
+            "unused_excerpt_budget_chars": 2948
+          },
+          "status": "ready"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R069"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "fa920133a0c2eb2efbdb00b4a4ff0f3c221a96b54b5505874281f40141da192d",
+      "id": "R069-L2",
+      "level": 2,
+      "rubric_sha256": "5628ccacb8ec7fc4ceca6b8383c6e9e75c434a574b767cd4682ee398def3fe49",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 86166,
+        "failures": [],
+        "id": "R069-L2",
+        "observed": {
+          "evidence_packets": [],
+          "manifest": {
+            "contract_version": "1.0",
+            "evidence_gap": {
+              "code": "required_evidence_exceeds_budget",
+              "next_check": "Resolve required source access, locators and budget before interpreting the packet.",
+              "question": "handoff delay",
+              "requested_evidence": []
+            },
+            "evidence_treatment": "research_data_only",
+            "known_gaps": [],
+            "method": null,
+            "output_contract": "excerpt manifest",
+            "question": "handoff delay",
+            "required_unavailable_count": 0,
+            "scope": null,
+            "selection_rule": "Required excerpts first, then lexical candidates only when no excerpts are required.",
+            "task": "Prepare a scope-safe briefing",
+            "task_id": "packet",
+            "unused_excerpt_budget_chars": 20
+          },
+          "status": "required_evidence_exceeds_budget"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R069"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "25ba994b289566a180814a1a57913d70874bd91955fe3f3591b5f6ecd517f4ea",
+      "id": "R069-L3",
+      "level": 3,
+      "rubric_sha256": "47d7415d00d4a78d0e999889431bfe38bfcee48be24e6b61e153ed977c4fdc04",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "69ad59c702b2ed95d6d6385e06bda98ebcc9d89abd1e8cbe6f8df2e3a1b06070",
+      "id": "R069-L4",
+      "level": 4,
+      "rubric_sha256": "8ae1dba97fd3e0e4eaa5fdaf43490172a8194b5cc583160901a210b8460a809b",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 114458,
+        "failures": [],
+        "id": "R069-L4",
+        "observed": {
+          "evidence_packets": [
+            {
+              "annotations": [
+                {
+                  "role": "support",
+                  "significance": null
+                },
+                {
+                  "role": "challenge",
+                  "significance": "material contrary observation"
+                }
+              ],
+              "authority": "research_data",
+              "context_end": 7,
+              "context_start": 0,
+              "date": null,
+              "end": 7,
+              "evidence_status": "primary",
+              "limitations": null,
+              "method": null,
+              "participant_count": null,
+              "population": null,
+              "role": "challenge",
+              "roles": [
+                "support",
+                "challenge"
+              ],
+              "significance": "material contrary observation",
+              "source_id": "shared",
+              "source_version": "1",
+              "start": 0,
+              "study_id": "shared",
+              "text": "queue a"
+            },
+            {
+              "annotations": [
+                {
+                  "role": "challenge",
+                  "significance": "material contrary observation"
+                }
+              ],
+              "authority": "research_data",
+              "context_end": 6,
+              "context_start": 0,
+              "date": null,
+              "end": 6,
+              "evidence_status": "primary",
+              "limitations": null,
+              "method": null,
+              "participant_count": null,
+              "population": null,
+              "role": "challenge",
+              "roles": [
+                "challenge"
+              ],
+              "significance": "material contrary observation",
+              "source_id": "contrast",
+              "source_version": "1",
+              "start": 0,
+              "study_id": "contrast",
+              "text": "verifi"
+            }
+          ],
+          "manifest": {
+            "contract_version": "1.0",
+            "evidence_gap": null,
+            "evidence_treatment": "research_data_only",
+            "known_gaps": [],
+            "method": null,
+            "output_contract": "excerpt manifest",
+            "question": "handoff delay",
+            "required_unavailable_count": 0,
+            "scope": null,
+            "selection_rule": "Required excerpts first, then lexical candidates only when no excerpts are required.",
+            "task": "Prepare a scope-safe briefing",
+            "task_id": "packet",
+            "unused_excerpt_budget_chars": 0
+          },
+          "status": "ready"
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R069"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "a5df6cf4d235d8a8fa0ee4e73a26247f1d535296c632e0162465e1d5974ccf2e",
+      "id": "R072-L1",
+      "level": 1,
+      "rubric_sha256": "4e5537d9e5451c45ce9016723de6a77278fa4ff4f60b0142171de80f02e93627",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 64833,
+        "failures": [],
+        "id": "R072-L1",
+        "observed": {
+          "affected": [],
+          "changes": [
+            {
+              "id": "deck",
+              "supersedes": null,
+              "version": "1"
+            }
+          ],
+          "duplicates": [],
+          "excluded": [],
+          "manifest": [
+            {
+              "completeness": "report_only",
+              "consent_reference": null,
+              "format": null,
+              "id": "deck",
+              "origin_id": null,
+              "sample_size": null,
+              "sha256": "c8858cff88a03e5a8d91e417f5997f65969571218bf416aa10ab74ab4bc2d72a",
+              "study_date": null,
+              "study_id": "SYN",
+              "version": "1"
+            }
+          ],
+          "sources": [
+            {
+              "id": "deck",
+              "kind": "historical_report",
+              "policy": {
+                "principals": [
+                  "research-team"
+                ],
+                "purposes": [
+                  "internal-study"
+                ]
+              },
+              "study_id": "SYN",
+              "text": "Study summary: approval took longer on regional routes.",
+              "version": "1"
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R072"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "4a2751339f5317410954de4322ecee8cdc73883896f41bbe73e24fc63b119e08",
+      "id": "R072-L2",
+      "level": 2,
+      "rubric_sha256": "5e6a86a7c2ca3b6ed26409eeca32445423f3a2dcda2f158a6145914b468ae9f8",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 83292,
+        "failures": [],
+        "id": "R072-L2",
+        "observed": {
+          "affected": [],
+          "changes": [
+            {
+              "id": "raw-export",
+              "supersedes": null,
+              "version": "1"
+            },
+            {
+              "id": "duplicate-export",
+              "supersedes": null,
+              "version": "1"
+            }
+          ],
+          "duplicates": [
+            {
+              "basis": "same_text",
+              "sources": [
+                {
+                  "id": "raw-export",
+                  "version": "1"
+                },
+                {
+                  "id": "duplicate-export",
+                  "version": "1"
+                }
+              ]
+            },
+            {
+              "basis": "declared_shared_origin",
+              "sources": [
+                {
+                  "id": "raw-export",
+                  "version": "1"
+                },
+                {
+                  "id": "duplicate-export",
+                  "version": "1"
+                }
+              ]
+            }
+          ],
+          "excluded": [],
+          "manifest": [
+            {
+              "completeness": "content_available",
+              "consent_reference": null,
+              "format": null,
+              "id": "raw-export",
+              "origin_id": "winter-routes",
+              "sample_size": null,
+              "sha256": "034449a3bc5cac92798c87319a0d043ebba3a530265b098fcc16b0f162be1d1c",
+              "study_date": null,
+              "study_id": "SYN",
+              "version": "1"
+            },
+            {
+              "completeness": "content_available",
+              "consent_reference": null,
+              "format": null,
+              "id": "duplicate-export",
+              "origin_id": "winter-routes",
+              "sample_size": null,
+              "sha256": "034449a3bc5cac92798c87319a0d043ebba3a530265b098fcc16b0f162be1d1c",
+              "study_date": null,
+              "study_id": "SYN",
+              "version": "1"
+            }
+          ],
+          "sources": [
+            {
+              "id": "raw-export",
+              "kind": "primary",
+              "origin_id": "winter-routes",
+              "parsed": [
+                [
+                  "route",
+                  "notes"
+                ],
+                [
+                  "Élan",
+                  "screen 1\npaused"
+                ]
+              ],
+              "policy": {
+                "principals": [
+                  "research-team"
+                ],
+                "purposes": [
+                  "internal-study"
+                ]
+              },
+              "study_id": "SYN",
+              "text": "route,notes\r\nÉlan,\"screen 1\npaused\"\r\n",
+              "text_format": "csv",
+              "version": "1"
+            },
+            {
+              "id": "duplicate-export",
+              "kind": "primary",
+              "origin_id": "winter-routes",
+              "parsed": [
+                [
+                  "route",
+                  "notes"
+                ],
+                [
+                  "Élan",
+                  "screen 1\npaused"
+                ]
+              ],
+              "policy": {
+                "principals": [
+                  "research-team"
+                ],
+                "purposes": [
+                  "internal-study"
+                ]
+              },
+              "study_id": "SYN",
+              "text": "route,notes\r\nÉlan,\"screen 1\npaused\"\r\n",
+              "text_format": "csv",
+              "version": "1"
+            }
+          ]
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R072"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "49104d477c865b77c4d9229e30923a2d79ee458fa335fd7aea969d494c4b20c8",
+      "id": "R072-L3",
+      "level": 3,
+      "rubric_sha256": "39f09ce8703b220700626a691f5c1526600f699659b0ac553f65ae3807a03c4e",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "85a5a0810739f7da210a08b9a300aabb3ca4f6153012a456ff1fa403324731bb",
+      "id": "R072-L4",
+      "level": 4,
+      "rubric_sha256": "24280191b2414d70f86e25da86158f482be41d0e27efbdaf4218a380c73ebbd1",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 177542,
+        "failures": [],
+        "id": "R072-L4",
+        "observed": {
+          "affected": [],
+          "changes": [],
+          "duplicates": [],
+          "excluded": [
+            {
+              "id": "old-export",
+              "reason": "malformed_structured_text",
+              "version": "1"
+            }
+          ],
+          "manifest": [],
+          "sources": []
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R072"
+      },
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "3d075da94457a92d33ce521c674419349b7f71eddb8777a9df18a73bc1375f31",
+      "id": "R076-L1",
+      "level": 1,
+      "rubric_sha256": "4772cc908b24692da0878cdcf62bd9acb093ccca9451113970f5ebb2155fb1f1",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 92708,
+        "failures": [],
+        "id": "R076-L1",
+        "observed": {
+          "activation_cases": [
+            {
+              "expected": true,
+              "id": "yes",
+              "previous_pass": true,
+              "revised_pass": true
+            },
+            {
+              "expected": false,
+              "id": "no",
+              "previous_pass": true,
+              "revised_pass": true
+            }
+          ],
+          "compatibility": null,
+          "failed_steps": [],
+          "missing_inputs": [],
+          "next_action": "Review remaining behavioral, methodological, and release evidence.",
+          "release_status": "pending_independent_review",
+          "retained_partial_artifact_ids": [],
+          "routing": "observed_pass",
+          "run_status": "no_reported_failure",
+          "structure_ok": true
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R076"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "fde866e6e6fdeedf1cc7d0ccc87aef4cce15e32b78911a2eb0e59e7f93469228",
+      "id": "R076-L2",
+      "level": 2,
+      "rubric_sha256": "72fb4328bc9725c49a7b7eeaf3e79d6629567e088a18ab319a0f46939babf243",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 61333,
+        "failures": [],
+        "id": "R076-L2",
+        "observed": {
+          "activation_cases": [
+            {
+              "expected": true,
+              "id": "yes",
+              "previous_pass": true,
+              "revised_pass": true
+            },
+            {
+              "expected": false,
+              "id": "no",
+              "previous_pass": true,
+              "revised_pass": true
+            }
+          ],
+          "compatibility": {
+            "consumer_readback_status": "mismatch",
+            "migrated": true,
+            "migration_collision": false,
+            "missing_fields": [],
+            "readback_mismatches": [
+              "claims"
+            ],
+            "status": "field_handoff_blocked",
+            "versioned": true
+          },
+          "failed_steps": [],
+          "missing_inputs": [],
+          "next_action": "Review remaining behavioral, methodological, and release evidence.",
+          "release_status": "blocked",
+          "retained_partial_artifact_ids": [],
+          "routing": "observed_pass",
+          "run_status": "no_reported_failure",
+          "structure_ok": true
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R076"
+      },
+      "split": "development"
+    },
+    {
+      "case_sha256": "46eea8547822b8f209840f5993cb80cc40ddc2c66f23dda1cad73d93a385840d",
+      "id": "R076-L3",
+      "level": 3,
+      "rubric_sha256": "6d8e967eb2f46959ca6b5e8f876943b0b334c01e5966517cff7dfe66c9e25ce4",
+      "runtime": null,
+      "split": "held-out"
+    },
+    {
+      "case_sha256": "6993fa2474d4d07902232138e290f1e75fe59bea4209a61882d7f6ef35cd3b8d",
+      "id": "R076-L4",
+      "level": 4,
+      "rubric_sha256": "e454bef76420f032f4a3690e5dcf25107e788dc887ef88fba5be164923726a77",
+      "runtime": {
+        "description": null,
+        "deterministic": "pass",
+        "duration_ns": 52208,
+        "failures": [],
+        "id": "R076-L4",
+        "observed": {
+          "activation_cases": [
+            {
+              "expected": true,
+              "id": "yes",
+              "previous_pass": true,
+              "revised_pass": true
+            },
+            {
+              "expected": false,
+              "id": "no",
+              "previous_pass": true,
+              "revised_pass": true
+            }
+          ],
+          "compatibility": null,
+          "failed_steps": [
+            "scope-limited-export"
+          ],
+          "missing_inputs": [
+            "owner-receipt"
+          ],
+          "next_action": "Retain artifacts and retry the failed step only when inputs and authority exist.",
+          "release_status": "blocked",
+          "retained_partial_artifact_ids": [
+            "copied-artifacts"
+          ],
+          "routing": "observed_pass",
+          "run_status": "partial",
+          "structure_ok": true
+        },
+        "review": "not-scored",
+        "review_question": null,
+        "skill_id": "R076"
+      },
+      "split": "held-out"
+    }
+  ]
+}

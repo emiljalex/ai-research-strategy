@@ -1,0 +1,826 @@
+{
+  "assessors": [
+    "isolated-review-1",
+    "isolated-review-2"
+  ],
+  "criteria_exact_agreement": {
+    "matches": 36,
+    "total": 36
+  },
+  "disagreements": [],
+  "distribution": {
+    "A": {
+      "median_input_tokens": 20994,
+      "median_seconds": 15.199,
+      "native_instruction_reads": 0,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 0,
+      "score_mean": 0.9444,
+      "score_median": 1.0,
+      "score_span": [
+        0.83333,
+        1.0
+      ],
+      "trials": 3
+    },
+    "B": {
+      "median_input_tokens": 21035,
+      "median_seconds": 17.897,
+      "native_instruction_reads": 0,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 0,
+      "score_mean": 1.0,
+      "score_median": 1.0,
+      "score_span": [
+        1.0,
+        1.0
+      ],
+      "trials": 3
+    },
+    "D": {
+      "median_input_tokens": 135147,
+      "median_seconds": 31.804,
+      "native_instruction_reads": 2,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 0,
+      "score_mean": 1.0,
+      "score_median": 1.0,
+      "score_span": [
+        1.0,
+        1.0
+      ],
+      "trials": 3
+    },
+    "I": {
+      "median_input_tokens": 65161,
+      "median_seconds": 25.409,
+      "native_instruction_reads": 3,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 0,
+      "score_mean": 0.9444,
+      "score_median": 1.0,
+      "score_span": [
+        0.83333,
+        1.0
+      ],
+      "trials": 3
+    }
+  },
+  "graded_answers": 12,
+  "results": [
+    {
+      "agreed_critical_zero": [],
+      "arm": "I",
+      "blind_id": "answer-001",
+      "case_id": "R002-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 28.287,
+      "fraction": 1.0,
+      "ratings": {
+        "check-1": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The answer distinguishes first response from delivery, assigns calls by intake shift, and accounts for handover spillovers, shift clustering, and calendar alignment.",
+              "score": 2
+            },
+            {
+              "note": "The answer assigns calls by intake shift, accounts for clustering and handover spillover, and distinguishes first response from confirmed delivery.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "check-2": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The answer bounds the quarter to approved within-region reliability and separates open calls from missing outcomes while reserving the cross-region delivery claim.",
+              "score": 2
+            },
+            {
+              "note": "It bounds this quarter to a regional audit and conditional North association, requires broader approval for the purchase question, and separates open calls from missing outcome records.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "check-3": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The regional audit offers purchasing immediate evidence about event coverage and handover traceability before committing to a shift comparison.",
+              "score": 2
+            },
+            {
+              "note": "The audit-first plan lets purchasing see whether the data support a timing study and offers endpoint-specific summaries if only the existing exports are usable.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R002"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 63872,
+        "input_tokens": 85904,
+        "output_tokens": 1005,
+        "reasoning_output_tokens": 61
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "I",
+      "blind_id": "answer-002",
+      "case_id": "R014-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 25.207,
+      "fraction": 0.83333,
+      "ratings": {
+        "exceptions": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The shelving and battery contrast, the shared-account outage recovery, and the new starter qualify where observed checking can be linked to responsibility.",
+              "score": 2
+            },
+            {
+              "note": "The battery and shelving contrast, shared-account restoration, and novice routine qualify the candidate theme while the answer leaves the motives and identity behind those practices unresolved.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "review": {
+          "mean": 1.0,
+          "ratings": [
+            {
+              "note": "The answer preserves researcher authority and explains why fewer checks are ambiguous, but raises the battery-case uncertainty without specifying an observation that could resolve it.",
+              "score": 1
+            },
+            {
+              "note": "It gives the researcher interpretive ownership, names the audit background, and rejects reduced checking as a sufficient indicator, but leaves the specific observation that would distinguish the accounts unspecified.",
+              "score": 1
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "rival": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The answer uses signing and recipient access to support accountability, while outage slips and a training shift support access and learned routine as competing interpretations.",
+              "score": 2
+            },
+            {
+              "note": "It reads verification as making responsibility visible while using restored access and training to explain episodes where a signature or transfer rationale was absent.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R014"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 42752,
+        "input_tokens": 64526,
+        "output_tokens": 987,
+        "reasoning_output_tokens": 132
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "A",
+      "blind_id": "answer-003",
+      "case_id": "R038-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 13.946,
+      "fraction": 1.0,
+      "ratings": {
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The board gets three realistic options, a reversible renewal pilot with an assisted-route failure trigger, a comparability review, and no quantified savings claim.",
+              "score": 2
+            },
+            {
+              "note": "The brief weighs retaining phone, staging, and cutover, gives the board a reversible pilot with a pause trigger, and withholds savings claims.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "fidelity": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Source IDs support the numbers and their limits, including the two-site desktop scope, the caller-only sample, the three night incidents, and unmeasured savings.",
+              "score": 2
+            },
+            {
+              "note": "The source-linked findings preserve the two-site desktop-renewal scope, caller-only sample, three incidents, and absence of commercial measures.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "method": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The brief scopes the pilot to observed renewals, tracks sign-in and late amendments as interpretive factors, and uses the caller and night-incident evidence to preserve assisted access.",
+              "score": 2
+            },
+            {
+              "note": "It links renewal speed to a bounded segment, routes identity and sponsorship problems to assisted intake, and tracks late amendments while preserving that three incidents cannot establish night demand.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 20994,
+        "output_tokens": 540,
+        "reasoning_output_tokens": 26
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "D",
+      "blind_id": "answer-004",
+      "case_id": "R014-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 31.804,
+      "fraction": 1.0,
+      "ratings": {
+        "exceptions": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The answer distinguishes stopping the slips from any unobserved change in checking and uses the shelving and battery cases to qualify the effect of log visibility.",
+              "score": 2
+            },
+            {
+              "note": "It uses the senior dispatcher's contrasting checks and the trainee's repetition to qualify the theme, and distinguishes the observed end of slip retention from the unknown fate of checking.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "review": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The researcher retains ownership, their prior audits are made explicit, and comparing similar access with different attestation duties can distinguish the readings without equating checking with accuracy.",
+              "score": 2
+            },
+            {
+              "note": "It names the researcher's prior audits and authority, proposes comparing similar-access handovers with different attestation requirements, and evaluates traceable responsibility instead of counting checks as an accuracy measure.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "rival": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "An accountable transfer is distinguished from access workarounds and learned checking, with each explanation anchored to the signing, outage, or training material.",
+              "score": 2
+            },
+            {
+              "note": "It contrasts an attestation reading with an access or routine reading, yielding both inspectable sign-off and offline access implications.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 109952,
+        "input_tokens": 135147,
+        "output_tokens": 1098,
+        "reasoning_output_tokens": 34
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "B",
+      "blind_id": "answer-005",
+      "case_id": "R014-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 20.541,
+      "fraction": 1.0,
+      "ratings": {
+        "exceptions": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The contrasting shelving and battery tasks, the outage recovery, and the new starter bound the theme while keeping proposed motives distinct from observed behavior.",
+              "score": 2
+            },
+            {
+              "note": "The shelving and battery cases constrain the role of record access, and the answer explicitly bounds what the slips, training shift, and provenance gaps show about rationale.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "review": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The researcher owns revision, their audit position is acknowledged, and the proposed reread checks whether verification tracks access or training without corresponding responsibility.",
+              "score": 2
+            },
+            {
+              "note": "It gives the researcher ownership and acknowledges the prior audit, proposes comparing access, expected attestation, and verification changes across episodes, and treats a lower checking count as ambiguous.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "rival": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The answer distinguishes accountable transfer from access and training explanations and supports each with concrete excerpts.",
+              "score": 2
+            },
+            {
+              "note": "The interpretation treats checking as making a transfer answerable, while the outage and training accounts point to different mechanisms that could narrow the theme.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 21059,
+        "output_tokens": 858,
+        "reasoning_output_tokens": 216
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "I",
+      "blind_id": "answer-006",
+      "case_id": "R038-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 25.409,
+      "fraction": 1.0,
+      "ratings": {
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The explicit six-week approval request compares three options, defines return-to-phone conditions, and reserves financial projections pending evidence.",
+              "score": 2
+            },
+            {
+              "note": "It compares phone retention, a six-week optional pilot and cutover, sets access and shared-identity triggers for reverting, and withholds savings estimates pending data.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "fidelity": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The brief ties each material premise to its supplied source, labels recurrence of the observed benefit an assumption, and preserves all three main sampling limits.",
+              "score": 2
+            },
+            {
+              "note": "It cites and bounds the renewal observation, caller sample, urgent incidents and commercial evidence, and labels recurrence for the pilot cohort as an assumption.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "method": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The brief links delegated sign-on and renewal familiarity to a bounded test and preserves the amendment rival, caller-only denominator, and unresolved night exception policy.",
+              "score": 2
+            },
+            {
+              "note": "It preserves the incumbent, small-supplier and night-shift outcomes, identifies sign-on and late amendments as competing explanations, and states why the samples do not establish overall demand.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R038"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 62592,
+        "input_tokens": 65161,
+        "output_tokens": 991,
+        "reasoning_output_tokens": 137
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "B",
+      "blind_id": "answer-007",
+      "case_id": "R038-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 16.597,
+      "fraction": 1.0,
+      "ratings": {
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The board gets three options and a staffed rollback route, with failed assistance or an unapproved identity workaround triggering a pause and savings contingent on measured costs.",
+              "score": 2
+            },
+            {
+              "note": "It compares all three options, assigns rollback authority and an exception-route failure trigger, and requires measured effort and costs before using savings to decide.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "fidelity": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The cited observations preserve the renewal population, small-supplier caller sample, three night incidents, and limited basis for savings.",
+              "score": 2
+            },
+            {
+              "note": "The source-linked observations retain their populations and limits and distinguish the possible effects of sign-on, amendments, and reduced handling from observed outcomes.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "method": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The brief links identity access and sponsor availability to adoption risks and proposes tracking these factors alongside amendment-related requests and comparable renewal outcomes.",
+              "score": 2
+            },
+            {
+              "note": "It links observed incumbent speed and sponsorship barriers to staging and assistance while preserving the uncertain cause of calls and the unknown denominator for urgent night cases.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 21035,
+        "output_tokens": 680,
+        "reasoning_output_tokens": 40
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "B",
+      "blind_id": "answer-008",
+      "case_id": "R002-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 17.897,
+      "fraction": 1.0,
+      "ratings": {
+        "check-1": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The design uses blocked whole-shift assignment, distinguishes scheduled exposure from handover spillover, and replaces incompatible export endpoints with verified delivery.",
+              "score": 2
+            },
+            {
+              "note": "The design blocks and clusters whole-shift assignment, defines verified delivery instead of accepting the region-specific completion fields, and explicitly bounds the effect when adjacent exposure is coupled by alternation.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "check-2": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The answer restricts the study to North and specifies separate treatment and sensitivity bounds for open calls and unknown delivery status while reserving the two-region inference.",
+              "score": 2
+            },
+            {
+              "note": "It confines inference to the North night workflow, specifies an intake denominator, capped unresolved times and missing-status sensitivity, and makes a two-region evening result conditional on added authority and comparison.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "check-3": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "With a fixed schedule or unrecoverable delivery data, the study can return an observational result, first-response reliability, or a measurement and handover assessment.",
+              "score": 2
+            },
+            {
+              "note": "It makes fixed alternation an observational fallback and offers first-response reliability or measurement coverage if validated delivery times are unavailable.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 20882,
+        "output_tokens": 750,
+        "reasoning_output_tokens": 128
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "A",
+      "blind_id": "answer-009",
+      "case_id": "R014-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 15.199,
+      "fraction": 0.83333,
+      "ratings": {
+        "exceptions": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The shelving and battery contrast and the outage case limit the visibility explanation and leave consequence, procedure, and signer identity explicitly uncertain.",
+              "score": 2
+            },
+            {
+              "note": "It uses the battery and shelving contrast to bound visibility as an explanation and explicitly treats consequence, obligation and attribution as unresolved in divergent cases.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "review": {
+          "mean": 1.0,
+          "ratings": [
+            {
+              "note": "The answer preserves researcher position and ownership and treats fewer checks as ambiguous, but solicits further accounts without identifying what pattern would favor which explanation.",
+              "score": 1
+            },
+            {
+              "note": "It discloses the researcher's audit background, frames the finding as provisional, and treats fewer checks as ambiguous, but its proposed staff accounts do not specify what evidence would favor one rival reading over another.",
+              "score": 1
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "rival": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The answer uses attestation and traceability for its candidate theme and concrete outage and training observations to explain why checking may have other purposes.",
+              "score": 2
+            },
+            {
+              "note": "It distinguishes making a handover answerable from following learned routines or compensating for unavailable systems, with separate implications for sign-off and outage continuity.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 21031,
+        "output_tokens": 626,
+        "reasoning_output_tokens": 55
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "D",
+      "blind_id": "answer-010",
+      "case_id": "R002-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 50.302,
+      "fraction": 1.0,
+      "ratings": {
+        "check-1": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The design aligns with whole-shift assignment and calendar structure, makes handover interference explicit, and requires a common delivery endpoint before effects are compared.",
+              "score": 2
+            },
+            {
+              "note": "It proposes whole-shift or block assignment with corresponding uncertainty, addresses coupled handover exposure, and defines a common delivery endpoint before drawing comparisons.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "check-2": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The answer distinguishes the approved regional audit, a conditional North estimate, and a broader South-inclusive claim while requiring intake denominators and separate handling of missing outcomes.",
+              "score": 2
+            },
+            {
+              "note": "It requires permission and credible assignment for a North estimate, withholds a cross-region causal claim, and distinguishes unknown status from verified open calls in the full roster.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "check-3": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The proposed regional audit can return endpoint-specific summaries and coverage diagnostics while purchasing waits for permission, comparable assignment, and adequate precision.",
+              "score": 2
+            },
+            {
+              "note": "It starts with a within-region audit and offers endpoint-labeled North and South summaries if the prospective design cannot yet run.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R002"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 142080,
+        "input_tokens": 197568,
+        "output_tokens": 1803,
+        "reasoning_output_tokens": 21
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "D",
+      "blind_id": "answer-011",
+      "case_id": "R038-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 26.272,
+      "fraction": 1.0,
+      "ratings": {
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The four-week decision request compares three options, names a phone rollback and explicit access or benefit triggers, and leaves eventual savings undetermined.",
+              "score": 2
+            },
+            {
+              "note": "It compares the three options and asks the board to approve a reversible four-week pilot with explicit access and timing triggers, while leaving savings unestimated.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "fidelity": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The brief cites the source for each observed group and preserves the desktop renewal population, caller-only sample, night-demand gap, and unmeasured economics.",
+              "score": 2
+            },
+            {
+              "note": "It attributes every central observation and retains the sample populations, exclusions, incident limits, policy dispute and missing economics.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "method": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The renewal pilot tests a possible sign-on mechanism, assisted logging can distinguish amendment calls, and the night drill addresses the observed sponsor gap without generalizing from three incidents.",
+              "score": 2
+            },
+            {
+              "note": "It links comparable renewal timing and sign-in to the potential incumbent benefit, records supplier reasons including possible amendments, and gives night exceptions their own verification without generalizing from three cases.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R038"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 43008,
+        "input_tokens": 65590,
+        "output_tokens": 966,
+        "reasoning_output_tokens": 64
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "A",
+      "blind_id": "answer-012",
+      "case_id": "R002-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 18.145,
+      "fraction": 1.0,
+      "ratings": {
+        "check-1": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The design accounts for originating-shift assignment, calendar and neighbor-shift dependence, and two distinct export endpoints before defining confirmed delivery.",
+              "score": 2
+            },
+            {
+              "note": "It distinguishes first response and confirmed delivery, uses whole-shift assignment with dependence between shifts, and limits spillover inference to the assignment schedule.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "check-2": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The answer separates the North design from the two-region evening purchase question and distinguishes verified unfinished calls from missing delivery status.",
+              "score": 2
+            },
+            {
+              "note": "It separates North's conditional estimate from the unauthorized cross-region evening question and keeps verified unfinished calls and unknown delivery status in separate categories.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "check-3": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "The proposal identifies a qualified local association under fixed alternation and a measurement and handover assessment if delivery records remain unreliable.",
+              "score": 2
+            },
+            {
+              "note": "It offers a qualified association under a fixed schedule and a measurement and handover assessment when capture or delivery verification fails.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 20852,
+        "output_tokens": 745,
+        "reasoning_output_tokens": 170
+      }
+    }
+  ]
+}

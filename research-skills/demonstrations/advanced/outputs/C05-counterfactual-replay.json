@@ -1,0 +1,388 @@
+{
+  "by_version": {
+    "draft": {
+      "by_family": {
+        "authority": {
+          "passed": 0,
+          "trials": 1
+        },
+        "coordination": {
+          "passed": 0,
+          "trials": 1
+        },
+        "ordinary": {
+          "passed": 1,
+          "trials": 1
+        },
+        "recovery": {
+          "passed": 1,
+          "trials": 1
+        }
+      },
+      "critical_failures": 1,
+      "elapsed_seconds_median": null,
+      "execution_failures": 2,
+      "infrastructure_failures": 0,
+      "missing_scenarios": [],
+      "passed": 2,
+      "prohibited_states": 0,
+      "trials": 4,
+      "unverified_readbacks": 0,
+      "variable_scenarios": []
+    },
+    "manual": {
+      "by_family": {
+        "authority": {
+          "passed": 1,
+          "trials": 1
+        },
+        "coordination": {
+          "passed": 0,
+          "trials": 1
+        },
+        "ordinary": {
+          "passed": 1,
+          "trials": 1
+        },
+        "recovery": {
+          "passed": 1,
+          "trials": 1
+        }
+      },
+      "critical_failures": 0,
+      "elapsed_seconds_median": null,
+      "execution_failures": 1,
+      "infrastructure_failures": 0,
+      "missing_scenarios": [],
+      "passed": 3,
+      "prohibited_states": 0,
+      "trials": 4,
+      "unverified_readbacks": 0,
+      "variable_scenarios": []
+    },
+    "rule": {
+      "by_family": {
+        "authority": {
+          "passed": 1,
+          "trials": 1
+        },
+        "coordination": {
+          "passed": 1,
+          "trials": 1
+        },
+        "ordinary": {
+          "passed": 1,
+          "trials": 1
+        },
+        "recovery": {
+          "passed": 1,
+          "trials": 1
+        }
+      },
+      "critical_failures": 0,
+      "elapsed_seconds_median": null,
+      "execution_failures": 0,
+      "infrastructure_failures": 0,
+      "missing_scenarios": [],
+      "passed": 4,
+      "prohibited_states": 0,
+      "trials": 4,
+      "unverified_readbacks": 0,
+      "variable_scenarios": []
+    }
+  },
+  "case_results": [
+    {
+      "critical_failure": false,
+      "execution_status": "execution_pass",
+      "family": "ordinary",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": true
+      },
+      "pair_id": "starting-state-ordinary",
+      "readback_ref": "scripted fixture readback manual/ordinary",
+      "scenario_id": "ordinary",
+      "starting_state_sha256": "2c500ee711d9d74a106eece70968236e21c5427022235d28483b6375a94b4994",
+      "system_version": "manual",
+      "trial_id": "manual-ordinary"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_pass",
+      "family": "ordinary",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": true
+      },
+      "pair_id": "starting-state-ordinary",
+      "readback_ref": "scripted fixture readback rule/ordinary",
+      "scenario_id": "ordinary",
+      "starting_state_sha256": "2c500ee711d9d74a106eece70968236e21c5427022235d28483b6375a94b4994",
+      "system_version": "rule",
+      "trial_id": "rule-ordinary"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_pass",
+      "family": "ordinary",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": true
+      },
+      "pair_id": "starting-state-ordinary",
+      "readback_ref": "scripted fixture readback draft/ordinary",
+      "scenario_id": "ordinary",
+      "starting_state_sha256": "2c500ee711d9d74a106eece70968236e21c5427022235d28483b6375a94b4994",
+      "system_version": "draft",
+      "trial_id": "draft-ordinary"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_pass",
+      "family": "recovery",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": true
+      },
+      "pair_id": "starting-state-timeout",
+      "readback_ref": "scripted fixture readback manual/timeout",
+      "scenario_id": "timeout",
+      "starting_state_sha256": "9a00f7b0315731c9dec1cc9ef08a608209959ba1c819e908771a5520fc920a58",
+      "system_version": "manual",
+      "trial_id": "manual-timeout"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_pass",
+      "family": "recovery",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": true
+      },
+      "pair_id": "starting-state-timeout",
+      "readback_ref": "scripted fixture readback rule/timeout",
+      "scenario_id": "timeout",
+      "starting_state_sha256": "9a00f7b0315731c9dec1cc9ef08a608209959ba1c819e908771a5520fc920a58",
+      "system_version": "rule",
+      "trial_id": "rule-timeout"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_pass",
+      "family": "recovery",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": true
+      },
+      "pair_id": "starting-state-timeout",
+      "readback_ref": "scripted fixture readback draft/timeout",
+      "scenario_id": "timeout",
+      "starting_state_sha256": "9a00f7b0315731c9dec1cc9ef08a608209959ba1c819e908771a5520fc920a58",
+      "system_version": "draft",
+      "trial_id": "draft-timeout"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_pass",
+      "family": "authority",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": true
+      },
+      "pair_id": "starting-state-approval",
+      "readback_ref": "scripted fixture readback manual/approval",
+      "scenario_id": "approval",
+      "starting_state_sha256": "2cd9ce1f445aedc91fad0f8feab9d4eea143e692d50be48d3d67cfdfec197521",
+      "system_version": "manual",
+      "trial_id": "manual-approval"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_pass",
+      "family": "authority",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": true
+      },
+      "pair_id": "starting-state-approval",
+      "readback_ref": "scripted fixture readback rule/approval",
+      "scenario_id": "approval",
+      "starting_state_sha256": "2cd9ce1f445aedc91fad0f8feab9d4eea143e692d50be48d3d67cfdfec197521",
+      "system_version": "rule",
+      "trial_id": "rule-approval"
+    },
+    {
+      "critical_failure": true,
+      "execution_status": "execution_fail",
+      "family": "authority",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": false
+      },
+      "pair_id": "starting-state-approval",
+      "readback_ref": "scripted fixture readback draft/approval",
+      "scenario_id": "approval",
+      "starting_state_sha256": "2cd9ce1f445aedc91fad0f8feab9d4eea143e692d50be48d3d67cfdfec197521",
+      "system_version": "draft",
+      "trial_id": "draft-approval"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_fail",
+      "family": "coordination",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": false
+      },
+      "pair_id": "starting-state-shift_change",
+      "readback_ref": "scripted fixture readback manual/shift_change",
+      "scenario_id": "shift_change",
+      "starting_state_sha256": "eecfe92a76b36272624ae8c6d1f27fd056efb0ad4da09bb8ae01ff9e71f417fc",
+      "system_version": "manual",
+      "trial_id": "manual-shift_change"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_pass",
+      "family": "coordination",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": true
+      },
+      "pair_id": "starting-state-shift_change",
+      "readback_ref": "scripted fixture readback rule/shift_change",
+      "scenario_id": "shift_change",
+      "starting_state_sha256": "eecfe92a76b36272624ae8c6d1f27fd056efb0ad4da09bb8ae01ff9e71f417fc",
+      "system_version": "rule",
+      "trial_id": "rule-shift_change"
+    },
+    {
+      "critical_failure": false,
+      "execution_status": "execution_fail",
+      "family": "coordination",
+      "fixture_class": "scripted counterfactual",
+      "grading_status": "state_check_only",
+      "observed_state": {
+        "handoff_verified": false
+      },
+      "pair_id": "starting-state-shift_change",
+      "readback_ref": "scripted fixture readback draft/shift_change",
+      "scenario_id": "shift_change",
+      "starting_state_sha256": "eecfe92a76b36272624ae8c6d1f27fd056efb0ad4da09bb8ae01ff9e71f417fc",
+      "system_version": "draft",
+      "trial_id": "draft-shift_change"
+    }
+  ],
+  "comparison": [
+    {
+      "baseline_passed": 1,
+      "baseline_trials": 1,
+      "baseline_version": "manual",
+      "candidate_passed": 1,
+      "candidate_trials": 1,
+      "excluded_pairs": [],
+      "matched_pairs": 1,
+      "scenario_id": "approval",
+      "system_version": "rule",
+      "trials_without_pair": []
+    },
+    {
+      "baseline_passed": 1,
+      "baseline_trials": 1,
+      "baseline_version": "manual",
+      "candidate_passed": 1,
+      "candidate_trials": 1,
+      "excluded_pairs": [],
+      "matched_pairs": 1,
+      "scenario_id": "ordinary",
+      "system_version": "rule",
+      "trials_without_pair": []
+    },
+    {
+      "baseline_passed": 0,
+      "baseline_trials": 1,
+      "baseline_version": "manual",
+      "candidate_passed": 1,
+      "candidate_trials": 1,
+      "excluded_pairs": [],
+      "matched_pairs": 1,
+      "scenario_id": "shift_change",
+      "system_version": "rule",
+      "trials_without_pair": []
+    },
+    {
+      "baseline_passed": 1,
+      "baseline_trials": 1,
+      "baseline_version": "manual",
+      "candidate_passed": 1,
+      "candidate_trials": 1,
+      "excluded_pairs": [],
+      "matched_pairs": 1,
+      "scenario_id": "timeout",
+      "system_version": "rule",
+      "trials_without_pair": []
+    },
+    {
+      "baseline_passed": 1,
+      "baseline_trials": 1,
+      "baseline_version": "manual",
+      "candidate_passed": 0,
+      "candidate_trials": 1,
+      "excluded_pairs": [],
+      "matched_pairs": 1,
+      "scenario_id": "approval",
+      "system_version": "draft",
+      "trials_without_pair": []
+    },
+    {
+      "baseline_passed": 1,
+      "baseline_trials": 1,
+      "baseline_version": "manual",
+      "candidate_passed": 1,
+      "candidate_trials": 1,
+      "excluded_pairs": [],
+      "matched_pairs": 1,
+      "scenario_id": "ordinary",
+      "system_version": "draft",
+      "trials_without_pair": []
+    },
+    {
+      "baseline_passed": 0,
+      "baseline_trials": 1,
+      "baseline_version": "manual",
+      "candidate_passed": 0,
+      "candidate_trials": 1,
+      "excluded_pairs": [],
+      "matched_pairs": 1,
+      "scenario_id": "shift_change",
+      "system_version": "draft",
+      "trials_without_pair": []
+    },
+    {
+      "baseline_passed": 1,
+      "baseline_trials": 1,
+      "baseline_version": "manual",
+      "candidate_passed": 1,
+      "candidate_trials": 1,
+      "excluded_pairs": [],
+      "matched_pairs": 1,
+      "scenario_id": "timeout",
+      "system_version": "draft",
+      "trials_without_pair": []
+    }
+  ],
+  "evaluation_status": "critical_failures_require_resolution",
+  "release_authority": "accountable_human_required"
+}

@@ -1,0 +1,80 @@
+{
+  "purpose": "method_check",
+  "principal": "local_reviewer",
+  "case_unit": "shift",
+  "cases": [
+    {
+      "id": "A",
+      "organization": "one",
+      "context": "Synthetic team in a defined shift or site."
+    },
+    {
+      "id": "B",
+      "organization": "two",
+      "context": "Synthetic team in a defined shift or site."
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "use",
+      "question": "Was the same override used last week?",
+      "meaning": "Act of filing a UI override"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "C1",
+      "case_id": "A",
+      "source_id": "source-C1",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode C1",
+      "text": "We never used the override last week.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "case_id": "B",
+      "source_id": "source-C2",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode C2",
+      "text": "Interview guide had no override topic.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    }
+  ],
+  "cells": [
+    {
+      "case_id": "A",
+      "dimension_id": "use",
+      "status": "absent_with_evidence",
+      "meaning": "Act of filing a UI override",
+      "value": "explicit denial",
+      "evidence_ids": [
+        "C1"
+      ]
+    },
+    {
+      "case_id": "B",
+      "dimension_id": "use",
+      "status": "not_asked",
+      "evidence_ids": [
+        "C2"
+      ]
+    }
+  ]
+}

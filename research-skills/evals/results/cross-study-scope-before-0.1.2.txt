@@ -1,0 +1,17 @@
+.F...........
+======================================================================
+FAIL: test_dates_and_versions_do_not_override_cross_study_scope (test_synthesis.SynthesisRegression.test_dates_and_versions_do_not_override_cross_study_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_synthesis.py", line 49, in test_dates_and_versions_do_not_override_cross_study_scope
+    self.assertEqual(scoped["relation"], "contextual_divergence")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'change_candidate' != 'contextual_divergence'
+- change_candidate
++ contextual_divergence
+
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.002s
+
+FAILED (failures=1)

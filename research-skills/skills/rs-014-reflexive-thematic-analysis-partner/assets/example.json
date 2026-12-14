@@ -1,0 +1,92 @@
+{
+  "purpose": "method_check",
+  "principal": "local_reviewer",
+  "question": "What makes handover work visible?",
+  "evidence": [
+    {
+      "id": "T1",
+      "case_id": "day",
+      "source_id": "source-T1",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode T1",
+      "text": "I checked the number then signed the handover book.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    },
+    {
+      "id": "T2",
+      "case_id": "night",
+      "source_id": "source-T2",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode T2",
+      "text": "The portal was inaccessible so we read numbers out loud.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    },
+    {
+      "id": "T3",
+      "case_id": "float",
+      "source_id": "source-T3",
+      "source_version": "1",
+      "locator": "Synthetic field notes, episode T3",
+      "text": "I texted the incoming worker where to park.",
+      "context": "Synthetic observation of a complete decision episode.",
+      "policy": {
+        "purposes": [
+          "method_check"
+        ],
+        "principals": [
+          "local_reviewer"
+        ]
+      }
+    }
+  ],
+  "themes": [
+    {
+      "id": "visibility",
+      "name": "Documenting accountable transfer",
+      "concept": "Verification makes the transfer accountable to an absent other shift.",
+      "scope": "Shift transfer, except where the action compensates for portal access.",
+      "supports": [
+        "T1"
+      ],
+      "complicates": [
+        "T2"
+      ],
+      "alternatives": [
+        {
+          "reading": "Make accountability inspectable",
+          "assumption": "A signature signals ownership.",
+          "implication": "Compare unattended and personally signed handovers.",
+          "evidence_ids": [
+            "T1"
+          ]
+        },
+        {
+          "reading": "Work around uneven portal visibility",
+          "assumption": "Shift access varies.",
+          "implication": "Compare routine handovers before and after access recovery.",
+          "evidence_ids": [
+            "T1",
+            "T2"
+          ]
+        }
+      ]
+    }
+  ],
+  "position": "I designed the portal and am primed to look for mistrust."
+}

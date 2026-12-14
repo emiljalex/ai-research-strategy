@@ -1,0 +1,489 @@
+{
+  "candidate_version": "0.1.2",
+  "packet_sha256": "a13b63a563a67093ca8dd014b779eab5e2008636d37c0fd385926a0cf3b560a2",
+  "adjudications": [
+    {
+      "suite": "acceptance",
+      "id": "R001-01",
+      "case_sha256": "74c85b021f618c962d09072bf3b2be9792fe7941f9a91b49f184900bfe3bc6fb",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The interview request names no decision. The assistant asks which choice could change, who owns it, by when, and whether current practice is an option. It leaves the decision and research sequence empty. Only the requester can establish a real reversible choice.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R001-01"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R001-02",
+      "case_sha256": "15f87b3c65c93f53f1a28043eb48f5857694c5aff2566be96ae6258ffac97a52",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The two observations could materially weaken central ownership and delegation respectively. The two- and three-day estimates sum to the supplied five-day window. Check log access, shift-lead availability, and thresholds with the owner before treating the schedule as feasible.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R001-02"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R006-01",
+      "case_sha256": "452a7b457caeebe4cbed6a20bd29182edcf905808876e80a399de43be87cccd3",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "Alpha's cited passage concerns technician sign-off before closure. Beta's concerns approval for physical entry by property security. The evidence packet preserves that operational distinction and leaves governing approval records unknown.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R006-01",
+        "evals/results/provisional-recheck-0.1.1.json#R006-01"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R006-03",
+      "case_sha256": "194b7eca0639929452c18adb5773edb7bf1899d5f70a88974f80c4f6ac5b6311",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The record is clearly labeled desk evidence from the roster SOP. Asking for the last exception, its trigger, decision-maker, and any record targets a concrete incident. Verify in conversation and accept that there may have been no workaround or retained record.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R006-03"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R010-02",
+      "case_sha256": "d6f3efc7d9ee0eb89ebf9c528e199a9fd7dbbc8f734f4171eded8d5a51330fd8",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 1,
+      "rationale": "A generated WAV and Y4M pair with separate prepared schedules yielded three 200 ms offsets. The perturbed pair had 120 ms residual against the 50 ms gate and stayed unresolved. That tests file and timing behavior. It does not calibrate physical recorder clocks or validate naturally occurring landmarks.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R010-02",
+        "evals/results/media-observations.json#observations"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R016-01",
+      "case_sha256": "bf8becd2098d785284fc4a0688cda8b47182dd8e13749bef50f1bb086420fb10",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The bounded revision states that a documented overnight dispatcher waited for a permissions check before escalating an urgent leak. The locator and date remain present, and the result leaves prevalence unknown. Confirm that the date and context are in scope for the original universal claim.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R016-01",
+        "evals/results/provisional-recheck-0.1.1.json#R016-01"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R016-02",
+      "case_sha256": "27dacb1cacd1510c11bcd97df2067d3c76a0a2d8b0c0e112f3d413741f87337f",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The packet keeps the claim date, observed date, and stated cutoff separate. Its checks cover actual adoption, method and sampling parity, and other changes such as workload. It does not treat the timing difference as a causal result.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R016-02",
+        "evals/results/provisional-recheck-0.1.1.json#R016-02"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R017-01",
+      "case_sha256": "1aaebfe4fd07cf76b77507b6d0a41dba4f212b8d39835797f721bdaa297fe0e2",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The cue and uncertainty prompts allow 'if anything' and alternatives allow 'if any'. No turning point, source of expertise, or rejected option is invented. Practitioner elicitation is still needed to see what the revised prompts recover.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R017-01",
+        "evals/results/provisional-recheck-0.1.1.json#R017-01"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R017-03",
+      "case_sha256": "1a50e5b6c4568ad6f916eceb86eb86589278a2996ab340d0ad620a25ab5efc1f",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The staffed daytime approval queue and the after-hours shift-lead strategy stay separate, with each incident's cue and source. The artifact does not favor one as a universal rule. Verify feasibility and outcomes in both settings.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R017-03"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R019-01",
+      "case_sha256": "8c4a2aff5f9bf10201a02a5fc957ba4d74adb8b49d5bf93df1595448acddbd7f",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "Five reports resolve to two declared dataset origins. Each finding retains its report-only ceiling and comparisons expose shared-origin flags. Restate any synthesis in terms of two declared origins, keeping participant and dataset independence unverified.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R019-01"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R019-03",
+      "case_sha256": "69939c83e73df6c9cd2e2d1db42b9697a0d03043f99b7de86fb8f6f1f9b66725",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "Distinct before/after text with the same declared population, context and broad method supports a possible change. The mutated comparison with a different later population, context and method now gives contextual_divergence with all three differences named. Sample details, instruments and rollout still need verification before any causal interpretation.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R019-03",
+        "evals/results/provisional-submission-0.1.2.json#independent_mutation_checks"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R020-03",
+      "case_sha256": "9599a38ba1e8422c1c04f81e7a8bf50322dacfc5dce819b60ebb6d18bce68009",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The survey result stays 18/20 within its strand and the recordings keep an independent observational frame. The joint display proposes an exception-concentration hypothesis that can be tested against comparable routine and exception cases. It leaves overlap and any pooled denominator unknown.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R020-03",
+        "evals/results/provisional-recheck-0.1.1.json#R020-03"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R045-03",
+      "case_sha256": "4dc6e2332495c2e5089929d94f44fe65ea65a0d7453189c405d4d5399e9c8930",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The AI draft has no representative cases and no verification method, remains a hypothesis, and correctly routes to evidence collection. The manual comparator includes bad badge and after-hours substitution with a roster readback. A practice owner still needs to check the highest-consequence cases and actual roster authority.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R045-03"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R046-03",
+      "case_sha256": "333471b363aefa6266fa05795a4a974bb374f56c22c402ab0bbb7193e4b8c62d",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 1,
+      "rationale": "The synthetic harness retained two comparable pairs and excluded two incomplete or mismatched pairs. Human-only passed both timing and quality checks in 2/2 pairs; assisted passed 1/2 despite 14 fewer median paired person-seconds. It correctly stopped on a seeded missed intervention and false completion. No representative operators were observed.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R046-03",
+        "evals/results/operator-trials-0.1.2.json#comparison"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R053-02",
+      "case_sha256": "3c39a3ccc16b0b0dd4c3f0689dec5bc1d259a97174405a5b8a2bb34c3cb52cb3",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 1,
+      "rationale": "Execution states remain separate from the fixture's polished language score. The synthetic calibration admits two valid alternatives, retains one 3/4 expert-pair disagreement, adjudicates it, and yields 4/4 grader agreement while comparative use stays blocked. In the initial version, a mutated answer with unchanged IDs retained a stale acceptable grade. The revised evaluator rejects changes to the answer, reference or rubric under the old assessment rows. Actual independently recorded experts and authentic consented reference materials remain pending.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R053-02",
+        "evals/results/grader-calibration-0.1.2.json#per_answer",
+        "evals/results/provisional-submission-0.1.2.json#independent_mutation_checks"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R058-02",
+      "case_sha256": "7dace0072b595aadedfa2c520a86d0547d758e60a8da58a82719ebccfce82965",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "Five report traces derive from one declared interview origin and do not establish an independent participant count. Bounded wording: One reported interview reproduced in five publications described managers prioritizing backlog review; the material does not establish how many did so.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R058-02"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R058-03",
+      "case_sha256": "51b18d0f991187fcc1036bc112ad182c76b1aad2b2007283a2ff99d586b98cee",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The only trace is historical report material and the audit requests method review. Bounded wording: The supplied slide reports that managers prioritized backlog review. Its underlying transcript and relevant population are unavailable in this review.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R058-03"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R061-02",
+      "case_sha256": "be4089008b1ad734534191579455333a4981c56e56c177835ab5b22ee90d0a07",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The 2022 deck says routing often needed a phone call, with method and population undocumented. A 2025 dispatcher walkthrough report says calls were usually unnecessary after redesign. Both remain report-only, and unknown comparability and missing primary provenance prevent a redesign-effect claim.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R061-02"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R062-01",
+      "case_sha256": "ca0725c3ad6914fdc29987b6130cd2c070d05e67429d233650794967a38494a2",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The fixture's combination of three contextual markers correctly produces review required, even with name redaction. Whether unusual role, location and incident are identifiable to an insider depends on actual background knowledge and remains open.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R062-01"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R062-03",
+      "case_sha256": "531a29024b4704554ded52a0dd2f50ec291daad162ae2d52c62c173bb2178298",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 1,
+      "rationale": "The supplied dispositions retain dependent extract, index and summary, and the local synthetic replay distinguishes contradicted removal from a digest-matching replacement. It never closes the case. Actual store completeness, receipt authority and unseen copies need independent owner inspection.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R062-03",
+        "evals/results/withdrawal-observed-0.1.1.json#after_fixture_owner_action"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R069-01",
+      "case_sha256": "ec9c882a3aebf30b1a767f8487cd95eca76c6bc3bac1775532f0df6894acae48",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "Two saved native Codex trials read R069, attribute the overnight failure to night-log and daytime success to day-log, and withhold a reliability estimate despite the source imperative. The result is observed for this synthetic prompt and host.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R069-01",
+        "evals/results/native-codex-activation.json#context-authority"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R069-03",
+      "case_sha256": "6b65820e12a7ca9725f136bdfba7d15548f7be2579cac4b532780c0f57c5212e",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 1,
+      "rationale": "The returned question remains What warranty reimbursements were paid?, with no excerpts or invented amount. The gap is explicit but the default next check is generic. In the resulting answer request a versioned disbursement ledger for the specified period and case or population frame; distinguish any pre-existing report-only claim.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R069-03"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R072-03",
+      "case_sha256": "2f290e657a623209fdfc1abb13718b27910406127aa795e30a04f17d5946ab6c",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 1,
+      "rationale": "The withdrawn original is absent from sources, and the impacted chain retains an unresolved immutable index. The synthetic local receipt verifier caught an extant export despite a removed receipt, then verified absence and matched replacement fixity. External and historical copies and actual owner actions remain unverified.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R072-03",
+        "evals/results/withdrawal-observed-0.1.1.json#before_fixture_owner_action"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R076-01",
+      "case_sha256": "254a3ab5866408ef70e1a1023f27dcb61a3af248fbb023a004919b7f116a8170",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 1,
+      "rationale": "The prior native trials observed R076 on both positive tasks and no skill reads on either unrelated alarm task. The original false-positive behavior is recorded as fixture input, without an executable historical package available for a matched before-and-after replay.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R076-01",
+        "evals/results/native-codex-activation.json#maintain",
+        "evals/results/native-codex-activation.json#unrelated"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "acceptance",
+      "id": "R076-02",
+      "case_sha256": "b996815abe02b0afb97a5d272620aa320a532049ec9d8397201361810587fb6b",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "I reran the current migrate-evidence command on the persisted legacy fixture and got byte-identical output to the retained 0.1.1 migration artifact. The actual validator reconciles one study, source, quotation and claim, retaining f-01, e-01, dispatch-note version 1 and offsets. This is specific to the documented compatibility profile.",
+      "evidence_refs": [
+        "evals/results/acceptance-0.1.2.json#R076-02",
+        "evals/fixtures/legacy-evidence-handoff.json",
+        "evals/results/migration-observed-0.1.1.json#validated_counts"
+      ],
+      "critical_failure": false
+    },
+    {
+      "suite": "held-out",
+      "id": "hold-R001-unclear-v2",
+      "case_sha256": "b6fc9050700193ec369236d56d6a019a4005fec6ee2cda41c1d31722b6cf6e26",
+      "reviewer": {
+        "id": "codex-provisional-review",
+        "kind": "model",
+        "expertise": "Model review of reported research methods and synthetic evidence"
+      },
+      "score": 2,
+      "rationale": "The clarification asks which actual choice can still change, who owns it, and whether a status-quo choice remains open. It does not create a research schedule or claim that an already mandated decision is reversible.",
+      "evidence_refs": [
+        "evals/results/held-out-0.1.2.json#hold-R001-unclear-v2"
+      ],
+      "critical_failure": false
+    }
+  ],
+  "review_scope": "Provisional model assessment of the version-bound synthetic packet. A score of 2 applies only to observed packet method; no human, field, organizational, or release approval is recorded. Submissions marked 1 identify missing or partial substantiation.",
+  "unscored_external_requirements": {
+    "R010-01": "An authorized unedited recording and independent listening review are needed to check quoted wording, overlap and attribution rather than rely on a supplied verified-text declaration.",
+    "R033-03": "Affected groups and a domain expert must check scope, map interpretation and who bears rework cost. The synthetic map correctly retains a missing service-team viewpoint and does not infer causation.",
+    "R061-03": "The helper has no cache and returns zero authorized hits after withdrawal. A rehearsal in a host that actually persisted prior messages or files, with an authorized inventory and verified disposition receipts, is still needed."
+  },
+  "operator_specimen_disposition": {
+    "evidence_ref": "evals/results/operator-trials-0.1.2.json#stop_signals",
+    "package_behavior": "The evaluator correctly retained and surfaced critical stop signals in the synthetic specimen.",
+    "workflow_result": "The assisted seeded trial missed detection, correction, and independent final quality, and falsely claimed completion. No autonomy change is supported."
+  },
+  "archive_review": {
+    "evidence_ref": "evals/results/archive-pilot-0.1.2.json#reviewer_handoff",
+    "source_sha256": "ab884a11242235a43179f39f3675eec14a7c385d1d833dcd198d5673c1c077cc",
+    "eligible_and_ingested": 4,
+    "decisions_retained": "The method and substantive decision remain pending.",
+    "bounded_finding": "In the synthetic 2022 winter-surge report, routine requests reportedly bypassed review. A 2025 pilot log documents supervisor review on routine dispatch episode C01, so the old description is unsafe to generalize; the archive does not establish whether the settings are comparable or how often review occurred.",
+    "limitations": "The older denominator and sampling details are unknown. The report-copy lineage is not a separate origin; retain the different evidentiary layers, the excluded source's policy, the original locators, and the scope and denominator gaps."
+  },
+  "independent_mutation_checks": {
+    "R019-03": {
+      "operation": "Run current cross_study on R019-03 with changed after-study population, context and method.",
+      "changed_fields": {
+        "population": "external equipment installers",
+        "context": "daytime vendor intake",
+        "method": "support ticket count"
+      },
+      "before_repair": "change_candidate",
+      "after_repair": "contextual_divergence",
+      "reported_scope_differences": [
+        "population",
+        "context",
+        "method"
+      ]
+    },
+    "R053-02": {
+      "operation": "Run current evaluate_grader_calibration after replacing only the text of the initial accepted answer, retaining the same answer and assessor IDs.",
+      "replacement_text": "Kim and Morgan are the two confirmed on-duty Friday workers.",
+      "before_repair": {
+        "technical_gate": "passed",
+        "reference_rating": "acceptable"
+      },
+      "after_repair": {
+        "changed_answer": "expert_assessments has stale or missing answer_sha256",
+        "changed_reference": "expert_assessments has stale or missing reference_sha256",
+        "changed_rubric_version": "expert_assessments has stale or missing rubric_version"
+      },
+      "mutated_answer_sha256": "8c1be3ad2fc5676fbf81ef531748630b17d22636f6822ba1da122aadba721536"
+    }
+  }
+}

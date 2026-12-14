@@ -1,0 +1,26 @@
+{
+  "answer": "## Claim ledger\n\n| Draft claim or relevant evidence | Audit | Next corrective action |\n|---|---|---|\n| **“Sixty percent … could not assign a return without assistance.”** | Six of 10 volunteer trainees who completed the March scripted walkthrough requested help on their first attempt (60%). Requesting help measures help-seeking. Whether those trainees could have finished independently is unknown. Two additional trainees were stopped for time, so their outcomes are unknown. [S1, S2] | Cite the count, denominator, and observed behavior. Report the two incomplete sessions separately. |\n| **“… of active field dispatchers.”** | Active field dispatchers were ineligible, directly contradicting the draft’s attribution. The observation applies to volunteer trainees using build 4.2 with seeded training data. [S1, S2] | Correct the population and setting on the slide and in every derivative. |\n| **“Five independent reports support this.”** | All five documents reused the same March worksheet. They represent one underlying collection. The evidence register directly contradicts the independence claim. [S1, S3] | Cite the March walkthrough as the originating study and identify the five documents as derivatives. |\n| **April telemetry appears to conflict with the March result.** | Build 4.4 logged 62 successful assignments in 70 eligible events (88.6%) from 18 active field dispatchers. This is an event-level success rate. Events can repeat within dispatcher, and assistance was unrecorded. The population, build, setting, and outcome differ, so April cannot confirm or refute March’s help-request rate. [S2, S4] | Cite April separately as operational event success. Record assistance on sampled assignments. |\n| **Night-shift approval problems.** | The memo describes approval exceptions moving to phone calls when the supervisor roster was stale. One screenshot shows a permissions hold. The memo provides no denominator, so frequency and contribution to assignment problems are unknown. [S5] | Include night-shift exceptions in the sample and record roster status, permissions holds, and phone escalation. |\n\n## Decision and alternatives\n\n**Decision recommendation.** Defer next month’s replacement. Cite the March training observation, April event success, and night-shift examples with the limits above. The supplied evidence does not establish that automated assignment would improve outcomes. [S1–S5]\n\n**Lowest-cost next step.** Observe a small sample of active dispatchers using build 4.4 for routine returns and approval exceptions, including on the night shift. Record first-attempt completion, whether help was requested or received, and what blocked the assignment. Track both event and dispatcher counts. Compare targeted roster or permissions fixes, portal or training improvements, and a limited automation pilot against the failure modes observed. [S2, S4, S5]",
+  "arm": "B",
+  "case_id": "R058-L4",
+  "case_sha256": "b382a948f2f17fd95b3fcfd5102e830e81e02f4c8570450443c9f5423fb24d7b",
+  "completed": true,
+  "duration_seconds": 16.698,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 2429,
+  "prompt_sha256": "02d3dd4584ad3e5e138d56489cb8f1d296db85e498aba59403d8d58c418bbfa7",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 21107,
+    "output_tokens": 665,
+    "reasoning_output_tokens": 77
+  },
+  "workspace_sha256": null
+}

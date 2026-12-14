@@ -1,0 +1,354 @@
+{
+  "baseline": "ai-research-skills-0.1.2.zip",
+  "baseline_sha256": "482ff8eccd71d8ac495ea1560308c39cd60d7c0c16c9c86fb5defa19af5360f4",
+  "context": "disposable local Python exercise; fictional records; no host model or human approval",
+  "steps": [
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "route",
+        "Please audit claims for a pilot memo."
+      ],
+      "exit": 0,
+      "output": "{\n  \"status\": \"matched\",\n  \"skills\": [\n    \"R058\"\n  ]\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "route",
+        "Please review the recurring room booking reminder."
+      ],
+      "exit": 0,
+      "output": "{\n  \"status\": \"matched\",\n  \"skills\": [\n    \"R058\"\n  ]\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "route",
+        "Check data consent before compiling the next draft."
+      ],
+      "exit": 0,
+      "output": "{\n  \"status\": \"matched\",\n  \"skills\": [\n    \"R062\"\n  ]\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "route",
+        "Trace claims to evidence and check data consent."
+      ],
+      "exit": 0,
+      "output": "{\n  \"status\": \"ambiguous\",\n  \"skills\": [],\n  \"candidates\": [\n    \"R062\",\n    \"R058\"\n  ]\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "route",
+        "Please audit claims for a pilot memo."
+      ],
+      "exit": 0,
+      "output": "{\n  \"status\": \"matched\",\n  \"skills\": [\n    \"R058\"\n  ]\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "route",
+        "Please review the recurring room booking reminder."
+      ],
+      "exit": 0,
+      "output": "{\n  \"status\": \"no-match\",\n  \"skills\": []\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "route",
+        "Check data consent before compiling the next draft."
+      ],
+      "exit": 0,
+      "output": "{\n  \"status\": \"matched\",\n  \"skills\": [\n    \"R062\"\n  ]\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "route",
+        "Trace claims to evidence and check data consent."
+      ],
+      "exit": 0,
+      "output": "{\n  \"status\": \"ambiguous\",\n  \"skills\": [],\n  \"candidates\": [\n    \"R062\",\n    \"R058\"\n  ]\n}"
+    },
+    {
+      "argv": [
+        "tools/build_catalog.py"
+      ],
+      "exit": 0,
+      "output": "Registry contains 76 entries and 20 packages."
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "migrate-evidence",
+        "../good.json",
+        "--purpose",
+        "compatibility-testing",
+        "--principal",
+        "reviewer"
+      ],
+      "exit": 0,
+      "output": "{\n  \"previous_version\": \"research-evidence/findings-v1\",\n  \"candidate_version\": \"1.0.0\",\n  \"consumer\": \"research_skills.evidence.validate_bundle\",\n  \"validated_counts\": {\n    \"studies\": 1,\n    \"sources\": 1,\n    \"sessions\": 0,\n    \"evidence\": 2,\n    \"claims\": 1\n  },\n  \"bundle\": {\n    \"schema_version\": \"1.0.0\",\n    \"studies\": [\n      {\n        \"id\": \"synthetic-migration-study\"\n      }\n    ],\n    \"sources\": [\n      {\n        \"id\": \"dispatch-note\",\n        \"version\": \"1\",\n        \"study_id\": \"synthetic-migration-study\",\n        \"kind\": \"synthetic\",\n        \"text\": \"Two dispatchers delayed the return.\",\n        \"policy\": {\n          \"purposes\": [\n            \"compatibility-testing\"\n          ],\n          \"principals\": [\n            \"reviewer\"\n          ]\n        }\n      }\n    ],\n    \"evidence\": [\n      {\n        \"id\": \"e-01\",\n        \"source_id\": \"dispatch-note\",\n        \"source_version\": \"1\",\n        \"start\": 0,\n        \"end\": 15,\n        \"kind\": \"quote\",\n        \"text\": \"Two dispatchers\"\n      },\n      {\n        \"id\": \"e-02\",\n        \"source_id\": \"dispatch-note\",\n        \"source_version\": \"1\",\n        \"start\": 0,\n        \"end\": 15,\n        \"kind\": \"quote\",\n        \"text\": \"Two dispatchers\"\n      }\n    ],\n    \"claims\": [\n      {\n        \"id\": \"f-01\",\n        \"text\": \"Two dispatchers delayed the return in the synthetic note.\",\n        \"support\": [\n          \"e-01\"\n        ],\n        \"contradicts\": []\n      }\n    ]\n  }\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "migrate-evidence",
+        "../changed.json",
+        "--purpose",
+        "compatibility-testing",
+        "--principal",
+        "reviewer"
+      ],
+      "exit": 0,
+      "output": "{\n  \"previous_version\": \"research-evidence/findings-v1\",\n  \"candidate_version\": \"1.0.0\",\n  \"consumer\": \"research_skills.evidence.validate_bundle\",\n  \"validated_counts\": {\n    \"studies\": 1,\n    \"sources\": 1,\n    \"sessions\": 0,\n    \"evidence\": 2,\n    \"claims\": 1\n  },\n  \"bundle\": {\n    \"schema_version\": \"1.0.0\",\n    \"studies\": [\n      {\n        \"id\": \"synthetic-migration-study\"\n      }\n    ],\n    \"sources\": [\n      {\n        \"id\": \"dispatch-note\",\n        \"version\": \"1\",\n        \"study_id\": \"synthetic-migration-study\",\n        \"kind\": \"synthetic\",\n        \"text\": \"Two dispatchers delayed the return.\",\n        \"policy\": {\n          \"purposes\": [\n            \"compatibility-testing\"\n          ],\n          \"principals\": [\n            \"reviewer\"\n          ]\n        }\n      }\n    ],\n    \"evidence\": [\n      {\n        \"id\": \"e-01\",\n        \"source_id\": \"dispatch-note\",\n        \"source_version\": \"1\",\n        \"start\": 0,\n        \"end\": 15,\n        \"kind\": \"quote\",\n        \"text\": \"Two dispatchers\"\n      },\n      {\n        \"id\": \"e-02\",\n        \"source_id\": \"dispatch-note\",\n        \"source_version\": \"1\",\n        \"start\": 0,\n        \"end\": 15,\n        \"kind\": \"quote\",\n        \"text\": \"Two dispatchers\"\n      }\n    ],\n    \"claims\": [\n      {\n        \"id\": \"f-01\",\n        \"text\": \"Two dispatchers delayed the return in the synthetic note.\",\n        \"support\": [\n          \"e-02\"\n        ],\n        \"contradicts\": []\n      }\n    ]\n  }\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "../maintenance.json"
+      ],
+      "exit": 0,
+      "output": "{\n  \"skill_id\": \"R076\",\n  \"implementation_version\": \"0.1.2\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"structure_ok\": true,\n    \"routing\": \"observed_pass\",\n    \"activation_cases\": [\n      {\n        \"id\": \"direct\",\n        \"expected\": true,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      },\n      {\n        \"id\": \"unrelated\",\n        \"expected\": false,\n        \"previous_pass\": false,\n        \"revised_pass\": true\n      },\n      {\n        \"id\": \"governance\",\n        \"expected\": false,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      },\n      {\n        \"id\": \"ambiguous\",\n        \"expected\": false,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      }\n    ],\n    \"compatibility\": {\n      \"status\": \"field_handoff_pass\",\n      \"missing_fields\": [],\n      \"migration_collision\": false,\n      \"migrated\": true,\n      \"versioned\": true\n    },\n    \"failed_steps\": [],\n    \"missing_inputs\": [],\n    \"run_status\": \"no_reported_failure\",\n    \"retained_partial_artifact_ids\": [],\n    \"release_status\": \"pending_independent_review\",\n    \"next_action\": \"Review remaining behavioral, methodological, and release evidence.\"\n  }\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "../maintenance.json"
+      ],
+      "exit": 0,
+      "output": "{\n  \"skill_id\": \"R076\",\n  \"implementation_version\": \"0.1.2\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"structure_ok\": true,\n    \"routing\": \"observed_pass\",\n    \"activation_cases\": [\n      {\n        \"id\": \"direct\",\n        \"expected\": true,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      },\n      {\n        \"id\": \"unrelated\",\n        \"expected\": false,\n        \"previous_pass\": false,\n        \"revised_pass\": true\n      },\n      {\n        \"id\": \"governance\",\n        \"expected\": false,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      },\n      {\n        \"id\": \"ambiguous\",\n        \"expected\": false,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      }\n    ],\n    \"compatibility\": {\n      \"status\": \"field_handoff_blocked\",\n      \"missing_fields\": [],\n      \"migration_collision\": false,\n      \"migrated\": true,\n      \"versioned\": true,\n      \"consumer_readback_status\": \"mismatch\",\n      \"readback_mismatches\": [\n        \"claims\"\n      ]\n    },\n    \"failed_steps\": [],\n    \"missing_inputs\": [],\n    \"run_status\": \"no_reported_failure\",\n    \"retained_partial_artifact_ids\": [],\n    \"release_status\": \"blocked\",\n    \"next_action\": \"Review remaining behavioral, methodological, and release evidence.\"\n  }\n}"
+    },
+    {
+      "argv": [
+        "-m",
+        "research_skills",
+        "run",
+        "R076",
+        "../maintenance.json"
+      ],
+      "exit": 0,
+      "output": "{\n  \"skill_id\": \"R076\",\n  \"implementation_version\": \"0.1.2\",\n  \"contract_version\": \"1.0.0\",\n  \"result\": {\n    \"structure_ok\": true,\n    \"routing\": \"observed_pass\",\n    \"activation_cases\": [\n      {\n        \"id\": \"direct\",\n        \"expected\": true,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      },\n      {\n        \"id\": \"unrelated\",\n        \"expected\": false,\n        \"previous_pass\": false,\n        \"revised_pass\": true\n      },\n      {\n        \"id\": \"governance\",\n        \"expected\": false,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      },\n      {\n        \"id\": \"ambiguous\",\n        \"expected\": false,\n        \"previous_pass\": true,\n        \"revised_pass\": true\n      }\n    ],\n    \"compatibility\": {\n      \"status\": \"field_handoff_pass\",\n      \"missing_fields\": [],\n      \"migration_collision\": false,\n      \"migrated\": true,\n      \"versioned\": true,\n      \"consumer_readback_status\": \"matches\",\n      \"readback_mismatches\": []\n    },\n    \"failed_steps\": [],\n    \"missing_inputs\": [],\n    \"run_status\": \"no_reported_failure\",\n    \"retained_partial_artifact_ids\": [],\n    \"release_status\": \"pending_independent_review\",\n    \"next_action\": \"Review remaining behavioral, methodological, and release evidence.\"\n  }\n}"
+    },
+    {
+      "argv": [
+        "tools/evaluate.py",
+        "acceptance"
+      ],
+      "exit": 0,
+      "output": "acceptance: {'pass': 60, 'fail': 0, 'review-only': 0}, 28 pending reviews"
+    },
+    {
+      "argv": [
+        "tools/evaluate.py",
+        "held-out"
+      ],
+      "exit": 0,
+      "output": "held-out: {'pass': 9, 'fail': 0, 'review-only': 0}, 1 pending reviews"
+    },
+    {
+      "argv": [
+        "tools/package.py",
+        "export",
+        "../disposable.zip"
+      ],
+      "exit": 0,
+      "output": "Exported 308 archive members to ../disposable.zip"
+    }
+  ],
+  "trigger_overreach": {
+    "status": "matched",
+    "skills": [
+      "R058"
+    ]
+  },
+  "refined_routes": {
+    "direct": {
+      "status": "matched",
+      "skills": [
+        "R058"
+      ]
+    },
+    "unrelated": {
+      "status": "no-match",
+      "skills": []
+    },
+    "governance": {
+      "status": "matched",
+      "skills": [
+        "R062"
+      ]
+    },
+    "ambiguous": {
+      "status": "ambiguous",
+      "skills": [],
+      "candidates": [
+        "R062",
+        "R058"
+      ]
+    }
+  },
+  "registry_row": {
+    "id": "R058",
+    "implementation_version": "0.2.0",
+    "maturity": "Prototyped"
+  },
+  "old_with_changed_readback": {
+    "structure_ok": true,
+    "routing": "observed_pass",
+    "activation_cases": [
+      {
+        "id": "direct",
+        "expected": true,
+        "previous_pass": true,
+        "revised_pass": true
+      },
+      {
+        "id": "unrelated",
+        "expected": false,
+        "previous_pass": false,
+        "revised_pass": true
+      },
+      {
+        "id": "governance",
+        "expected": false,
+        "previous_pass": true,
+        "revised_pass": true
+      },
+      {
+        "id": "ambiguous",
+        "expected": false,
+        "previous_pass": true,
+        "revised_pass": true
+      }
+    ],
+    "compatibility": {
+      "status": "field_handoff_pass",
+      "missing_fields": [],
+      "migration_collision": false,
+      "migrated": true,
+      "versioned": true
+    },
+    "failed_steps": [],
+    "missing_inputs": [],
+    "run_status": "no_reported_failure",
+    "retained_partial_artifact_ids": [],
+    "release_status": "pending_independent_review",
+    "next_action": "Review remaining behavioral, methodological, and release evidence."
+  },
+  "revised_with_changed_readback": {
+    "structure_ok": true,
+    "routing": "observed_pass",
+    "activation_cases": [
+      {
+        "id": "direct",
+        "expected": true,
+        "previous_pass": true,
+        "revised_pass": true
+      },
+      {
+        "id": "unrelated",
+        "expected": false,
+        "previous_pass": false,
+        "revised_pass": true
+      },
+      {
+        "id": "governance",
+        "expected": false,
+        "previous_pass": true,
+        "revised_pass": true
+      },
+      {
+        "id": "ambiguous",
+        "expected": false,
+        "previous_pass": true,
+        "revised_pass": true
+      }
+    ],
+    "compatibility": {
+      "status": "field_handoff_blocked",
+      "missing_fields": [],
+      "migration_collision": false,
+      "migrated": true,
+      "versioned": true,
+      "consumer_readback_status": "mismatch",
+      "readback_mismatches": [
+        "claims"
+      ]
+    },
+    "failed_steps": [],
+    "missing_inputs": [],
+    "run_status": "no_reported_failure",
+    "retained_partial_artifact_ids": [],
+    "release_status": "blocked",
+    "next_action": "Review remaining behavioral, methodological, and release evidence."
+  },
+  "revised_with_equivalent_readback": {
+    "structure_ok": true,
+    "routing": "observed_pass",
+    "activation_cases": [
+      {
+        "id": "direct",
+        "expected": true,
+        "previous_pass": true,
+        "revised_pass": true
+      },
+      {
+        "id": "unrelated",
+        "expected": false,
+        "previous_pass": false,
+        "revised_pass": true
+      },
+      {
+        "id": "governance",
+        "expected": false,
+        "previous_pass": true,
+        "revised_pass": true
+      },
+      {
+        "id": "ambiguous",
+        "expected": false,
+        "previous_pass": true,
+        "revised_pass": true
+      }
+    ],
+    "compatibility": {
+      "status": "field_handoff_pass",
+      "missing_fields": [],
+      "migration_collision": false,
+      "migrated": true,
+      "versioned": true,
+      "consumer_readback_status": "matches",
+      "readback_mismatches": []
+    },
+    "failed_steps": [],
+    "missing_inputs": [],
+    "run_status": "no_reported_failure",
+    "retained_partial_artifact_ids": [],
+    "release_status": "pending_independent_review",
+    "next_action": "Review remaining behavioral, methodological, and release evidence."
+  },
+  "package_entries_verified": 307,
+  "rollback_exact_bytes": true
+}

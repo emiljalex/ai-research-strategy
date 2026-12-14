@@ -1,0 +1,42 @@
+{
+  "purpose": "research",
+  "principal": "researcher",
+  "sources": [
+    {
+      "id": "original-interview",
+      "version": "1",
+      "kind": "synthetic",
+      "text": "I did not receive the alert.",
+      "study_id": "field-lab-01",
+      "policy": {
+        "purposes": [
+          "research"
+        ],
+        "principals": [
+          "researcher"
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "alleged-quote",
+      "source_id": "original-interview",
+      "source_version": "1",
+      "start": 0,
+      "end": 28,
+      "kind": "quote",
+      "text": "I did receive the alert."
+    }
+  ],
+  "claims": [
+    {
+      "id": "alert-delivery",
+      "text": "The manager received the alert.",
+      "support": [
+        "alleged-quote"
+      ],
+      "contradicts": []
+    }
+  ]
+}

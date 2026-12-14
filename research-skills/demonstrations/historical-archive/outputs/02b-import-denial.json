@@ -1,0 +1,13 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "sources": [],
+    "exceptions": [
+      {
+        "id": "restricted",
+        "version": "1",
+        "reason": "not_authorized"
+      }
+    ]
+  }
+}

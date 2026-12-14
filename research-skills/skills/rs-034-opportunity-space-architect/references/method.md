@@ -1,0 +1,7 @@
+# Opportunity Space Architect method
+
+The opportunity solution tree links a desired outcome to research-discovered opportunities, alternative solutions and tests of risky assumptions. A simple tree can make progress visible. Use explicit dependencies or more than one parent when a strict tree would misrepresent cross-cutting needs. A linked outcome is a hypothesis. [S207, creator's guide](https://www.producttalk.org/opportunity-solution-trees/), [assumption testing](https://www.producttalk.org/discovering-solutions/).
+
+**Decision boundaries.** Support count and population reach are different questions. Overlap should be represented across sources, studies and shared participant or cohort tokens. The helper collapses connected declared overlap and shows candidate distinct sources. Distinct identifiers do not establish independence or generalization. A source labeled `feature_request` can ground a feature suggestion. Observations or research records are needed to substantiate a broader need. Keep a small or inconvenient actor group visible if the consequences matter.
+
+**Validation and maintenance.** For a shortlisted branch, ask whether the source supports the actor, need and scope, which alternate mechanism could explain outcomes, what additional data could change relative priority and who can verify it. Preserve reasons for deferral and what would have to happen before reactivation. Remember that a complete map can still mask a prejudged strategy if the decision owner has made the outcome non-negotiable.

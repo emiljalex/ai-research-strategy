@@ -1,0 +1,17 @@
+{
+  "schema_version": "research-evidence/findings-v1",
+  "studies": [{"id": "synthetic-migration-study"}],
+  "sources": [{
+    "id": "dispatch-note", "version": "1", "study_id": "synthetic-migration-study", "kind": "synthetic",
+    "text": "Two dispatchers delayed the return.",
+    "policy": {"purposes": ["compatibility-testing"], "principals": ["reviewer"]}
+  }],
+  "evidence": [{
+    "id": "e-01", "source_id": "dispatch-note", "source_version": "1",
+    "start": 0, "end": 15, "kind": "quote", "text": "Two dispatchers"
+  }],
+  "findings": [{
+    "id": "f-01", "text": "Two dispatchers delayed the return in the synthetic note.",
+    "support": ["e-01"], "contradicts": []
+  }]
+}

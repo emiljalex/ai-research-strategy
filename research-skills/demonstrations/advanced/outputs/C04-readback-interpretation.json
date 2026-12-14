@@ -1,0 +1,63 @@
+{
+  "checkpoint": {
+    "absence_readbacks": {},
+    "completed": {
+      "draft": {
+        "artifact": "mock:alder-67-existing",
+        "basis": "mock_readback",
+        "operation_key": "78a784f6109cb42f844ea8f3999e8d6d3415d44fef8858c5ed7fdf8d269c7682",
+        "readback_ref": "simulated state index for Alder 67"
+      }
+    },
+    "pending_inspection": {},
+    "steps_used": 3,
+    "unresolved": [],
+    "workflow_sha256": "f0dc2f7a0f0edfc96fcb8a6b5cfdfa2bda384293db8e63d62e494bb0f620a7d6"
+  },
+  "status": "completed",
+  "trace": [
+    {
+      "component_id": "draft",
+      "reported_status": "inspected",
+      "result": "unbound_effect_readback",
+      "step": 2
+    },
+    {
+      "component_id": "draft",
+      "reported_status": "inspected",
+      "result": "existing_effect_verified",
+      "step": 3
+    }
+  ],
+  "unresolved": [],
+  "workflow_spec": {
+    "baseline": "manual receipt lookup",
+    "budget_steps": 8,
+    "component_order": [
+      "draft"
+    ],
+    "components": [
+      {
+        "depends_on": [],
+        "id": "draft",
+        "owner": "dispatch",
+        "permission": "simulated_write"
+      }
+    ],
+    "contract_sha256": "f0dc2f7a0f0edfc96fcb8a6b5cfdfa2bda384293db8e63d62e494bb0f620a7d6",
+    "mode": "mock_observations_only",
+    "outcome": "Recover the right mock draft",
+    "readback_contract": "run_bound",
+    "recovery": "Resume the unchanged run contract. Confirm absence for its stable operation key before any mock retry, and route unknown effects to manual review.",
+    "run_id": "alder-67",
+    "simulated_operation_keys": {
+      "draft": "78a784f6109cb42f844ea8f3999e8d6d3415d44fef8858c5ed7fdf8d269c7682"
+    },
+    "stop_conditions": [
+      "budget exhausted",
+      "cancelled",
+      "interrupted",
+      "state inspection needed"
+    ]
+  }
+}

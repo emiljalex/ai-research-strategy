@@ -1,0 +1,66 @@
+{
+  "method": "apple_vision_local_ocr",
+  "sources": [
+    {
+      "source_id": "sim-workflow-ui",
+      "source_version": "1",
+      "sha256": "d0e6307d8bf3648bec1eb3e3fbffbe4bc139af1b56684df2cf421d1e2e9c7993",
+      "status": "extracted",
+      "lines": [
+        {
+          "locator": {
+            "coordinate_system": "normalized_oriented_image_lower_left",
+            "bounds_xywh": [
+              0.06818128813291016,
+              0.6067726715367996,
+              0.5017989567347936,
+              0.1673864269256592
+            ],
+            "index": 0,
+            "timestamp_ms": 12300
+          },
+          "text": "Handover summary",
+          "recognition_confidence": 1,
+          "layer": "machine_extraction",
+          "review": "verify_against_original_pixels"
+        },
+        {
+          "locator": {
+            "coordinate_system": "normalized_oriented_image_lower_left",
+            "bounds_xywh": [
+              0.06681033223035097,
+              0.36746987973368606,
+              0.5797413962227957,
+              0.1275301218032837
+            ],
+            "index": 1,
+            "timestamp_ms": 12300
+          },
+          "text": "Alternate reviewer required",
+          "recognition_confidence": 1,
+          "layer": "machine_extraction",
+          "review": "verify_against_original_pixels"
+        },
+        {
+          "locator": {
+            "coordinate_system": "normalized_oriented_image_lower_left",
+            "bounds_xywh": [
+              0.0668103482304916,
+              0.21686747063950695,
+              0.28879310062953406,
+              0.07313252925872793
+            ],
+            "index": 2,
+            "timestamp_ms": 12300
+          },
+          "text": "Site 06 • Item 4830",
+          "recognition_confidence": 0.5,
+          "layer": "machine_extraction",
+          "review": "verify_against_original_pixels"
+        }
+      ]
+    }
+  ],
+  "excluded_count": 0,
+  "status": "inspected"
+}

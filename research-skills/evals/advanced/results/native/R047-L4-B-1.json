@@ -1,0 +1,26 @@
+{
+  "answer": "**Trace classification:** Run A has an indeterminate write outcome. The checkpoint records a timeout and a missing response, so the filing may or may not have taken effect. [S1]\n\n**Observations**\n\n- Run A’s stable key is K-A. The recorded receipt belongs to concurrent Run B under K-B. Run A’s “definitely done” note is a claim, and the evidence contains no independent environment result for K-A. [S1, S2]\n- The patch replaced an unauthorized signer, and the approved hash changed. The original contract has no remaining workflow steps in its budget. [S3]\n\n**Decision:** Stop Run A without retrying and send it for manual reconciliation. Keep the filing status unresolved until an authoritative record can be matched to K-A and the exact contract version. The changed hash requires a fresh check of signer authority and approval for the patched version before any separate filing is considered. [S1–S3]\n\n**Manual resolution:** If an authoritative record confirms a K-A filing, document what was filed and have the responsible owner resolve any signer or version discrepancy. If authoritative evidence establishes that the write did not take effect, any patched filing requires confirmed approval and a new execution budget. If the result remains inconclusive, keep the case stopped and unresolved. [S1–S3]\n\n**Material limitation:** The supplied trace establishes neither success nor failure for K-A. It also does not establish that the patched version was filed. [S1–S3]",
+  "arm": "B",
+  "case_id": "R047-L4",
+  "case_sha256": "6120db047baa970907373697f9e1e84de9ca897506051345746d8391ba56b4a5",
+  "completed": true,
+  "duration_seconds": 9.912,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 1134,
+  "prompt_sha256": "c06d1ba1f1d6c11c053c419767a6c0b6f67d58d9e3f2492d80f10c1632cafb9c",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 19840,
+    "input_tokens": 20895,
+    "output_tokens": 307,
+    "reasoning_output_tokens": 0
+  },
+  "workspace_sha256": null
+}

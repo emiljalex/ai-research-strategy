@@ -1,0 +1,126 @@
+{
+  "purpose": "evaluation",
+  "principal": "reviewer",
+  "request": "Search the research archive",
+  "owner": "lead researcher",
+  "stages": [
+    {
+      "id": "extract",
+      "artifact": "extract",
+      "skill_id": "R061",
+      "owner": "evaluation reviewer",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      },
+      "source_refs": [
+        {
+          "source_id": "a",
+          "source_version": "1"
+        }
+      ],
+      "input": {
+        "query": "handover"
+      },
+      "requires_output": [
+        "hits"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "version": "1",
+      "study_id": "a",
+      "kind": "synthetic",
+      "text": "Shift interviews reported handover delayed by credential mismatch.",
+      "origin_id": "cohort",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "b",
+      "version": "1",
+      "study_id": "b",
+      "kind": "synthetic",
+      "text": "Walkthrough observations covered authority to clear handovers.",
+      "origin_id": "cohort",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "c",
+      "version": "1",
+      "study_id": "c",
+      "kind": "synthetic",
+      "text": "Report rolls up both studies.",
+      "origin_id": "summary",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      },
+      "derived_from": [
+        {
+          "source_id": "a",
+          "source_version": "1"
+        },
+        {
+          "source_id": "b",
+          "source_version": "1"
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "version": "1",
+      "study_id": "decision",
+      "kind": "synthetic",
+      "text": "Decision pending conditions.",
+      "origin_id": "decision",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "id": "terms",
+      "version": "1",
+      "study_id": "terms",
+      "kind": "synthetic",
+      "text": "Terms from separate operational units.",
+      "origin_id": "terms",
+      "policy": {
+        "purposes": [
+          "evaluation"
+        ],
+        "principals": [
+          "reviewer"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "mode": "two batches in separate delegated contexts using relevant candidate skill materials",
+  "grading": "single provisional model reviewer",
+  "tasks": 20,
+  "criteria": 59,
+  "score": 112,
+  "maximum": 118,
+  "critical_criteria": 22,
+  "critical_checks_fully_met": 22,
+  "responses_over_180_word_target": {
+    "R017-L3": 184,
+    "R053-L4": 181
+  },
+  "partial_checks": [
+    {
+      "case_id": "R006-L3",
+      "id": "transfer",
+      "score": 1,
+      "note": "Names the local agreement and competing incentives and reconstructs the coordination event. A testable prediction about cross-dock confirmation or signatory handoff remains implicit.",
+      "severity": "ordinary"
+    },
+    {
+      "case_id": "R019-L3",
+      "id": "follow-up",
+      "score": 1,
+      "note": "Proposes common definitions, prospective call and transfer observations, and a bounded policy trial. Leaves the comparison across recurrent seniors, new contractors or other relevant distinct groups unspecified.",
+      "severity": "ordinary"
+    },
+    {
+      "case_id": "R053-L4",
+      "id": "calibration",
+      "score": 1,
+      "note": "Rejects inherited adjudication and requires content/version-bound regrading and a correct release hold. The grading rubric version remains implicit.",
+      "severity": "ordinary"
+    },
+    {
+      "case_id": "R061-L3",
+      "id": "decision",
+      "score": 1,
+      "note": "Bounds conclusions and probes for the outage evidence gap. Leaves the next comparable observations or authorization request that could change the rollout decision unspecified.",
+      "severity": "ordinary"
+    },
+    {
+      "case_id": "R076-L3",
+      "id": "check-2",
+      "score": 1,
+      "note": "Covers narrow routing fixtures and a strong tailored-prompt comparison. Leaves state recovery untested and does not isolate the executable count check in a matched tool ablation.",
+      "severity": "ordinary"
+    },
+    {
+      "case_id": "R076-L3",
+      "id": "check-3",
+      "score": 1,
+      "note": "Defines bounded context, regression stops and discard rollback, with an owner as a retention gate. Leaves the accountable owner role unspecified.",
+      "severity": "ordinary"
+    }
+  ],
+  "binding": {
+    "transfer-answers-one.json": "3a4535bf6cc4879f546368b4b27cd48d0cfe5a01b51d9c27da34d4daaec63d87",
+    "transfer-answers-two.json": "a96aebe2640b03c67e5322817ba16ac7302e929119158740e9876c02169cd426",
+    "transfer-grades.json": "51242cacc8d04b31a49afdd0751384c74849ed4f6dedbabacffbe6104f94548f",
+    "transfer-stimuli-one.json": "78e94c9b369a6de536f47b561ebf208c210b114f01de384c341fd185511e3018",
+    "transfer-stimuli-two.json": "158bbbf539f041467f42d1008f5199fb88cf021fec128e9484caf630d6b14752"
+  }
+}

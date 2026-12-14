@@ -1,0 +1,35 @@
+{
+  "decision": "Scope further research",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "How does backstage triage work?",
+      "inference": "estimation",
+      "unit": "employee",
+      "population": "frontline"
+    }
+  ],
+  "available_methods": [
+    "interviews",
+    "survey"
+  ],
+  "access": {
+    "ethics_approved": true,
+    "representative_frame": true,
+    "unfamiliar_construct": true
+  },
+  "constructs": [
+    {
+      "id": "LOSS",
+      "evidence_ids": [
+        "interview-7#turn12"
+      ],
+      "items": [
+        {
+          "id": "q-8",
+          "text": "How many minutes in the last seven days could you not work at all?"
+        }
+      ]
+    }
+  ]
+}

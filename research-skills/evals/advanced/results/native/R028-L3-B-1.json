@@ -1,0 +1,26 @@
+{
+  "answer": "Investigate the **destination-code handoff in D-24 first**. Closing the ticket without a destination code left the receiver holding the replacement in a cage until a supervisor authorized release through a spreadsheet. That makes D-24 the clearer case for investigating what a redesigned handoff needs to carry, including who can authorize an exception. [S3]\n\n### Observations\n\n- **D-17.** Dispatch logged entry at 08:59, handed the tote to a courier at 09:10, and closed the ticket at 09:12, all on dispatch’s clock. The dispatcher called the adapter ready once ordered. The receiver called it ready only after an in-person test. If the handwritten 09:09 test time is accurate, it corresponds to 09:11–09:17 on dispatch’s clock. On that assumption, the test followed courier handoff and could have occurred before, at, or after closure. The handwritten time may be an estimate, so the converted range is conditional. [S1, S2]\n- **D-24, contractor case.** Dispatch closed at 13:00 without a destination code. The receiver held the replacement in a cage until a supervisor used a spreadsheet to authorize release. The evidence establishes that the hold preceded authorization. It gives neither the cage-entry time nor the actual release time. The supervisor’s copy is unavailable. [S3]\n\n### Alternatives and decision\n\nFor D-24, investigate whether dispatch can provide a verified destination code and what authorization is needed when one is unavailable. The cage hold and spreadsheet may have preserved a destination check or supplied an exception approval. The receiver believes the code prevents misdelivery, but the record does not establish what the supervisor verified or whether the hold prevented an error. [S3, S4]\n\nFor D-17, investigate whether the handoff should record “ordered” and “bench-tested” separately, and which status downstream staff need before acting. Move D-17 to first priority if synchronized observations show that staff regularly act on dispatch’s “ready” before receiver validation and that this causes consequential delays, rework, or incorrect use. Evidence that D-24 was an isolated contractor exception with a reliable authorization process would also weaken the case for investigating it first. [S1–S4]\n\n### Material limitations\n\nD-17’s 13 minutes measure ticket entry to administrative closure. D-24 supplies a closure time alone, so neither its ticket duration nor its hold duration can be calculated. The sponsor’s average closure duration cannot establish time to bench readiness or release. Three weekday shadowed cases cannot establish how often either pattern occurs or what happens outside weekday hours. [S1–S4]",
+  "arm": "B",
+  "case_id": "R028-L3",
+  "case_sha256": "e253144c89a7de45d6cbb765ad8e4f73aeb9107814d9a8c3684e6bf94804e217",
+  "completed": true,
+  "duration_seconds": 29.292,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 1522,
+  "prompt_sha256": "8b3414aeef31f3f170993db3058ac66635aec1c3780f972aab14a9884cbe2691",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 19840,
+    "input_tokens": 20968,
+    "output_tokens": 695,
+    "reasoning_output_tokens": 143
+  },
+  "workspace_sha256": null
+}

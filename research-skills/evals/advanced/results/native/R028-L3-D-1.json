@@ -1,0 +1,80 @@
+{
+  "answer": "**Investigate the D-24 contractor release handoff first.** The missing destination code led to a physical hold and a separate supervisor authorization. That makes D-24 the clearest case of coordination work that ticket closure misses. The receiver believes the code prevents misdelivery, so the investigation should establish what the supervisor verified before changing the release gate. [S3, S4]\n\n### Reconstructed work\n\nThe outcome is a replacement the receiver can use or release to the intended destination. Dispatch’s visible milestones are ticket entry and closure. The receiver’s finish depends on the episode: an in-person test for D-17 and authorization to release the caged replacement for D-24. [S1, S3]\n\n| Episode | Recorded or reported events | Supported and unresolved transitions |\n|---|---|---|\n| D-17 | **17a** Ticket entered at 08:59. **17b** Dispatcher reported calling the adapter ready once ordered. **17c** Shipping record shows dispatch handed the tote to a courier at 09:10. **17d** Ticket closed at 09:12. **17e** Receiver’s handwritten bench check says 09:09. **17f** Receiver reported calling it ready only after an in-person test. [S1, S2] | Assuming ticket times are on dispatch’s clock, **17a → 17c → 17d**. The nominal correction places **17e** at 09:11–09:17 dispatch time, after courier handoff if the estimate holds, and potentially before or after closure. Courier delivery and receipt are unrecorded. The order-based and test-based readiness criteria mark different points in the work. [S1, S2] |\n| D-24 | **24a** Dispatcher closed at 13:00 without a destination code. **24b** Receiver held the replacement in a cage. **24c** Supervisor used a spreadsheet to authorize release. [S3] | **24b → 24c** is supported by the account. The hold’s start relative to closure, its duration, and actual release are unknown. The spreadsheet provided an authorization route, but its verification criteria are unavailable. [S3] |\n\n### Redesign alternatives and priority change\n\n- **D-24 — destination verification and exception authorization.** Investigate capturing a verified destination in the handoff and recording supervisor decisions when the code is missing. With dispatch and receiving, review who can verify the destination, what evidence supports release, and when the hold protects against misdelivery. Measure time to authorized release, cage wait, and destination errors. [S3, S4]\n- **D-17 — dispatch status and receiver acceptance.** Investigate making order status, courier pickup, receipt, and tested readiness visible as separate milestones. With dispatch and receiving, verify the tote-to-test sequence using matched records and aligned clocks. Measure time to tested readiness and cases where downstream work starts before the test. [S1, S2]\n\n**Switch to D-17 first** if matched cases show recurring premature reliance on dispatch readiness that causes more consequential delay, rework, or failed use, or if D-24 review establishes that its hold is rare, brief, and reliably protective. Recurring contractor holds, unverifiable approvals, or destination errors would strengthen D-24’s priority. [S1–S4]\n\n### Material limitations\n\nThree weekday shadows establish neither frequency nor off-hours behavior. The sponsor’s average closure duration captures a dispatch milestone. The estimated bench time, missing courier and contractor accounts, and unavailable supervisor spreadsheet leave both the sequence and the operational burden provisional. The supplied evidence establishes no formal workflow or confirmed misdelivery. [S1–S4]",
+  "arm": "D",
+  "case_id": "R028-L3",
+  "case_sha256": "e253144c89a7de45d6cbb765ad8e4f73aeb9107814d9a8c3684e6bf94804e217",
+  "completed": true,
+  "duration_seconds": 49.313,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-028-work-reconstruction/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R028"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-028-work-reconstruction/references/method.md'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat research_skills/__main__.py'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n 'def .*reconstruct|R028|contested_transitions' research_skills/enterprise.py && cat skills/rs-028-work-reconstruction/assets/example.json\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '150,272p' research_skills/enterprise.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"python3 -B -c 'import json,sys; from research_skills.enterprise import reconstruction; r=reconstruction(json.loads(sys.argv[1])); print(json.dumps({'\\\\''edges'\\\\'':r['\\\\''workflow_edges'\\\\''],'\\\\''missing'\\\\'':r['\\\\''work_model'\\\\'']['\\\\''missing_roles'\\\\''],'\\\\''exceptions'\\\\'':[e['\\\\''event_id'\\\\''] for e in r['\\\\''exception_matrix'\\\\'']]}))' '{\\\"work_outcome\\\":\\\"Receiver can verify readiness or authorize release for the intended destination\\\",\\\"start\\\":\\\"Recorded dispatch entry or first recoverable event\\\",\\\"end\\\":\\\"Dispatch closes ticket, receiver verifies readiness or obtains release authorization\\\",\\\"expected_roles\\\":[\\\"Dispatcher\\\",\\\"Dispatch\\\",\\\"Receiver\\\",\\\"Courier\\\",\\\"Supervisor\\\",\\\"Contractor\\\"],\\\"events\\\":[{\\\"episode_id\\\":\\\"D-17\\\",\\\"event_id\\\":\\\"17a\\\",\\\"actor_role\\\":\\\"Dispatch\\\",\\\"action\\\":\\\"Ticket entered\\\",\\\"evidence_type\\\":\\\"observed\\\",\\\"source_locator\\\":\\\"S1\\\",\\\"kind\\\":\\\"action\\\",\\\"predecessor_ids\\\":[],\\\"transition_locators\\\":{},\\\"time_window\\\":{\\\"clock\\\":\\\"Dispatch\\\",\\\"earliest_minutes\\\":59,\\\"latest_minutes\\\":59},\\\"artifact\\\":\\\"D-17\\\"},{\\\"episode_id\\\":\\\"D-17\\\",\\\"event_id\\\":\\\"17b\\\",\\\"actor_role\\\":\\\"Dispatcher\\\",\\\"action\\\":\\\"Calls adapter ready once ordered\\\",\\\"evidence_type\\\":\\\"reported\\\",\\\"source_locator\\\":\\\"S1\\\",\\\"kind\\\":\\\"decision\\\",\\\"predecessor_ids\\\":[],\\\"transition_locators\\\":{}},{\\\"episode_id\\\":\\\"D-17\\\",\\\"event_id\\\":\\\"17c\\\",\\\"actor_role\\\":\\\"Dispatch\\\",\\\"action\\\":\\\"Hands tote to courier\\\",\\\"evidence_type\\\":\\\"observed\\\",\\\"source_locator\\\":\\\"S2\\\",\\\"kind\\\":\\\"handoff\\\",\\\"predecessor_ids\\\":[\\\"17a\\\"],\\\"transition_locators\\\":{\\\"17a\\\":\\\"S1/S2 dispatch timestamps\\\"},\\\"time_window\\\":{\\\"clock\\\":\\\"Dispatch\\\",\\\"earliest_minutes\\\":70,\\\"latest_minutes\\\":70},\\\"artifact\\\":\\\"Tote\\\"},{\\\"episode_id\\\":\\\"D-17\\\",\\\"event_id\\\":\\\"17d\\\",\\\"actor_role\\\":\\\"Dispatch\\\",\\\"action\\\":\\\"Ticket closed\\\",\\\"evidence_type\\\":\\\"observed\\\",\\\"source_locator\\\":\\\"S1\\\",\\\"kind\\\":\\\"action\\\",\\\"predecessor_ids\\\":[\\\"17c\\\"],\\\"transition_locators\\\":{\\\"17c\\\":\\\"S2/S1 dispatch timestamps\\\"},\\\"time_window\\\":{\\\"clock\\\":\\\"Dispatch\\\",\\\"earliest_minutes\\\":72,\\\"latest_minutes\\\":72},\\\"artifact\\\":\\\"D-17\\\"},{\\\"episode_id\\\":\\\"D-17\\\",\\\"event_id\\\":\\\"17e\\\",\\\"actor_role\\\":\\\"Receiver\\\",\\\"action\\\":\\\"Handwritten bench check recorded at receiver 09:09\\\",\\\"evidence_type\\\":\\\"observed\\\",\\\"source_locator\\\":\\\"S2\\\",\\\"kind\\\":\\\"action\\\",\\\"predecessor_ids\\\":[\\\"17c\\\"],\\\"transition_locators\\\":{},\\\"time_window\\\":{\\\"clock\\\":\\\"Dispatch\\\",\\\"earliest_minutes\\\":71,\\\"latest_minutes\\\":77},\\\"artifact\\\":\\\"Bench check\\\"},{\\\"episode_id\\\":\\\"D-17\\\",\\\"event_id\\\":\\\"17f\\\",\\\"actor_role\\\":\\\"Receiver\\\",\\\"action\\\":\\\"Calls adapter ready only after in-person test\\\",\\\"evidence_type\\\":\\\"reported\\\",\\\"source_locator\\\":\\\"S1\\\",\\\"kind\\\":\\\"decision\\\",\\\"predecessor_ids\\\":[],\\\"transition_locators\\\":{}},{\\\"episode_id\\\":\\\"D-24\\\",\\\"event_id\\\":\\\"24a\\\",\\\"actor_role\\\":\\\"Dispatcher\\\",\\\"action\\\":\\\"Closes ticket without destination code\\\",\\\"evidence_type\\\":\\\"reported\\\",\\\"source_locator\\\":\\\"S3\\\",\\\"kind\\\":\\\"exception\\\",\\\"predecessor_ids\\\":[],\\\"transition_locators\\\":{},\\\"artifact\\\":\\\"D-24\\\"},{\\\"episode_id\\\":\\\"D-24\\\",\\\"event_id\\\":\\\"24b\\\",\\\"actor_role\\\":\\\"Receiver\\\",\\\"action\\\":\\\"Keeps replacement in cage\\\",\\\"evidence_type\\\":\\\"reported\\\",\\\"source_locator\\\":\\\"S3\\\",\\\"kind\\\":\\\"wait\\\",\\\"predecessor_ids\\\":[],\\\"transition_locators\\\":{},\\\"artifact\\\":\\\"Cage\\\"},{\\\"episode_id\\\":\\\"D-24\\\",\\\"event_id\\\":\\\"24c\\\",\\\"actor_role\\\":\\\"Supervisor\\\",\\\"action\\\":\\\"Authorizes release using spreadsheet\\\",\\\"evidence_type\\\":\\\"reported\\\",\\\"source_locator\\\":\\\"S3\\\",\\\"kind\\\":\\\"repair\\\",\\\"predecessor_ids\\\":[\\\"24b\\\"],\\\"transition_locators\\\":{\\\"24b\\\":\\\"S3 held until authorized\\\"},\\\"artifact\\\":\\\"Supervisor spreadsheet\\\"}],\\\"contested_transitions\\\":[{\\\"event_ids\\\":[\\\"17b\\\",\\\"17f\\\"],\\\"difference\\\":\\\"Order and test are different readiness criteria\\\"},{\\\"event_ids\\\":[\\\"17d\\\",\\\"17e\\\"],\\\"difference\\\":\\\"Closure and nominal corrected bench-check interval overlap\\\"}]}'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R028"
+  ],
+  "prompt_characters": 1389,
+  "prompt_sha256": "f685a17d0024275f3981599facf0cea6aa6f668a0236faf5e1495772e3018231",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115584,
+    "input_tokens": 141891,
+    "output_tokens": 1939,
+    "reasoning_output_tokens": 223
+  },
+  "workspace_sha256": "5c3e69b49bb20c20e5370ac62deee6f8b44810c040e766f9bb6a092d59aa9160"
+}

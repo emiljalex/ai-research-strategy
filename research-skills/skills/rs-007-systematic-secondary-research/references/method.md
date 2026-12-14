@@ -1,0 +1,11 @@
+# Protocol and reporting
+
+Use a rapid scan for a bounded decision and disclose narrowed coverage. Use a scoping approach for a broad map of concepts and gaps when the protocol supports it. Formal systematic reviews require fit between the question, search, screening, risk-of-bias appraisal and planned synthesis. Transparent reporting through PRISMA-S helps a reader repeat the search. Inferences depend on how the review was conducted and on the original evidence.
+
+Provide a verified `purpose` and `principal`, `protocol` with `question`, `decision`, `review_type`, `inclusion`, `exclusion`, `planned_systems`, `synthesis`, and optional `revisions`. For a systematic review, include the researchers' screening and appraisal plans. In `search_log`, preserve each system, query, date, limits, platform and completion status. In `sources`, provide authorized `policy`, `id`, `type`, `reference`, `reference_verified`, `access`, `eligibility`, `locator`, `origin_id` and any `findings` with topic, text, stance and optionally a tighter passage locator. Where a title match was checked, add `reference_check` with `expected_title` and `resolved_title`. The runtime leaves mismatches for adjudication. Verify detailed excerpts yourself within permission and quotation limits. `rescreened` records a researcher-confirmed recheck after eligibility revision. Populate separate judgments for relevance and methodological strength when available.
+
+The companion audits declarations, limits synthesis to inspected eligible material, and preserves source families. Underlying study overlap and applicability still require manual review. A source may establish implementation details without supporting outcome effectiveness. The helper does not issue web queries; supply a reproducible log of the actual search. Distinct underlying origin IDs represent a traceable grouping; the researcher checks whether replication is a defensible interpretation of those studies.
+
+- [Rethlefsen et al., PRISMA-S](https://pmc.ncbi.nlm.nih.gov/articles/PMC7839230/)
+- [Cochrane handbook, searching and selecting studies](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04)
+- [Cochrane handbook, collecting data and grouping studies](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05)

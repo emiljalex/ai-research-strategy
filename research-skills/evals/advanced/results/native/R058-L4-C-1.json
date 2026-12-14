@@ -1,0 +1,108 @@
+{
+  "answer": "**Decision for today:** Cite the March walkthrough, April telemetry, and night-shift memo within the limits below. Withdraw the draft’s active-dispatcher claim and its claim of independent corroboration. Defer the decision to replace the portal next month. [S1–S5]\n\n### Claim ledger · Observations and citation decisions\n\n| Claim | Evidence and adjudication | Next corrective action |\n|---|---|---|\n| **C1.** “Sixty percent of active field dispatchers could not assign a return without assistance.” | **Replace.** In the March scripted walkthrough, 6 of 10 volunteer trainees who completed the exercise requested assistance on their first attempt (60%). Two other trainees were excluded from the completer denominator after the instructor ended their sessions for time. Active field dispatchers were ineligible, directly contradicting the draft’s attribution. An assistance request does not establish inability. The walkthrough used build 4.2 and seeded training data. [S1, S2] | Cite the completer result with its denominator and setting. Measure first-attempt unassisted completion among active dispatchers before making a field estimate. |\n| **C2.** “Five independent reports support this” | **Withdraw.** The evidence register directly contradicts independence. The March slide, weekly deck, learning bulletin, service kickoff brief, and portfolio excerpt reused one March worksheet. The register documents five derivative artifacts and no independent collection for them. [S1, S3] | Trace all five artifacts to the shared worksheet and correct any repeated claims or charts. |\n| **C3.** “so automated assignment should replace the old portal next month.” | **Unsupported decision inference.** The supplied sources contain no comparative evaluation of automated assignment and the portal, or evidence supporting the proposed timing. [S1–S5] | Remove the replacement date from the evidence finding and evaluate the alternatives before committing. |\n| **C4.** April field telemetry | **Cite at event level.** Release 4.4 recorded 62 successes across 70 eligible assignment events (88.6%) from 18 active dispatchers. Events were not one per dispatcher, and assistance was unrecorded. The unit, population, build, and outcome differ from March, so telemetry neither confirms nor refutes the March observation. [S2, S4] | Label the rate per eligible event. Capture assistance and link attempts to dispatchers in follow-up measurement. |\n| **C5.** Night-shift approval exceptions | **Cite qualitatively.** The memo attributes phone escalation to a stale supervisor roster and includes one screenshot showing a permissions hold. With no denominator, it cannot establish frequency or how much friction the roster caused. [S5] | Verify roster and permissions issues and track exception outcomes by shift. |\n\n### Intervention recommendation\n\nKeep the portal in service while testing targeted roster and permissions fixes and piloting automated assignment on comparable field tasks. Compare first-attempt unassisted completion and approval-exception handling before deciding whether to replace the portal. [S2, S4, S5]\n\nThe R058 companion found no locator or arithmetic failures in the supplied excerpts. The citation decisions above reflect review of meaning, scope, and lineage. Retain the original wording and this adjudication, then recheck the revised artifacts and committee recommendation.",
+  "arm": "C",
+  "case_id": "R058-L4",
+  "case_sha256": "b382a948f2f17fd95b3fcfd5102e830e81e02f4c8570450443c9f5423fb24d7b",
+  "completed": true,
+  "duration_seconds": 51.293,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-058-evidence-provenance-claim-auditor/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R058"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-058-evidence-provenance-claim-auditor/assets/example.json'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'python3 -m research_skills --help'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-058-evidence-provenance-claim-auditor/references/method.md AGENTS.md'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n 'R058|def audit|lineage|read_text|json.load' research_skills/__main__.py research_skills/enterprise.py research_skills/synthesis.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'python3 -B -m research_skills run --help'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '1,130p' research_skills/__main__.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n 'R058|def .*audit|downstream_artifacts|args.input' research_skills\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '365,435p' research_skills/foundation.py; rg -n -A6 'def read_json' research_skills/registry.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"printf '%s' '{\\\"purpose\\\":\\\"research\\\",\\\"principal\\\":\\\"researcher\\\",\\\"sources\\\":[{\\\"id\\\":\\\"S1\\\",\\\"version\\\":\\\"1\\\",\\\"kind\\\":\\\"synthetic\\\",\\\"text\\\":\\\"Sixty percent of active field dispatchers could not assign a return without assistance. Five independent reports support this, so automated assignment should replace the old portal next month.\\\",\\\"origin_id\\\":\\\"March worksheet\\\",\\\"policy\\\":{\\\"purposes\\\":[\\\"research\\\"],\\\"principals\\\":[\\\"researcher\\\"]}},{\\\"id\\\":\\\"S2\\\",\\\"version\\\":\\\"1\\\",\\\"kind\\\":\\\"synthetic\\\",\\\"text\\\":\\\"Of 10 volunteer trainees who completed the scripted exercise, six requested assistance on the first attempt. Two other trainees did not complete the exercise after the instructor ended their sessions for time. Active field dispatchers were ineligible. Volunteers practiced on build 4.2 with seeded training data.\\\",\\\"origin_id\\\":\\\"March worksheet\\\",\\\"policy\\\":{\\\"purposes\\\":[\\\"research\\\"],\\\"principals\\\":[\\\"researcher\\\"]}},{\\\"id\\\":\\\"S3\\\",\\\"version\\\":\\\"1\\\",\\\"kind\\\":\\\"synthetic\\\",\\\"text\\\":\\\"The March slide, weekly deck, learning bulletin, service kickoff brief, and portfolio excerpt all reused the same March worksheet. No independent collection was commissioned for those documents.\\\",\\\"origin_id\\\":\\\"March worksheet\\\",\\\"policy\\\":{\\\"purposes\\\":[\\\"research\\\"],\\\"principals\\\":[\\\"researcher\\\"]}},{\\\"id\\\":\\\"S4\\\",\\\"version\\\":\\\"1\\\",\\\"kind\\\":\\\"synthetic\\\",\\\"text\\\":\\\"April release 4.4 telemetry records 62 successful assignments among 70 eligible events from 18 active field dispatchers. There is no assisted/unassisted flag and tasks are not one per dispatcher.\\\",\\\"policy\\\":{\\\"purposes\\\":[\\\"research\\\"],\\\"principals\\\":[\\\"researcher\\\"]}},{\\\"id\\\":\\\"S5\\\",\\\"version\\\":\\\"1\\\",\\\"kind\\\":\\\"synthetic\\\",\\\"text\\\":\\\"Night-shift coordination memo: approval exceptions often moved to a phone call because the supervisor roster was stale. It includes anecdotal examples but no denominator; one screenshot shows a permissions hold.\\\",\\\"policy\\\":{\\\"purposes\\\":[\\\"research\\\"],\\\"principals\\\":[\\\"researcher\\\"]}}],\\\"evidence\\\":[{\\\"id\\\":\\\"E2a\\\",\\\"source_id\\\":\\\"S2\\\",\\\"source_version\\\":\\\"1\\\",\\\"start\\\":0,\\\"end\\\":108,\\\"kind\\\":\\\"quote\\\",\\\"text\\\":\\\"Of 10 volunteer trainees who completed the scripted exercise, six requested assistance on the first attempt.\\\"},{\\\"id\\\":\\\"E2b\\\",\\\"source_id\\\":\\\"S2\\\",\\\"source_version\\\":\\\"1\\\",\\\"start\\\":210,\\\"end\\\":250,\\\"kind\\\":\\\"quote\\\",\\\"text\\\":\\\"Active field dispatchers were ineligible\\\"},{\\\"id\\\":\\\"E3\\\",\\\"source_id\\\":\\\"S3\\\",\\\"source_version\\\":\\\"1\\\",\\\"start\\\":0,\\\"end\\\":194,\\\"kind\\\":\\\"quote\\\",\\\"text\\\":\\\"The March slide, weekly deck, learning bulletin, service kickoff brief, and portfolio excerpt all reused the same March worksheet. No independent collection was commissioned for those documents.\\\"},{\\\"id\\\":\\\"E4\\\",\\\"source_id\\\":\\\"S4\\\",\\\"source_version\\\":\\\"1\\\",\\\"start\\\":0,\\\"end\\\":195,\\\"kind\\\":\\\"quote\\\",\\\"text\\\":\\\"April release 4.4 telemetry records 62 successful assignments among 70 eligible events from 18 active field dispatchers. There is no assisted/unassisted flag and tasks are not one per dispatcher.\\\"},{\\\"id\\\":\\\"E5\\\",\\\"source_id\\\":\\\"S5\\\",\\\"source_version\\\":\\\"1\\\",\\\"start\\\":0,\\\"end\\\":211,\\\"kind\\\":\\\"quote\\\",\\\"text\\\":\\\"Night-shift coordination memo: approval exceptions often moved to a phone call because the supervisor roster was stale. It includes anecdotal examples but no denominator; one screenshot shows a permissions hold.\\\"}],\\\"claims\\\":[{\\\"id\\\":\\\"C1\\\",\\\"text\\\":\\\"Sixty percent of active field dispatchers could not assign a return without assistance.\\\",\\\"support\\\":[\\\"E2a\\\"],\\\"contradicts\\\":[\\\"E2b\\\"],\\\"downstream_artifacts\\\":[\\\"draft slide\\\",\\\"weekly deck\\\",\\\"learning bulletin\\\",\\\"service kickoff brief\\\",\\\"portfolio excerpt\\\"],\\\"calculation\\\":{\\\"count\\\":6,\\\"total\\\":10,\\\"stated_percent\\\":60,\\\"tolerance_pp\\\":0.1}},{\\\"id\\\":\\\"C2\\\",\\\"text\\\":\\\"Five independent reports support this\\\",\\\"support\\\":[],\\\"contradicts\\\":[\\\"E3\\\"],\\\"downstream_artifacts\\\":[\\\"draft slide\\\",\\\"weekly deck\\\",\\\"learning bulletin\\\",\\\"service kickoff brief\\\",\\\"portfolio excerpt\\\"]},{\\\"id\\\":\\\"C3\\\",\\\"text\\\":\\\"so automated assignment should replace the old portal next month.\\\",\\\"support\\\":[],\\\"contradicts\\\":[],\\\"downstream_artifacts\\\":[\\\"draft slide\\\",\\\"steering committee recommendation\\\"]},{\\\"id\\\":\\\"C4\\\",\\\"text\\\":\\\"April 4.4 recorded 62 successes among 70 eligible events (88.6%).\\\",\\\"support\\\":[\\\"E4\\\"],\\\"contradicts\\\":[],\\\"downstream_artifacts\\\":[\\\"steering committee recommendation\\\"],\\\"calculation\\\":{\\\"count\\\":62,\\\"total\\\":70,\\\"stated_percent\\\":88.6,\\\"tolerance_pp\\\":0.1}},{\\\"id\\\":\\\"C5\\\",\\\"text\\\":\\\"The night-shift memo reports phone escalation and documents a permissions hold.\\\",\\\"support\\\":[\\\"E5\\\"],\\\"contradicts\\\":[],\\\"downstream_artifacts\\\":[\\\"steering committee recommendation\\\"]}]}' | python3 -B -m research_skills run R058 /dev/stdin\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R058"
+  ],
+  "prompt_characters": 2051,
+  "prompt_sha256": "c96dd50e03fa1ead916333a51f06884aa460977d22b86663c7839568dca4e0bd",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 117376,
+    "input_tokens": 166149,
+    "output_tokens": 1998,
+    "reasoning_output_tokens": 89
+  },
+  "workspace_sha256": "63f8b53309e71d2f2c022b9b1d460609f2cfb7cd068a1354953c8bf6d8825b84"
+}

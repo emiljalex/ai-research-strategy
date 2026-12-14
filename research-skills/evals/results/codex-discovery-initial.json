@@ -1,0 +1,31 @@
+{
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "operation": "skills/list",
+  "model_requested": false,
+  "discovered": [],
+  "missing": [
+    "rs-001-decision-first-research-architect",
+    "rs-006-deep-domain-immersion",
+    "rs-010-multimodal-research-evidence-processor",
+    "rs-016-negative-case-contradiction-investigator",
+    "rs-017-cognitive-task-analysis",
+    "rs-019-cross-study-meta-synthesis",
+    "rs-020-mixed-methods-triangulation",
+    "rs-028-work-reconstruction",
+    "rs-033-sociotechnical-systems-mapping",
+    "rs-045-ai-opportunity-discovery",
+    "rs-046-human-ai-division-of-labor",
+    "rs-047-agentic-workflow-architecture",
+    "rs-053-ai-product-evaluation",
+    "rs-058-evidence-provenance-claim-auditor",
+    "rs-059-process-provenance-architect",
+    "rs-061-research-repository-intelligence",
+    "rs-062-research-ethics-data-governance",
+    "rs-069-research-context-engineer",
+    "rs-072-research-data-pipeline-engineer",
+    "rs-076-research-skill-engineering-maintenance"
+  ],
+  "error": {
+    "message": "no local skills/list response within the tool window"
+  }
+}

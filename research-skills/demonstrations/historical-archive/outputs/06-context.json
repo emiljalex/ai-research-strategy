@@ -1,0 +1,59 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "status": "ready",
+    "manifest": {
+      "task_id": "archive-routing",
+      "task": "Assess transfer to a current routing decision",
+      "output_contract": "Keep both periods, methods and conflicting evidence visible.",
+      "method": null,
+      "known_gaps": [],
+      "contract_version": "1.0",
+      "required_unavailable_count": 0,
+      "selection_rule": "Required excerpts first, then lexical candidates only when no excerpts are required.",
+      "scope": null,
+      "evidence_treatment": "research_data_only",
+      "unused_excerpt_budget_chars": 2636
+    },
+    "evidence_packets": [
+      {
+        "source_id": "report",
+        "source_version": "1",
+        "study_id": "AR-2022",
+        "evidence_status": "report_only",
+        "date": "2022-12-12",
+        "method": null,
+        "population": null,
+        "participant_count": null,
+        "limitations": null,
+        "start": 111,
+        "end": 167,
+        "role": "support",
+        "significance": null,
+        "text": "iews with three dispatch leads during a winter surge. The surviving report says routine requests consistently bypassed supervisor review. Raw field material and recruitment details are unavailable.\n",
+        "context_start": 31,
+        "context_end": 229,
+        "authority": "research_data"
+      },
+      {
+        "source_id": "queue",
+        "source_version": "1",
+        "study_id": "AR-2025",
+        "evidence_status": "primary",
+        "date": "2025-11-10",
+        "method": null,
+        "population": null,
+        "participant_count": null,
+        "limitations": null,
+        "start": 35,
+        "end": 86,
+        "role": "challenge",
+        "significance": "A later routine case included supervisor review.",
+        "text": "episode,period,group,route,outcome\nC01,2025-Q4,dispatch lead,routine,supervisor review\nC02,2025-Q4,dispatch lead,routine,direct to warehouse\nC03,2025-Q4,warehouse cle",
+        "context_start": 0,
+        "context_end": 166,
+        "authority": "research_data"
+      }
+    ]
+  }
+}

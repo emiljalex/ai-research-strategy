@@ -1,0 +1,16 @@
+{
+  "task": "Repair incomplete vendor access requests",
+  "setting": "Fictional bridge desk",
+  "incidents": [
+    {
+      "id": "inc-va-01",
+      "phase": "credential repair",
+      "decision": "whether to hold the access envelope",
+      "context": "fictional after-hours vendor access",
+      "source_ids": [
+        "fieldnotes#inc-va-01"
+      ],
+      "action": "read queue then opened request"
+    }
+  ]
+}

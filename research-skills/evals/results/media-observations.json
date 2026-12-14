@@ -1,0 +1,652 @@
+{
+  "cases": [
+    "R010-01",
+    "R010-02"
+  ],
+  "data_scope": "synthetic prepared synchronisation markers",
+  "host": "Darwin",
+  "python": "3.13.2",
+  "human_listening": false,
+  "method_gate": "open",
+  "method_constraint": "No observed speaker or human listening. No real capture-device calibration.",
+  "fixture": {
+    "generator": "evals/test_media.py",
+    "manifest": {
+      "purpose": "synthetic_validation",
+      "principal": "evaluator",
+      "audio": {
+        "id": "capture-audio",
+        "version": "1",
+        "file": "take.wav",
+        "policy": {
+          "purposes": [
+            "synthetic_validation"
+          ],
+          "principals": [
+            "evaluator"
+          ]
+        }
+      },
+      "video": {
+        "id": "capture-video",
+        "version": "1",
+        "file": "view.y4m",
+        "policy": {
+          "purposes": [
+            "synthetic_validation"
+          ],
+          "principals": [
+            "evaluator"
+          ]
+        }
+      },
+      "landmarks": [
+        {
+          "id": "start",
+          "audio_window_ms": [
+            280,
+            540
+          ],
+          "video_window_ms": [
+            460,
+            740
+          ]
+        },
+        {
+          "id": "middle",
+          "audio_window_ms": [
+            1080,
+            1340
+          ],
+          "video_window_ms": [
+            1260,
+            1540
+          ]
+        },
+        {
+          "id": "end",
+          "audio_window_ms": [
+            1880,
+            2140
+          ],
+          "video_window_ms": [
+            2060,
+            2340
+          ]
+        }
+      ],
+      "tolerance_ms": 50
+    },
+    "audio_sample_schedule_ms": [
+      400,
+      1200,
+      2000
+    ],
+    "nominal_video_frame_schedule_ms": [
+      600,
+      1400,
+      2200
+    ],
+    "drift_video_frame_schedule_ms": [
+      600,
+      1400,
+      2320
+    ]
+  },
+  "observations": {
+    "nominal": {
+      "sources": {
+        "audio": {
+          "id": "capture-audio",
+          "version": "1",
+          "format": "wave_pcm_s16le_mono",
+          "sample_rate_hz": 8000,
+          "samples": 20800,
+          "sha256": "6d00f239ae37a923b5da504245c79b07488e7971f1f507a0a8530b1e0ba562c8",
+          "grid_ms": 0.125,
+          "duration_ms": 2600.0
+        },
+        "video": {
+          "id": "capture-video",
+          "version": "1",
+          "format": "yuv4mpeg2_8bit_mono_progressive",
+          "width": 32,
+          "height": 24,
+          "frame_rate": "25:1",
+          "frames": 65,
+          "sha256": "cb12f4dff3c85a6952e6fa1680a7ead55b87c115d1b6bdeccb6804a547c50edf",
+          "grid_ms": 40.0,
+          "duration_ms": 2600.0
+        }
+      },
+      "landmarks": [
+        {
+          "id": "start",
+          "audio": {
+            "window_ms": [
+              280,
+              540
+            ],
+            "candidate_count": 1,
+            "index": 3200,
+            "onset_ms": 400
+          },
+          "video": {
+            "window_ms": [
+              460,
+              740
+            ],
+            "candidate_count": 1,
+            "index": 15,
+            "onset_ms": 600
+          },
+          "status": "observed_pair"
+        },
+        {
+          "id": "middle",
+          "audio": {
+            "window_ms": [
+              1080,
+              1340
+            ],
+            "candidate_count": 1,
+            "index": 9600,
+            "onset_ms": 1200
+          },
+          "video": {
+            "window_ms": [
+              1260,
+              1540
+            ],
+            "candidate_count": 1,
+            "index": 35,
+            "onset_ms": 1400
+          },
+          "status": "observed_pair"
+        },
+        {
+          "id": "end",
+          "audio": {
+            "window_ms": [
+              1880,
+              2140
+            ],
+            "candidate_count": 1,
+            "index": 16000,
+            "onset_ms": 2000
+          },
+          "video": {
+            "window_ms": [
+              2060,
+              2340
+            ],
+            "candidate_count": 1,
+            "index": 55,
+            "onset_ms": 2200
+          },
+          "status": "observed_pair"
+        }
+      ],
+      "alignment": {
+        "source_id": "capture-audio",
+        "reference_id": "capture-video",
+        "offset_ms": 200,
+        "status": "aligned",
+        "max_residual_ms": 0,
+        "verified_anchors": 3,
+        "basis": "constant_offset_on_verified_anchors"
+      },
+      "r010_alignment": {
+        "source_id": "capture-audio",
+        "reference_id": "capture-video",
+        "tolerance_ms": 50,
+        "anchors": [
+          {
+            "local_ms": 400,
+            "reference_ms": 600,
+            "verified": true
+          },
+          {
+            "local_ms": 1200,
+            "reference_ms": 1400,
+            "verified": true
+          },
+          {
+            "local_ms": 2000,
+            "reference_ms": 2200,
+            "verified": true
+          }
+        ]
+      },
+      "method": "prepared_amplitude_and_full_frame_luma_onsets",
+      "thresholds": {
+        "audio_amplitude": 16384,
+        "audio_minimum_ms": 5,
+        "video_mean_luma": 200
+      },
+      "interpretation": "Prepared marker timing only. Speech and speaker identity remain for review.",
+      "status": "aligned"
+    },
+    "drift": {
+      "sources": {
+        "audio": {
+          "id": "capture-audio",
+          "version": "1",
+          "format": "wave_pcm_s16le_mono",
+          "sample_rate_hz": 8000,
+          "samples": 20800,
+          "sha256": "6d00f239ae37a923b5da504245c79b07488e7971f1f507a0a8530b1e0ba562c8",
+          "grid_ms": 0.125,
+          "duration_ms": 2600.0
+        },
+        "video": {
+          "id": "capture-video",
+          "version": "1",
+          "format": "yuv4mpeg2_8bit_mono_progressive",
+          "width": 32,
+          "height": 24,
+          "frame_rate": "25:1",
+          "frames": 65,
+          "sha256": "95a0e6f9710e0f4f55bd0530a6af911044b96a53c5d04778d8911d782c6b7a57",
+          "grid_ms": 40.0,
+          "duration_ms": 2600.0
+        }
+      },
+      "landmarks": [
+        {
+          "id": "start",
+          "audio": {
+            "window_ms": [
+              280,
+              540
+            ],
+            "candidate_count": 1,
+            "index": 3200,
+            "onset_ms": 400
+          },
+          "video": {
+            "window_ms": [
+              460,
+              740
+            ],
+            "candidate_count": 1,
+            "index": 15,
+            "onset_ms": 600
+          },
+          "status": "observed_pair"
+        },
+        {
+          "id": "middle",
+          "audio": {
+            "window_ms": [
+              1080,
+              1340
+            ],
+            "candidate_count": 1,
+            "index": 9600,
+            "onset_ms": 1200
+          },
+          "video": {
+            "window_ms": [
+              1260,
+              1540
+            ],
+            "candidate_count": 1,
+            "index": 35,
+            "onset_ms": 1400
+          },
+          "status": "observed_pair"
+        },
+        {
+          "id": "end",
+          "audio": {
+            "window_ms": [
+              1880,
+              2140
+            ],
+            "candidate_count": 1,
+            "index": 16000,
+            "onset_ms": 2000
+          },
+          "video": {
+            "window_ms": [
+              2060,
+              2340
+            ],
+            "candidate_count": 1,
+            "index": 58,
+            "onset_ms": 2320
+          },
+          "status": "observed_pair"
+        }
+      ],
+      "alignment": {
+        "source_id": "capture-audio",
+        "reference_id": "capture-video",
+        "offset_ms": null,
+        "status": "unresolved",
+        "reason": "anchor_residual_exceeds_tolerance",
+        "max_residual_ms": 120
+      },
+      "r010_alignment": null,
+      "method": "prepared_amplitude_and_full_frame_luma_onsets",
+      "thresholds": {
+        "audio_amplitude": 16384,
+        "audio_minimum_ms": 5,
+        "video_mean_luma": 200
+      },
+      "interpretation": "Prepared marker timing only. Speech and speaker identity remain for review.",
+      "status": "unresolved"
+    },
+    "ambiguous": {
+      "sources": {
+        "audio": {
+          "id": "capture-audio",
+          "version": "1",
+          "format": "wave_pcm_s16le_mono",
+          "sample_rate_hz": 8000,
+          "samples": 20800,
+          "sha256": "69763b1c19b900ff71dcc89a743ad0fea1e73427f2de8031c7be9ded8ce89d9b",
+          "grid_ms": 0.125,
+          "duration_ms": 2600.0
+        },
+        "video": {
+          "id": "capture-video",
+          "version": "1",
+          "format": "yuv4mpeg2_8bit_mono_progressive",
+          "width": 32,
+          "height": 24,
+          "frame_rate": "25:1",
+          "frames": 65,
+          "sha256": "1ad6efa1e0189a904603559c0efe82ae503ccabd10934379fe1af1bdc99e4c1f",
+          "grid_ms": 40.0,
+          "duration_ms": 2600.0
+        }
+      },
+      "landmarks": [
+        {
+          "id": "start",
+          "audio": {
+            "window_ms": [
+              280,
+              540
+            ],
+            "candidate_count": 2
+          },
+          "video": {
+            "window_ms": [
+              460,
+              740
+            ],
+            "candidate_count": 1,
+            "index": 15,
+            "onset_ms": 600
+          },
+          "status": "unresolved_marker"
+        },
+        {
+          "id": "middle",
+          "audio": {
+            "window_ms": [
+              1080,
+              1340
+            ],
+            "candidate_count": 1,
+            "index": 9600,
+            "onset_ms": 1200
+          },
+          "video": {
+            "window_ms": [
+              1260,
+              1540
+            ],
+            "candidate_count": 1,
+            "index": 35,
+            "onset_ms": 1400
+          },
+          "status": "observed_pair"
+        },
+        {
+          "id": "end",
+          "audio": {
+            "window_ms": [
+              1880,
+              2140
+            ],
+            "candidate_count": 1,
+            "index": 16000,
+            "onset_ms": 2000
+          },
+          "video": {
+            "window_ms": [
+              2060,
+              2340
+            ],
+            "candidate_count": 0
+          },
+          "status": "unresolved_marker"
+        }
+      ],
+      "alignment": null,
+      "r010_alignment": null,
+      "method": "prepared_amplitude_and_full_frame_luma_onsets",
+      "thresholds": {
+        "audio_amplitude": 16384,
+        "audio_minimum_ms": 5,
+        "video_mean_luma": 200
+      },
+      "interpretation": "Prepared marker timing only. Speech and speaker identity remain for review.",
+      "status": "unresolved",
+      "reason": "missing_or_ambiguous_prepared_marker"
+    },
+    "policy_denied": {
+      "status": "unresolved",
+      "reason": "policy_not_authorized",
+      "excluded": [
+        {
+          "id": "capture-video",
+          "version": "1"
+        }
+      ]
+    },
+    "synthetic_overlap_annotation": {
+      "evidence": [
+        {
+          "id": "observation",
+          "source_id": "capture-audio",
+          "source_version": "1",
+          "start": 0,
+          "end": 17,
+          "kind": "reported_action",
+          "text": "I clicked Submit.",
+          "modality": "audio",
+          "speaker": null,
+          "verification": "pending",
+          "study_id": null,
+          "session_id": null,
+          "extraction_method": "supplied_text_locator"
+        }
+      ],
+      "unresolved": [
+        {
+          "id": "observation",
+          "reason": "speaker_attribution_unresolved"
+        },
+        {
+          "id": "quote",
+          "reason": "quote_unverified"
+        }
+      ],
+      "excluded": [],
+      "alignments": [
+        {
+          "source_id": "capture-audio",
+          "reference_id": "capture-video",
+          "offset_ms": 200,
+          "status": "aligned",
+          "max_residual_ms": 0,
+          "verified_anchors": 3,
+          "basis": "constant_offset_on_verified_anchors"
+        }
+      ],
+      "cues": []
+    },
+    "incomplete_window": {
+      "sources": {
+        "audio": {
+          "id": "capture-audio",
+          "version": "1",
+          "format": "wave_pcm_s16le_mono",
+          "sample_rate_hz": 8000,
+          "samples": 20800,
+          "sha256": "6d00f239ae37a923b5da504245c79b07488e7971f1f507a0a8530b1e0ba562c8",
+          "grid_ms": 0.125,
+          "duration_ms": 2600.0
+        },
+        "video": {
+          "id": "capture-video",
+          "version": "1",
+          "format": "yuv4mpeg2_8bit_mono_progressive",
+          "width": 32,
+          "height": 24,
+          "frame_rate": "25:1",
+          "frames": 65,
+          "sha256": "cb12f4dff3c85a6952e6fa1680a7ead55b87c115d1b6bdeccb6804a547c50edf",
+          "grid_ms": 40.0,
+          "duration_ms": 2600.0
+        }
+      },
+      "landmarks": [
+        {
+          "id": "start",
+          "audio": {
+            "window_ms": [
+              280,
+              540
+            ],
+            "candidate_count": 1,
+            "index": 3200,
+            "onset_ms": 400
+          },
+          "video": {
+            "window_ms": [
+              460,
+              740
+            ],
+            "candidate_count": 1,
+            "index": 15,
+            "onset_ms": 600
+          },
+          "status": "observed_pair"
+        },
+        {
+          "id": "middle",
+          "audio": {
+            "window_ms": [
+              1080,
+              1340
+            ],
+            "candidate_count": 1,
+            "index": 9600,
+            "onset_ms": 1200
+          },
+          "video": {
+            "window_ms": [
+              1260,
+              1540
+            ],
+            "candidate_count": 1,
+            "index": 35,
+            "onset_ms": 1400
+          },
+          "status": "observed_pair"
+        },
+        {
+          "id": "end",
+          "audio": {
+            "window_ms": [
+              1880,
+              2140
+            ],
+            "candidate_count": 1,
+            "index": 16000,
+            "onset_ms": 2000
+          },
+          "video": {
+            "window_ms": [
+              2060,
+              2700
+            ],
+            "reason": "window_outside_capture"
+          },
+          "status": "unresolved_marker"
+        }
+      ],
+      "alignment": null,
+      "r010_alignment": null,
+      "method": "prepared_amplitude_and_full_frame_luma_onsets",
+      "thresholds": {
+        "audio_amplitude": 16384,
+        "audio_minimum_ms": 5,
+        "video_mean_luma": 200
+      },
+      "interpretation": "Prepared marker timing only. Speech and speaker identity remain for review.",
+      "status": "unresolved",
+      "reason": "missing_or_ambiguous_prepared_marker"
+    }
+  },
+  "decoder_probes": [
+    {
+      "command": [
+        "afinfo",
+        "take.wav"
+      ],
+      "exit_code": 0,
+      "stdout": "File:           take.wav\nFile type ID:   WAVE\nNum Tracks:     1\n----\nData format:     1 ch,   8000 Hz, Int16\n                no channel layout.\nestimated duration: 2.600000 sec\naudio bytes: 41600\naudio packets: 20800\nbit rate: 128000 bits per second\npacket size upper bound: 2\nmaximum packet size: 2\naudio data file offset: 44\noptimized\nsource bit depth: I16\n----\n"
+    },
+    {
+      "command": [
+        "file",
+        "-b",
+        "view.y4m"
+      ],
+      "exit_code": 0,
+      "stdout": "data\n"
+    },
+    {
+      "command": [
+        "command -v",
+        "ffmpeg"
+      ],
+      "available": false
+    },
+    {
+      "command": [
+        "command -v",
+        "ffprobe"
+      ],
+      "available": false
+    }
+  ],
+  "test_run": {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "evals",
+      "-p",
+      "test_media.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "detail": "test_machine_alignment_does_not_make_an_overlapped_quote_verified (test_media.MediaCases.test_machine_alignment_does_not_make_an_overlapped_quote_verified) ... ok\ntest_missing_and_multiple_markers_cannot_silently_disappear (test_media.MediaCases.test_missing_and_multiple_markers_cannot_silently_disappear) ... ok\ntest_observed_anchors_reject_drift (test_media.MediaCases.test_observed_anchors_reject_drift) ... ok\ntest_policy_denial_precedes_all_media_reads (test_media.MediaCases.test_policy_denial_precedes_all_media_reads) ... ok\ntest_reads_raw_bytes_and_measures_known_offset (test_media.MediaCases.test_reads_raw_bytes_and_measures_known_offset) ... ok\ntest_truncated_video_and_audio_reject_before_alignment (test_media.MediaCases.test_truncated_video_and_audio_reject_before_alignment) ... ok\ntest_unsafe_path_symlink_and_expected_hash_mismatch (test_media.MediaCases.test_unsafe_path_symlink_and_expected_hash_mismatch) ... ok\ntest_window_partly_outside_capture_cannot_verify_uniqueness (test_media.MediaCases.test_window_partly_outside_capture_cannot_verify_uniqueness) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.026s\n\nOK\n"
+  },
+  "refinement": {
+    "case": "test_window_partly_outside_capture_cannot_verify_uniqueness",
+    "initial_observation": "Incorrectly aligned when final video search interval extended to 2700 ms beyond the 2600 ms video",
+    "change": "Require each requested interval to be fully observed before considering marker uniqueness",
+    "retest": "unresolved, window_outside_capture, no R010 alignment handoff"
+  }
+}

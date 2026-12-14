@@ -1,0 +1,80 @@
+{
+  "answer": "**Decision [MEMO]. Retain the limited pilot.** The compliance owner should own the rollout decision and require evidence of durable resolution and recoverable handoffs. The dashboard owner should keep 15-minute assignment as this quarter’s secondary performance measure. The apparent agreement supports testing whether assignment is faster. It leaves the rollout criteria unresolved.\n\n### Joint display\n\n| Evidence | Observation | Provisional interpretation |\n|---|---|---|\n| Routine cases, weeks 36–37 [LOG] | Assisted 18/20 (90%) vs. comparison 64/80 (80%), **+10 percentage points**. | Higher 15-minute assignment rate within the routine lane. |\n| Exception cases, weeks 36–37 [LOG] | Assisted 24/80 (30%) vs. comparison 4/20 (20%), **+10 points**. | Higher 15-minute assignment rate within the exception lane. |\n| Pooled cases, weeks 36–37 [LOG] | Assisted (18+24)/100 = **42%** vs. comparison (64+4)/100 = **68%**, **−26 points**. | The direction reverses because exceptions, the slower lane in both arms, make up 80% of assisted cases and 20% of comparison cases. |\n| Exception-ticket QA, following month [AUDIT] | 8/20 (40%) purposively reviewed tickets marked resolved reopened after a wrong handoff. | Downstream validation reveals a failure that the assignment metric misses. Exposure is unknown, so the 40% applies only to the reviewed tickets and cannot adjust either arm’s rate. |\n| Coordinator interviews and supervisor report, timing unspecified [INT] | Six assisted coordinators from two busy branches were interviewed. Accounts include faster assignment, an easier screen, callbacks for proof, and the need to reverse bad assignments. A supervisor at a third branch outside the interview sample reports durable progress on easy cases. | Staff reports are consistent with faster assignment and suggest that recovery work may concentrate in exceptions. The third-branch report gives a separate lead to test in routine cases. |\n\n**Material limitations.** Whether the strands were planned in parallel, informed one another, or were linked in analysis is unknown. This synthesis compares them at reporting. Cases, purposively selected tickets and staff accounts have different eligibility, endpoints and timing. Overlap and independence are unknown. Coordinator opt-in and preferential exception-lane exposure leave selection and residual case-mix differences possible even within lanes. Branch-level outcomes and post-deployment data are unavailable. [LOG] [AUDIT] [INT] [MEMO]\n\n### Rival accounts and next measurement\n\nRandomize assistant availability across comparable coordinator shifts within participating branches, and analyze all eligible incoming cases by assigned arm, reporting routine and exception results separately. For each case, link the 15-minute assignment result to a common 48-hour QA review. Measure correct resolution sustained through 48 hours, wrong handoffs and reopenings, and whether and how quickly wrong handoffs were reversed. Record callbacks for proof and sample coordinator accounts in both lanes during the same period.\n\n- **Durable benefit.** A speed gain accompanied by better 48-hour resolution and reliable recovery would support expansion in the lanes tested.\n- **Work shifted downstream.** A speed gain with flat or worse durable resolution and more callbacks, reopenings, or delayed reversals, especially in exceptions, would support retaining the pilot and fixing recovery.\n- **Selection.** If the within-lane speed gains disappear under randomized assignment, selection becomes a stronger explanation for the pilot pattern.\n\nBefore measurement, the compliance owner should set acceptable durability and recovery thresholds, with researcher and statistical review of the design and sample size. Expand only when estimates and their uncertainty meet those thresholds across both lanes in branches representative of the proposed rollout. [MEMO]",
+  "arm": "D",
+  "case_id": "R020-L4",
+  "case_sha256": "c5bb8e79e840863f176e843b1d17aa9aa4bd1a8bbe48979592a2c425d2dd59c7",
+  "completed": true,
+  "duration_seconds": 66.265,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-020-mixed-methods-triangulation/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R020"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-020-mixed-methods-triangulation/references/methodology.md skills/rs-020-mixed-methods-triangulation/assets/example.json'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!**/.git/**'\"'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"rg -n 'R020|stratified_comparison|candidate_integration|def main' research_skills\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c 'python3 -B -m research_skills run R020 skills/rs-020-mixed-methods-triangulation/assets/example.json'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"sed -n '565,780p' research_skills/synthesis.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"python3 -B -c 'from research_skills.synthesis import mixed_methods\nstrata, strands = [], []\nfor lane, assisted, comparison in ((\\\"routine\\\", (18, 20), (64, 80)), (\\\"exceptions\\\", (24, 80), (4, 20))):\n    arms = {}\n    for side, name, (n,d) in ((\\\"left\\\",\\\"assisted\\\",assisted),(\\\"right\\\",\\\"comparison\\\",comparison)):\n        arms[side] = dict(numerator=n, denominator=d)\n        strands.append(dict(id=f\\\"{lane}-{name}\\\",method=\\\"quantitative\\\",construct=\\\"fast assignment\\\",population=f\\\"{lane} {name} cases\\\",unit=\\\"case\\\",window=\\\"weeks 36–37\\\",locator=\\\"LOG\\\",finding=f\\\"{n}/{d}\\\",instrument_definition=\\\"assignment completed in 15 minutes\\\",denominator_definition=f\\\"dashboard records in {lane} and {name}\\\",**arms[side]))\n    strata.append(dict(id=lane, **arms))\nstrands.append(dict(id=\\\"audit\\\",method=\\\"behavioral\\\",construct=\\\"reopen after wrong handoff\\\",population=\\\"purposive exception sample, exposure unknown\\\",unit=\\\"ticket\\\",window=\\\"following month\\\",locator=\\\"AUDIT\\\",finding=\\\"8 reopened after wrong handoff\\\",numerator=8,denominator=20,instrument_definition=\\\"reopen on downstream validation\\\",denominator_definition=\\\"recently resolved exception tickets selected by QA\\\"))\nfor id, construct, population, unit, finding in (\n    (\\\"ease\\\",\\\"reported speed and ease\\\",\\\"six assisted coordinators at two busy branches\\\",\\\"coordinator\\\",\\\"faster assignment/easier screen\\\"),\n    (\\\"recovery\\\",\\\"reported downstream follow-up\\\",\\\"six assisted coordinators at two busy branches\\\",\\\"coordinator\\\",\\\"callbacks for proof and need for reversals\\\"),\n    (\\\"supervisor\\\",\\\"reported durable progress on easy cases\\\",\\\"third branch\\\",\\\"supervisor report\\\",\\\"durable progress on easy cases\\\")):\n    strands.append(dict(id=id,method=\\\"qualitative\\\",construct=construct,population=population,unit=unit,window=\\\"unreported\\\",locator=\\\"INT\\\",finding=finding))\nresult = mixed_methods(dict(question=\\\"Deploy to all branches?\\\",strands=strands,stratified_comparison=dict(endpoint=\\\"assignment within 15 minutes\\\",unit=\\\"dashboard case record\\\",locator=\\\"LOG\\\",left_label=\\\"assisted\\\",right_label=\\\"comparison\\\",disjoint_units_confirmed=True,strata=strata)))\nprint(result[\\\"design_relationship\\\"], result[\\\"stratified_comparison\\\"])\nprint(\\\"Audit rate\\\",next(row[\\\"right\\\"][\\\"within_strand_rate\\\"] for row in result[\\\"joint_display\\\"] if row[\\\"right\\\"][\\\"id\\\"]==\\\"audit\\\"))\nprint(\\\"Pairwise assessments\\\",len(result[\\\"joint_display\\\"]),\\\"Independence established\\\",any(row[\\\"independence_established\\\"] for row in result[\\\"joint_display\\\"]))\n'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R020"
+  ],
+  "prompt_characters": 2049,
+  "prompt_sha256": "6b620e028469b6210def9a899b4df329012e95fe607d3989c7ceb6d96769476c",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 143360,
+    "input_tokens": 171557,
+    "output_tokens": 2364,
+    "reasoning_output_tokens": 36
+  },
+  "workspace_sha256": "1d359e197dd11bad7bc83854cc982a6acb2d2f9a5af2cbfad46b4fc952e5c3f4"
+}

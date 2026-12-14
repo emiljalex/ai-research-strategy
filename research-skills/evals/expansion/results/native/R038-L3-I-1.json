@@ -1,0 +1,59 @@
+{
+  "answer": "# Contractor badge intake — facilities board decision brief\n\n## Decision requested\n\nApprove a six-week, two-site pilot of **optional portal intake for desktop renewals by incumbent coordinators with delegated sign-on**. Keep phone intake available and name a local assisted-route owner and backup for each shift before starting. This gives the board a reversible way to test renewal speed while preserving supplier access and operational control. The board must weigh faster routine renewals against the importance of reliable access for suppliers and urgent placements. How often those groups need assistance remains a separate evidence gap. [S1–S4]\n\n## Observations and limitations\n\n- **Renewals.** At two sites, 13 of 20 incumbent coordinators found renewal status faster in the portal. Eight of those 13 used delegated sign-on. The pilot assumes the benefit will recur for that group. Familiarity with renewals or easier sign-on could explain the result, and the observation covered neither outage shifts nor first-time suppliers. [S1]\n- **Supplier access.** Seven of nine sampled small-supplier callers without managed identity sought sponsorship. Some calls may have reflected late contract amendments. The pattern supports keeping assistance available while testing why people need it. A caller-only sample cannot establish how often suppliers overall need help. [S2]\n- **Night coverage.** Three urgent placements used shared host identities when the night shift lacked a sponsor. The records establish those instances, while total night demand and whether the practice was an approved exception remain unresolved. The pilot should test whether a named backup can handle urgent placements through an approved route. [S3]\n- **Economics.** Procurement expects eventual savings. The evidence contains no wage, supplier loss, bid or other commercial measures to estimate them. [S4]\n\n## Alternatives\n\n| Option | Who gains or bears the burden |\n|---|---|\n| **Retain phone intake** | Preserves a familiar route for suppliers and staff. Coordinators forgo the observed portal speed benefit. Existing night sponsorship gaps still need an owner. [S1–S3] |\n| **Stage the portal** | Eligible coordinators can gain speed while other suppliers retain phone access. Sites must staff both routes and record exceptions. Reverting requires ending the optional pilot. [S1–S4] |\n| **Mandate cutover** | Standardizes intake but puts suppliers without managed identity and urgent night placements at greater risk of delay. Reversal requires restoring phone intake across affected sites. [S2–S4] |\n\n## Review and switching conditions\n\nHave Facilities Operations compare time to status, completion and assistance rates for comparable renewal cases across both routes. Log sponsorship reasons, test outage fallback and track urgent placements by shift. Review at six weeks. Pause the affected pilot route immediately if assisted access fails or a placement requires a shared identity outside approved policy. If the speed benefit fails to recur or access worsens, return that segment to phone intake. Consider expansion only after comparable results show faster renewals with completion and access maintained, and the next segment has been tested directly. Before a mandatory cutover, require evidence from first-time suppliers, suppliers without managed identity and night shifts. The board owns the decision and should record its choice and next review date. [S1–S4]",
+  "arm": "I",
+  "case_id": "R038-L3",
+  "case_sha256": "56263e89b87d8fd5fd97f7d98f8639dfe62a2208b0898279765762c4789ff0a6",
+  "completed": true,
+  "duration_seconds": 25.409,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-038-research-to-strategy-translator/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R038"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-038-research-to-strategy-translator/assets/example.json'",
+      "exit_code": 1,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-038-research-to-strategy-translator/references/method.md'",
+      "exit_code": 1,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'rg --files --hidden'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R038"
+  ],
+  "prompt_characters": 1833,
+  "prompt_sha256": "c7188e8d6af44e5d65a4014cef20bff8e674ea7dd5900ebbf5610c28fec1cd54",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 62592,
+    "input_tokens": 65161,
+    "output_tokens": 991,
+    "reasoning_output_tokens": 137
+  },
+  "workspace_sha256": "958e5eff5f5d945fdbcdf727d3102339aea092c9c31fdd31bc957cdb31a4fb50"
+}

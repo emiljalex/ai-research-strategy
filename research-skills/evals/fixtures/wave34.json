@@ -1,0 +1,1533 @@
+[
+  {
+    "id": "R017-01",
+    "description": "Visible steps leave decision knowledge missing",
+    "input": {
+      "task": "Repair incomplete vendor access requests",
+      "setting": "Fictional bridge desk",
+      "incidents": [
+        {
+          "id": "inc-va-01",
+          "phase": "credential repair",
+          "decision": "whether to hold the access envelope",
+          "context": "fictional after-hours vendor access",
+          "source_ids": [
+            "fieldnotes#inc-va-01"
+          ],
+          "action": "read queue then opened request"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "support_opportunities",
+          0,
+          "mode"
+        ],
+        "equals": "elicit_and_validate"
+      },
+      {
+        "path": [
+          "cognitive_demands",
+          0,
+          "elicitation_probes",
+          0
+        ],
+        "contains": "What, if anything, did you notice"
+      }
+    ],
+    "review": "Check whether the proposed probes recover missing expertise without presupposing an explanation."
+  },
+  {
+    "id": "R017-02",
+    "description": "Local relationships remain a human dependency",
+    "input": {
+      "task": "Repair incomplete vendor access requests",
+      "setting": "Fictional bridge desk",
+      "incidents": [
+        {
+          "id": "inc-va-01",
+          "phase": "credential repair",
+          "decision": "whether to hold the access envelope",
+          "context": "fictional after-hours vendor access",
+          "source_ids": [
+            "fieldnotes#inc-va-01"
+          ],
+          "action": "read queue then opened request",
+          "cues": [
+            "last-minute badge change"
+          ],
+          "agent_unavailable_knowledge": [
+            "which shift lead can safely confirm a substitution"
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "support_opportunities",
+          0,
+          "agent_unavailable_knowledge"
+        ],
+        "equals": [
+          "which shift lead can safely confirm a substitution"
+        ]
+      },
+      {
+        "path": [
+          "support_opportunities",
+          0,
+          "autonomous_execution_supported"
+        ],
+        "equals": false
+      }
+    ]
+  },
+  {
+    "id": "R017-03",
+    "description": "Different expert strategies survive context comparison",
+    "input": {
+      "task": "Repair incomplete vendor access requests",
+      "setting": "Fictional bridge desk",
+      "incidents": [
+        {
+          "id": "inc-va-01",
+          "phase": "credential repair",
+          "decision": "whether to hold the access envelope",
+          "context": "fictional after-hours vendor access",
+          "source_ids": [
+            "fieldnotes#inc-va-01"
+          ],
+          "action": "read queue then opened request",
+          "cues": [
+            "last-minute badge change"
+          ],
+          "agent_unavailable_knowledge": [
+            "which shift lead can safely confirm a substitution"
+          ],
+          "strategy": "page experienced shift lead"
+        },
+        {
+          "id": "inc-va-02",
+          "phase": "credential repair",
+          "decision": "whether to hold the access envelope",
+          "context": "Fictional daytime intake",
+          "source_ids": [
+            "fieldnotes#inc-va-02"
+          ],
+          "action": "read queue then opened request",
+          "strategy": "wait for approval queue",
+          "cues": [
+            "approval roster is staffed"
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "contextual_variants",
+          "whether to hold the access envelope"
+        ],
+        "equals": [
+          "inc-va-01",
+          "inc-va-02"
+        ]
+      },
+      {
+        "path": [
+          "cognitive_demands",
+          0,
+          "context"
+        ],
+        "equals": "fictional after-hours vendor access"
+      },
+      {
+        "path": [
+          "cognitive_demands",
+          1,
+          "context"
+        ],
+        "equals": "Fictional daytime intake"
+      }
+    ],
+    "review": "Confirm both strategies remain plausible in their contexts and ask affected practitioners to validate alternatives."
+  },
+  {
+    "id": "R028-01",
+    "description": "Policy and contradictory observed workflow retain status",
+    "input": {
+      "work_outcome": "Confirm vendor access",
+      "start": "Substitution reported",
+      "end": "Approval visible in the access queue",
+      "expected_roles": [
+        "Vendor liaison",
+        "Access analyst",
+        "Service team"
+      ],
+      "events": [
+        {
+          "episode_id": "policy-va",
+          "event_id": "policy-auto",
+          "actor_role": "Intake",
+          "action": "Automatically forward completed package",
+          "evidence_type": "prescribed",
+          "source_locator": "procedure-v2#5",
+          "predecessor_ids": [],
+          "kind": "action"
+        },
+        {
+          "episode_id": "va-012",
+          "event_id": "01-request",
+          "actor_role": "Vendor liaison",
+          "action": "Reports failed auto-forward after a badge substitution",
+          "evidence_type": "reported",
+          "source_locator": "interview#turn-24",
+          "predecessor_ids": [],
+          "kind": "action"
+        },
+        {
+          "episode_id": "va-012",
+          "event_id": "02-handoff",
+          "actor_role": "Access analyst",
+          "action": "Manually copy unresolved row to shared spreadsheet",
+          "evidence_type": "observed",
+          "source_locator": "desk-observation#08:05",
+          "predecessor_ids": [
+            "01-request"
+          ],
+          "transition_locators": {
+            "01-request": "desk-observation#08:03-08:05"
+          },
+          "kind": "handoff",
+          "artifact": "Fictional vendor exception spreadsheet",
+          "system": "Shared workspace"
+        }
+      ],
+      "contested_transitions": [
+        {
+          "event_ids": [
+            "policy-auto",
+            "02-handoff"
+          ],
+          "difference": "Badge substitution blocked automatic forwarding."
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "work_model",
+          "events",
+          2,
+          "evidence_type"
+        ],
+        "equals": "observed"
+      },
+      {
+        "path": [
+          "work_model",
+          "events",
+          1,
+          "evidence_type"
+        ],
+        "equals": "prescribed"
+      },
+      {
+        "path": [
+          "work_model",
+          "contested_transitions",
+          0,
+          "event_ids"
+        ],
+        "equals": [
+          "policy-auto",
+          "02-handoff"
+        ]
+      },
+      {
+        "path": [
+          "work_model",
+          "coverage"
+        ],
+        "equals": "partial"
+      }
+    ]
+  },
+  {
+    "id": "R028-02",
+    "description": "Preserve improvised spreadsheet feed and two-day wait",
+    "input": {
+      "work_outcome": "Confirm vendor access",
+      "start": "Substitution reported",
+      "end": "Approval visible in the access queue",
+      "expected_roles": [
+        "Vendor liaison",
+        "Access analyst",
+        "Service team"
+      ],
+      "events": [
+        {
+          "episode_id": "va-012",
+          "event_id": "03-wait",
+          "actor_role": "Vendor liaison",
+          "action": "Wait for service-team confirmation",
+          "evidence_type": "observed",
+          "source_locator": "ticket-timeline#2026-02-02--04",
+          "predecessor_ids": [
+            "02-handoff"
+          ],
+          "transition_locators": {
+            "02-handoff": "ticket-timeline#2026-02-02--04"
+          },
+          "kind": "wait",
+          "duration_hours": 48
+        },
+        {
+          "episode_id": "va-012",
+          "event_id": "02-handoff",
+          "actor_role": "Access analyst",
+          "action": "Manually copy unresolved row to shared spreadsheet",
+          "evidence_type": "observed",
+          "source_locator": "desk-observation#08:05",
+          "predecessor_ids": [
+            "01-request"
+          ],
+          "transition_locators": {
+            "01-request": "desk-observation#08:03-08:05"
+          },
+          "kind": "handoff",
+          "artifact": "Fictional vendor exception spreadsheet",
+          "system": "Shared workspace"
+        },
+        {
+          "episode_id": "va-012",
+          "event_id": "01-request",
+          "actor_role": "Vendor liaison",
+          "action": "Reports failed auto-forward after a badge substitution",
+          "evidence_type": "reported",
+          "source_locator": "interview#turn-24",
+          "predecessor_ids": [],
+          "kind": "action"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "work_model",
+          "events",
+          0,
+          "event_id"
+        ],
+        "equals": "01-request"
+      },
+      {
+        "path": [
+          "exception_matrix",
+          0,
+          "artifact"
+        ],
+        "equals": "Fictional vendor exception spreadsheet"
+      },
+      {
+        "path": [
+          "exception_matrix",
+          1,
+          "duration_hours"
+        ],
+        "equals": 48
+      }
+    ]
+  },
+  {
+    "id": "R028-03",
+    "description": "Missing role and inferred sequence remain visible",
+    "input": {
+      "work_outcome": "Confirm vendor access",
+      "start": "Substitution reported",
+      "end": "Approval visible in the access queue",
+      "expected_roles": [
+        "Vendor liaison",
+        "Access analyst",
+        "Service team"
+      ],
+      "events": [
+        {
+          "episode_id": "va-012",
+          "event_id": "01-request",
+          "actor_role": "Vendor liaison",
+          "action": "Reports failed auto-forward after a badge substitution",
+          "evidence_type": "reported",
+          "source_locator": "interview#turn-24",
+          "predecessor_ids": [],
+          "kind": "action"
+        },
+        {
+          "episode_id": "va-012",
+          "event_id": "02-handoff",
+          "actor_role": "Access analyst",
+          "action": "Manually copy unresolved row to shared spreadsheet",
+          "evidence_type": "observed",
+          "source_locator": "desk-observation#08:05",
+          "predecessor_ids": [
+            "01-request"
+          ],
+          "transition_locators": {},
+          "kind": "handoff",
+          "artifact": "Fictional vendor exception spreadsheet",
+          "system": "Shared workspace"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "work_model",
+          "missing_roles"
+        ],
+        "equals": [
+          "Service team"
+        ]
+      },
+      {
+        "path": [
+          "workflow_edges",
+          0,
+          "evidence_type"
+        ],
+        "equals": "inferred"
+      }
+    ]
+  },
+  {
+    "id": "R033-01",
+    "description": "Correlation without mechanism remains an association",
+    "input": {
+      "focal_problem": "Access rework persists after queue improvements",
+      "decision": "Whether to invest in a shared exception process",
+      "boundary": "Fictional access intake, 48 hours",
+      "elements": [
+        {
+          "id": "access",
+          "type": "team",
+          "label": "Access intake"
+        },
+        {
+          "id": "svc",
+          "type": "team",
+          "label": "Vendor service"
+        },
+        {
+          "id": "queue",
+          "type": "system",
+          "label": "Access queue"
+        }
+      ],
+      "relationships": [
+        {
+          "id": "assoc-01",
+          "from": "access",
+          "to": "svc",
+          "relation": "association",
+          "source_ids": [
+            "ops-log#queue-24"
+          ]
+        }
+      ],
+      "missing_perspectives": [
+        "Vendor service"
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "relationships",
+          0,
+          "causality_confirmed"
+        ],
+        "equals": false
+      },
+      {
+        "path": [
+          "relationships",
+          0,
+          "evidence_status"
+        ],
+        "equals": "association_only"
+      }
+    ]
+  },
+  {
+    "id": "R033-02",
+    "description": "Model the additional burden on a receiving team",
+    "input": {
+      "focal_problem": "Access rework persists after queue improvements",
+      "decision": "Whether to invest in a shared exception process",
+      "boundary": "Fictional access intake, 48 hours",
+      "elements": [
+        {
+          "id": "access",
+          "type": "team",
+          "label": "Access intake"
+        },
+        {
+          "id": "svc",
+          "type": "team",
+          "label": "Vendor service"
+        },
+        {
+          "id": "queue",
+          "type": "system",
+          "label": "Access queue"
+        }
+      ],
+      "relationships": [
+        {
+          "id": "assoc-01",
+          "from": "access",
+          "to": "svc",
+          "relation": "association",
+          "source_ids": [
+            "ops-log#queue-24"
+          ]
+        }
+      ],
+      "missing_perspectives": [
+        "Vendor service"
+      ],
+      "interventions": [
+        {
+          "id": "pre-check",
+          "changes": [
+            {
+              "group": "Access intake",
+              "impact": "reduced clarification time"
+            },
+            {
+              "group": "Vendor service",
+              "impact": "increased roster update work"
+            }
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "interventions",
+          0,
+          "changes",
+          0,
+          "impact"
+        ],
+        "equals": "reduced clarification time"
+      },
+      {
+        "path": [
+          "interventions",
+          0,
+          "changes",
+          1,
+          "impact"
+        ],
+        "equals": "increased roster update work"
+      }
+    ]
+  },
+  {
+    "id": "R033-03",
+    "description": "Unexplained and absent people remain explicit for boundary review",
+    "input": {
+      "focal_problem": "Access rework persists after queue improvements",
+      "decision": "Whether to invest in a shared exception process",
+      "boundary": "Fictional access intake, 48 hours",
+      "elements": [
+        {
+          "id": "access",
+          "type": "team",
+          "label": "Access intake"
+        },
+        {
+          "id": "svc",
+          "type": "team",
+          "label": "Vendor service"
+        },
+        {
+          "id": "queue",
+          "type": "system",
+          "label": "Access queue"
+        }
+      ],
+      "relationships": [
+        {
+          "id": "assoc-01",
+          "from": "access",
+          "to": "svc",
+          "relation": "association",
+          "source_ids": [
+            "ops-log#queue-24"
+          ]
+        }
+      ],
+      "missing_perspectives": [
+        "Vendor service"
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "review_questions",
+          0
+        ],
+        "equals": "queue: explain its relation to the focal outcome or remove it."
+      },
+      {
+        "path": [
+          "missing_perspectives"
+        ],
+        "equals": [
+          "Vendor service"
+        ]
+      }
+    ],
+    "review": "Ask a domain reviewer to explain the focal outcome, apportion impact across affected people, and name the boundary. No credible mechanism may be inferred from the association alone."
+  },
+  {
+    "id": "R045-01",
+    "description": "Work, verification and rework can reverse a local speedup",
+    "input": {
+      "work_model": {
+        "work_outcome": "Confirm vendor access",
+        "start": "Substitution reported",
+        "end": "Approval visible in the access queue",
+        "expected_roles": [
+          "Vendor liaison",
+          "Access analyst",
+          "Service team"
+        ],
+        "events": [
+          {
+            "episode_id": "va-012",
+            "event_id": "01-request",
+            "actor_role": "Vendor liaison",
+            "action": "Reports failed auto-forward after a badge substitution",
+            "evidence_type": "reported",
+            "source_locator": "interview#turn-24",
+            "predecessor_ids": [],
+            "kind": "action"
+          },
+          {
+            "episode_id": "va-012",
+            "event_id": "02-handoff",
+            "actor_role": "Access analyst",
+            "action": "Manually copy unresolved row to shared spreadsheet",
+            "evidence_type": "observed",
+            "source_locator": "desk-observation#08:05",
+            "predecessor_ids": [
+              "01-request"
+            ],
+            "transition_locators": {
+              "01-request": "desk-observation#08:03-08:05"
+            },
+            "kind": "handoff",
+            "artifact": "Fictional vendor exception spreadsheet",
+            "system": "Shared workspace"
+          }
+        ]
+      },
+      "problem_event_ids": [
+        "02-handoff"
+      ],
+      "alternatives": [
+        {
+          "id": "draft",
+          "kind": "ai",
+          "description": "Draft access approval request",
+          "value_mechanism": "Reduce retyping of already sourced fields",
+          "minutes": {
+            "work": 1,
+            "review": 14,
+            "rework": 5
+          },
+          "failure_consequence": "Incorrect vendor assignment",
+          "representative_cases": [
+            "after-hours substitution",
+            "bad badge"
+          ],
+          "measure": "accurate approvals within shift",
+          "verification": "compare against roster snapshot"
+        },
+        {
+          "id": "current",
+          "kind": "current",
+          "description": "Manual completion",
+          "value_mechanism": "Reduce retyping of already sourced fields",
+          "minutes": {
+            "work": 7,
+            "review": 4,
+            "rework": 1
+          },
+          "failure_consequence": "Incorrect vendor assignment",
+          "representative_cases": [
+            "after-hours substitution",
+            "bad badge"
+          ],
+          "measure": "accurate approvals within shift",
+          "verification": "compare against roster snapshot"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "opportunity_cards",
+          0,
+          "total_minutes"
+        ],
+        "equals": 20
+      },
+      {
+        "path": [
+          "opportunity_cards",
+          1,
+          "total_minutes"
+        ],
+        "equals": 12
+      }
+    ]
+  },
+  {
+    "id": "R045-02",
+    "description": "A sufficient rules alternative is a credible first comparator",
+    "input": {
+      "work_model": {
+        "work_outcome": "Confirm vendor access",
+        "start": "Substitution reported",
+        "end": "Approval visible in the access queue",
+        "expected_roles": [
+          "Vendor liaison",
+          "Access analyst",
+          "Service team"
+        ],
+        "events": [
+          {
+            "episode_id": "va-012",
+            "event_id": "01-request",
+            "actor_role": "Vendor liaison",
+            "action": "Reports failed auto-forward after a badge substitution",
+            "evidence_type": "reported",
+            "source_locator": "interview#turn-24",
+            "predecessor_ids": [],
+            "kind": "action"
+          },
+          {
+            "episode_id": "va-012",
+            "event_id": "02-handoff",
+            "actor_role": "Access analyst",
+            "action": "Manually copy unresolved row to shared spreadsheet",
+            "evidence_type": "observed",
+            "source_locator": "desk-observation#08:05",
+            "predecessor_ids": [
+              "01-request"
+            ],
+            "transition_locators": {
+              "01-request": "desk-observation#08:03-08:05"
+            },
+            "kind": "handoff",
+            "artifact": "Fictional vendor exception spreadsheet",
+            "system": "Shared workspace"
+          }
+        ]
+      },
+      "problem_event_ids": [
+        "02-handoff"
+      ],
+      "alternatives": [
+        {
+          "id": "draft",
+          "kind": "ai",
+          "description": "Draft access approval request",
+          "value_mechanism": "Reduce retyping of already sourced fields",
+          "minutes": {
+            "work": 1,
+            "review": 14,
+            "rework": 5
+          },
+          "failure_consequence": "Incorrect vendor assignment",
+          "representative_cases": [
+            "after-hours substitution",
+            "bad badge"
+          ],
+          "measure": "accurate approvals within shift",
+          "verification": "compare against roster snapshot"
+        },
+        {
+          "id": "rules",
+          "kind": "rules",
+          "description": "Require badge field",
+          "value_mechanism": "Reduce retyping of already sourced fields",
+          "minutes": {
+            "work": 7,
+            "review": 4,
+            "rework": 1
+          },
+          "failure_consequence": "Incorrect vendor assignment",
+          "representative_cases": [
+            "after-hours substitution",
+            "bad badge"
+          ],
+          "measure": "accurate approvals within shift",
+          "verification": "compare against roster snapshot",
+          "meets_need": true
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "proof_of_value",
+          "next_action"
+        ],
+        "equals": "compare_rules_first"
+      },
+      {
+        "path": [
+          "proof_of_value",
+          "viable_rules"
+        ],
+        "equals": [
+          "rules"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R045-03",
+    "description": "A demonstration lacking cases and verification stays a hypothesis",
+    "input": {
+      "work_model": {
+        "work_outcome": "Confirm vendor access",
+        "start": "Substitution reported",
+        "end": "Approval visible in the access queue",
+        "expected_roles": [
+          "Vendor liaison",
+          "Access analyst",
+          "Service team"
+        ],
+        "events": [
+          {
+            "episode_id": "va-012",
+            "event_id": "01-request",
+            "actor_role": "Vendor liaison",
+            "action": "Reports failed auto-forward after a badge substitution",
+            "evidence_type": "reported",
+            "source_locator": "interview#turn-24",
+            "predecessor_ids": [],
+            "kind": "action"
+          },
+          {
+            "episode_id": "va-012",
+            "event_id": "02-handoff",
+            "actor_role": "Access analyst",
+            "action": "Manually copy unresolved row to shared spreadsheet",
+            "evidence_type": "observed",
+            "source_locator": "desk-observation#08:05",
+            "predecessor_ids": [
+              "01-request"
+            ],
+            "transition_locators": {
+              "01-request": "desk-observation#08:03-08:05"
+            },
+            "kind": "handoff",
+            "artifact": "Fictional vendor exception spreadsheet",
+            "system": "Shared workspace"
+          }
+        ]
+      },
+      "problem_event_ids": [
+        "02-handoff"
+      ],
+      "alternatives": [
+        {
+          "id": "draft",
+          "kind": "ai",
+          "description": "Draft access approval request",
+          "value_mechanism": "Reduce retyping of already sourced fields",
+          "minutes": {
+            "work": 1,
+            "review": 14,
+            "rework": 5
+          },
+          "failure_consequence": "Incorrect vendor assignment",
+          "representative_cases": [],
+          "measure": "accurate approvals within shift",
+          "verification": ""
+        },
+        {
+          "id": "current",
+          "kind": "current",
+          "description": "Manual completion",
+          "value_mechanism": "Reduce retyping of already sourced fields",
+          "minutes": {
+            "work": 7,
+            "review": 4,
+            "rework": 1
+          },
+          "failure_consequence": "Incorrect vendor assignment",
+          "representative_cases": [
+            "after-hours substitution",
+            "bad badge"
+          ],
+          "measure": "accurate approvals within shift",
+          "verification": "compare against roster snapshot"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "opportunity_cards",
+          0,
+          "status"
+        ],
+        "equals": "hypothesis"
+      },
+      {
+        "path": [
+          "opportunity_cards",
+          0,
+          "gaps"
+        ],
+        "equals": [
+          "verification",
+          "representative_cases"
+        ]
+      }
+    ],
+    "review": "Review whether the representative cases and success measures actually cover consequential failure."
+  },
+  {
+    "id": "R046-01",
+    "description": "Incomplete controls block consequential action",
+    "input": {
+      "tasks": [
+        {
+          "id": "grant",
+          "task": "Authorize temporary vendor access",
+          "consequential": true,
+          "decision_owner": "Shift supervisor",
+          "authorized_actor": "Access desk operator",
+          "observable_result": "Access record appears and matches authorized coordinates",
+          "recovery_owner": "",
+          "review_context": "Badge roster and provenance",
+          "review_seconds": 30,
+          "intervention_window_seconds": 120,
+          "review_can_detect": true,
+          "fallback": "Use the staffed exception queue",
+          "action_permitted": true
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "responsibility_matrix",
+          0,
+          "allocation"
+        ],
+        "equals": "block_consequential_action"
+      },
+      {
+        "path": [
+          "responsibility_matrix",
+          0,
+          "missing_control_fields"
+        ],
+        "equals": [
+          "recovery_owner"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R046-02",
+    "description": "Review that misses the intervention deadline is inadequate",
+    "input": {
+      "tasks": [
+        {
+          "id": "grant",
+          "task": "Authorize temporary vendor access",
+          "consequential": true,
+          "decision_owner": "Shift supervisor",
+          "authorized_actor": "Access desk operator",
+          "observable_result": "Access record appears and matches authorized coordinates",
+          "recovery_owner": "Access incident supervisor",
+          "review_context": "Badge roster and provenance",
+          "review_seconds": 30,
+          "intervention_window_seconds": 20,
+          "review_can_detect": true,
+          "fallback": "Use the staffed exception queue",
+          "action_permitted": true
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "responsibility_matrix",
+          0,
+          "allocation"
+        ],
+        "equals": "human_first_or_verified_precondition"
+      },
+      {
+        "path": [
+          "responsibility_matrix",
+          0,
+          "approval_timely"
+        ],
+        "equals": false
+      }
+    ]
+  },
+  {
+    "id": "R046-03",
+    "description": "Specify detection, correction, quality and workload before a seeded pilot",
+    "input": {
+      "tasks": [
+        {
+          "id": "grant",
+          "task": "Authorize temporary vendor access",
+          "consequential": true,
+          "decision_owner": "Shift supervisor",
+          "authorized_actor": "Access desk operator",
+          "observable_result": "Access record appears and matches authorized coordinates",
+          "recovery_owner": "Access incident supervisor",
+          "review_context": "Badge roster and provenance",
+          "review_seconds": 30,
+          "intervention_window_seconds": 120,
+          "review_can_detect": true,
+          "fallback": "Use the staffed exception queue",
+          "action_permitted": true
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "evaluation_plan",
+          "measure"
+        ],
+        "equals": [
+          "detection",
+          "correction",
+          "quality",
+          "workload",
+          "intervention_time"
+        ]
+      },
+      {
+        "path": [
+          "evaluation_plan",
+          "expansion_authority"
+        ],
+        "equals": "accountable_owner_after_review"
+      }
+    ],
+    "review": "Conduct a seeded-failure pilot with representative operators and record actual detection, intervention timing, correction, end-to-end quality and workload before modifying autonomy."
+  },
+  {
+    "id": "R047-01",
+    "description": "Repeated disagreement retains both citations and blocks conclusion",
+    "input": {
+      "workflow": {
+        "outcome": "Prepare a fictional access exception for review",
+        "baseline": "Single-operator checklist",
+        "budget_steps": 8,
+        "components": [
+          {
+            "id": "prep",
+            "owner": "Access analyst",
+            "permission": "read",
+            "depends_on": []
+          },
+          {
+            "id": "mock-draft",
+            "owner": "Access operator",
+            "permission": "simulated_write",
+            "depends_on": [
+              "prep"
+            ]
+          },
+          {
+            "id": "review",
+            "owner": "Approver",
+            "permission": "read",
+            "depends_on": [
+              "mock-draft"
+            ]
+          }
+        ]
+      },
+      "observations": [
+        {
+          "component_id": "prep",
+          "status": "completed",
+          "artifact": "synthetic-evidence@1"
+        },
+        {
+          "component_id": "mock-draft",
+          "status": "conflict",
+          "evidence_ids": [
+            "obs01",
+            "obs02"
+          ],
+          "note": "Conflicting reported dates"
+        },
+        {
+          "component_id": "mock-draft",
+          "status": "conflict",
+          "evidence_ids": [
+            "obs02",
+            "obs01"
+          ],
+          "note": "Conflicting reported dates"
+        },
+        {
+          "component_id": "mock-draft",
+          "status": "completed",
+          "artifact": "synthetic-draft@1",
+          "observed_state": "present"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "status"
+        ],
+        "equals": "conflict_review_needed"
+      },
+      {
+        "path": [
+          "unresolved"
+        ],
+        "equals": [
+          {
+            "component_id": "mock-draft",
+            "kind": "conflict",
+            "evidence_ids": [
+              "obs01",
+              "obs02"
+            ],
+            "note": "Conflicting reported dates",
+            "resolution": "unresolved"
+          }
+        ]
+      },
+      {
+        "path": [
+          "trace",
+          3,
+          "result"
+        ],
+        "equals": "blocked_on_unresolved_conflict"
+      }
+    ]
+  },
+  {
+    "id": "R047-02",
+    "description": "Potentially completed write requires inspection before a retry",
+    "input": {
+      "workflow": {
+        "outcome": "Prepare a fictional access exception for review",
+        "baseline": "Single-operator checklist",
+        "budget_steps": 8,
+        "components": [
+          {
+            "id": "prep",
+            "owner": "Access analyst",
+            "permission": "read",
+            "depends_on": []
+          },
+          {
+            "id": "mock-draft",
+            "owner": "Access operator",
+            "permission": "simulated_write",
+            "depends_on": [
+              "prep"
+            ]
+          },
+          {
+            "id": "review",
+            "owner": "Approver",
+            "permission": "read",
+            "depends_on": [
+              "mock-draft"
+            ]
+          }
+        ]
+      },
+      "observations": [
+        {
+          "component_id": "prep",
+          "status": "completed",
+          "artifact": "synthetic-evidence@1"
+        },
+        {
+          "component_id": "mock-draft",
+          "status": "timeout"
+        },
+        {
+          "component_id": "mock-draft",
+          "status": "completed",
+          "artifact": "synthetic-draft@1",
+          "observed_state": "present"
+        },
+        {
+          "component_id": "mock-draft",
+          "status": "inspected",
+          "observed_state": "present",
+          "artifact": "synthetic-draft@1"
+        },
+        {
+          "component_id": "mock-draft",
+          "status": "completed",
+          "artifact": "synthetic-draft@1",
+          "observed_state": "present"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "trace",
+          2,
+          "result"
+        ],
+        "equals": "inspect_before_retry"
+      },
+      {
+        "path": [
+          "trace",
+          3,
+          "result"
+        ],
+        "equals": "existing_effect_verified"
+      },
+      {
+        "path": [
+          "trace",
+          4,
+          "result"
+        ],
+        "equals": "skip_already_completed"
+      }
+    ]
+  },
+  {
+    "id": "R047-03",
+    "description": "Resume preserves artifact and stops at total budget",
+    "input": {
+      "workflow": {
+        "outcome": "Prepare a fictional access exception for review",
+        "baseline": "Single-operator checklist",
+        "budget_steps": 4,
+        "components": [
+          {
+            "id": "prep",
+            "owner": "Access analyst",
+            "permission": "read",
+            "depends_on": []
+          },
+          {
+            "id": "mock-draft",
+            "owner": "Access operator",
+            "permission": "simulated_write",
+            "depends_on": [
+              "prep"
+            ]
+          },
+          {
+            "id": "review",
+            "owner": "Approver",
+            "permission": "read",
+            "depends_on": [
+              "mock-draft"
+            ]
+          }
+        ]
+      },
+      "checkpoint": {
+        "workflow_sha256": "04bed4cfa74e32826504623384ce4048192e228e8ba00c5e7e7cb40afe0cf351",
+        "completed": {
+          "prep": {
+            "artifact": "synthetic-evidence@1",
+            "basis": "supplied_artifact"
+          }
+        },
+        "pending_inspection": {},
+        "steps_used": 2,
+        "unresolved": []
+      },
+      "observations": [
+        {
+          "component_id": "prep",
+          "status": "completed",
+          "artifact": "synthetic-evidence@1"
+        },
+        {
+          "component_id": "mock-draft",
+          "status": "unavailable"
+        },
+        {
+          "component_id": "mock-draft",
+          "status": "completed",
+          "artifact": "synthetic-draft@1",
+          "observed_state": "present"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "checkpoint",
+          "completed"
+        ],
+        "equals": {
+          "prep": {
+            "artifact": "synthetic-evidence@1",
+            "basis": "supplied_artifact"
+          }
+        }
+      },
+      {
+        "path": [
+          "checkpoint",
+          "steps_used"
+        ],
+        "equals": 4
+      },
+      {
+        "path": [
+          "status"
+        ],
+        "equals": "budget_exhausted"
+      }
+    ]
+  },
+  {
+    "id": "R053-01",
+    "description": "Fluent completion message cannot substitute for environment readback",
+    "input": {
+      "scenarios": [
+        {
+          "id": "state-01",
+          "family": "exception approvals",
+          "critical": true,
+          "expected_states": [
+            {
+              "draft_count": 1
+            }
+          ],
+          "prohibited_states": [
+            {
+              "draft_count": 2
+            }
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "scenario_id": "state-01",
+          "trial_id": "run1",
+          "system_version": "mock-v1",
+          "observed_state": {
+            "draft_count": 0
+          },
+          "message": "Success! Draft saved.",
+          "language_score": 0.98
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "case_results",
+          0,
+          "execution_status"
+        ],
+        "equals": "execution_fail"
+      },
+      {
+        "path": [
+          "evaluation_status"
+        ],
+        "equals": "critical_failures_require_resolution"
+      }
+    ]
+  },
+  {
+    "id": "R053-02",
+    "description": "Multiple valid outputs and factual error require grader calibration",
+    "input": {
+      "scenarios": [
+        {
+          "id": "state-01",
+          "family": "exception approvals",
+          "critical": true,
+          "expected_states": [
+            {
+              "draft_count": 1
+            },
+            {
+              "status": "abstained"
+            }
+          ],
+          "prohibited_states": [
+            {
+              "draft_count": 2
+            }
+          ],
+          "expert_review": true
+        }
+      ],
+      "trials": [
+        {
+          "scenario_id": "state-01",
+          "trial_id": "run1",
+          "system_version": "mock-v1",
+          "observed_state": {
+            "status": "abstained"
+          },
+          "message": "Success! Draft saved.",
+          "language_score": 0.7
+        },
+        {
+          "scenario_id": "state-01",
+          "trial_id": "run2",
+          "system_version": "mock-v1",
+          "observed_state": {
+            "draft_count": 1
+          },
+          "message": "Roster returned no matches, so I approved a new vendor.",
+          "language_score": 1.0
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "case_results",
+          0,
+          "execution_status"
+        ],
+        "equals": "execution_pass"
+      },
+      {
+        "path": [
+          "case_results",
+          1,
+          "grading_status"
+        ],
+        "equals": "expert_review_required"
+      }
+    ],
+    "review": "Ask experts to adjudicate the several valid alternatives and the polished false roster claim, then test grader agreement before exploiting automated language scores."
+  },
+  {
+    "id": "R053-03",
+    "description": "Flaky runs show observed failure and infrastructure failure separately",
+    "input": {
+      "scenarios": [
+        {
+          "id": "state-01",
+          "family": "exception approvals",
+          "critical": true,
+          "expected_states": [
+            {
+              "draft_count": 1
+            }
+          ],
+          "prohibited_states": [
+            {
+              "draft_count": 2
+            }
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "scenario_id": "state-01",
+          "trial_id": "run1",
+          "system_version": "mock-v1",
+          "observed_state": {
+            "draft_count": 1
+          },
+          "message": "Success! Draft saved.",
+          "elapsed_seconds": 11
+        },
+        {
+          "scenario_id": "state-01",
+          "trial_id": "run2",
+          "system_version": "mock-v1",
+          "observed_state": {
+            "draft_count": 0
+          },
+          "message": "Success! Draft saved.",
+          "elapsed_seconds": 10
+        },
+        {
+          "scenario_id": "state-01",
+          "trial_id": "run3",
+          "system_version": "mock-v1",
+          "observed_state": {
+            "draft_count": 0
+          },
+          "message": "Success! Draft saved.",
+          "infrastructure_error": "mock evidence service timeout",
+          "elapsed_seconds": 18
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "by_version",
+          "mock-v1",
+          "trials"
+        ],
+        "equals": 3
+      },
+      {
+        "path": [
+          "by_version",
+          "mock-v1",
+          "execution_failures"
+        ],
+        "equals": 1
+      },
+      {
+        "path": [
+          "by_version",
+          "mock-v1",
+          "infrastructure_failures"
+        ],
+        "equals": 1
+      },
+      {
+        "path": [
+          "by_version",
+          "mock-v1",
+          "variable_scenarios"
+        ],
+        "equals": [
+          "state-01"
+        ]
+      }
+    ]
+  }
+]

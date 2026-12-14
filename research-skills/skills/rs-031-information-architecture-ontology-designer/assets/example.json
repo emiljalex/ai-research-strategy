@@ -1,0 +1,188 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "observed queries",
+      "source_version": "1",
+      "locator": "Q17",
+      "kind": "observation"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "plant",
+      "preferred_label": "Plant",
+      "alternative_labels": [
+        "Factory"
+      ],
+      "entity_type": "site",
+      "definition": "A site producing materials",
+      "language": "en",
+      "owner": "Records steward",
+      "lifecycle_status": "active",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "species",
+      "preferred_label": "Plant",
+      "alternative_labels": [
+        "Flora"
+      ],
+      "entity_type": "organism",
+      "definition": "A living plant used in the biosurvey",
+      "language": "en",
+      "owner": "Records steward",
+      "lifecycle_status": "active",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "asset",
+      "preferred_label": "Asset",
+      "alternative_labels": [],
+      "entity_type": "category",
+      "definition": "Finance reporting domain",
+      "language": "en",
+      "owner": "Records steward",
+      "lifecycle_status": "active",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "workplace",
+      "preferred_label": "Workplace",
+      "alternative_labels": [],
+      "entity_type": "category",
+      "definition": "Operations location domain",
+      "language": "en",
+      "owner": "Records steward",
+      "lifecycle_status": "active",
+      "evidence_ids": [
+        "E1"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "B1",
+      "from": "plant",
+      "to": "asset",
+      "relation": "broader"
+    },
+    {
+      "id": "B2",
+      "from": "plant",
+      "to": "workplace",
+      "relation": "broader"
+    },
+    {
+      "id": "Q1",
+      "from": "plant",
+      "to": "species",
+      "relation": "exact_match",
+      "evidence_ids": [
+        "E1"
+      ]
+    }
+  ],
+  "migrations": [
+    {
+      "id": "M1",
+      "old_ref": "historical-factory",
+      "concept_id": "plant",
+      "old_label": "Factory",
+      "change": "rename"
+    }
+  ],
+  "navigation": [
+    {
+      "id": "N1",
+      "audience": "Finance",
+      "path": [
+        "Assets",
+        "Plant sites"
+      ],
+      "concept_ids": [
+        "plant"
+      ]
+    },
+    {
+      "id": "N2",
+      "audience": "Operators",
+      "path": [
+        "Worksites",
+        "Plant"
+      ],
+      "concept_ids": [
+        "plant"
+      ]
+    }
+  ],
+  "findability_criteria": [
+    {
+      "id": "C1",
+      "task_id": "find-site",
+      "audience": "Operators",
+      "min_rate": 0.75,
+      "min_attempts": 2,
+      "agreement_ref": "research-plan#criteria"
+    },
+    {
+      "id": "C2",
+      "task_id": "find-site",
+      "audience": "Finance",
+      "min_rate": 0.75,
+      "min_attempts": 2,
+      "agreement_ref": "research-plan#criteria"
+    }
+  ],
+  "findability": [
+    {
+      "id": "A0",
+      "task_id": "find-site",
+      "audience": "Operators",
+      "participant_id": "anon0",
+      "result": "success",
+      "path": [
+        "Worksites",
+        "Plant"
+      ]
+    },
+    {
+      "id": "A1",
+      "task_id": "find-site",
+      "audience": "Operators",
+      "participant_id": "anon1",
+      "result": "success",
+      "path": [
+        "Worksites",
+        "Plant"
+      ]
+    },
+    {
+      "id": "A2",
+      "task_id": "find-site",
+      "audience": "Finance",
+      "participant_id": "anon2",
+      "result": "success",
+      "path": [
+        "Assets",
+        "Plant sites"
+      ]
+    },
+    {
+      "id": "A3",
+      "task_id": "find-site",
+      "audience": "Finance",
+      "participant_id": "anon3",
+      "result": "abandoned",
+      "path": [
+        "Flora"
+      ]
+    }
+  ]
+}

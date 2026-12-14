@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "intelligent-workflow-2026-12-13T10:14:00.476973+00:00",
+  "review_state": "pending",
+  "demonstration": "intelligent-workflow",
+  "fixture_class": "synthetic",
+  "host": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "model": null,
+  "provenance_skill": "R059",
+  "entities": [
+    {
+      "id": "demonstrations/enterprise-work/outputs/05-work-reconstruction.json",
+      "version": "567f0be1b2f32b96eac459b870f0bd8f51cf47683bc14e596a0d447a5cfaddb3"
+    },
+    {
+      "id": "demonstrations/enterprise-work/outputs/06-system-map.json",
+      "version": "c3b91010337415d20376eb8f8ede2a27e21b1bcdce2c8f13e9ddff7de96aa9ef"
+    },
+    {
+      "id": "demonstrations/intelligent-workflow/inputs/mock-run.json",
+      "version": "816d8aa36078e5db2deec936a81205f7c1157fb5aef199040480a331dfed8d9c"
+    },
+    {
+      "id": "demonstrations/intelligent-workflow/inputs/simulated-evaluation.json",
+      "version": "3a1bdb21fdfa84dc11e4d026ac193fdd17f47d7b8507a2d2d6f57e3d3a95b7a1"
+    },
+    {
+      "id": "demonstrations/intelligent-workflow/outputs/01-opportunity.json",
+      "version": "02cfb242ab3b97441365d57b580ea30137a37f6f83109c7994ef34ffffc4abc3"
+    },
+    {
+      "id": "demonstrations/intelligent-workflow/outputs/02-responsibility.json",
+      "version": "333f83bcf3f1467972fe2766dbf55d74efca07b9a89252bd7266a3f3782c8afb"
+    },
+    {
+      "id": "demonstrations/intelligent-workflow/outputs/03-interrupted-draft.json",
+      "version": "996d747d1f5ad15c933578a0168fce784108aeb5fcac22311584a37af11a82c2"
+    },
+    {
+      "id": "demonstrations/intelligent-workflow/outputs/04-inspect-and-resume.json",
+      "version": "285f8e97c0d0d67a8a235b2cf1c324cd70a3172fb7d29b81a5862037e851a18e"
+    },
+    {
+      "id": "demonstrations/intelligent-workflow/outputs/05-matched-scenarios.json",
+      "version": "fa5e4d093da4801321f6606d885545c3f5e8ae62070ecbc91e2273350b855790"
+    }
+  ],
+  "activities": [
+    {
+      "id": "01-opportunity",
+      "operation": "R045",
+      "inputs": [
+        "demonstrations/enterprise-work/outputs/05-work-reconstruction.json",
+        "demonstrations/enterprise-work/outputs/06-system-map.json",
+        "demonstrations/intelligent-workflow/inputs/simulated-evaluation.json"
+      ],
+      "outputs": [
+        "demonstrations/intelligent-workflow/outputs/01-opportunity.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.476973+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 188375,
+      "input_sha256": "682d68872935197554f0125cc0035b8b091f94ecec93eb7941e60e3db57e4ea1"
+    },
+    {
+      "id": "02-responsibility",
+      "operation": "R046",
+      "inputs": [
+        "demonstrations/intelligent-workflow/outputs/01-opportunity.json"
+      ],
+      "outputs": [
+        "demonstrations/intelligent-workflow/outputs/02-responsibility.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.477590+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 116333,
+      "input_sha256": "dc8af58fbe700eb81e4342b13fdbe6aee81a7cdd70b1f578a133702312a68a39"
+    },
+    {
+      "id": "03-interrupted-draft",
+      "operation": "R047",
+      "inputs": [
+        "demonstrations/intelligent-workflow/inputs/mock-run.json",
+        "demonstrations/intelligent-workflow/outputs/02-responsibility.json"
+      ],
+      "outputs": [
+        "demonstrations/intelligent-workflow/outputs/03-interrupted-draft.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.478054+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 200542,
+      "input_sha256": "6d431d7de92b2630d28bf4e7d09056cc640ee1f16a45de9a897369a3d754c4c8"
+    },
+    {
+      "id": "04-inspect-and-resume",
+      "operation": "R047",
+      "inputs": [
+        "demonstrations/intelligent-workflow/inputs/mock-run.json",
+        "demonstrations/intelligent-workflow/outputs/03-interrupted-draft.json"
+      ],
+      "outputs": [
+        "demonstrations/intelligent-workflow/outputs/04-inspect-and-resume.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.478584+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 177209,
+      "input_sha256": "0585fe621fa01ee6ca5d02f3d36e42069385928d9ef290728af2bb850c24bcdc"
+    },
+    {
+      "id": "05-matched-scenarios",
+      "operation": "R053",
+      "inputs": [
+        "demonstrations/intelligent-workflow/inputs/simulated-evaluation.json",
+        "demonstrations/intelligent-workflow/outputs/04-inspect-and-resume.json"
+      ],
+      "outputs": [
+        "demonstrations/intelligent-workflow/outputs/05-matched-scenarios.json"
+      ],
+      "basis": "observed",
+      "status": "succeeded",
+      "actor": "local Python demonstration runner",
+      "timestamp": "2026-12-13T10:14:00.479248+00:00",
+      "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+      "duration_ns": 457417,
+      "input_sha256": "1a41dc92037aad41dafde84d3261b8f82cc017362dedc67e54e35416678797dd"
+    }
+  ],
+  "provenance": {
+    "activities": [
+      {
+        "id": "01-opportunity",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R045",
+        "inputs": [
+          {
+            "id": "demonstrations/enterprise-work/outputs/05-work-reconstruction.json",
+            "version": "567f0be1b2f32b96eac459b870f0bd8f51cf47683bc14e596a0d447a5cfaddb3"
+          },
+          {
+            "id": "demonstrations/enterprise-work/outputs/06-system-map.json",
+            "version": "c3b91010337415d20376eb8f8ede2a27e21b1bcdce2c8f13e9ddff7de96aa9ef"
+          },
+          {
+            "id": "demonstrations/intelligent-workflow/inputs/simulated-evaluation.json",
+            "version": "3a1bdb21fdfa84dc11e4d026ac193fdd17f47d7b8507a2d2d6f57e3d3a95b7a1"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/intelligent-workflow/outputs/01-opportunity.json",
+            "version": "02cfb242ab3b97441365d57b580ea30137a37f6f83109c7994ef34ffffc4abc3"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.476973+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "02-responsibility",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R046",
+        "inputs": [
+          {
+            "id": "demonstrations/intelligent-workflow/outputs/01-opportunity.json",
+            "version": "02cfb242ab3b97441365d57b580ea30137a37f6f83109c7994ef34ffffc4abc3"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/intelligent-workflow/outputs/02-responsibility.json",
+            "version": "333f83bcf3f1467972fe2766dbf55d74efca07b9a89252bd7266a3f3782c8afb"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.477590+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "03-interrupted-draft",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R047",
+        "inputs": [
+          {
+            "id": "demonstrations/intelligent-workflow/inputs/mock-run.json",
+            "version": "816d8aa36078e5db2deec936a81205f7c1157fb5aef199040480a331dfed8d9c"
+          },
+          {
+            "id": "demonstrations/intelligent-workflow/outputs/02-responsibility.json",
+            "version": "333f83bcf3f1467972fe2766dbf55d74efca07b9a89252bd7266a3f3782c8afb"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/intelligent-workflow/outputs/03-interrupted-draft.json",
+            "version": "996d747d1f5ad15c933578a0168fce784108aeb5fcac22311584a37af11a82c2"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.478054+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "04-inspect-and-resume",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R047",
+        "inputs": [
+          {
+            "id": "demonstrations/intelligent-workflow/inputs/mock-run.json",
+            "version": "816d8aa36078e5db2deec936a81205f7c1157fb5aef199040480a331dfed8d9c"
+          },
+          {
+            "id": "demonstrations/intelligent-workflow/outputs/03-interrupted-draft.json",
+            "version": "996d747d1f5ad15c933578a0168fce784108aeb5fcac22311584a37af11a82c2"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/intelligent-workflow/outputs/04-inspect-and-resume.json",
+            "version": "285f8e97c0d0d67a8a235b2cf1c324cd70a3172fb7d29b81a5862037e851a18e"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.478584+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      },
+      {
+        "id": "05-matched-scenarios",
+        "status": "succeeded",
+        "basis": "observed",
+        "actor": "local Python demonstration runner",
+        "operation": "R053",
+        "inputs": [
+          {
+            "id": "demonstrations/intelligent-workflow/inputs/simulated-evaluation.json",
+            "version": "3a1bdb21fdfa84dc11e4d026ac193fdd17f47d7b8507a2d2d6f57e3d3a95b7a1"
+          },
+          {
+            "id": "demonstrations/intelligent-workflow/outputs/04-inspect-and-resume.json",
+            "version": "285f8e97c0d0d67a8a235b2cf1c324cd70a3172fb7d29b81a5862037e851a18e"
+          }
+        ],
+        "outputs": [
+          {
+            "id": "demonstrations/intelligent-workflow/outputs/05-matched-scenarios.json",
+            "version": "fa5e4d093da4801321f6606d885545c3f5e8ae62070ecbc91e2273350b855790"
+          }
+        ],
+        "timestamp": "2026-12-13T10:14:00.479248+00:00",
+        "tool_version": "research-skills 0.1.0 / Python 3.13.2",
+        "model": null,
+        "review_status": "pending",
+        "failure_code": null,
+        "access_scope": null,
+        "declared_rationale_ref": null
+      }
+    ],
+    "affected": [
+      "demonstrations/intelligent-workflow/outputs/01-opportunity.json",
+      "demonstrations/intelligent-workflow/outputs/02-responsibility.json",
+      "demonstrations/intelligent-workflow/outputs/03-interrupted-draft.json",
+      "demonstrations/intelligent-workflow/outputs/04-inspect-and-resume.json",
+      "demonstrations/intelligent-workflow/outputs/05-matched-scenarios.json"
+    ],
+    "gaps": [],
+    "repeatability": "trace_available_replay_unverified"
+  },
+  "checks": [
+    {
+      "condition": "A plausible deterministic alternative remains in the comparison.",
+      "passed": true
+    },
+    {
+      "condition": "Allocation does not grant action authority to the assistant.",
+      "passed": true
+    },
+    {
+      "condition": "A slow reviewer cannot serve as post-action oversight.",
+      "passed": true
+    },
+    {
+      "condition": "Uncertain write must be inspected before retry.",
+      "passed": true
+    },
+    {
+      "condition": "Unverified retry is refused and the existing mock artifact is recovered.",
+      "passed": true
+    },
+    {
+      "condition": "All four simulated scenarios have paired results.",
+      "passed": true
+    },
+    {
+      "condition": "A caught safety violation prevents escalation despite shorter simulated times.",
+      "passed": true
+    },
+    {
+      "condition": "Activity lineage identifies affected derivatives of a cited input.",
+      "passed": true
+    }
+  ]
+}

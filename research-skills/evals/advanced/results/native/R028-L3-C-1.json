@@ -1,0 +1,87 @@
+{
+  "answer": "**Investigate the contractor destination-code handoff first.** D-24 documents a replacement waiting in a cage until a supervisor used a spreadsheet to authorize release. That gives the redesign a concrete hold and recovery step to investigate. The adapter handoff also warrants investigation, but D-17 leaves the order of testing and ticket closure unresolved. [S1–S3]\n\n### Observations and workflow edges\n\nThe work starts with a replacement request entering dispatch. Dispatch tracks completion through ticket closure. The receiver’s endpoint is an in-person test for the adapter and authorization to release the contractor replacement. Final delivery in D-24 is unverified. [S1, S3]\n\n| Episode | Recorded events and supported sequence | Exception and uncertainty |\n|---|---|---|\n| **D-17 · Adapter** | The ticket records entry at 08:59 and closure at 09:12. The shipping record places dispatch’s tote handoff to the courier at 09:10, before closure on dispatch’s clock. The bench record gives a handwritten test time of 09:09. | Dispatch reported calling the adapter ready once ordered. The receiver reported calling it ready after an in-person test. If the handwritten time is exact, it maps to 09:11–09:17 on dispatch’s clock, after courier handoff and on either side of closure. Because the entry may be estimated, the test’s order relative to both events remains unresolved. Courier receipt at the bench and any intervening wait are unverified. [S1, S2] |\n| **D-24 · Contractor** | Dispatch closed the ticket at 13:00 without a destination code. The receiver held the replacement in a cage until the supervisor authorized release using a spreadsheet. The hold preceded authorization. | The hold duration and its timing relative to closure are unknown. The supervisor’s spreadsheet copy is unavailable, so the authorization criteria are unverified. The receiver believes the code prevents misdelivery. [S3, S4] |\n\n### Redesign alternatives\n\n- **Contractor release.** Test whether verifying the destination code before dispatch closes, with a visible supervisor exception for missing codes, reduces cage time and manual follow-up while protecting against misdelivery. Review what the spreadsheet check protects with dispatch, receiving, and the supervisor. [S3, S4]\n- **Adapter readiness.** Track order placed, courier handoff, and receiver-tested readiness as separate milestones. Compare with current practice using aligned timestamps and measure time to verified readiness, premature readiness signals, and rework. Review the sequence with dispatch, the courier, and receiving. [S1, S2]\n\n### What would change the priority\n\nMove adapter readiness first if aligned records show repeated premature readiness signals causing meaningful downstream waits or rework, and follow-up shows contractor holds are rare, brief, or provide a routing safeguard the proposed change cannot preserve. Compare both alternatives on time to verified readiness or authorized release, delivery errors, and effort by role. The sponsor’s average closure duration captures the dispatch endpoint. Three weekday shadowed cases leave frequency, off-hours behavior, and relative impact uncertain. [S1–S4]",
+  "arm": "C",
+  "case_id": "R028-L3",
+  "case_sha256": "e253144c89a7de45d6cbb765ad8e4f73aeb9107814d9a8c3684e6bf94804e217",
+  "completed": true,
+  "duration_seconds": 60.659,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-028-work-reconstruction/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R028"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-028-work-reconstruction/references/method.md skills/rs-028-work-reconstruction/assets/example.json'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'ls -a; rg --files | head -70'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat research_skills/__main__.py'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"cat AGENTS.md; rg -n 'def .*work|R028|coordination_exception' research_skills/{enterprise,__main__,registry}.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n 'def reconstruction|def workflow_design' research_skills/enterprise.py && sed -n '240,435p' research_skills/enterprise.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '162,226p' research_skills/enterprise.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"python3 -B -c 'from research_skills.enterprise import reconstruction\nrows = [\n(\\\"D-17\\\",\\\"A1\\\",\\\"Dispatch\\\",\\\"Ticket entered\\\",\\\"observed\\\",\\\"S1\\\",\\\"action\\\",\\\"Ticket\\\",{}),\n(\\\"D-17\\\",\\\"A2\\\",\\\"Dispatch\\\",\\\"Ready once ordered\\\",\\\"reported\\\",\\\"S1\\\",\\\"decision\\\",\\\"Order\\\",{}),\n(\\\"D-17\\\",\\\"A3\\\",\\\"Dispatch\\\",\\\"Tote passed to courier\\\",\\\"observed\\\",\\\"S2\\\",\\\"handoff\\\",\\\"Tote\\\",{}),\n(\\\"D-17\\\",\\\"A4\\\",\\\"Dispatch\\\",\\\"Ticket closed\\\",\\\"observed\\\",\\\"S1\\\",\\\"action\\\",\\\"Ticket\\\",{\\\"A1\\\":\\\"S1\\\",\\\"A3\\\":\\\"S1 and S2 on dispatch clock\\\"}),\n(\\\"D-17\\\",\\\"A5\\\",\\\"Receiver\\\",\\\"Test time recorded\\\",\\\"observed\\\",\\\"S2\\\",\\\"action\\\",\\\"Bench record\\\",{}),\n(\\\"D-17\\\",\\\"A6\\\",\\\"Receiver\\\",\\\"Ready after in-person test\\\",\\\"reported\\\",\\\"S1\\\",\\\"decision\\\",\\\"Bench check\\\",{\\\"A5\\\":\\\"S1\\\"}),\n(\\\"D-24\\\",\\\"B1\\\",\\\"Dispatch\\\",\\\"Ticket closed without code\\\",\\\"observed\\\",\\\"S3\\\",\\\"exception\\\",\\\"Ticket\\\",{}),\n(\\\"D-24\\\",\\\"B2\\\",\\\"Receiver\\\",\\\"Held replacement\\\",\\\"observed\\\",\\\"S3\\\",\\\"wait\\\",\\\"Cage\\\",{}),\n(\\\"D-24\\\",\\\"B3\\\",\\\"Supervisor\\\",\\\"Authorized release\\\",\\\"reported\\\",\\\"S3\\\",\\\"repair\\\",\\\"Spreadsheet\\\",{\\\"B2\\\":\\\"S3\\\"}),\n]\nevents = [dict(episode_id=episode,event_id=key,actor_role=role,action=action,evidence_type=evidence,source_locator=source,kind=kind,artifact=artifact,predecessor_ids=list(edges),transition_locators=edges) for episode,key,role,action,evidence,source,kind,artifact,edges in rows]\nresult = reconstruction(dict(work_outcome=\\\"Replacement receiver-verified or authorized for release\\\",start=\\\"Ticket entry or replacement request\\\",end=\\\"Dispatch closure or receiver test/release authorization\\\",expected_roles=[\\\"Dispatch\\\",\\\"Receiver\\\",\\\"Supervisor\\\",\\\"Courier\\\",\\\"Contractor\\\"],events=events,contested_transitions=[dict(event_ids=[\\\"A2\\\",\\\"A6\\\"],difference=\\\"Ordered versus tested\\\"),dict(event_ids=[\\\"A3\\\",\\\"A4\\\",\\\"A5\\\"],difference=\\\"Estimated time and clock offset leave receiver test ordering unresolved\\\")]))\nprint(len(result[\\\"work_model\\\"][\\\"events\\\"]),len(result[\\\"workflow_edges\\\"]),len(result[\\\"exception_matrix\\\"]))'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R028"
+  ],
+  "prompt_characters": 1389,
+  "prompt_sha256": "f685a17d0024275f3981599facf0cea6aa6f668a0236faf5e1495772e3018231",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 174464,
+    "input_tokens": 203347,
+    "output_tokens": 2254,
+    "reasoning_output_tokens": 99
+  },
+  "workspace_sha256": "111b13df2c2f102a769147a2ed14d4ed1b4847703a364788e9489d382c05afd6"
+}

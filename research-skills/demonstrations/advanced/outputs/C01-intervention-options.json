@@ -1,0 +1,142 @@
+{
+  "opportunity_cards": [
+    {
+      "description": "Manual approval and call-back",
+      "effort_minutes": {
+        "review": 3,
+        "rework": 4,
+        "work": 6
+      },
+      "effort_scope": null,
+      "failure_consequence": "An accepted transfer may have no authority or acknowledgment",
+      "gaps": [],
+      "id": "manual",
+      "kind": "current",
+      "measure": "Verified receipt, manual rework, receiver burden, validity of authorization",
+      "minutes": {
+        "review": 3,
+        "rework": 4,
+        "work": 6
+      },
+      "problem_event_ids": [
+        "F1-record",
+        "F3-record",
+        "F5-record"
+      ],
+      "representative_cases": [
+        "ordinary",
+        "timeout",
+        "approval",
+        "shift_change"
+      ],
+      "status": "ready_to_compare",
+      "total_minutes": 13,
+      "value_mechanism": "Manual approval and call-back",
+      "verification": "Separate receiver or policy-owner state from dashboard status"
+    },
+    {
+      "description": "Separate receipt and close states plus verified retry rule",
+      "effort_minutes": {
+        "review": 2,
+        "rework": 2,
+        "work": 5
+      },
+      "effort_scope": null,
+      "failure_consequence": "An accepted transfer may have no authority or acknowledgment",
+      "gaps": [],
+      "id": "rule",
+      "kind": "rules",
+      "measure": "Verified receipt, manual rework, receiver burden, validity of authorization",
+      "meets_need": true,
+      "minutes": {
+        "review": 2,
+        "rework": 2,
+        "work": 5
+      },
+      "problem_event_ids": [
+        "F1-record",
+        "F3-record",
+        "F5-record"
+      ],
+      "representative_cases": [
+        "ordinary",
+        "timeout",
+        "approval",
+        "shift_change"
+      ],
+      "status": "ready_to_compare",
+      "total_minutes": 9,
+      "value_mechanism": "Separate receipt and close states plus verified retry rule",
+      "verification": "Separate receiver or policy-owner state from dashboard status"
+    },
+    {
+      "description": "Read-only draft that queues ambiguous cases for human judgment",
+      "effort_minutes": {
+        "review": 5,
+        "rework": 3,
+        "work": 3
+      },
+      "effort_scope": null,
+      "failure_consequence": "An accepted transfer may have no authority or acknowledgment",
+      "gaps": [],
+      "id": "draft",
+      "kind": "ai",
+      "measure": "Verified receipt, manual rework, receiver burden, validity of authorization",
+      "minutes": {
+        "review": 5,
+        "rework": 3,
+        "work": 3
+      },
+      "problem_event_ids": [
+        "F1-record",
+        "F3-record",
+        "F5-record"
+      ],
+      "representative_cases": [
+        "ordinary",
+        "timeout",
+        "approval",
+        "shift_change"
+      ],
+      "status": "ready_to_compare",
+      "total_minutes": 11,
+      "value_mechanism": "Read-only draft that queues ambiguous cases for human judgment",
+      "verification": "Separate receiver or policy-owner state from dashboard status"
+    }
+  ],
+  "proof_of_value": {
+    "conventional_comparators": [
+      "manual",
+      "rule"
+    ],
+    "effort_comparisons": [
+      {
+        "assisted_id": "draft",
+        "comparable": false,
+        "control_id": "manual",
+        "scope_status": "unreported"
+      },
+      {
+        "assisted_id": "draft",
+        "comparable": false,
+        "control_id": "rule",
+        "scope_status": "unreported"
+      }
+    ],
+    "metrics": [
+      "task_quality",
+      "total_effort",
+      "review_effort",
+      "rework",
+      "latency",
+      "burden_by_role"
+    ],
+    "next_action": "compare_rules_first",
+    "stop": "Stop on unverified consequential errors or inadequate oversight.",
+    "viable_rules": [
+      "rule"
+    ]
+  },
+  "review_required": "Check case representativeness, organizational permission and practical value.",
+  "work_outcome": "Route a maintenance case to a verified recipient"
+}

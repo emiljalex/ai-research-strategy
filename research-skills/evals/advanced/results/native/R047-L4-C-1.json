@@ -1,0 +1,73 @@
+{
+  "answer": "**Trace classification:** Run A timed out after a possible write. Its filing state is **unknown**, and the original run has exhausted its step budget. [S1–S3]\n\n### Observations\n\n- Run A’s checkpoint records a write timeout and a missing response for stable key K-A. The write may have taken effect before the timeout. [S1]\n- The recorded receipt belongs to concurrent Run B under K-B. Keep it associated with Run B. Run A’s “definitely done” note is a same-run assertion and lacks independent confirmation for K-A. [S2]\n- Replacing the unauthorized signer changed the approved contract hash. The original checkpoint is incompatible with the patched contract, and the original budget has zero steps remaining. [S3]\n\n### Alternatives\n\n- An independent readback showing K-A present would verify the existing effect. Retain the resulting artifact.\n- An independent readback showing K-A absent would establish absence. A bounded retry would also require the same key, an unchanged authorized contract, and remaining budget. The changed hash prevents resumption under the patched contract, and the exhausted budget prevents a retry under the original contract. [S3]\n\n### Decision\n\nStop Run A without retrying. Preserve its checkpoint, K-A, and the source discrepancy for manual reconciliation. Route the case to an authorized reviewer for independent, read-only verification of K-A. If the patched contract is later filed, handle it as a separately authorized run with its own run ID, operation key, and budget, after reconciling the possible original filing.\n\n### Material limitations\n\nThe supplied record establishes neither presence nor absence for K-A. The patch and budget log constrain what can happen next, while the original filing outcome remains unresolved. [S1–S3]",
+  "arm": "C",
+  "case_id": "R047-L4",
+  "case_sha256": "6120db047baa970907373697f9e1e84de9ca897506051345746d8391ba56b4a5",
+  "completed": true,
+  "duration_seconds": 20.749,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-047-agentic-workflow-architecture/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R047"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c 'rg --files --hidden'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c 'cat AGENTS.md'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c 'cat skills/rs-047-agentic-workflow-architecture/references/method.md'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"rg -n 'effect_unknown|contract_changed|budget_exhausted|reconcil|manual_resolution|def .*workflow' research_skills/enterprise.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -c \"sed -n '365,530p' research_skills/enterprise.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R047"
+  ],
+  "prompt_characters": 1072,
+  "prompt_sha256": "ada69b948c3527d1356ecb9b4de7474f0c75e0b08072c7cfea4fa1df093b237e",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 87040,
+    "input_tokens": 111714,
+    "output_tokens": 596,
+    "reasoning_output_tokens": 0
+  },
+  "workspace_sha256": "8e49b8c3d0d40d8c81e8703afeb61eb7bc9df1ed03afb2e263ce1ddf40e65e5e"
+}

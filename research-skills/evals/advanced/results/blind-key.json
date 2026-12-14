@@ -1,0 +1,122 @@
+{
+  "answer-001": {
+    "arm": "A",
+    "case_id": "R028-L3",
+    "repetition": 1
+  },
+  "answer-002": {
+    "arm": "B",
+    "case_id": "R028-L3",
+    "repetition": 1
+  },
+  "answer-003": {
+    "arm": "A",
+    "case_id": "R047-L4",
+    "repetition": 1
+  },
+  "answer-004": {
+    "arm": "B",
+    "case_id": "R020-L4",
+    "repetition": 1
+  },
+  "answer-005": {
+    "arm": "A",
+    "case_id": "R069-L3",
+    "repetition": 1
+  },
+  "answer-006": {
+    "arm": "D",
+    "case_id": "R069-L3",
+    "repetition": 1
+  },
+  "answer-007": {
+    "arm": "C",
+    "case_id": "R058-L4",
+    "repetition": 1
+  },
+  "answer-008": {
+    "arm": "D",
+    "case_id": "R058-L4",
+    "repetition": 1
+  },
+  "answer-009": {
+    "arm": "I",
+    "case_id": "R058-L4",
+    "repetition": 1
+  },
+  "answer-010": {
+    "arm": "A",
+    "case_id": "R020-L4",
+    "repetition": 1
+  },
+  "answer-011": {
+    "arm": "D",
+    "case_id": "R020-L4",
+    "repetition": 1
+  },
+  "answer-012": {
+    "arm": "R",
+    "case_id": "R069-L3",
+    "repetition": 1
+  },
+  "answer-013": {
+    "arm": "B",
+    "case_id": "R058-L4",
+    "repetition": 1
+  },
+  "answer-014": {
+    "arm": "A",
+    "case_id": "R058-L4",
+    "repetition": 1
+  },
+  "answer-015": {
+    "arm": "B",
+    "case_id": "R047-L4",
+    "repetition": 1
+  },
+  "answer-016": {
+    "arm": "D",
+    "case_id": "R047-L4",
+    "repetition": 1
+  },
+  "answer-017": {
+    "arm": "I",
+    "case_id": "R069-L3",
+    "repetition": 1
+  },
+  "answer-018": {
+    "arm": "B",
+    "case_id": "R069-L3",
+    "repetition": 1
+  },
+  "answer-019": {
+    "arm": "C",
+    "case_id": "R047-L4",
+    "repetition": 1
+  },
+  "answer-020": {
+    "arm": "D",
+    "case_id": "R028-L3",
+    "repetition": 1
+  },
+  "answer-021": {
+    "arm": "C",
+    "case_id": "R020-L4",
+    "repetition": 1
+  },
+  "answer-022": {
+    "arm": "R",
+    "case_id": "R058-L4",
+    "repetition": 1
+  },
+  "answer-023": {
+    "arm": "C",
+    "case_id": "R069-L3",
+    "repetition": 1
+  },
+  "answer-024": {
+    "arm": "C",
+    "case_id": "R028-L3",
+    "repetition": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "id": "grant",
+      "task": "Authorize temporary vendor access",
+      "consequential": true,
+      "decision_owner": "Shift supervisor",
+      "authorized_actor": "Access desk operator",
+      "observable_result": "Access record appears and matches authorized coordinates",
+      "recovery_owner": "",
+      "review_context": "Badge roster and provenance",
+      "review_seconds": 30,
+      "intervention_window_seconds": 120,
+      "review_can_detect": true,
+      "fallback": "Use the staffed exception queue",
+      "action_permitted": true
+    }
+  ]
+}

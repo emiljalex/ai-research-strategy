@@ -1,0 +1,26 @@
+{
+  "answer": "## RTA candidate theme — Verification makes a handover answerable\n\nVerification can turn a trusted count into a transfer someone is prepared to stand behind. Through a sociomaterial accountability lens, a count, a signature and a record the incoming shift can inspect do different work. The candidate pattern is that dispatchers check when they see a need to establish or personally attest to a safe transfer, and may rely on an existing record when it already makes responsibility clear.\n\n**Observations.** The overnight dispatcher explicitly trusted the correct count and described signing for the safe handover. The incoming lead could see the count but had no access to the retained handover records [N1]. A senior dispatcher skipped verification for spare shelving and still verified battery transports when both shifts could see the log. That contrast suggests that the perceived stakes of the transfer can matter even when a record is visible [N3]. The central dispatcher described relying on a record when the signer was identifiable and incoming dispatch could inspect it, with personal attestation as an exception [N6].\n\n**Rival account and countercases.** Rechecking may be a learned or temporary workaround for gaps in the available workflow. Slips stopped when portal access returned through a shared duty account. That is consistent with restored access being sufficient in that episode, while individual attribution remains uncertain [N2]. The new starter repeated all automated checks after training required verbal confirmation, though she could not identify which requests needed dual sign-off [N4]. Leadership’s low-confidence account is weakened by the dispatcher who explicitly trusted the count [N1, N5]. The researcher’s prior audit also makes a rules-based reading especially salient, so the analysis should distinguish documented obligations from workers’ judgments about what a transfer warrants [N3, N5].\n\n**Interpretive decision and next reread.** Retain the theme provisionally for handovers where the material connects checking to taking or locating responsibility. Reread each episode for what was checked, who could inspect the record, who was expected to attest, and what changed when a check stopped. Revisit the two handovers with missing roster provenance for any recorded response to that gap [N6]. If checking tracks system access or training cues without a discernible connection to responsibility, narrow the theme to the episodes that support it. The researcher owns that interpretive decision. Participant accounts and leadership’s explanation remain situated evidence.\n\n**Consequences for introducing an assistant.** Let the assistant surface the count, the source record and any recorded signer to authorized staff on both shifts. Make missing provenance visible and preserve a separate step for the responsible person to attest where required. Measure success by whether incoming dispatch can establish who handed over what and whether required attestations are captured. A drop in repeat checks alone could also reflect a workaround ending [N1–N3, N6].\n\n**Material limits.** N2 covers only the outage and restoration at another warehouse. N4 covers one training shift. N6 supplies a stated practice and two provenance gaps, with no established effect of those gaps. The evidence supports a candidate interpretation across these episodes. Its prevalence and any effects of introducing an assistant remain untested.",
+  "arm": "B",
+  "case_id": "R014-L3",
+  "case_sha256": "17af46d89bd472f6d808271d0cce6b2a05638f8bf77c47e82f1ec421c2d18d97",
+  "completed": true,
+  "duration_seconds": 20.541,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 2120,
+  "prompt_sha256": "7de0fe12bf3f33a27605aae5504927fe1ba59fa9e3f5b169c32548f43dac118a",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 21059,
+    "output_tokens": 858,
+    "reasoning_output_tokens": 216
+  },
+  "workspace_sha256": null
+}

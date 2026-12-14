@@ -1,0 +1,122 @@
+[
+  {
+    "id": "R001",
+    "fixture": "skills/rs-001-decision-first-research-architect/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R006",
+    "fixture": "skills/rs-006-deep-domain-immersion/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R010",
+    "fixture": "skills/rs-010-multimodal-research-evidence-processor/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R016",
+    "fixture": "skills/rs-016-negative-case-contradiction-investigator/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R017",
+    "fixture": "skills/rs-017-cognitive-task-analysis/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R019",
+    "fixture": "skills/rs-019-cross-study-meta-synthesis/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R020",
+    "fixture": "skills/rs-020-mixed-methods-triangulation/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R028",
+    "fixture": "skills/rs-028-work-reconstruction/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R033",
+    "fixture": "skills/rs-033-sociotechnical-systems-mapping/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R045",
+    "fixture": "skills/rs-045-ai-opportunity-discovery/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R046",
+    "fixture": "skills/rs-046-human-ai-division-of-labor/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R047",
+    "fixture": "skills/rs-047-agentic-workflow-architecture/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R053",
+    "fixture": "skills/rs-053-ai-product-evaluation/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R058",
+    "fixture": "skills/rs-058-evidence-provenance-claim-auditor/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R059",
+    "fixture": "skills/rs-059-process-provenance-architect/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R061",
+    "fixture": "skills/rs-061-research-repository-intelligence/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R062",
+    "fixture": "skills/rs-062-research-ethics-data-governance/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R069",
+    "fixture": "skills/rs-069-research-context-engineer/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R072",
+    "fixture": "skills/rs-072-research-data-pipeline-engineer/assets/example.json",
+    "status": "pass",
+    "code": 0
+  },
+  {
+    "id": "R076",
+    "fixture": "skills/rs-076-research-skill-engineering-maintenance/assets/example.json",
+    "status": "pass",
+    "code": 0
+  }
+]

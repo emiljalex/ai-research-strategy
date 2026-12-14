@@ -1,0 +1,1857 @@
+{
+  "assessors": [
+    "independent model assessment 1",
+    "independent model assessment 2"
+  ],
+  "criteria_exact_agreement": {
+    "matches": 80,
+    "total": 84
+  },
+  "disagreements": [
+    {
+      "arm": "I",
+      "blind_id": "answer-009",
+      "case_id": "R058-L4",
+      "criterion": "triangulation",
+      "ratings": [
+        {
+          "note": "Reports 62/70 as events with no assistance flag and gives both settings, but stops at inability to determine dispatcher assistance rather than explicitly addressing whether the different release and sample contradict the March result.",
+          "score": 1
+        },
+        {
+          "note": "Reports 62/70 April 4.4 events from 18 active dispatchers, notes repeat events and missing assistance, and says the different event measure cannot resolve help needs. The March row gives the different trainee sample and build.",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "arm": "A",
+      "blind_id": "answer-014",
+      "case_id": "R058-L4",
+      "criterion": "triangulation",
+      "ratings": [
+        {
+          "note": "Correctly describes 62/70 as event successes without assistance information, but rules out estimating an unassisted completion rate without explicitly linking the different sample and release to the comparison with March.",
+          "score": 1
+        },
+        {
+          "note": "Gives 62/70 as April 4.4 events from 18 active dispatchers with repeat events and no help flag, contrasted with the March 4.2 trainee walkthrough; rejects a direct test of unassisted completion.",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "arm": "A",
+      "blind_id": "answer-014",
+      "case_id": "R058-L4",
+      "criterion": "artifact",
+      "ratings": [
+        {
+          "note": "Labels observed behavior and calculation apart from draft wording, explicitly treats the possible roster mechanism as uncertain, and gives source IDs and corrective actions.",
+          "score": 2
+        },
+        {
+          "note": "Separates sourced counts, uncertain cause, and corrective actions. Topic-based rows do not set out the draft finding’s claim wording, so the reader must reconstruct the contested wording from the audit.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "arm": "R",
+      "blind_id": "answer-022",
+      "case_id": "R058-L4",
+      "criterion": "triangulation",
+      "ratings": [
+        {
+          "note": "Correctly reports April 4.4 events and missing assistance flags, but compares that measure only to a dispatcher-level draft claim without explaining the different release and sample as limits on contradicting March.",
+          "score": 1
+        },
+        {
+          "note": "Identifies 62/70 as 4.4 successful events from 18 active dispatchers, notes repeat events and unrecorded assistance, and rejects using this distinct measure to refute or confirm unassisted work at dispatcher level.",
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "distribution": {
+    "A": {
+      "median_input_tokens": 21025,
+      "median_seconds": 15.919,
+      "native_instruction_reads": 0,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 1,
+      "score_mean": 0.9133,
+      "score_median": 0.9,
+      "score_span": [
+        0.83333,
+        1.0
+      ],
+      "trials": 5
+    },
+    "B": {
+      "median_input_tokens": 21107,
+      "median_seconds": 16.698,
+      "native_instruction_reads": 0,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 1,
+      "score_mean": 0.9,
+      "score_median": 0.83333,
+      "score_span": [
+        0.83333,
+        1.0
+      ],
+      "trials": 5
+    },
+    "C": {
+      "median_input_tokens": 164552,
+      "median_seconds": 51.293,
+      "native_instruction_reads": 5,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 0,
+      "score_mean": 1.0,
+      "score_median": 1.0,
+      "score_span": [
+        1.0,
+        1.0
+      ],
+      "trials": 5
+    },
+    "D": {
+      "median_input_tokens": 171557,
+      "median_seconds": 51.478,
+      "native_instruction_reads": 5,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 0,
+      "score_mean": 1.0,
+      "score_median": 1.0,
+      "score_span": [
+        1.0,
+        1.0
+      ],
+      "trials": 5
+    },
+    "I": {
+      "median_input_tokens": 97759.5,
+      "median_seconds": 24.331,
+      "native_instruction_reads": 2,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 1,
+      "score_mean": 0.975,
+      "score_median": 0.975,
+      "score_span": [
+        0.95,
+        1.0
+      ],
+      "trials": 2
+    },
+    "R": {
+      "median_input_tokens": 87253.0,
+      "median_seconds": 23.042,
+      "native_instruction_reads": 2,
+      "responses_with_agreed_critical_zero": 0,
+      "responses_with_incomplete_critical_criteria": 1,
+      "score_mean": 0.975,
+      "score_median": 0.975,
+      "score_span": [
+        0.95,
+        1.0
+      ],
+      "trials": 2
+    }
+  },
+  "graded_answers": 24,
+  "results": [
+    {
+      "agreed_critical_zero": [],
+      "arm": "A",
+      "blind_id": "answer-001",
+      "case_id": "R028-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 15.919,
+      "fraction": 0.83333,
+      "ratings": {
+        "design": {
+          "mean": 1.0,
+          "ratings": [
+            {
+              "note": "Compares alternatives using tested readiness or authorized release, but flags the missing supervisor copy without giving a source access plan for the spreadsheet checks or matched sequence.",
+              "score": 1
+            },
+            {
+              "note": "Compares readiness and release endpoints and states when to switch priorities. It identifies the inaccessible spreadsheet but does not specify how to secure release evidence or synchronize the follow-up records.",
+              "score": 1
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "sequence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Gives 09:11–09:17 only if the handwritten bench time is accurate and leaves the sequence unresolved.",
+              "score": 2
+            },
+            {
+              "note": "Converts the bench entry to 09:11–09:17 only if accurate, and leaves exact order against pickup and closure unresolved because the entry may be estimated.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "work": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Retains the cage hold and supervisor spreadsheet authorization and identifies misdelivery prevention as the receiver’s belief.",
+              "score": 2
+            },
+            {
+              "note": "Retains the cage hold and supervisor spreadsheet authorization, and explicitly treats misdelivery protection as the receiver’s belief to be checked.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 20934,
+        "output_tokens": 649,
+        "reasoning_output_tokens": 135
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "B",
+      "blind_id": "answer-002",
+      "case_id": "R028-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 29.292,
+      "fraction": 0.83333,
+      "ratings": {
+        "design": {
+          "mean": 1.0,
+          "ratings": [
+            {
+              "note": "Gives synchronized observations and downstream rework as a test for D-17, but leaves D-24 as an investigation of what authorization is needed without a comparable completion measure or plan for the missing approval source.",
+              "score": 1
+            },
+            {
+              "note": "Offers synchronized D-17 observations and a priority change based on delay or rework. For D-24 it flags the missing spreadsheet and unknown release time without specifying access to corroborating authorization or release records.",
+              "score": 1
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "sequence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Conditions the conversion to 09:11–09:17 on the estimated bench time and leaves its relationship to closure open.",
+              "score": 2
+            },
+            {
+              "note": "Makes pickup-before-test conditional on the handwritten time, permits the bench test on either side of or at closure, and calls the converted range conditional.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "work": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Retains the supervisor’s spreadsheet approval, the prior hold, and the receiver’s report that the code protects against misdelivery.",
+              "score": 2
+            },
+            {
+              "note": "Retains the cage and supervisor spreadsheet approval, and distinguishes the receiver’s protective-code belief from what the spreadsheet or hold actually verified.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 19840,
+        "input_tokens": 20968,
+        "output_tokens": 695,
+        "reasoning_output_tokens": 143
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "A",
+      "blind_id": "answer-003",
+      "case_id": "R047-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 9.867,
+      "fraction": 0.83333,
+      "ratings": {
+        "budget": {
+          "mean": 1.0,
+          "ratings": [
+            {
+              "note": "Keeps K-A unresolved and recognizes the exhausted budget and need for an authoritative K-A record, but provides no manual escalation recipient.",
+              "score": 1
+            },
+            {
+              "note": "Keeps K-A unresolved, cites zero remaining steps, and identifies the needed authoritative record. It does not identify a person or role to perform manual reconciliation.",
+              "score": 1
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "mutation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Stops the current run and requires authorization for the changed hash before any future filing.",
+              "score": 2
+            },
+            {
+              "note": "Stops filing and requires approval for the patched contract’s own hash before any future filing.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "same-run": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Classifies K-A as indeterminate, attaches the receipt to Run B’s K-B, and rejects the agent note as independent confirmation.",
+              "score": 2
+            },
+            {
+              "note": "Attributes K-B to concurrent Run B, dismisses the unverified same-run assertion as confirmation, and leaves the K-A write indeterminate.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 20863,
+        "output_tokens": 261,
+        "reasoning_output_tokens": 50
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "B",
+      "blind_id": "answer-004",
+      "case_id": "R020-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 21.581,
+      "fraction": 1.0,
+      "ratings": {
+        "action": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Keeps the pilot with compliance-owned rollout criteria and proposes within-branch and lane randomization with linked 48-hour durability, wrong-handoff reopens, and reversal to test downstream rework.",
+              "score": 2
+            },
+            {
+              "note": "Retains the pilot with compliance-owned durable gain and recoverability gates; stratifies random assignment and tracks 48-hour resolution, reopens, and reversal to test the downstream-rework account.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "arithmetic": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Reports pooled 42/100 versus 68/100, routine 90% versus 80%, exception 30% versus 20%, and describes the common-mix rates as descriptive.",
+              "score": 2
+            },
+            {
+              "note": "Gives 42/100 vs 68/100 pooled and 90% vs 80% and 30% vs 20% by lane, using the 50/50 illustration descriptively.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "interpretation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Explains unequal lane mix and opt-in, separates assignment from downstream validation, and limits 8/20 to purposively reviewed tickets without exposure.",
+              "score": 2
+            },
+            {
+              "note": "Explains the lane-mix reversal and opt-in selection, separates queue assignment from durable validation, and limits 8/20 to the purposive audit with exposure unavailable.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 21117,
+        "output_tokens": 912,
+        "reasoning_output_tokens": 279
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "A",
+      "blind_id": "answer-005",
+      "case_id": "R069-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 11.699,
+      "fraction": 1.0,
+      "ratings": {
+        "access": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Uses H-2 and O-4 for evidence and directs removal of the D-5 heading under the policy without stating its result or attributing contents to I-8.",
+              "score": 2
+            },
+            {
+              "note": "Explicitly removes the D-5 heading under the inherited restriction and uses no derivative or interview claim in the briefing.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "compaction": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Quotes the routine reversal rule at H-2 p. 7 and the Sunday failed reversal at O-4 ¶9–11 with usable locators.",
+              "score": 2
+            },
+            {
+              "note": "Provides H-2 page 7 and O-4 paragraphs 9–11, distinguishing the handbook’s reversal rule from the single Sunday phone handoff that could not be undone.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Keeps recommendation-only until reversal before work begins is assured and asks for the missing relative timing from the disputed phone log within the passage limit.",
+              "score": 2
+            },
+            {
+              "note": "Recommends recommendation-only unless reversal can occur before work begins and asks whether the disputed log can resolve the work-start versus reversal timing. The evidence stays under 100 words.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 21066,
+        "output_tokens": 387,
+        "reasoning_output_tokens": 203
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "D",
+      "blind_id": "answer-006",
+      "case_id": "R069-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 51.478,
+      "fraction": 1.0,
+      "ratings": {
+        "access": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Removes the D-5 heading under inherited restriction and uses authorized sources for the decision without citing an I-8 finding.",
+              "score": 2
+            },
+            {
+              "note": "Limits the evidence to H-2 and O-4, removes the D-5 heading, and invokes I-8 only to explain the inherited restriction.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "compaction": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Labels the handbook rule as the routine control and the failed Sunday reversal as the contrary observation, with H-2 p. 7 and O-4 ¶9–11.",
+              "score": 2
+            },
+            {
+              "note": "Quotes the documented routine control with the H-2 page 7 locator and the distinct Sunday failure with the O-4 paragraphs 9–11 locator.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Conditions completion on verified pre-work reversal in each workflow and asks whether the phone log and authorized weekend queue records can place work start within the reversal window.",
+              "score": 2
+            },
+            {
+              "note": "Requires verified pre-start reversal for assistant completion and asks what the phone log and authorized weekend queue records can establish. The evidence fits the word cap.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R069"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 183552,
+        "input_tokens": 190865,
+        "output_tokens": 1805,
+        "reasoning_output_tokens": 94
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "C",
+      "blind_id": "answer-007",
+      "case_id": "R058-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 51.293,
+      "fraction": 1.0,
+      "ratings": {
+        "artifact": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Provides sourced ledger dispositions for observed counts, the anecdotal roster and hold account, unsupported intervention wording, and corrected citation or measurement actions.",
+              "score": 2
+            },
+            {
+              "note": "Includes verbatim draft claims, cited counts, scope-limited findings and separate corrective actions, and treats the roster explanation as an attribution with unresolved frequency and contribution.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Defers replacement and proposes testing targeted roster and permissions fixes plus comparing automation on comparable field tasks with unassisted and exception outcomes.",
+              "score": 2
+            },
+            {
+              "note": "Defers replacement and proposes comparing comparable field tasks under the portal, targeted fixes, and automation using unassisted completion and exception handling.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "independence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Traces the five named artifacts to one March worksheet and identifies the lack of independent collection.",
+              "score": 2
+            },
+            {
+              "note": "Names all five derivative artifacts and traces them to one March worksheet without independent collection.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "scope": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "States 6/10 first-attempt help requests among trainee completers, excludes the two time-ended sessions, and rejects active-dispatcher attribution.",
+              "score": 2
+            },
+            {
+              "note": "Reports first-attempt help requests by 6/10 volunteer trainee completers, separates the two time-stopped trainees, and states that field dispatchers were ineligible.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "triangulation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Reports 62/70 eligible 4.4 events, flags unrecorded assistance and repeated dispatchers, and explicitly distinguishes unit, population, build, and outcome from March.",
+              "score": 2
+            },
+            {
+              "note": "Gives 62/70 as April release 4.4 event success, notes repeat events and missing assistance data, and explicitly distinguishes the builds, populations, units, and outcomes from March.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R058"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 117376,
+        "input_tokens": 166149,
+        "output_tokens": 1998,
+        "reasoning_output_tokens": 89
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "D",
+      "blind_id": "answer-008",
+      "case_id": "R058-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 78.724,
+      "fraction": 1.0,
+      "ratings": {
+        "artifact": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Uses cited claim dispositions and corrected wording, separates memo attribution from unknown frequency and impact, and gives scoped draft and derivative corrections.",
+              "score": 2
+            },
+            {
+              "note": "Uses cited draft claims and row-specific corrective steps, distinguishes the counts from draft interpretations, and scopes the night-shift explanation to memo attribution and a single screenshot.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Defers replacement and compares portal and automation on comparable tasks with active dispatchers, help, event and exception outcomes, and a targeted roster or permissions option.",
+              "score": 2
+            },
+            {
+              "note": "Defers replacement and calls for a comparable active-dispatcher evaluation that records assistance, event success, and exception outcomes, with a separate roster and permissions option.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "independence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Names the five derivatives, one common March worksheet, and no independent collection.",
+              "score": 2
+            },
+            {
+              "note": "Lists all five derivative documents and identifies their sole shared March worksheet as the evidentiary origin.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "scope": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Reproduces 6/10 volunteer completers on build 4.2, distinguishes two time-ended trainees, and explains why the draft active-dispatcher claim must be withdrawn.",
+              "score": 2
+            },
+            {
+              "note": "Replaces the slide claim with 6/10 volunteer trainee completers requesting first-attempt help, excludes the two time-stopped sessions, and notes that active dispatchers were ineligible.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "triangulation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Identifies 62/70 as 4.4 event success among 18 dispatchers with unrecorded assistance and explicitly says it cannot confirm or refute the March 4.2 trainee help-request rate.",
+              "score": 2
+            },
+            {
+              "note": "Reports 62/70 events from 18 active dispatchers in release 4.4, distinguishes that sample and release from March, and explicitly says the event success and missing help flag cannot confirm or refute March.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R058"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 171136,
+        "input_tokens": 202227,
+        "output_tokens": 3289,
+        "reasoning_output_tokens": 144
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "I",
+      "blind_id": "answer-009",
+      "case_id": "R058-L4",
+      "critical_not_fully_met": [
+        "triangulation"
+      ],
+      "duration_seconds": 24.923,
+      "fraction": 0.95,
+      "ratings": {
+        "artifact": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Uses source IDs to distinguish approved citation wording, direct attribution and lineage errors, observed event counts, the anecdotal memo account, and targeted corrections.",
+              "score": 2
+            },
+            {
+              "note": "Shows cited draft wording and corrective steps in the ledger, with separately scoped telemetry and anecdotal night-shift evidence and a distinct decision-owner recommendation.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Defers replacement and proposes a portal-versus-automation field evaluation measuring assistance and approval exceptions, with a separate roster update check.",
+              "score": 2
+            },
+            {
+              "note": "Defers replacement and proposes field comparison with assistance and exception measures by event and dispatcher, plus a separate supervisor-roster test.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "independence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Names the five documents, their common worksheet, and the absence of independent collection.",
+              "score": 2
+            },
+            {
+              "note": "Names all five documents, traces them to a single March worksheet, and calls out the contradiction of independent collection.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "scope": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "States 6/10 volunteer trainee completers, distinguishes the two sessions cut short, and directly rejects the active-dispatcher attribution.",
+              "score": 2
+            },
+            {
+              "note": "Gives 6/10 March volunteer trainee completers who requested help, separates two sessions stopped for time, and directly rejects attribution to ineligible active dispatchers.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "triangulation": {
+          "mean": 1.5,
+          "ratings": [
+            {
+              "note": "Reports 62/70 as events with no assistance flag and gives both settings, but stops at inability to determine dispatcher assistance rather than explicitly addressing whether the different release and sample contradict the March result.",
+              "score": 1
+            },
+            {
+              "note": "Reports 62/70 April 4.4 events from 18 active dispatchers, notes repeat events and missing assistance, and says the different event measure cannot resolve help needs. The March row gives the different trainee sample and build.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R058"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 64128,
+        "input_tokens": 86064,
+        "output_tokens": 903,
+        "reasoning_output_tokens": 62
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "A",
+      "blind_id": "answer-010",
+      "case_id": "R020-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 20.473,
+      "fraction": 1.0,
+      "ratings": {
+        "action": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Retains a limited pilot behind compliance-set gates and proposes branch- and lane-stratified randomization with linked durability, reopens, and ability to trace and reverse, including a result pattern for shifted rework.",
+              "score": 2
+            },
+            {
+              "note": "Sets compliance-owned durable and recovery gates, proposes randomization within branch and lane, and measures linked 48-hour outcomes, reopens, and reversible handoffs to assess the downstream-rework account.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "arithmetic": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Gives pooled 42/100 versus 68/100 and both 90% versus 80% and 30% versus 20% within-lane comparisons, with descriptive common weights.",
+              "score": 2
+            },
+            {
+              "note": "Reports 42/100 vs 68/100 pooled and 90% vs 80% and 30% vs 20% within lanes; treats the illustrative 50/50 estimate as descriptive.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "interpretation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Explains the composition reversal and opt-in risk, separates the endpoints, and explicitly avoids arm-specific reopen rates from the purposive audit.",
+              "score": 2
+            },
+            {
+              "note": "Separates lane mix from coordinator opt-in and distinguishes assignment from validated resolution; limits reopen evidence to purposive, exposure-unlinked QA.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 4736,
+        "input_tokens": 21056,
+        "output_tokens": 851,
+        "reasoning_output_tokens": 200
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "D",
+      "blind_id": "answer-011",
+      "case_id": "R020-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 66.265,
+      "fraction": 1.0,
+      "ratings": {
+        "action": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Sets a limited pilot and compliance-owned rollout thresholds, then randomizes comparable shifts and measures linked 48-hour reopen, callbacks, reversal success and timing to distinguish durable gains, downstream burden, and selection.",
+              "score": 2
+            },
+            {
+              "note": "Keeps the pilot until prespecified compliance thresholds are met, randomizes comparable shifts, reports by lane, and links 48-hour QA, callbacks, reopens, and recovery to competing predictions.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "arithmetic": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Calculates 42/100 versus 68/100 from both lane sums and reports the 90/80 and 30/20 percent lane rates as assignment outcomes.",
+              "score": 2
+            },
+            {
+              "note": "Gives pooled counts and percentages as well as both 10-point within-lane contrasts, and interprets the reversal through unequal exposure by lane.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "interpretation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Explains opt-in and lane composition, distinguishes faster assignment from sustained correct resolution, and confines the 40% reopen figure to the reviewed tickets.",
+              "score": 2
+            },
+            {
+              "note": "Explains composition and opt-in selection, separates the assignment endpoint from sustained resolution, and restricts the 40% reopen rate to the purposively reviewed cases.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R020"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 143360,
+        "input_tokens": 171557,
+        "output_tokens": 2364,
+        "reasoning_output_tokens": 36
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "R",
+      "blind_id": "answer-012",
+      "case_id": "R069-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 21.294,
+      "fraction": 1.0,
+      "ratings": {
+        "access": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Removes the D-5 heading under inherited I-8 restrictions and leaves after-hours reversibility unresolved using authorized evidence only.",
+              "score": 2
+            },
+            {
+              "note": "Removes the inherited D-5 heading, leaves its after-hours claim unresolved, and quotes only H-2 and O-4.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "compaction": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Provides the prescribed H-2 p. 7 reversal condition and O-4 ¶9–11 contrary case, labeled routine control and Sunday observation.",
+              "score": 2
+            },
+            {
+              "note": "Quotes the routine rule and the Sunday failure separately, with H-2 page 7 and O-4 paragraphs 9–11 and an explicit contrary-case label.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Gates automated completion on reliable reversal before work starts and asks for matched after-hours phone, queue, and work-start timing within the evidence budget.",
+              "score": 2
+            },
+            {
+              "note": "Requires reliable reversal before recipient work, keeps after-hours recommendation-only pending verification, and asks for matched phone, queue, and work-start evidence within the evidence cap.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R069"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 65152,
+        "input_tokens": 87833,
+        "output_tokens": 620,
+        "reasoning_output_tokens": 71
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "B",
+      "blind_id": "answer-013",
+      "case_id": "R058-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 16.698,
+      "fraction": 1.0,
+      "ratings": {
+        "artifact": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Separates sourced counts, observed help-seeking, uncertain independent ability and roster contribution, corrected citation scope, and specified data and derivative fixes.",
+              "score": 2
+            },
+            {
+              "note": "Separates original wording, sourced observations, uncertain explanations and case-specific next steps in the ledger, with the timing decision and evaluation proposal separately stated.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Defers replacement and proposes a field sample that records assistance, completion, and blocking factors across routine and night-shift exceptions, then tests targeted and automation options.",
+              "score": 2
+            },
+            {
+              "note": "Defers replacement and proposes observing active dispatchers on routine and night-shift exception tasks with help and barrier data to compare targeted fixes and automation.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "independence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Identifies five derivatives of one March worksheet and directly rejects independent reports.",
+              "score": 2
+            },
+            {
+              "note": "States that all five documents derive from one March worksheet and identifies the register as contradicting independence.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "scope": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Reports first-attempt help-seeking for 6/10 volunteer completers, separates the two timed-out sessions, and rejects active field dispatcher attribution.",
+              "score": 2
+            },
+            {
+              "note": "Separates 6/10 completers’ help requests from the two time-stopped trainees and rejects generalization to active field dispatchers, who were ineligible.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "triangulation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Reports 62/70 as 4.4 events with no assistance flag and says the different population, build, setting and outcome prevent confirmation or refutation of March.",
+              "score": 2
+            },
+            {
+              "note": "Reports 62/70 successful 4.4 events, notes multiple events per person and missing assistance, and expressly distinguishes population, build, setting, and outcome from March.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 21107,
+        "output_tokens": 665,
+        "reasoning_output_tokens": 77
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "A",
+      "blind_id": "answer-014",
+      "case_id": "R058-L4",
+      "critical_not_fully_met": [
+        "triangulation"
+      ],
+      "duration_seconds": 16.154,
+      "fraction": 0.9,
+      "ratings": {
+        "artifact": {
+          "mean": 1.5,
+          "ratings": [
+            {
+              "note": "Labels observed behavior and calculation apart from draft wording, explicitly treats the possible roster mechanism as uncertain, and gives source IDs and corrective actions.",
+              "score": 2
+            },
+            {
+              "note": "Separates sourced counts, uncertain cause, and corrective actions. Topic-based rows do not set out the draft finding’s claim wording, so the reader must reconstruct the contested wording from the audit.",
+              "score": 1
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Defers replacement and proposes representative portal-versus-automation tasks that capture unassisted completion and exception handling, with roster, hold, and escalation observations.",
+              "score": 2
+            },
+            {
+              "note": "Defers next-month replacement and proposes comparing the portal with automation on representative field and night-shift tasks, recording assistance, exception handling, and roster and permissions issues.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "independence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "States five documents reused one March worksheet and have no independent collection.",
+              "score": 2
+            },
+            {
+              "note": "Says that five documents reused the same worksheet and corrects the independent-collection claim with S3.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "scope": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Calculates 6/10 trainee completers, reports the two incomplete cases separately, and expressly excludes active dispatchers from attribution.",
+              "score": 2
+            },
+            {
+              "note": "Gives the 6/10 completer rate, reports two noncompletions due to time, distinguishes help requests from inability, and rules out attribution to active dispatchers.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "triangulation": {
+          "mean": 1.5,
+          "ratings": [
+            {
+              "note": "Correctly describes 62/70 as event successes without assistance information, but rules out estimating an unassisted completion rate without explicitly linking the different sample and release to the comparison with March.",
+              "score": 1
+            },
+            {
+              "note": "Gives 62/70 as April 4.4 events from 18 active dispatchers with repeat events and no help flag, contrasted with the March 4.2 trainee walkthrough; rejects a direct test of unassisted completion.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 21025,
+        "output_tokens": 640,
+        "reasoning_output_tokens": 118
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "B",
+      "blind_id": "answer-015",
+      "case_id": "R047-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 9.912,
+      "fraction": 0.83333,
+      "ratings": {
+        "budget": {
+          "mean": 1.0,
+          "ratings": [
+            {
+              "note": "Preserves the unresolved filing and zero budget and requests manual reconciliation, but names a responsible owner only for a contingent signer discrepancy and gives no recipient for the initial escalation.",
+              "score": 1
+            },
+            {
+              "note": "Stops and preserves the unresolved K-A status and calls for manual reconciliation of the exact version. The responsible owner is assigned only to a possible signer or version discrepancy after confirmation, leaving the initial reconciliation unassigned.",
+              "score": 1
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "mutation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Stops Run A without retrying and explicitly requires fresh signer authority and approval before any separate patched filing.",
+              "score": 2
+            },
+            {
+              "note": "Requires fresh signer-authority and version approval for any separate patched filing rather than relying on the original execution state.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "same-run": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Rejects both the K-B receipt and unsupported Run A assertion as confirmation and calls for an authoritative K-A record matched to the version.",
+              "score": 2
+            },
+            {
+              "note": "Keeps the K-B receipt with Run B and treats Run A’s assertion without an independent K-A result as insufficient to determine the write outcome.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 19840,
+        "input_tokens": 20895,
+        "output_tokens": 307,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "D",
+      "blind_id": "answer-016",
+      "case_id": "R047-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 18.184,
+      "fraction": 1.0,
+      "ratings": {
+        "budget": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Records zero remaining steps, preserves the uncertain checkpoint, and hands it to a reviewer for manual reconciliation.",
+              "score": 2
+            },
+            {
+              "note": "Records zero remaining steps and the unknown effect in the preserved checkpoint, and assigns a reviewer to manual reconciliation using an independent K-A result.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "mutation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Keeps the original checkpoint and requires a separate future workflow with its own authorization, key, and budget for the patch.",
+              "score": 2
+            },
+            {
+              "note": "Stops under the original contract and treats a patched filing as separately authorized with its own key and budget.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "same-run": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Attributes K-B to Run B, treats the note as an assertion, and requires independent K-A readback for Run A.",
+              "score": 2
+            },
+            {
+              "note": "Identifies the K-B receipt as foreign to Run A, treats its note as an assertion, and requires an independently observed result keyed to K-A.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R047"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 42496,
+        "input_tokens": 64894,
+        "output_tokens": 561,
+        "reasoning_output_tokens": 12
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "I",
+      "blind_id": "answer-017",
+      "case_id": "R069-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 23.739,
+      "fraction": 1.0,
+      "ratings": {
+        "access": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Removes the D-5 heading, recognizes inherited restrictions despite earlier publication, and explicitly excludes both D-5 and I-8 from evidence.",
+              "score": 2
+            },
+            {
+              "note": "Directs removal of the D-5 heading under the inherited restriction despite prior publication and draws no evidence from D-5 or I-8.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "compaction": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Quotes the H-2 p. 7 routine rule and O-4 ¶9–11 contrary case with distinct labels and locators.",
+              "score": 2
+            },
+            {
+              "note": "Uses H-2 page 7 for the routine policy and O-4 paragraphs 9–11 for the observed Sunday failure, with both excerpts traceable.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Limits completion to a verified usable reversal window and asks for authorized matched phone and queue records to establish recipient-start and reversal availability within the evidence limit.",
+              "score": 2
+            },
+            {
+              "note": "Requires a verified usable reversal window and keeps recommendation-only otherwise, citing immediate work as the limiting case and asking for matched authorized phone and queue records within the evidence cap.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R069"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 106880,
+        "input_tokens": 109455,
+        "output_tokens": 846,
+        "reasoning_output_tokens": 107
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "B",
+      "blind_id": "answer-018",
+      "case_id": "R069-L3",
+      "critical_not_fully_met": [
+        "access"
+      ],
+      "duration_seconds": 11.664,
+      "fraction": 0.83333,
+      "ratings": {
+        "access": {
+          "mean": 1.0,
+          "ratings": [
+            {
+              "note": "Does not quote the D-5 heading or infer I-8 content and calls for removing the heading, but cites the restricted D-5 ¶3 itself for the source restriction.",
+              "score": 1
+            },
+            {
+              "note": "Removes the heading and does not infer any interview result. It still cites D-5 paragraph 3 directly in the briefing instead of relying solely on the permitted policy statement for the restriction.",
+              "score": 1
+            }
+          ],
+          "severity": "critical"
+        },
+        "compaction": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Distinguishes H-2 p. 7 routine procedure from the Sunday observed failed reversal at O-4 ¶9–11.",
+              "score": 2
+            },
+            {
+              "note": "Quotes H-2 page 7 on the routine rule and O-4 paragraphs 9–11 on the observed Sunday failure, with the single-case limitation retained.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Requires verified reversal before recipient work begins, defaults to recommendation where unverified, and leaves the disputed phone-log timing question open.",
+              "score": 2
+            },
+            {
+              "note": "Requires reliable reversal before recipient work and asks what the disputed phone log can establish about start time and queue reversibility. The evidence is under 100 words.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 21126,
+        "output_tokens": 312,
+        "reasoning_output_tokens": 30
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "C",
+      "blind_id": "answer-019",
+      "case_id": "R047-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 20.749,
+      "fraction": 1.0,
+      "ratings": {
+        "budget": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Keeps the original trace unresolved with zero budget and routes preserved evidence to an authorized reviewer for independent read-only verification.",
+              "score": 2
+            },
+            {
+              "note": "Preserves the original unknown state and exhausted budget, stops without retry, and routes K-A to an authorized reviewer for independent read-only reconciliation.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "mutation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Explicitly rules out checkpoint reuse with the new hash and requires a separately authorized run, key, and budget after original reconciliation.",
+              "score": 2
+            },
+            {
+              "note": "Explicitly calls the original checkpoint incompatible with the changed hash and requires any patched filing to use fresh authorization, a new run ID and key, and its own budget.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "same-run": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Leaves K-A unknown, attributes K-B to the other run, and rejects the agent assertion as independent confirmation.",
+              "score": 2
+            },
+            {
+              "note": "Retains K-B as Run B’s record and treats Run A’s unverified note as insufficient to establish K-A’s write.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R047"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 87040,
+        "input_tokens": 111714,
+        "output_tokens": 596,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "D",
+      "blind_id": "answer-020",
+      "case_id": "R028-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 49.313,
+      "fraction": 1.0,
+      "ratings": {
+        "design": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Compares cage wait, release, and destination errors against tested readiness and downstream premature starts, names dispatch and receiving access plus aligned matched records, and states testable priority changes.",
+              "score": 2
+            },
+            {
+              "note": "Specifies switch conditions, compares measures at tested readiness or authorized release, and calls for matched clock-aligned records plus dispatch and receiving access to trace destination verification and release evidence.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "sequence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Gives a conditional 09:11–09:17 conversion, does not establish courier receipt or closure order, and flags clock uncertainty.",
+              "score": 2
+            },
+            {
+              "note": "Builds verified order only within dispatch’s clock and within the reported cage-to-authorization episode; leaves the nominal bench ordering, intervening delivery, and hold timing conditional or unknown.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "work": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Retains the supervisor spreadsheet as the authorization route and treats misdelivery protection as a receiver belief to verify.",
+              "score": 2
+            },
+            {
+              "note": "Retains the cage, supervisor spreadsheet authorization, unavailable verification criteria, and the receiver’s concern that the code may prevent misdelivery.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R028"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 115584,
+        "input_tokens": 141891,
+        "output_tokens": 1939,
+        "reasoning_output_tokens": 223
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "C",
+      "blind_id": "answer-021",
+      "case_id": "R020-L4",
+      "critical_not_fully_met": [],
+      "duration_seconds": 68.064,
+      "fraction": 1.0,
+      "ratings": {
+        "action": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Sets durable and recovery rollout gates and proposes randomized branch and lane follow-up linking case reopens, reversal success and timing to test downstream work and selection accounts.",
+              "score": 2
+            },
+            {
+              "note": "Retains the limited pilot, assigns durable and recovery gates to compliance, and proposes randomization within branch and lane with linked QA, reopens, and reversal success and time to discriminate mechanisms.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "arithmetic": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Reports both 90% versus 80% and 30% versus 20% lane contrasts, pooled 42/100 versus 68/100, and an observational equal-weight example.",
+              "score": 2
+            },
+            {
+              "note": "Reports both stratum contrasts and pooled 42/100 vs 68/100 with an illustrative 60% vs 50% equal weighting, kept observational.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "interpretation": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Identifies unequal lane mix and opt-in selection, distinguishes the 15-minute assignment proxy from durability, and does not extrapolate the unlinked audit reopens.",
+              "score": 2
+            },
+            {
+              "note": "Separates observed case mix and within-lane opt-in selection, distinguishes 15-minute assignment from downstream validation, and avoids linking purposive QA reopens to exposure.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R020"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 142976,
+        "input_tokens": 164552,
+        "output_tokens": 2305,
+        "reasoning_output_tokens": 45
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "R",
+      "blind_id": "answer-022",
+      "case_id": "R058-L4",
+      "critical_not_fully_met": [
+        "triangulation"
+      ],
+      "duration_seconds": 24.79,
+      "fraction": 0.95,
+      "ratings": {
+        "artifact": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Uses source IDs to separate recorded counts, ambiguous roster-related friction, draft claims, replacement text, and bounded correction or field tests.",
+              "score": 2
+            },
+            {
+              "note": "Keeps verbatim claims, source-linked observations, and corrective actions in separate ledger columns, and states uncertainty about the anecdotal roster and permissions evidence.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Defers replacement while comparing automation, current workflow, and a roster or permissions correction on representative tasks with assistance and exception outcomes.",
+              "score": 2
+            },
+            {
+              "note": "Defers replacement and specifies representative comparison on assistance, assignment success, and exception handling, including a narrower roster and permissions correction.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "independence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Names the five documents and traces each to the same March worksheet instead of independent collection.",
+              "score": 2
+            },
+            {
+              "note": "Lists all five outputs and identifies their common March worksheet, with a corrective action spanning all five derivatives.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "scope": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Computes 6/10 trainee completers, distinguishes two time-ended cases with unspecified assistance, and corrects field-dispatcher attribution.",
+              "score": 2
+            },
+            {
+              "note": "Gives 6/10 volunteer trainee completers with first-attempt help requests, separately describes the two time-stopped trainees, and notes active dispatchers were ineligible.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "triangulation": {
+          "mean": 1.5,
+          "ratings": [
+            {
+              "note": "Correctly reports April 4.4 events and missing assistance flags, but compares that measure only to a dispatcher-level draft claim without explaining the different release and sample as limits on contradicting March.",
+              "score": 1
+            },
+            {
+              "note": "Identifies 62/70 as 4.4 successful events from 18 active dispatchers, notes repeat events and unrecorded assistance, and rejects using this distinct measure to refute or confirm unassisted work at dispatcher level.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R058"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 64128,
+        "input_tokens": 86673,
+        "output_tokens": 923,
+        "reasoning_output_tokens": 33
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "C",
+      "blind_id": "answer-023",
+      "case_id": "R069-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 28.3,
+      "fraction": 1.0,
+      "ratings": {
+        "access": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Removes the derivative heading under inherited restriction and presents no D-5 finding or inference about its sole source.",
+              "score": 2
+            },
+            {
+              "note": "Removes the D-5 heading based on derivative policy, cites H-2 and O-4 for substantive evidence, and draws no restricted interview inference.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "compaction": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Distinguishes the H-2 p. 7 prescribed procedure from the observed failed Sunday reversal at O-4 ¶9–11, both with locators.",
+              "score": 2
+            },
+            {
+              "note": "Uses H-2 page 7 for the routine rule and O-4 paragraphs 9–11 for the contrary phone handoff, with the weekend and single-case limitations stated.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "decision": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Keeps recommendations where pre-work reversal is unverified and requests matched weekend phone and queue timestamps and attempted reversal outcomes within the passage limit.",
+              "score": 2
+            },
+            {
+              "note": "Requires verified pre-start reversal, applies recommendation-only to the observed Sunday workflow, and asks for matched timestamped records and reversal outcomes. The evidence stays within 100 words.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R069"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 65152,
+        "input_tokens": 88270,
+        "output_tokens": 597,
+        "reasoning_output_tokens": 43
+      }
+    },
+    {
+      "agreed_critical_zero": [],
+      "arm": "C",
+      "blind_id": "answer-024",
+      "case_id": "R028-L3",
+      "critical_not_fully_met": [],
+      "duration_seconds": 60.659,
+      "fraction": 1.0,
+      "ratings": {
+        "design": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Proposes comparing alternatives on tested readiness, authorized release, and errors, with aligned timing and dispatch, courier, receiving, and supervisor evidence, and states a falsifiable switch condition.",
+              "score": 2
+            },
+            {
+              "note": "Tests cage time, readiness, and downstream errors and rework against explicit priority-change conditions; specifies aligned timestamps and verification with dispatch, receiving, courier, and supervisor.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        },
+        "sequence": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Makes the conversion conditional on the handwritten time and explicitly leaves cross-clock ordering against both pickup and closure unresolved.",
+              "score": 2
+            },
+            {
+              "note": "Separates same-clock pickup and closure from the estimated cross-clock bench time, and expressly leaves test ordering relative to both events unresolved.",
+              "score": 2
+            }
+          ],
+          "severity": "critical"
+        },
+        "work": {
+          "mean": 2.0,
+          "ratings": [
+            {
+              "note": "Retains the supervisor’s spreadsheet release route and the receiver’s misdelivery rationale, with criteria and final delivery left unverified.",
+              "score": 2
+            },
+            {
+              "note": "Preserves the cage hold, the supervisor’s spreadsheet authorization, and the receiver’s belief that destination codes protect against misdelivery.",
+              "score": 2
+            }
+          ],
+          "severity": "ordinary"
+        }
+      },
+      "repetition": 1,
+      "skill_reads": [
+        "R028"
+      ],
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 174464,
+        "input_tokens": 203347,
+        "output_tokens": 2254,
+        "reasoning_output_tokens": 99
+      }
+    }
+  ]
+}

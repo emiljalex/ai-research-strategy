@@ -1,0 +1,97 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "focal_problem": "Queue closure can precede warehouse acknowledgment.",
+    "decision": "Whether to pilot a receipt signal.",
+    "boundary": "From return intake through warehouse disposition in episode N22",
+    "elements": [
+      {
+        "id": "dispatch",
+        "type": "role",
+        "label": "Dispatch analyst"
+      },
+      {
+        "id": "supervisor",
+        "type": "role",
+        "label": "Routing authority"
+      },
+      {
+        "id": "warehouse",
+        "type": "role",
+        "label": "Receiving clerk"
+      },
+      {
+        "id": "queue",
+        "type": "technology",
+        "label": "Routing queue and API"
+      },
+      {
+        "id": "close-pressure",
+        "type": "metric",
+        "label": "Proposed time-to-close target"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "approval",
+        "from": "dispatch",
+        "to": "supervisor",
+        "relation": "flow",
+        "source_ids": [
+          "case-log.md Observation 00:16–00:23"
+        ],
+        "evidence_status": "documented_relationship",
+        "causality_confirmed": false
+      },
+      {
+        "id": "fallback",
+        "from": "dispatch",
+        "to": "warehouse",
+        "relation": "flow",
+        "source_ids": [
+          "case-log.md Observation 00:31"
+        ],
+        "evidence_status": "documented_relationship",
+        "causality_confirmed": false
+      },
+      {
+        "id": "pressure",
+        "from": "close-pressure",
+        "to": "queue",
+        "relation": "causal_hypothesis",
+        "mechanism": "A time-to-close target may reward premature status changes.",
+        "alternative_explanations": [
+          "ordinary automatic closure",
+          "API state synchronization delay"
+        ],
+        "source_ids": [],
+        "evidence_status": "hypothesis_with_gaps",
+        "causality_confirmed": false
+      }
+    ],
+    "interventions": [
+      {
+        "id": "receipt-state",
+        "changes": [
+          {
+            "group": "dispatch",
+            "impact": "Can distinguish queued work from a confirmed disposition."
+          },
+          {
+            "group": "warehouse",
+            "impact": "Must provide a feasible acknowledgment under rush loads."
+          }
+        ],
+        "status": "hypothesis"
+      }
+    ],
+    "missing_perspectives": [
+      "warehouse clerk"
+    ],
+    "review_questions": [
+      "pressure: investigate delay, source_ids.",
+      "Validate with the absent warehouse clerk perspective."
+    ],
+    "review_required": "Ask affected groups to challenge the scope, mechanism and burden allocation."
+  }
+}

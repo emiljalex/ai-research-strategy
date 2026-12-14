@@ -1,0 +1,20 @@
+{
+  "package": {
+    "name": "example-research-package",
+    "description": "Prepare an evidence review for a product research claim."
+  },
+  "activation_observations": [
+    {
+      "id": "audit-claim",
+      "expected": true,
+      "previous": true,
+      "revised": true
+    },
+    {
+      "id": "set-an-alarm",
+      "expected": false,
+      "previous": true,
+      "revised": false
+    }
+  ]
+}

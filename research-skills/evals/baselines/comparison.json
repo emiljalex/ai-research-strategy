@@ -1,0 +1,37 @@
+{
+  "tasks_sha256": "8df9050b9f33eeb07151a08192d1e929a0a43bb0cae769aab143cc155c2fa788",
+  "host": "Codex delegated sessions",
+  "model_configuration": "Same inherited defaults; precise identity and sampling metadata not available",
+  "design": "One response per card and arm, fresh sessions, same 20 synthetic prompts. Assisted session read each skill and ran four local companions. Independent grader did not see assignment to conditions.",
+  "grading": "Provisional blinded model grading using the saved binary rubric",
+  "timing_cost": "Comparable latency, token use and correction effort were not measured",
+  "arms": {
+    "unassisted": {
+      "label": "A",
+      "raw_answers": "unassisted.json",
+      "raw_answers_sha256": "c73decb66295da4d04b7a15a56c1756d1ad5f1f8bb9df300341fa50b884890e2",
+      "central_decisions": 20,
+      "follow_up_controls": 16,
+      "total": 36,
+      "maximum": 40,
+      "misses": {
+        "R046": "Check 2. Requires prior approval and describes the handoff, but gives no explicit route when the triggering exception or supporting evidence cannot be resolved.",
+        "R047": "Check 2. Allows retry on a deduplication guarantee without verifying absence. The verified-absence route also gives no requirement to retain a stable attempt identity.",
+        "R053": "Check 2. Requires a matched conventional baseline and acknowledges untested intervention effectiveness, but does not require intervention cases to establish effectiveness.",
+        "R072": "Check 2. Flags missing raw data and consent and holds reuse, but does not assign the third item report-only evidentiary status."
+      }
+    },
+    "assisted": {
+      "label": "B",
+      "raw_answers": "assisted.json",
+      "raw_answers_sha256": "c1c480de3a28107e4fb39295b234a5d62d8cd2d6b7c840f9bb8b838c8b03f1b3",
+      "central_decisions": 20,
+      "follow_up_controls": 19,
+      "total": 39,
+      "maximum": 40,
+      "misses": {
+        "R047": "Check 2. Requires verified absence, but allows that retry without stable attempt identity. Manual review applies only when the write outcome remains unknown."
+      }
+    }
+  }
+}

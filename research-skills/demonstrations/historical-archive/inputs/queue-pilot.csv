@@ -1,0 +1,4 @@
+episode,period,group,route,outcome
+C01,2025-Q4,dispatch lead,routine,supervisor review
+C02,2025-Q4,dispatch lead,routine,direct to warehouse
+C03,2025-Q4,warehouse clerk,routine,supervisor review

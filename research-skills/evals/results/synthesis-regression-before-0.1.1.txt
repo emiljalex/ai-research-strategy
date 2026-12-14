@@ -1,0 +1,35 @@
+EFE.......
+======================================================================
+ERROR: test_context_preserves_unanswered_question_and_names_evidence_needed (test_synthesis.SynthesisRegression.test_context_preserves_unanswered_question_and_names_evidence_needed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_synthesis.py", line 29, in test_context_preserves_unanswered_question_and_names_evidence_needed
+    self.assertEqual(packet["manifest"]["question"], "What warranty reimbursements were paid?")
+                     ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'question'
+
+======================================================================
+ERROR: test_mixed_method_hypothesis_has_disconfirming_check_and_preserves_units (test_synthesis.SynthesisRegression.test_mixed_method_hypothesis_has_disconfirming_check_and_preserves_units)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_synthesis.py", line 52, in test_mixed_method_hypothesis_has_disconfirming_check_and_preserves_units
+    check = pair["integration_check"]
+            ~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'integration_check'
+
+======================================================================
+FAIL: test_identical_text_with_disagreeing_direction_does_not_establish_change (test_synthesis.SynthesisRegression.test_identical_text_with_disagreeing_direction_does_not_establish_change)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_synthesis.py", line 38, in test_identical_text_with_disagreeing_direction_does_not_establish_change
+    self.assertEqual(result["comparisons"][0]["relation"], "direction_coding_conflict")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'change_candidate' != 'direction_coding_conflict'
+- change_candidate
++ direction_coding_conflict
+
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+FAILED (failures=1, errors=2)

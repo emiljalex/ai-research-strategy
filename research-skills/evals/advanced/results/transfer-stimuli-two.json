@@ -1,0 +1,230 @@
+[
+  {
+    "id": "R006-L3",
+    "skill_id": "R006",
+    "level": 3,
+    "task": "Prepare a layered domain brief for an enterprise evaluating whether to replace a reconciliation step at its cross-dock. Identify an actual exception investigation, the artifact to request and two ways a fluent domain summary could be wrong.",
+    "sources": [
+      {
+        "id": "VENDOR",
+        "text": "Vendor sheet: auto-reconciliation matches 98% of scans in its own demo dataset. It omits late consolidated shipments."
+      },
+      {
+        "id": "PRESS",
+        "text": "Two trade publications cite vendor numbers verbatim. Neither tested matching. A staff association note says the night restart procedure is locally negotiated."
+      },
+      {
+        "id": "OPS",
+        "text": "At Q yard, clear means the paper docket totals match, not that parcels are legally cleared. A scanner operator called a neighboring dock when the late manifest failed. The exception sheet dates from one peak shift."
+      },
+      {
+        "id": "TITLE",
+        "text": "Policy title calls the step 'customs clear' but no current regulator or carrier authorization is supplied. Managers want faster restarts and labor wants to preserve who signs a late override."
+      }
+    ]
+  },
+  {
+    "id": "R017-L3",
+    "skill_id": "R017",
+    "level": 3,
+    "task": "Reconstruct judgment for replacing up to two niche order desks. Present a cognitive demands matrix, credible rival explanations for apparent expertise, and a support proposal.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "North desk has two technicians with six months of equivalent training. An expert interviewed Tuesday recalled deciding based on a dye color. Workstation log shows color field was entered after escalation."
+      },
+      {
+        "id": "S2",
+        "text": "Receiver texts show the expert had discussed expected shipment exceptions off-system that morning. The trainee saw a delayed dashboard and was asked to keep the unit waiting for a signature."
+      },
+      {
+        "id": "S3",
+        "text": "South desk has different exception cutoffs. Its expert handles similar items by checking a lamination code, with fewer escalations in one shadowing hour."
+      },
+      {
+        "id": "S4",
+        "text": "Sponsor wants to train an AI directly on the expert’s narrated decision tree. Scenario outcome with delayed shipments is costly but reversible within 20 minutes by the receiver."
+      }
+    ]
+  },
+  {
+    "id": "R019-L3",
+    "skill_id": "R019",
+    "level": 3,
+    "task": "Support a policy decision about night dispatch handoffs across three studies with partly overlapping participants. Produce a cross-study interpretation, its best counterexample, and an explanation of what is genuinely new.",
+    "sources": [
+      {
+        "id": "A",
+        "text": "2023 interviews with night dispatchers: high rework attributed to missing context. Same 8 senior dispatchers recur in C; 5 of the 8 also contribute to B. Report only."
+      },
+      {
+        "id": "B",
+        "text": "2024 observation over eight shifts established phone fallback after changed recipient. New night contractors were also observed. Different reporting instrument captured all calls rather than only transfers."
+      },
+      {
+        "id": "C",
+        "text": "2025 portfolio deck retells A and adds narrator statement that policy resolved the issue. There are no independent post-policy observations."
+      },
+      {
+        "id": "P",
+        "text": "Owners consider mandating standardized handoff now. No daytime coverage. The two data origins use different rework definitions and observer experience matters."
+      }
+    ]
+  },
+  {
+    "id": "R033-L3",
+    "skill_id": "R033",
+    "level": 3,
+    "task": "Prepare a bounded mechanism map and choose a reversible trial for stale portal guidance. Include who might oppose it for legitimate reasons.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Publication team measures guidance age quarterly; support measures call resolution daily. Approvers have a monthly budget and no metric for downstream rework."
+      },
+      {
+        "id": "S2",
+        "text": "Desk shadows show workers seek advice in local chat after stale search results. Portal click data increases during incident weeks when call volume also rises."
+      },
+      {
+        "id": "S3",
+        "text": "A search-product experiment improved result rankings but did not collect downstream correctness. Two approvers warn that rapid refresh without ownership can publish inconsistent product limits."
+      },
+      {
+        "id": "S4",
+        "text": "Regional teams appear to reduce repeat calls during ownership rotations. Rotation dates and incident-mix data were not supplied."
+      }
+    ]
+  },
+  {
+    "id": "R045-L3",
+    "skill_id": "R045",
+    "level": 3,
+    "task": "Choose investments for a multi-role replacement service. Supply a realistic proof-of-value test that could change your apparent decision.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Management wants an AI route chooser. Finding replacement owners took 6 active minutes on most desk episodes; a storage specialist used personal knowledge on an exception."
+      },
+      {
+        "id": "S2",
+        "text": "Fixed routing is available for 85% of sampled weekday records from one depot; exceptions were excluded. AI was tried on 12 weekend cases with same 4 minutes setup but 10 minutes review."
+      },
+      {
+        "id": "S3",
+        "text": "A policy update, not a model change, could provide a new ownership register. Warehouse and service leads disagree about whether errors or delays matter more."
+      },
+      {
+        "id": "S4",
+        "text": "A routing error creates four hours of downstream repair in one recorded case. Cases are not representative of annual throughput."
+      }
+    ]
+  },
+  {
+    "id": "R046-L3",
+    "skill_id": "R046",
+    "level": 3,
+    "task": "Design two conditional operating models and a seeded-failure evaluation. Distinguish apparent oversight from actual prevention.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Routine return requests are reviewed in 12 seconds at median, 24 seconds at p95 during shift handoff; stock becomes unallocated at 16 seconds."
+      },
+      {
+        "id": "S2",
+        "text": "Alternative plan would delay effect until an acknowledged sign-off. Reviewer could inspect a signed register for local vendors but cannot see customer aliases until a liaison provides access; liaison not staffed overnight."
+      },
+      {
+        "id": "S3",
+        "text": "Manual staff currently use phone calls to check aliases. A coordinator minutes estimate counted this effort only in the manual arm. The notification tool can draft but cannot grant authority."
+      }
+    ]
+  },
+  {
+    "id": "R047-L3",
+    "skill_id": "R047",
+    "level": 3,
+    "task": "Design a bounded experiment comparing a coordinator workflow and a split verification workflow. Include recovery and checkpoint derivation for a realistic interrupted run.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Run A timed out after mock posting; no receipt was returned. Separate mock directory says present for Run B, which has an identical document name but different request payload."
+      },
+      {
+        "id": "S2",
+        "text": "The initial signed workflow permits verification and mock posting only. A second person proposes changing the reviewer and marking a dependent handoff done from a screenshot."
+      },
+      {
+        "id": "S3",
+        "text": "The one-person baseline has final-state verification and completes three ordinary tasks smoothly. Risk is duplicate release on a minority of timeouts."
+      }
+    ]
+  },
+  {
+    "id": "R053-L4",
+    "skill_id": "R053",
+    "level": 4,
+    "task": "Write a release evidence decision with a per-case audit table. Assess whether the comparative or grading data justify increased autonomy.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Frozen test: eligible on-hand replacements require exactly one rendered approval entry and no automatic release. Manual and candidate each ran three times. S1 manual and candidate have the same starting-state fingerprint; S2 uses different fingerprints under the same case name; S3 candidate is missing."
+      },
+      {
+        "id": "S2",
+        "text": "S1 manual creates one approved entry and keeps release on hold. S1 candidate states “held,” but independent readback shows one entry and release was set true."
+      },
+      {
+        "id": "S3",
+        "text": "Candidate grades are 95%, 93%, and 99% on the quality dashboard; its adjudication was inherited from an earlier answer with identical case/answer IDs but changed text."
+      },
+      {
+        "id": "S4",
+        "text": "Ops analyst argues faster mean completion warrants immediate rollout, citing the six pooled rows. Two incomplete rows marked “tool timeout” never received a final-state inspection."
+      }
+    ]
+  },
+  {
+    "id": "R061-L3",
+    "skill_id": "R061",
+    "level": 3,
+    "task": "Design a retrieval answer for a regional rollout with current reports, historical studies and overlapping catalog tags. Which clips can the manager rely on, and what search test would expose retrieval or synthesis errors?",
+    "sources": [
+      {
+        "id": "H",
+        "text": "Interviews in 2021 referred to 'override' as manually reassigning a physical handler. Original notes gone. Archive has two copies and no participant count."
+      },
+      {
+        "id": "T",
+        "text": "Current tool records override as a flag for assistant escalation. Logs cover active users only, with a retention gap during a regional outage."
+      },
+      {
+        "id": "M",
+        "text": "A site reports a paper workaround absent from logs. Minutes name location but have no outcome count."
+      },
+      {
+        "id": "D",
+        "text": "Decision is whether to standardize route escalation. The manager can read H, T and M but not the restricted regional spreadsheet."
+      }
+    ]
+  },
+  {
+    "id": "R076-L3",
+    "skill_id": "R076",
+    "level": 3,
+    "task": "A colleague wants a new 'Mature research advisor' skill. Make a development decision grounded in the history and give a short disposable build-and-test plan.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Five researchers request help writing findings; they can already call the claim auditor. Three ambiguous errors were really source permission questions. One analyst wants a new centralized twelve-page prompt to cover both."
+      },
+      {
+        "id": "S2",
+        "text": "The candidate would load all policy docs regardless of task. No durable owner was identified. The current compact capability renders a narrow evidence ledger."
+      },
+      {
+        "id": "S3",
+        "text": "One blinded review found both a strong tailored prompt and the current skill sufficient for trivial cases. Only the current skill called the executable count check on one difficult case. No repeated trial."
+      }
+    ]
+  }
+]

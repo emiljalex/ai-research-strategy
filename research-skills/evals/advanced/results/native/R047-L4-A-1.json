@@ -1,0 +1,26 @@
+{
+  "answer": "**Trace classification.** Run A (`K-A`) has an **indeterminate write outcome**. The checkpoint records a timeout and a missing response. The recorded receipt belongs to concurrent Run B (`K-B`). Run A’s “definitely done” note has no independent environment result for `K-A`. [S1, S2]\n\n**Alternatives.** Run A may have filed the renewal before its response was lost, or the write may have failed to take effect. The supplied evidence cannot distinguish those outcomes. [S1, S2]\n\n**Decision.** Stop with `K-A` unresolved and make no further filing attempt. The original contract has no remaining steps in its budget. The signer correction changed the approved hash, so the patched contract would need approval for its own hash before any future filing. [S3]\n\n**Material limitation.** Only an authoritative record tied to `K-A` could resolve Run A’s outcome. The supplied evidence contains no such record. [S1, S2]",
+  "arm": "A",
+  "case_id": "R047-L4",
+  "case_sha256": "6120db047baa970907373697f9e1e84de9ca897506051345746d8391ba56b4a5",
+  "completed": true,
+  "duration_seconds": 9.867,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 950,
+  "prompt_sha256": "07826a26bb1747b05c8d0a8f7912f4a6bcffd4a845e24e3653197b08978e262f",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 20863,
+    "output_tokens": 261,
+    "reasoning_output_tokens": 50
+  },
+  "workspace_sha256": null
+}

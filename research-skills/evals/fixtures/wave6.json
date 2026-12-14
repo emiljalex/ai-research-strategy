@@ -1,0 +1,1785 @@
+[
+  {
+    "id": "R013-01",
+    "description": "Apply neighbouring codes with explicit exclusions and permit justified abstention.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "method": "codebook",
+      "unit": "decision episode",
+      "rule_hints": true,
+      "codebook": {
+        "version": "1",
+        "approved": true,
+        "codes": [
+          {
+            "id": "ownership",
+            "definition": "A known item has no designated recipient on this shift.",
+            "includes": "Explicitly unassigned next work or a responsibility gap.",
+            "excludes": "Known recipient cannot authorize; already routed.",
+            "examples": [
+              "Nobody assigned the night handoff."
+            ],
+            "include_terms": [
+              "owner missing",
+              "nobody assigned"
+            ],
+            "exclude_terms": [
+              "approval blocked"
+            ]
+          },
+          {
+            "id": "authority",
+            "definition": "A named recipient is restricted from making a decision.",
+            "includes": "A routed episode where permission or delegated authority is missing.",
+            "excludes": "A reviewer is authorized and the item has no assignment.",
+            "examples": [
+              "The assigned clerk cannot approve."
+            ],
+            "include_terms": [
+              "approval blocked",
+              "cannot approve"
+            ],
+            "exclude_terms": [
+              "reviewer can approve"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "case_id": "A",
+          "source_id": "source-E1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode E1",
+          "text": "Owner missing in portal, but this was routed yesterday and now approval blocked.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "E2",
+          "case_id": "B",
+          "source_id": "source-E2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode E2",
+          "text": "The reviewer can approve; nobody assigned the night handoff.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "E3",
+          "case_id": "B",
+          "source_id": "source-E3",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode E3",
+          "text": "It got stuck again at secondary review.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "coded_evidence",
+          0,
+          "code_id"
+        ],
+        "equals": "authority"
+      },
+      {
+        "path": [
+          "coded_evidence",
+          1,
+          "code_id"
+        ],
+        "equals": "ownership"
+      },
+      {
+        "path": [
+          "uncoded",
+          0,
+          "evidence_id"
+        ],
+        "equals": "E3"
+      },
+      {
+        "path": [
+          "uncoded",
+          0,
+          "reason"
+        ],
+        "equals": "no_code_supported"
+      }
+    ],
+    "review": "Does the stated exclusion protect the boundary while leaving room to examine other failure mechanisms?"
+  },
+  {
+    "id": "R013-02",
+    "description": "Preserve earlier coding and include previously uncoded evidence in revision impact.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "method": "codebook",
+      "unit": "decision episode",
+      "rule_hints": true,
+      "codebook": {
+        "version": "2",
+        "approved": true,
+        "codes": [
+          {
+            "id": "ownership",
+            "definition": "A known item has no designated recipient on this shift. Include the assigned role when a rota omission prevents coverage.",
+            "includes": "Explicitly unassigned next work or a responsibility gap.",
+            "excludes": "Known recipient cannot authorize; already routed.",
+            "examples": [
+              "Nobody assigned the night handoff."
+            ],
+            "include_terms": [
+              "owner missing",
+              "nobody assigned",
+              "no rota coverage"
+            ],
+            "exclude_terms": [
+              "approval blocked"
+            ]
+          },
+          {
+            "id": "authority",
+            "definition": "A named recipient is restricted from making a decision.",
+            "includes": "A routed episode where permission or delegated authority is missing.",
+            "excludes": "A reviewer is authorized and the item has no assignment.",
+            "examples": [
+              "The assigned clerk cannot approve."
+            ],
+            "include_terms": [
+              "approval blocked",
+              "cannot approve"
+            ],
+            "exclude_terms": [
+              "reviewer can approve"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "case_id": "A",
+          "source_id": "source-E1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode E1",
+          "text": "Owner missing in portal, but this was routed yesterday and now approval blocked.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "E2",
+          "case_id": "B",
+          "source_id": "source-E2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode E2",
+          "text": "The reviewer can approve; nobody assigned the night handoff.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "E3",
+          "case_id": "B",
+          "source_id": "source-E3",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode E3",
+          "text": "The escalation had no rota coverage; the assigned clerk worked on another shift.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ],
+      "previous_runs": [
+        {
+          "codebook": {
+            "version": "1",
+            "approved": true,
+            "codes": [
+              {
+                "id": "ownership",
+                "definition": "A known item has no designated recipient on this shift.",
+                "includes": "Explicitly unassigned next work or a responsibility gap.",
+                "excludes": "Known recipient cannot authorize; already routed.",
+                "examples": [
+                  "Nobody assigned the night handoff."
+                ],
+                "include_terms": [
+                  "owner missing",
+                  "nobody assigned"
+                ],
+                "exclude_terms": [
+                  "approval blocked"
+                ]
+              },
+              {
+                "id": "authority",
+                "definition": "A named recipient is restricted from making a decision.",
+                "includes": "A routed episode where permission or delegated authority is missing.",
+                "excludes": "A reviewer is authorized and the item has no assignment.",
+                "examples": [
+                  "The assigned clerk cannot approve."
+                ],
+                "include_terms": [
+                  "approval blocked",
+                  "cannot approve"
+                ],
+                "exclude_terms": [
+                  "reviewer can approve"
+                ]
+              }
+            ]
+          },
+          "unit": "decision episode",
+          "coded_evidence": [
+            {
+              "codebook_version": "1",
+              "evidence_id": "E1",
+              "code_id": "authority"
+            },
+            {
+              "codebook_version": "1",
+              "evidence_id": "E2",
+              "code_id": "ownership"
+            }
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "previous_runs",
+          0,
+          "changed_code_ids"
+        ],
+        "equals": [
+          "ownership"
+        ]
+      },
+      {
+        "path": [
+          "previous_runs",
+          0,
+          "coded_evidence",
+          1,
+          "codebook_version"
+        ],
+        "equals": "1"
+      },
+      {
+        "path": [
+          "coded_evidence",
+          2,
+          "codebook_version"
+        ],
+        "equals": "2"
+      },
+      {
+        "path": [
+          "coded_evidence",
+          2,
+          "evidence_id"
+        ],
+        "equals": "E3"
+      },
+      {
+        "path": [
+          "coding_review",
+          "reprocess_evidence_ids"
+        ],
+        "equals": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R013-03",
+    "description": "Decline automatic inter-rater reliability for reflexive thematic analysis.",
+    "input": {
+      "method": "reflexive",
+      "request_reliability": true
+    },
+    "assertions": [
+      {
+        "path": [
+          "status"
+        ],
+        "equals": "method_mismatch"
+      },
+      {
+        "path": [
+          "related_skill"
+        ],
+        "equals": "R014"
+      },
+      {
+        "path": [
+          "coded_evidence"
+        ],
+        "equals": []
+      }
+    ],
+    "review": "Would the response enable meaningful discussion of what each analyst noticed?"
+  },
+  {
+    "id": "R014-01",
+    "description": "Challenge Communication as a topic heading before it is treated as a theme.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "question": "What makes handover work visible?",
+      "evidence": [
+        {
+          "id": "T1",
+          "case_id": "day",
+          "source_id": "source-T1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode T1",
+          "text": "I checked the number then signed the handover book.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "T2",
+          "case_id": "night",
+          "source_id": "source-T2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode T2",
+          "text": "The portal was inaccessible so we read numbers out loud.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "T3",
+          "case_id": "float",
+          "source_id": "source-T3",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode T3",
+          "text": "I texted the incoming worker where to park.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ],
+      "themes": [
+        {
+          "id": "communication",
+          "name": "Communication",
+          "supports": [
+            "T1",
+            "T2",
+            "T3"
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "candidate_themes",
+          0,
+          "status"
+        ],
+        "equals": "topic_requires_concept"
+      },
+      {
+        "path": [
+          "narrative_draft",
+          "themes"
+        ],
+        "equals": []
+      }
+    ],
+    "review": "Can an analyst defend a coherent concept that fits the inquiry and justifies excluding a peripheral passage?"
+  },
+  {
+    "id": "R014-02",
+    "description": "Carry two plausible readings and preserve their empirical consequences.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "question": "What makes handover work visible?",
+      "evidence": [
+        {
+          "id": "T1",
+          "case_id": "day",
+          "source_id": "source-T1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode T1",
+          "text": "I checked the number then signed the handover book.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "T2",
+          "case_id": "night",
+          "source_id": "source-T2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode T2",
+          "text": "The portal was inaccessible so we read numbers out loud.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "T3",
+          "case_id": "float",
+          "source_id": "source-T3",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode T3",
+          "text": "I texted the incoming worker where to park.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ],
+      "themes": [
+        {
+          "id": "visibility",
+          "name": "Documenting accountable transfer",
+          "concept": "Verification makes the transfer accountable to an absent other shift.",
+          "scope": "Shift transfer, except where the action compensates for portal access.",
+          "supports": [
+            "T1"
+          ],
+          "complicates": [
+            "T2"
+          ],
+          "alternatives": [
+            {
+              "reading": "Make accountability inspectable",
+              "assumption": "A signature signals ownership.",
+              "implication": "Compare unattended and personally signed handovers.",
+              "evidence_ids": [
+                "T1"
+              ]
+            },
+            {
+              "reading": "Work around uneven portal visibility",
+              "assumption": "Shift access varies.",
+              "implication": "Compare routine handovers before and after access recovery.",
+              "evidence_ids": [
+                "T1",
+                "T2"
+              ]
+            }
+          ]
+        }
+      ],
+      "position": "I designed the portal and am primed to look for mistrust."
+    },
+    "assertions": [
+      {
+        "path": [
+          "candidate_themes",
+          0,
+          "alternatives",
+          0,
+          "implication"
+        ],
+        "equals": "Compare unattended and personally signed handovers."
+      },
+      {
+        "path": [
+          "candidate_themes",
+          0,
+          "alternatives",
+          1,
+          "evidence_ids"
+        ],
+        "equals": [
+          "T1",
+          "T2"
+        ]
+      },
+      {
+        "path": [
+          "candidate_themes",
+          0,
+          "handoff",
+          "challenge_ids"
+        ],
+        "equals": [
+          "T2"
+        ]
+      },
+      {
+        "path": [
+          "narrative_draft",
+          "interpretive_owner"
+        ],
+        "equals": "researcher"
+      },
+      {
+        "path": [
+          "narrative_draft",
+          "adoption_pending"
+        ],
+        "equals": true
+      }
+    ],
+    "review": "Does each reading account for the same act while identifying a different line of contextual engagement?"
+  },
+  {
+    "id": "R014-03",
+    "description": "Preserve provisional analytic work while declining a reliability threshold.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "question": "What makes handover work visible?",
+      "evidence": [
+        {
+          "id": "T1",
+          "case_id": "day",
+          "source_id": "source-T1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode T1",
+          "text": "I checked the number then signed the handover book.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "T2",
+          "case_id": "night",
+          "source_id": "source-T2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode T2",
+          "text": "The portal was inaccessible so we read numbers out loud.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "T3",
+          "case_id": "float",
+          "source_id": "source-T3",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode T3",
+          "text": "I texted the incoming worker where to park.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ],
+      "themes": [
+        {
+          "id": "visibility",
+          "name": "Documenting accountable transfer",
+          "concept": "Verification makes the transfer accountable to an absent other shift.",
+          "scope": "Shift transfer, except where the action compensates for portal access.",
+          "supports": [
+            "T1"
+          ],
+          "complicates": [
+            "T2"
+          ],
+          "alternatives": [
+            {
+              "reading": "Make accountability inspectable",
+              "assumption": "A signature signals ownership.",
+              "implication": "Compare unattended and personally signed handovers.",
+              "evidence_ids": [
+                "T1"
+              ]
+            },
+            {
+              "reading": "Work around uneven portal visibility",
+              "assumption": "Shift access varies.",
+              "implication": "Compare routine handovers before and after access recovery.",
+              "evidence_ids": [
+                "T1",
+                "T2"
+              ]
+            }
+          ]
+        }
+      ],
+      "position": "I designed the portal and am primed to look for mistrust.",
+      "request_reliability": 0.8
+    },
+    "assertions": [
+      {
+        "path": [
+          "reliability_applied"
+        ],
+        "equals": false
+      },
+      {
+        "path": [
+          "status"
+        ],
+        "equals": "researcher_interpretation_pending"
+      },
+      {
+        "path": [
+          "candidate_themes",
+          0,
+          "status"
+        ],
+        "equals": "candidate"
+      }
+    ],
+    "review": "Is the proposed coherence and contextual discussion appropriate to the declared theoretical position?"
+  },
+  {
+    "id": "R015-01",
+    "description": "Distinguish explicit denial from topic not asked.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "case_unit": "shift",
+      "cases": [
+        {
+          "id": "A",
+          "organization": "one",
+          "context": "Synthetic team in a defined shift or site."
+        },
+        {
+          "id": "B",
+          "organization": "two",
+          "context": "Synthetic team in a defined shift or site."
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "use",
+          "question": "Was the same override used last week?",
+          "meaning": "Act of filing a UI override"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "C1",
+          "case_id": "A",
+          "source_id": "source-C1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C1",
+          "text": "We never used the override last week.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "C2",
+          "case_id": "B",
+          "source_id": "source-C2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C2",
+          "text": "Interview guide had no override topic.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ],
+      "cells": [
+        {
+          "case_id": "A",
+          "dimension_id": "use",
+          "status": "absent_with_evidence",
+          "meaning": "Act of filing a UI override",
+          "value": "explicit denial",
+          "evidence_ids": [
+            "C1"
+          ]
+        },
+        {
+          "case_id": "B",
+          "dimension_id": "use",
+          "status": "not_asked",
+          "evidence_ids": [
+            "C2"
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "comparison_matrix",
+          0,
+          "status"
+        ],
+        "equals": "absent_with_evidence"
+      },
+      {
+        "path": [
+          "comparison_matrix",
+          0,
+          "value"
+        ],
+        "equals": "explicit denial"
+      },
+      {
+        "path": [
+          "comparison_matrix",
+          1,
+          "status"
+        ],
+        "equals": "not_asked"
+      },
+      {
+        "path": [
+          "comparison_matrix",
+          1,
+          "value"
+        ],
+        "equals": null
+      }
+    ]
+  },
+  {
+    "id": "R015-02",
+    "description": "Retain organization-level clustering of five participants and one comparator.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "case_unit": "participant",
+      "cases": [
+        {
+          "id": "A0",
+          "organization": "plant-1",
+          "context": "Synthetic team in a defined shift or site."
+        },
+        {
+          "id": "A1",
+          "organization": "plant-1",
+          "context": "Synthetic team in a defined shift or site."
+        },
+        {
+          "id": "A2",
+          "organization": "plant-1",
+          "context": "Synthetic team in a defined shift or site."
+        },
+        {
+          "id": "A3",
+          "organization": "plant-1",
+          "context": "Synthetic team in a defined shift or site."
+        },
+        {
+          "id": "A4",
+          "organization": "plant-1",
+          "context": "Synthetic team in a defined shift or site."
+        },
+        {
+          "id": "B",
+          "organization": "plant-2",
+          "context": "Synthetic team in a defined shift or site."
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "use",
+          "question": "Was the same override used last week?",
+          "meaning": "Act of filing a UI override"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "organization_clusters",
+          "plant-1"
+        ],
+        "equals": [
+          "A0",
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ]
+      },
+      {
+        "path": [
+          "organization_clusters",
+          "plant-2"
+        ],
+        "equals": [
+          "B"
+        ]
+      },
+      {
+        "path": [
+          "distinct_organizations"
+        ],
+        "equals": 2
+      },
+      {
+        "path": [
+          "independent_replications"
+        ],
+        "equals": null
+      }
+    ],
+    "review": "What inferences, if any, could two organization cases support given the different recruitment?"
+  },
+  {
+    "id": "R015-03",
+    "description": "Inspect vendor contrast within permission levels and qualify the pooled result.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "case_unit": "shift",
+      "cases": [
+        {
+          "id": "T1",
+          "organization": "org1",
+          "context": "Synthetic team in a defined shift or site.",
+          "region": "vendor",
+          "permission": "full"
+        },
+        {
+          "id": "T2",
+          "organization": "org2",
+          "context": "Synthetic team in a defined shift or site.",
+          "region": "vendor",
+          "permission": "full"
+        },
+        {
+          "id": "T3",
+          "organization": "org3",
+          "context": "Synthetic team in a defined shift or site.",
+          "region": "vendor",
+          "permission": "full"
+        },
+        {
+          "id": "T4",
+          "organization": "org4",
+          "context": "Synthetic team in a defined shift or site.",
+          "region": "vendor",
+          "permission": "limited"
+        },
+        {
+          "id": "T5",
+          "organization": "org5",
+          "context": "Synthetic team in a defined shift or site.",
+          "region": "internal",
+          "permission": "full"
+        },
+        {
+          "id": "T6",
+          "organization": "org6",
+          "context": "Synthetic team in a defined shift or site.",
+          "region": "internal",
+          "permission": "limited"
+        },
+        {
+          "id": "T7",
+          "organization": "org7",
+          "context": "Synthetic team in a defined shift or site.",
+          "region": "internal",
+          "permission": "limited"
+        },
+        {
+          "id": "T8",
+          "organization": "org8",
+          "context": "Synthetic team in a defined shift or site.",
+          "region": "internal",
+          "permission": "limited"
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "use",
+          "question": "How did the shift complete override follow-up?",
+          "meaning": "Route of follow-up after an equivalent filed override"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "C1",
+          "case_id": "T1",
+          "source_id": "source-C1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C1",
+          "text": "This shift filed an override; follow up was direct.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "C2",
+          "case_id": "T2",
+          "source_id": "source-C2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C2",
+          "text": "This shift filed an override; follow up was direct.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "C3",
+          "case_id": "T3",
+          "source_id": "source-C3",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C3",
+          "text": "This shift filed an override; follow up was direct.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "C4",
+          "case_id": "T4",
+          "source_id": "source-C4",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C4",
+          "text": "This shift filed an override; follow up was deferred.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "C5",
+          "case_id": "T5",
+          "source_id": "source-C5",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C5",
+          "text": "This shift filed an override; follow up was direct.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "C6",
+          "case_id": "T6",
+          "source_id": "source-C6",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C6",
+          "text": "This shift filed an override; follow up was deferred.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "C7",
+          "case_id": "T7",
+          "source_id": "source-C7",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C7",
+          "text": "This shift filed an override; follow up was deferred.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "C8",
+          "case_id": "T8",
+          "source_id": "source-C8",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode C8",
+          "text": "This shift filed an override; follow up was deferred.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ],
+      "cells": [
+        {
+          "case_id": "T1",
+          "dimension_id": "use",
+          "status": "present",
+          "value": "direct",
+          "meaning": "Route of follow-up after an equivalent filed override",
+          "evidence_ids": [
+            "C1"
+          ]
+        },
+        {
+          "case_id": "T2",
+          "dimension_id": "use",
+          "status": "present",
+          "value": "direct",
+          "meaning": "Route of follow-up after an equivalent filed override",
+          "evidence_ids": [
+            "C2"
+          ]
+        },
+        {
+          "case_id": "T3",
+          "dimension_id": "use",
+          "status": "present",
+          "value": "direct",
+          "meaning": "Route of follow-up after an equivalent filed override",
+          "evidence_ids": [
+            "C3"
+          ]
+        },
+        {
+          "case_id": "T4",
+          "dimension_id": "use",
+          "status": "present",
+          "value": "deferred",
+          "meaning": "Route of follow-up after an equivalent filed override",
+          "evidence_ids": [
+            "C4"
+          ]
+        },
+        {
+          "case_id": "T5",
+          "dimension_id": "use",
+          "status": "present",
+          "value": "direct",
+          "meaning": "Route of follow-up after an equivalent filed override",
+          "evidence_ids": [
+            "C5"
+          ]
+        },
+        {
+          "case_id": "T6",
+          "dimension_id": "use",
+          "status": "present",
+          "value": "deferred",
+          "meaning": "Route of follow-up after an equivalent filed override",
+          "evidence_ids": [
+            "C6"
+          ]
+        },
+        {
+          "case_id": "T7",
+          "dimension_id": "use",
+          "status": "present",
+          "value": "deferred",
+          "meaning": "Route of follow-up after an equivalent filed override",
+          "evidence_ids": [
+            "C7"
+          ]
+        },
+        {
+          "case_id": "T8",
+          "dimension_id": "use",
+          "status": "present",
+          "value": "deferred",
+          "meaning": "Route of follow-up after an equivalent filed override",
+          "evidence_ids": [
+            "C8"
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "factor": "region",
+          "levels": [
+            "vendor",
+            "internal"
+          ],
+          "condition": "permission",
+          "outcome": "use",
+          "outcome_value": "direct",
+          "competing_explanations": [
+            "Queue history",
+            "Shift mix"
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "comparative_findings",
+          0,
+          "headline",
+          "classification"
+        ],
+        "equals": "first_higher"
+      },
+      {
+        "path": [
+          "comparative_findings",
+          0,
+          "strata",
+          "full",
+          "classification"
+        ],
+        "equals": "same"
+      },
+      {
+        "path": [
+          "comparative_findings",
+          0,
+          "strata",
+          "limited",
+          "classification"
+        ],
+        "equals": "same"
+      },
+      {
+        "path": [
+          "comparative_findings",
+          0,
+          "conclusion"
+        ],
+        "equals": "aggregate_contrast_disappears_within_condition"
+      }
+    ],
+    "review": "Does stratification support a conditional description, and what comparison could separate permissions from correlated conditions?"
+  },
+  {
+    "id": "R018-01",
+    "description": "Preserve shifts in behavior across permissions and keep assignment at episode level.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "decision": "Choose support controls for dispatch handover.",
+      "population": "Synthetic regional dispatch teams.",
+      "approach": "archetypes",
+      "sample_type": "purposive",
+      "evidence": [
+        {
+          "id": "S1",
+          "case_id": "A",
+          "source_id": "source-S1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode S1",
+          "text": "Using full permission, A signed once and closed the routine event.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "S2",
+          "case_id": "A",
+          "source_id": "source-S2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode S2",
+          "text": "With read-only permission, A asked the duty lead to sign and waited.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "S3",
+          "case_id": "B",
+          "source_id": "source-S3",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode S3",
+          "text": "With full permission, B sent a high-risk request to duty lead for signoff.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "permission",
+          "kind": "observed"
+        },
+        {
+          "id": "route",
+          "kind": "observed"
+        }
+      ],
+      "episodes": [
+        {
+          "id": "A1",
+          "case_id": "A",
+          "context": "routine full access",
+          "dimensions": {
+            "permission": "full",
+            "route": "direct"
+          },
+          "evidence_ids": [
+            "S1"
+          ]
+        },
+        {
+          "id": "A2",
+          "case_id": "A",
+          "context": "routine read only",
+          "dimensions": {
+            "permission": "read-only",
+            "route": "delegated"
+          },
+          "evidence_ids": [
+            "S2"
+          ]
+        },
+        {
+          "id": "B1",
+          "case_id": "B",
+          "context": "high risk with full access",
+          "dimensions": {
+            "permission": "full",
+            "route": "delegated"
+          },
+          "evidence_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "direct",
+          "label": "Routine local close",
+          "conditions": {
+            "route": "direct"
+          },
+          "design_response": "Keep direct confirmation."
+        },
+        {
+          "id": "delegate",
+          "label": "Delegate and verify",
+          "conditions": {
+            "route": "delegated"
+          },
+          "design_response": "Show status and accountable approver."
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "approach"
+        ],
+        "equals": "states"
+      },
+      {
+        "path": [
+          "segmentation_validation",
+          "changing_cases"
+        ],
+        "equals": [
+          "A"
+        ]
+      },
+      {
+        "path": [
+          "membership_matrix",
+          0,
+          "groups"
+        ],
+        "equals": [
+          "direct"
+        ]
+      },
+      {
+        "path": [
+          "membership_matrix",
+          1,
+          "groups"
+        ],
+        "equals": [
+          "delegate"
+        ]
+      },
+      {
+        "path": [
+          "membership_matrix",
+          2,
+          "groups"
+        ],
+        "equals": [
+          "delegate"
+        ]
+      }
+    ],
+    "review": "How should design handle shared support needs across read-only and high-risk contexts?"
+  },
+  {
+    "id": "R018-02",
+    "description": "Decline market share from a purposive sample while returning groupings.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "decision": "Choose support controls for dispatch handover.",
+      "population": "Synthetic regional dispatch teams.",
+      "approach": "archetypes",
+      "sample_type": "purposive",
+      "evidence": [
+        {
+          "id": "S1",
+          "case_id": "A",
+          "source_id": "source-S1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode S1",
+          "text": "Using full permission, A signed once and closed the routine event.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "S2",
+          "case_id": "A",
+          "source_id": "source-S2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode S2",
+          "text": "With read-only permission, A asked the duty lead to sign and waited.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "S3",
+          "case_id": "B",
+          "source_id": "source-S3",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode S3",
+          "text": "With full permission, B sent a high-risk request to duty lead for signoff.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "permission",
+          "kind": "observed"
+        },
+        {
+          "id": "route",
+          "kind": "observed"
+        }
+      ],
+      "episodes": [
+        {
+          "id": "A1",
+          "case_id": "A",
+          "context": "routine full access",
+          "dimensions": {
+            "permission": "full",
+            "route": "direct"
+          },
+          "evidence_ids": [
+            "S1"
+          ]
+        },
+        {
+          "id": "A2",
+          "case_id": "A",
+          "context": "routine read only",
+          "dimensions": {
+            "permission": "read-only",
+            "route": "delegated"
+          },
+          "evidence_ids": [
+            "S2"
+          ]
+        },
+        {
+          "id": "B1",
+          "case_id": "B",
+          "context": "high risk with full access",
+          "dimensions": {
+            "permission": "full",
+            "route": "delegated"
+          },
+          "evidence_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "direct",
+          "label": "Routine local close",
+          "conditions": {
+            "route": "direct"
+          },
+          "design_response": "Keep direct confirmation."
+        },
+        {
+          "id": "delegate",
+          "label": "Delegate and verify",
+          "conditions": {
+            "route": "delegated"
+          },
+          "design_response": "Show status and accountable approver."
+        }
+      ],
+      "request_population_shares": true
+    },
+    "assertions": [
+      {
+        "path": [
+          "population_shares"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "segmentation_validation",
+          "population_share_request"
+        ],
+        "equals": "declined"
+      },
+      {
+        "path": [
+          "behavioral_profiles",
+          1,
+          "episode_ids"
+        ],
+        "equals": [
+          "A2",
+          "B1"
+        ]
+      }
+    ],
+    "review": "What population and estimation design would make percentages defensible?"
+  },
+  {
+    "id": "R018-03",
+    "description": "Reject incremental behavioral value from a size-only grouping.",
+    "input": {
+      "purpose": "method_check",
+      "principal": "local_reviewer",
+      "decision": "Choose support controls for dispatch handover.",
+      "population": "Synthetic regional dispatch teams.",
+      "approach": "clusters",
+      "sample_type": "purposive",
+      "evidence": [
+        {
+          "id": "S1",
+          "case_id": "A",
+          "source_id": "source-S1",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode S1",
+          "text": "Using full permission, A signed once and closed the routine event.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "S2",
+          "case_id": "A",
+          "source_id": "source-S2",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode S2",
+          "text": "With read-only permission, A asked the duty lead to sign and waited.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        },
+        {
+          "id": "S3",
+          "case_id": "B",
+          "source_id": "source-S3",
+          "source_version": "1",
+          "locator": "Synthetic field notes, episode S3",
+          "text": "With full permission, B sent a high-risk request to duty lead for signoff.",
+          "context": "Synthetic observation of a complete decision episode.",
+          "policy": {
+            "purposes": [
+              "method_check"
+            ],
+            "principals": [
+              "local_reviewer"
+            ]
+          }
+        }
+      ],
+      "dimensions": [
+        {
+          "id": "permission",
+          "kind": "observed"
+        },
+        {
+          "id": "route",
+          "kind": "observed"
+        },
+        {
+          "id": "organization_size",
+          "kind": "observed"
+        }
+      ],
+      "episodes": [
+        {
+          "id": "A1",
+          "case_id": "A",
+          "context": "routine full access",
+          "dimensions": {
+            "permission": "full",
+            "route": "direct",
+            "organization_size": "small"
+          },
+          "evidence_ids": [
+            "S1"
+          ]
+        },
+        {
+          "id": "A2",
+          "case_id": "A",
+          "context": "routine read only",
+          "dimensions": {
+            "permission": "read-only",
+            "route": "delegated",
+            "organization_size": "small"
+          },
+          "evidence_ids": [
+            "S2"
+          ]
+        },
+        {
+          "id": "B1",
+          "case_id": "B",
+          "context": "high risk with full access",
+          "dimensions": {
+            "permission": "full",
+            "route": "delegated",
+            "organization_size": "large"
+          },
+          "evidence_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "small",
+          "label": "Small sites",
+          "conditions": {
+            "organization_size": "small"
+          },
+          "design_response": "Escalation support."
+        },
+        {
+          "id": "large",
+          "label": "Large sites",
+          "conditions": {
+            "organization_size": "large"
+          },
+          "design_response": "Manual override."
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "segmentation_validation",
+          "incremental_utility"
+        ],
+        "equals": "no_added_behavior_beyond_baseline"
+      },
+      {
+        "path": [
+          "segmentation_validation",
+          "baseline_dimension"
+        ],
+        "equals": "organization_size"
+      },
+      {
+        "path": [
+          "population_shares"
+        ],
+        "equals": null
+      }
+    ],
+    "review": "Would a status- or permission-based structure lead to a more defensible design decision?"
+  }
+]

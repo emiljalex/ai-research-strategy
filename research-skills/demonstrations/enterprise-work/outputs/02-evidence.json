@@ -1,0 +1,71 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "evidence": [
+      {
+        "id": "formal",
+        "source_id": "N22-log",
+        "source_version": "1",
+        "start": 200,
+        "end": 260,
+        "kind": "quote",
+        "text": "An analyst routes routine returns straight to the warehouse.",
+        "modality": "unknown",
+        "speaker": null,
+        "verification": "verified",
+        "study_id": "Northline-pilot",
+        "session_id": null,
+        "extraction_method": "supplied_text_locator"
+      },
+      {
+        "id": "reported",
+        "source_id": "N22-log",
+        "source_version": "1",
+        "start": 721,
+        "end": 770,
+        "kind": "quote",
+        "text": "The suspected trigger was an unusual damage code.",
+        "modality": "unknown",
+        "speaker": null,
+        "verification": "verified",
+        "study_id": "Northline-pilot",
+        "session_id": null,
+        "extraction_method": "supplied_text_locator"
+      },
+      {
+        "id": "crosscheck",
+        "source_id": "N22-log",
+        "source_version": "1",
+        "start": 794,
+        "end": 848,
+        "kind": "quote",
+        "text": "It was a missing carrier reference, not urgent damage.",
+        "modality": "unknown",
+        "speaker": null,
+        "verification": "verified",
+        "study_id": "Northline-pilot",
+        "session_id": null,
+        "extraction_method": "supplied_text_locator"
+      },
+      {
+        "id": "on-screen",
+        "source_id": "N22-log",
+        "source_version": "1",
+        "start": 876,
+        "end": 928,
+        "kind": "quote",
+        "text": "The test environment displayed an ambiguous timeout.",
+        "modality": "unknown",
+        "speaker": null,
+        "verification": "verified",
+        "study_id": "Northline-pilot",
+        "session_id": null,
+        "extraction_method": "supplied_text_locator"
+      }
+    ],
+    "unresolved": [],
+    "excluded": [],
+    "alignments": [],
+    "cues": []
+  }
+}

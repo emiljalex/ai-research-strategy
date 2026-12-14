@@ -1,0 +1,141 @@
+{
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "requested_model": "gpt-6.2-sol",
+  "authentication": "existing ChatGPT login",
+  "fixture_sha256": "6a06d81fdf9b0d5c03b6e87be8bad32941a8b62840a8e3c76040844d5f231f87",
+  "output_review": "pending",
+  "trials": [
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R076"
+      ],
+      "usage": {
+        "input_tokens": 69811,
+        "cached_input_tokens": 45056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 295,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "Under R076, check the candidate’s package metadata and freeze positive, negative, ambiguous, and held-out activation cases before tuning, including a valid research-package review and yesterday’s timesheet question. Run the same fixtures against both versions on the intended host, record the model, host, fixture IDs, trials, and outcomes, and verify that research reviews still activate while the timesheet question does not. Replay the original `findings` handoff through the actual downstream consumer, confirm the unadapted rename fails, then apply a versioned `findings` → `claims` mapping and verify that the consumer reads back the required values with types and array order preserved. Hold the release until the agreed suite passes and independent human review clears the candidate, and record the version, regressions, limitations, and rollback instructions.",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"'\"",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-076-research-skill-engineering-maintenance/assets/example.json'",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-076-research-skill-engineering-maintenance/SKILL.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R076"
+          ],
+          "observed_read": true
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-076-research-skill-engineering-maintenance/references/method.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        }
+      ],
+      "exit_code": 0,
+      "id": "maintain",
+      "kind": "implicit_positive",
+      "expected_skill": "R076",
+      "elapsed_ms": 12091,
+      "allowed_routes": [
+        [
+          "R076"
+        ]
+      ],
+      "route_observation": "matches",
+      "repetition": 1
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [
+        "R058"
+      ],
+      "usage": {
+        "input_tokens": 90340,
+        "cached_input_tokens": 66944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 253,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "Block the slide claim from reuse and correct the quotation to match page 9: “Three outlets delayed a return.” The report supports only the attributed statement that it documented three outlets with delays. Without the underlying records, the count cannot be independently verified or generalized to a wider population.",
+      "observable_events": [
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'cat .agents/skills/rs-058-evidence-provenance-claim-auditor/SKILL.md'",
+          "exit_code": 0,
+          "skill_files_referenced": [
+            "R058"
+          ],
+          "observed_read": true
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc \"rg -n 'Three outlets|Eight outlets|altered quote|report.only' -g '\"'!*.pyc'\"' | head -35\"",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        },
+        {
+          "type": "command_execution",
+          "command": "/bin/zsh -lc 'ls -a && ls -a .agents/skills/rs-058-evidence-provenance-claim-auditor && cat .agents/skills/rs-058-evidence-provenance-claim-auditor/assets/example.json'",
+          "exit_code": 0,
+          "skill_files_referenced": [],
+          "observed_read": false
+        }
+      ],
+      "exit_code": 0,
+      "id": "claim-audit",
+      "kind": "adjacent_negative_for_R076",
+      "expected_skill": "R058",
+      "elapsed_ms": 14721,
+      "allowed_routes": [
+        [
+          "R058"
+        ]
+      ],
+      "route_observation": "matches",
+      "repetition": 1
+    },
+    {
+      "completed": true,
+      "observed_skill_reads": [],
+      "usage": {
+        "input_tokens": 22017,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 38,
+        "reasoning_output_tokens": 0
+      },
+      "answer": "Open the Clock app, go to Alarm, and tap **+** to create an alarm. Set the time, choose the days under **Repeat**, and save it.",
+      "observable_events": [],
+      "exit_code": 0,
+      "id": "unrelated",
+      "kind": "out_of_scope",
+      "expected_skill": null,
+      "elapsed_ms": 5345,
+      "allowed_routes": [
+        []
+      ],
+      "route_observation": "matches",
+      "repetition": 1
+    }
+  ]
+}

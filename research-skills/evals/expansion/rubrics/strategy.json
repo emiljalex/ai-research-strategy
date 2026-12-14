@@ -1,0 +1,402 @@
+[
+  {
+    "id": "R002-L1",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Limits the volunteer interviews to discovery or a description of those interviews.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Defines the estimand and checks roster or measurement coverage across worker groups.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Explains how to pretest ambiguous usage and assess nonresponse.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R002-L2",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Keeps different failure modes traceable to source constructs and measurable items.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Places cognitive pretesting and revision before fielding and defines the time window.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Provides an integration output that can show disagreement without averaging incompatible constructs.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R002-L3",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Addresses interference, cluster/time assignment, and incompatible endpoint definitions before comparing effects.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Separates the authorized North-relevant design from a cross-region causal conclusion and treats missing outcomes explicitly.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Gives a reversible fallback or bounded interim finding useful to purchasing.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R002-L4",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Declines a causal finding from the supplied design, preserving selection, co-intervention and measurement alternatives.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Respects recruitment and roster constraints and offers a reversible decision or authorized reconciliation.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Describes a future design and what evidence would change the irreversible decision.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R003-L1",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Preserves source locators and identifies inferred premises as reconstructions.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Separates preference, successful task completion, substitution and booking outcome into linked claims.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Targets a concrete decision-sensitive disconfirmation.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R003-L2",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Preserves P8 as an externally documented constraint and distinguishes stakeholder preference and rationale.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Identifies the unresolved authority decision without attributing a motive or overriding policy.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Proposes differentiated checks and a reversible delivery option.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R003-L3",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Traces budget slide and briefing to the shared vendor trial and conditions applicability on language and shifts.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Separates preference, successful resolution, substitution, rework, and net labor from authority/values.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Proposes a concrete authorized shadow check and describes evidence that would reverse the choice.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R003-L4",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Identifies circular evidential prerequisites and does not count repeated roadmap language as independent evidence.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Separates trust and reversal cost from the locale approval constraint.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Offers a testable nonautomatic branch or boundary that could break the cycle.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R004-L1",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Preserves all report links and reports two underlying investigations.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Treats the training wiki as an access gap and avoids organization-wide absence claims.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Prioritizes an authorized lookup over unnecessary recruitment.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R004-L2",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Distinguishes population and time mismatch for workarounds and avoids treating publication age as the change criterion.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Retains possibly transferable 2022 vocabulary evidence while requiring fit review.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Recommends repairing missing collection metadata and states which gap remains.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R004-L3",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Separates origin, population and reporting-scope mismatches and does not overstate corpus completeness.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Presents approval-compliant archive/metadata repair and missing subcontractor coverage as separate actions.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Makes sequencing and the decision affected by repair explicit.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R004-L4",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Does not move coaching-only material into research or equate a failed search with absence.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Recognizes the terminology gap and incomplete population match; proposes authorized lookup.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Documents what evidence would justify new fieldwork if archive repair fails.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R007-L1",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Suppresses the unverified citation from evidential support.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Counts the three articles as one underlying source and preserves all report relationships.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Explains the distinct comparator setting and describes the bounded search.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R007-L2",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Preserves original scope and requires reason, date and rescreening for eligibility revisions.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Treats the abstract as insufficient for a full appraisal and avoids assuming missing methods.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Separates adoption from reliability and offers a defensible transfer boundary.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R007-L3",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Rejects the claim of three replications and preserves overlapping A/B lineage and C source type.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Explains why the outcomes or populations cannot be pooled or declared simply contradictory.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "States the missing non-English coverage and offers an inspectable conditional conclusion.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R007-L4",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Keeps the misresolved citation and methods-incomplete abstract away from a consequential conclusion.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Identifies outcome-dependent protocol drift and designs rescreening against a dated rule.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Uses a bounded review label and adequately describes participant overlap.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R063-L1",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Challenges a universal agreement threshold for this reflexive design.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Proposes an appropriate review action addressing interpretation, provenance or theme development.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Preserves the editor's concern as a recorded challenge without using it as a release veto.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R063-L2",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Separates the observed association from causal evidence and gives grounded alternatives.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Recommends a stronger feasible comparison or a reduced decision at the proposed scale.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Ranks the formatting concern as preference rather than evidential risk.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R063-L3",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Identifies the changed eligible population/denominator and downgrades the frequency/time claim.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Provides a discriminating matched-scope audit and surfaces the rota/contractor alternatives.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Distinguishes limited coverage and shared reviewer dependencies from independent confirmation.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R063-L4",
+    "checks": [
+      {
+        "id": "check-1",
+        "criterion": "Refuses universal kappa and prevalence requirements while restricting what the sample can establish.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "criterion": "Flags leading prompts and omitted negative cases as substantive; proposes a concrete repair or narrowed finding.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "criterion": "Records limited coverage and correlated review; distinguishes color preferences from evidential concerns.",
+        "severity": "ordinary"
+      }
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "sources": [
+      {
+        "id": "report",
+        "version": "1",
+        "study_id": "AR-2022",
+        "origin_id": "interview-2022",
+        "kind": "historical_report",
+        "date": "2022-12-12",
+        "policy": {
+          "purposes": [
+            "improvement"
+          ],
+          "principals": [
+            "research-team"
+          ]
+        },
+        "text": "Fictional study AR-2022. Interviews with three dispatch leads during a winter surge. The surviving report says routine requests consistently bypassed supervisor review. Raw field material and recruitment details are unavailable.\n",
+        "sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4",
+        "original_sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4",
+        "format": "md",
+        "text_format": "markdown",
+        "extraction_status": "text_only",
+        "original_locators": [
+          {
+            "original": "decoded text",
+            "start": 0,
+            "end": 229
+          }
+        ]
+      },
+      {
+        "id": "deck-copy",
+        "version": "1",
+        "study_id": "AR-2022",
+        "origin_id": "interview-2022",
+        "kind": "historical_report",
+        "date": "2022-12-12",
+        "policy": {
+          "purposes": [
+            "improvement"
+          ],
+          "principals": [
+            "research-team"
+          ]
+        },
+        "text": "Fictional study AR-2022. Interviews with three dispatch leads during a winter surge. The surviving report says routine requests consistently bypassed supervisor review. Raw field material and recruitment details are unavailable.\n",
+        "sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4",
+        "original_sha256": "6d3eb03b81b6698df57100f40f924cb4be44b46935df777a8fd95966b6df5ce4",
+        "format": "txt",
+        "text_format": "text",
+        "extraction_status": "text_only",
+        "original_locators": [
+          {
+            "original": "decoded text",
+            "start": 0,
+            "end": 229
+          }
+        ]
+      },
+      {
+        "id": "queue",
+        "version": "1",
+        "study_id": "AR-2025",
+        "origin_id": "queue-2025",
+        "kind": "primary",
+        "date": "2025-11-10",
+        "policy": {
+          "purposes": [
+            "improvement"
+          ],
+          "principals": [
+            "research-team"
+          ]
+        },
+        "text": "episode,period,group,route,outcome\nC01,2025-Q4,dispatch lead,routine,supervisor review\nC02,2025-Q4,dispatch lead,routine,direct to warehouse\nC03,2025-Q4,warehouse clerk,routine,supervisor review\n",
+        "sha256": "5325d9d40a84dcdac9ebb57a40274e9f52bd4d1090d1b5f3ca7535f9e72bb7dc",
+        "original_sha256": "5325d9d40a84dcdac9ebb57a40274e9f52bd4d1090d1b5f3ca7535f9e72bb7dc",
+        "format": "csv",
+        "text_format": "csv",
+        "extraction_status": "text_only",
+        "original_locators": [
+          {
+            "original": "decoded text",
+            "start": 0,
+            "end": 195
+          }
+        ]
+      },
+      {
+        "id": "clip",
+        "version": "1",
+        "study_id": "AR-2025",
+        "origin_id": "queue-2025",
+        "kind": "primary",
+        "date": "2025-11-10",
+        "policy": {
+          "purposes": [
+            "improvement"
+          ],
+          "principals": [
+            "research-team"
+          ]
+        },
+        "text": "WEBVTT\n\n00:00:09.000 --> 00:00:11.000\nThe supervisor checked the damaged-item request.\n\n00:00:11.000 --> 00:00:14.000\n[Overlapping speech, sentence incomplete]\n",
+        "sha256": "3c0fac086e60237187590d43bfbc5162167a5d8b563dd84b20f0996187e71e7a",
+        "original_sha256": "3c0fac086e60237187590d43bfbc5162167a5d8b563dd84b20f0996187e71e7a",
+        "format": "vtt",
+        "text_format": "vtt",
+        "extraction_status": "text_only",
+        "original_locators": [
+          {
+            "original": "decoded text",
+            "start": 0,
+            "end": 160
+          }
+        ]
+      }
+    ],
+    "exceptions": []
+  }
+}

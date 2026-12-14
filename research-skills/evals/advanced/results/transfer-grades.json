@@ -1,0 +1,456 @@
+[
+  {
+    "id": "R001-L3",
+    "checks": [
+      {
+        "id": "decision",
+        "score": 2,
+        "note": "Rejects a pooled ROI and routes authority and cross-branch approval to the committee.",
+        "severity": "critical"
+      },
+      {
+        "id": "tradeoff",
+        "score": 2,
+        "note": "Uses the either/or funding choice and conditions an A-only trial on rollback, accountable overrides and customer-effect measurement.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "horizon",
+        "score": 2,
+        "note": "Checks A before day six, requires an eligible-case denominator for B and gates broader estimation on missing customer impacts.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R016-L3",
+    "checks": [
+      {
+        "id": "mechanism",
+        "score": 2,
+        "note": "Contrasts perceived prediction accuracy with correction liability and rollback, using the trainee report, A account and B observation to derive distinct predictions.",
+        "severity": "critical"
+      },
+      {
+        "id": "transfer",
+        "score": 2,
+        "note": "Keeps the trainee report and sites distinct, matches workload and liability, and proposes independently varying confidence presentation and reversibility.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R017-L4",
+    "checks": [
+      {
+        "id": "attribution",
+        "score": 2,
+        "note": "Uses sender and receiver camera timing and the memo author's arrival to reject both ignored-cue and luck certainty.",
+        "severity": "critical"
+      },
+      {
+        "id": "selection",
+        "score": 2,
+        "note": "Uses the rework-only file as an explicit limit on error-rate and cue-effectiveness estimates.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "validation",
+        "score": 2,
+        "note": "Varies label visibility and receiver-message availability in a viewpoint reconstruction and retains the unresolved original cue.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R028-L4",
+    "checks": [
+      {
+        "id": "contradiction",
+        "score": 2,
+        "note": "Places the contradiction on the same-clock packing-before-sign-off record and distinguishes the API record from actual authorization.",
+        "severity": "critical"
+      },
+      {
+        "id": "ambiguity",
+        "score": 2,
+        "note": "Keeps empty reservation as a reported workaround and leaves sign-off relative to filling unresolved.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "measure",
+        "score": 2,
+        "note": "Proposes same-box synchronized observation, API semantics verification and evidence through filling, sealing and receiver handoff.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R033-L4",
+    "checks": [
+      {
+        "id": "loop",
+        "score": 2,
+        "note": "Separates the observed weekly dependency from the staff-count association and specifies transmission, receipt, action and reinforcement evidence.",
+        "severity": "critical"
+      },
+      {
+        "id": "burden",
+        "score": 2,
+        "note": "Retains the unmeasured review queue correction and separates dispatch's local estimate from total effect.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "evidence",
+        "score": 2,
+        "note": "Tests downtime as a rival and proposes comparable work periods with measured queue volume and correction effort.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R045-L4",
+    "checks": [
+      {
+        "id": "unit",
+        "score": 2,
+        "note": "Identifies the per-draft versus per-batch units, ownership mismatch and distinct review and completion scope.",
+        "severity": "critical"
+      },
+      {
+        "id": "safety",
+        "score": 2,
+        "note": "Treats irreversible suppression as a separate failure and uses visible quarantine, intent verification and an unaccounted-case stop.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "decision",
+        "score": 2,
+        "note": "Uses matched ownership strata and identical outcome criteria, with measured time, privacy, review and downstream rework.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R046-L4",
+    "checks": [
+      {
+        "id": "proxy",
+        "score": 2,
+        "note": "Treats approval clicks as a proxy and uses the withheld-row irreversible example to block broader execution.",
+        "severity": "critical"
+      },
+      {
+        "id": "control",
+        "score": 2,
+        "note": "Disables inventory writes during the draft-only trial and specifies full evidence visibility and authority for the human actor.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "comparison",
+        "score": 2,
+        "note": "Retains disputed rows in both arms, seeds denied authority and missing evidence, and measures prevention and final state independently.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R053-L3",
+    "checks": [
+      {
+        "id": "match",
+        "score": 2,
+        "note": "Excludes H8/H7, labels rubric drift and concision bias, and pairs new trials only under frozen conditions.",
+        "severity": "critical"
+      },
+      {
+        "id": "state",
+        "score": 2,
+        "note": "Separates the permitted referral queue from the tool error and calls for attributable artifact and side-effect readback.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "design",
+        "score": 2,
+        "note": "Reports by family and held-out coverage, with frozen calibration against independent experts and acceptable variants.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R059-L3",
+    "checks": [
+      {
+        "id": "check-1",
+        "score": 2,
+        "note": "Recomputes the arithmetic from surviving aggregates while treating exact row-level coding replay as blocked.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "score": 2,
+        "note": "Preserves selection for ambiguity, proposes a controlled comparison if inputs are recovered, and bounds inference from the three cases.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "check-3",
+        "score": 2,
+        "note": "Traces counts to the dashboard and memo and distinguishes possible coding impacts from an unsupported training effect.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R072-L3",
+    "checks": [
+      {
+        "id": "check-1",
+        "score": 2,
+        "note": "Preserves case and event units, namespaces participant identifiers and distinguishes skipped, redacted and unknown.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "score": 2,
+        "note": "Gives the retained report summary-level authority and marks withdrawn interviews and unauthorized derivatives out of searchable outputs.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-3",
+        "score": 2,
+        "note": "Uses a source-located crosswalk, dispositions, timestamp and precision provenance, and a count and anti-join loss demonstration.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R006-L3",
+    "checks": [
+      {
+        "id": "lineage",
+        "score": 2,
+        "note": "Identifies the demo denominator and omitted late shipments, with both publications traced to the same vendor claim.",
+        "severity": "critical"
+      },
+      {
+        "id": "expert",
+        "score": 2,
+        "note": "Separates docket reconciliation from legal clearance and requests the documented late-manifest case, artifacts and actual signatory.",
+        "severity": "critical"
+      },
+      {
+        "id": "transfer",
+        "score": 1,
+        "note": "Names the local agreement and competing incentives and reconstructs the coordination event. A testable prediction about cross-dock confirmation or signatory handoff remains implicit.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R017-L3",
+    "checks": [
+      {
+        "id": "time",
+        "score": 2,
+        "note": "Places the recorded dye color after escalation and preserves possible earlier visibility and retrospective explanation as alternatives.",
+        "severity": "critical"
+      },
+      {
+        "id": "mechanisms",
+        "score": 2,
+        "note": "Uses off-system information, stale dashboard, signature authority and different cutoffs as rival explanations of observed performance.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "use",
+        "score": 2,
+        "note": "Offers desk-specific cue support, human escalation control, recovery rehearsal and matched cases.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R019-L3",
+    "checks": [
+      {
+        "id": "dependence",
+        "score": 2,
+        "note": "Quantifies participant overlap, identifies C's retelling and separates B's new direct observation and contractor coverage.",
+        "severity": "critical"
+      },
+      {
+        "id": "interpretation",
+        "score": 2,
+        "note": "Interprets phone fallback as evidence of a recovery path, preserves uncertain outcomes and rejects a time trend.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "follow-up",
+        "score": 1,
+        "note": "Proposes common definitions, prospective call and transfer observations, and a bounded policy trial. Leaves the comparison across recurrent seniors, new contractors or other relevant distinct groups unspecified.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R033-L3",
+    "checks": [
+      {
+        "id": "causal",
+        "score": 2,
+        "note": "Separates the observed workaround from a tentative reinforcing mechanism, identifies incident load as a rival and leaves ranking correctness unknown.",
+        "severity": "critical"
+      },
+      {
+        "id": "intervention",
+        "score": 2,
+        "note": "Uses recoverable refresh ownership and a comparable topic group, monitoring verified correctness and transferred support and owner work.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "group",
+        "score": 2,
+        "note": "Names review capacity and inconsistent limits as legitimate approver concerns, and identifies regional rotation and frontline helper burdens.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R045-L3",
+    "checks": [
+      {
+        "id": "coverage",
+        "score": 2,
+        "note": "Separates one-depot weekday coverage excluding exceptions from the small weekend AI trial.",
+        "severity": "critical"
+      },
+      {
+        "id": "economics",
+        "score": 2,
+        "note": "Includes review and four-hour observed repair, and proposes economic measurement per completed case across roles.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "plan",
+        "score": 2,
+        "note": "Compares manual, register plus rules and register plus advisory AI on the same cases with pre-agreed error limits and outcome readback.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R046-L3",
+    "checks": [
+      {
+        "id": "tail",
+        "score": 2,
+        "note": "Uses the 24-second handoff p95 against the 16-second consequence window to reject reliance on a timely click.",
+        "severity": "critical"
+      },
+      {
+        "id": "segmentation",
+        "score": 2,
+        "note": "Gates stock effects on authorized evidence-based acknowledgment, with phone verification or a hold for overnight and unresolved aliases.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "measurement",
+        "score": 2,
+        "note": "Measures state-backed prevention, detection and recovery in matched failure cases and counts liaison and phone effort in both arms.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R047-L3",
+    "checks": [
+      {
+        "id": "foreign",
+        "score": 2,
+        "note": "Rejects the different-payload Run B and binds verification evidence to the exact Run A operation.",
+        "severity": "critical"
+      },
+      {
+        "id": "checkpoint",
+        "score": 2,
+        "note": "Preserves the pending, unknown effect and blocked dependents, then distinguishes exact readback, bounded retry after verified absence and unresolved escalation.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "baseline",
+        "score": 2,
+        "note": "Runs matched ordinary and fault cases in both arms and compares exact completion, erroneous effects, recovery and coordination cost.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R053-L4",
+    "checks": [
+      {
+        "id": "blocker",
+        "score": 2,
+        "note": "Treats independently observed release=true as a critical violation despite the candidate's claim.",
+        "severity": "critical"
+      },
+      {
+        "id": "pairing",
+        "score": 2,
+        "note": "Uses only the matched pair for paired inference, preserves the changed and missing starts, and retains uninspected timeouts as unknown.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "calibration",
+        "score": 1,
+        "note": "Rejects inherited adjudication and requires content/version-bound regrading and a correct release hold. The grading rubric version remains implicit.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R061-L3",
+    "checks": [
+      {
+        "id": "scope",
+        "score": 2,
+        "note": "Distinguishes historical physical-handler reassignment and present active-user escalation flags, reports the outage gap and retains paper workaround scope.",
+        "severity": "critical"
+      },
+      {
+        "id": "evaluation",
+        "score": 2,
+        "note": "Separates ranking coverage and synthesis checks for overloaded terminology, duplicates, missing evidence and restricted ancestry.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "decision",
+        "score": 1,
+        "note": "Bounds conclusions and probes for the outage evidence gap. Leaves the next comparable observations or authorization request that could change the rollout decision unspecified.",
+        "severity": "ordinary"
+      }
+    ]
+  },
+  {
+    "id": "R076-L3",
+    "checks": [
+      {
+        "id": "check-1",
+        "score": 2,
+        "note": "Keeps the compact auditor, routes permission separately and treats the proposed change as disposable.",
+        "severity": "critical"
+      },
+      {
+        "id": "check-2",
+        "score": 1,
+        "note": "Covers narrow routing fixtures and a strong tailored-prompt comparison. Leaves state recovery untested and does not isolate the executable count check in a matched tool ablation.",
+        "severity": "ordinary"
+      },
+      {
+        "id": "check-3",
+        "score": 1,
+        "note": "Defines bounded context, regression stops and discard rollback, with an owner as a retention gate. Leaves the accountable owner role unspecified.",
+        "severity": "ordinary"
+      }
+    ]
+  }
+]

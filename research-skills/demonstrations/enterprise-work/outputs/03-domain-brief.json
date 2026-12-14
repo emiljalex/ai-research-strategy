@@ -1,0 +1,49 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "question": "Where does actual exception routing diverge from the documented routine?",
+    "scope": null,
+    "basis": "includes_observations",
+    "glossary": {
+      "queue close": [
+        {
+          "source_id": "N22-log",
+          "source_version": "1",
+          "term": "queue close",
+          "locator": "case-log.md Queue event 00:50",
+          "definition": "Entry marked complete by the queue; warehouse receipt remains unresolved.",
+          "source_date": null
+        }
+      ]
+    },
+    "ambiguous_terms": [],
+    "claim_origins": [],
+    "practices": [
+      {
+        "source_id": "N22-log",
+        "source_version": "1",
+        "step": "Routine route",
+        "locator": "case-log.md SOP §4",
+        "basis": "documented",
+        "content": "An analyst routes routine returns straight to the warehouse.",
+        "source_date": null
+      },
+      {
+        "source_id": "N22-log",
+        "source_version": "1",
+        "step": "Exception handoff",
+        "locator": "case-log.md Observation 00:16",
+        "basis": "observed",
+        "content": "The analyst pauses route selection and calls the supervisor.",
+        "source_date": null
+      }
+    ],
+    "expert_questions": [
+      {
+        "step": "Routine route",
+        "question": "Walk through the last exception at Routine route. What signaled the exception, who decided, and what record shows the workaround?",
+        "source_id": "N22-log"
+      }
+    ]
+  }
+}

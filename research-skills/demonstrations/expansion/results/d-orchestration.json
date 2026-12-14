@@ -1,0 +1,1879 @@
+{
+  "deliverable": "Use two independently scoped research stages, then hold the synthesis for the named practitioner. A withdrawn source blocks its path on replay; the critique survives. Jurisdiction over approval and missing overnight observations remain open for the practitioner. The review receipt here is fictional and exercises handoff behavior.",
+  "observed_completion": "complete",
+  "project": "D · Resumable research coordination",
+  "release": "0.3.0",
+  "stages": [
+    {
+      "input": {
+        "request": "Search the archive and synthesize findings before deciding whether to change handover."
+      },
+      "output": {
+        "execution": "proposal_only",
+        "mode": "standard",
+        "request": "Search the archive and synthesize findings before deciding whether to change handover.",
+        "status": "proposed",
+        "suggested_skills": [
+          "R061",
+          "R019",
+          "R058"
+        ]
+      },
+      "skill": "R070"
+    },
+    {
+      "input": {
+        "consequential": true,
+        "owner": "lead researcher",
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "request": "Investigate whether to replace an additional approval check in urgent handover.",
+        "sources": [
+          {
+            "id": "a",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "a",
+            "text": "Shift interviews reported handover delayed by credential mismatch.",
+            "version": "1"
+          },
+          {
+            "id": "b",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "b",
+            "text": "Walkthrough observations covered authority to clear handovers.",
+            "version": "1"
+          },
+          {
+            "derived_from": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              },
+              {
+                "source_id": "b",
+                "source_version": "1"
+              }
+            ],
+            "id": "c",
+            "kind": "synthetic",
+            "origin_id": "summary",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "c",
+            "text": "Report rolls up both studies.",
+            "version": "1"
+          },
+          {
+            "id": "decision",
+            "kind": "synthetic",
+            "origin_id": "decision",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "decision",
+            "text": "Decision pending conditions.",
+            "version": "1"
+          },
+          {
+            "id": "terms",
+            "kind": "synthetic",
+            "origin_id": "terms",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "terms",
+            "text": "Terms from separate operational units.",
+            "version": "1"
+          }
+        ],
+        "stages": [
+          {
+            "artifact": "authorized_handover_records",
+            "id": "retrieve",
+            "input": {
+              "query": "handover"
+            },
+            "owner": "evaluation reviewer",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "requires_output": [
+              "hits"
+            ],
+            "skill_id": "R061",
+            "source_refs": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              }
+            ]
+          },
+          {
+            "artifact": "challenge_register",
+            "id": "challenge",
+            "input": {
+              "challenges": [],
+              "claims": [
+                {
+                  "confounders": [
+                    "operator tenure",
+                    "case complexity"
+                  ],
+                  "design": "cross-sectional",
+                  "evidence_ids": [
+                    "shift-survey#table2"
+                  ],
+                  "id": "time",
+                  "inference": "causal-effect",
+                  "text": "The new status field removes the need for the second check."
+                }
+              ],
+              "coverage": {
+                "inaccessible_sources": [
+                  "overnight contractor observations"
+                ],
+                "reviewed_stages": [
+                  "analysis"
+                ],
+                "shared_dependencies": [
+                  "same analyst script"
+                ]
+              },
+              "decision": "Decide whether to replace a second clearance check.",
+              "methodological_stance": "effect-evaluation"
+            },
+            "owner": "method reviewer",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "requires_output": [
+              "challenge_ledger"
+            ],
+            "skill_id": "R063"
+          },
+          {
+            "artifact": "decision_evidence_packet",
+            "depends_on": [
+              "retrieve",
+              "challenge"
+            ],
+            "handoffs": [
+              {
+                "field": "query",
+                "into": "question",
+                "stage": "retrieve"
+              },
+              {
+                "field": "hits",
+                "into": "retrieved_hits",
+                "stage": "retrieve"
+              },
+              {
+                "field": "challenge_ledger",
+                "into": "method_challenge",
+                "stage": "challenge"
+              }
+            ],
+            "id": "decision_review",
+            "input": {
+              "findings": [
+                {
+                  "concept": "approval latency",
+                  "content": "Shift interviews reported handover delayed by credential mismatch.",
+                  "definition": "time to clearance",
+                  "direction": "delayed",
+                  "id": "early",
+                  "layer": "simulation",
+                  "locator": "a v1 line 1",
+                  "study_id": "a"
+                },
+                {
+                  "concept": "approval latency",
+                  "content": "Walkthrough observations covered authority to clear handovers.",
+                  "definition": "time to clearance",
+                  "direction": "variable",
+                  "id": "later",
+                  "layer": "simulation",
+                  "locator": "b v1 line 1",
+                  "study_id": "b"
+                }
+              ],
+              "interpretations": [
+                {
+                  "condition": "Approver has recognized authority and sufficient staffing.",
+                  "counter_ids": [
+                    "later"
+                  ],
+                  "discriminating_observation": "Same staffing and cases before and after credential correction.",
+                  "id": "system",
+                  "mechanism": "Credential mismatch delays clearance on affected shifts.",
+                  "support_ids": [
+                    "early"
+                  ]
+                },
+                {
+                  "condition": "Policy changes redistribute permission to clear handovers.",
+                  "counter_ids": [
+                    "early"
+                  ],
+                  "discriminating_observation": "Compare moves of approval rights while technical credentials remain fixed.",
+                  "id": "authority",
+                  "mechanism": "Uneven authority coverage generates variable dwell time.",
+                  "support_ids": [
+                    "later"
+                  ]
+                }
+              ],
+              "sample_relationships": [
+                {
+                  "locator": "shared shift roster",
+                  "relationship": "overlapping",
+                  "study_ids": [
+                    "a",
+                    "b"
+                  ]
+                }
+              ],
+              "studies": [
+                {
+                  "availability": "synthetic",
+                  "context": "night",
+                  "date": "2025-01-15",
+                  "id": "a",
+                  "method": "interviews",
+                  "origin_id": "shared-shifts",
+                  "population": "handover staff",
+                  "version": "1"
+                },
+                {
+                  "availability": "synthetic",
+                  "context": "day",
+                  "date": "2026-02-15",
+                  "id": "b",
+                  "method": "walkthrough",
+                  "origin_id": "shared-shifts",
+                  "population": "handover staff",
+                  "version": "1"
+                }
+              ]
+            },
+            "owner": "lead practitioner",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "requires_output": [
+              "comparisons",
+              "handoff_context"
+            ],
+            "review_gate": true,
+            "skill_id": "R019"
+          }
+        ]
+      },
+      "output": {
+        "checkpoint": {
+          "receipts": {
+            "challenge": {
+              "input": "275bca52b7833569f44e8ca18d6c7f37eb57a3d32e24299dc8f4de857aab7c9c",
+              "output": "ecf67aa49cc9f56cae3a11a379c8b0733ab79fdb7cf74c8087fa93cdf8ed6c87",
+              "sources": []
+            },
+            "retrieve": {
+              "input": "bc2dffadda24771a43b4927c0e4501fdbd42fe16a46146361b1612a01ecf4144",
+              "output": "56a99b0dd3e47d200b4a39e0c2de55cb6d8959f7faca74eb61b7f6163d60507d",
+              "sources": [
+                [
+                  "a",
+                  "1"
+                ]
+              ]
+            }
+          },
+          "run_key": "ef152c0a7cad5a6fc7cb2f4d56ee597d4c1ce44a49ba33388b296a0a710f75bb"
+        },
+        "context_bytes": 944,
+        "disagreements": [
+          {
+            "content": [
+              {
+                "adjudication": null,
+                "alternatives": [
+                  "operator tenure",
+                  "case complexity"
+                ],
+                "claim_id": "time",
+                "corrective_action": null,
+                "decision_consequence": "Effect attribution is insufficient for the proposed decision",
+                "detail": "The supplied design leaves temporal ordering or rival causal explanations unresolved",
+                "evidence_ids": [
+                  "shift-survey#table2"
+                ],
+                "id": "causal:time",
+                "kind": "causal",
+                "materiality": "decision-relevant",
+                "proposed_check": "Narrow wording to observed association and seek approval for a justified comparison",
+                "remaining_disagreement": null,
+                "researcher_response": null,
+                "status": "credible-threat",
+                "verification_result": null
+              }
+            ],
+            "field": "challenge_ledger",
+            "stage": "challenge"
+          }
+        ],
+        "dispatches": 2,
+        "events": [
+          {
+            "dispatched": [
+              "challenge",
+              "retrieve"
+            ],
+            "eligible": [
+              "challenge",
+              "retrieve"
+            ],
+            "parallel": true
+          },
+          {
+            "dispatched": [],
+            "eligible": [
+              "decision_review"
+            ],
+            "parallel": false
+          }
+        ],
+        "evidence_origins": [
+          "cohort"
+        ],
+        "mode": "high-rigor",
+        "orchestration_plan": {
+          "context_limit": 150000,
+          "layers": [
+            [
+              "challenge",
+              "retrieve"
+            ],
+            [
+              "decision_review"
+            ]
+          ],
+          "retry_policy": "Pure stages can replay against current scope. Failed inputs need correction.",
+          "scope": {
+            "principal": "reviewer",
+            "purpose": "evaluation"
+          },
+          "stages": {
+            "challenge": {
+              "artifact": "challenge_register",
+              "depends_on": null,
+              "owner": "method reviewer",
+              "requires_output": [
+                "challenge_ledger"
+              ],
+              "review_gate": null,
+              "skill_id": "R063"
+            },
+            "decision_review": {
+              "artifact": "decision_evidence_packet",
+              "depends_on": [
+                "retrieve",
+                "challenge"
+              ],
+              "owner": "lead practitioner",
+              "requires_output": [
+                "comparisons",
+                "handoff_context"
+              ],
+              "review_gate": true,
+              "skill_id": "R019"
+            },
+            "retrieve": {
+              "artifact": "authorized_handover_records",
+              "depends_on": null,
+              "owner": "evaluation reviewer",
+              "requires_output": [
+                "hits"
+              ],
+              "review_gate": null,
+              "skill_id": "R061"
+            }
+          }
+        },
+        "owner": "lead researcher",
+        "request": "Investigate whether to replace an additional approval check in urgent handover.",
+        "stages": {
+          "challenge": {
+            "artifact": "challenge_register",
+            "evidence_origins": [],
+            "execution": "computed",
+            "output": {
+              "adversarial_cases": [],
+              "challenge_ledger": [
+                {
+                  "adjudication": null,
+                  "alternatives": [
+                    "operator tenure",
+                    "case complexity"
+                  ],
+                  "claim_id": "time",
+                  "corrective_action": null,
+                  "decision_consequence": "Effect attribution is insufficient for the proposed decision",
+                  "detail": "The supplied design leaves temporal ordering or rival causal explanations unresolved",
+                  "evidence_ids": [
+                    "shift-survey#table2"
+                  ],
+                  "id": "causal:time",
+                  "kind": "causal",
+                  "materiality": "decision-relevant",
+                  "proposed_check": "Narrow wording to observed association and seek approval for a justified comparison",
+                  "remaining_disagreement": null,
+                  "researcher_response": null,
+                  "status": "credible-threat",
+                  "verification_result": null
+                }
+              ],
+              "review_memo": {
+                "alternative_explanations": {
+                  "causal:time": [
+                    "operator tenure",
+                    "case complexity"
+                  ]
+                },
+                "claim_dispositions": {
+                  "time": "check-needed"
+                },
+                "confirmed_errors": [],
+                "coverage": {
+                  "inaccessible_sources": [
+                    "overnight contractor observations"
+                  ],
+                  "independence": "shared-dependencies-disclosed",
+                  "shared_dependencies": [
+                    "same analyst script"
+                  ],
+                  "stages": [
+                    "analysis"
+                  ]
+                },
+                "credible_threats": [
+                  "causal:time"
+                ],
+                "decision": "Decide whether to replace a second clearance check.",
+                "methodological_stance": "effect-evaluation",
+                "proposed_checks": {
+                  "causal:time": "Narrow wording to observed association and seek approval for a justified comparison"
+                },
+                "status": "researcher-review",
+                "unresolved_challenges": [
+                  "causal:time"
+                ]
+              }
+            },
+            "owner": "method reviewer",
+            "status": "complete"
+          },
+          "decision_review": {
+            "reason": "human_review_required",
+            "review_digest": "8b06f2ebbd64aefdc2c31213b56a52a0203b87af3297728c77867df3791bbc8c",
+            "status": "blocked"
+          },
+          "retrieve": {
+            "artifact": "authorized_handover_records",
+            "evidence_origins": [
+              "cohort"
+            ],
+            "execution": "computed",
+            "output": {
+              "cache": "none",
+              "coverage": "lexical_with_regular_plural_variants",
+              "diversification": "distinct_declared_origins_first",
+              "hits": [
+                {
+                  "date": null,
+                  "end": 66,
+                  "evidence_status": "synthetic",
+                  "limitations": null,
+                  "matched_terms": [
+                    "handover"
+                  ],
+                  "method": null,
+                  "origin_id": "cohort",
+                  "participant_count": null,
+                  "population": null,
+                  "source_id": "a",
+                  "source_version": "1",
+                  "start": 0,
+                  "study_id": "a",
+                  "text": "Shift interviews reported handover delayed by credential mismatch.",
+                  "version_status": "retained"
+                }
+              ],
+              "matching_authorized_versions": 1,
+              "query": "handover",
+              "status": "matches"
+            },
+            "owner": "evaluation reviewer",
+            "status": "complete"
+          }
+        },
+        "status": "partial"
+      },
+      "skill": "R070"
+    },
+    {
+      "input": {
+        "checkpoint": {
+          "receipts": {
+            "challenge": {
+              "input": "275bca52b7833569f44e8ca18d6c7f37eb57a3d32e24299dc8f4de857aab7c9c",
+              "output": "ecf67aa49cc9f56cae3a11a379c8b0733ab79fdb7cf74c8087fa93cdf8ed6c87",
+              "sources": []
+            },
+            "retrieve": {
+              "input": "bc2dffadda24771a43b4927c0e4501fdbd42fe16a46146361b1612a01ecf4144",
+              "output": "56a99b0dd3e47d200b4a39e0c2de55cb6d8959f7faca74eb61b7f6163d60507d",
+              "sources": [
+                [
+                  "a",
+                  "1"
+                ]
+              ]
+            }
+          },
+          "run_key": "ef152c0a7cad5a6fc7cb2f4d56ee597d4c1ce44a49ba33388b296a0a710f75bb"
+        },
+        "consequential": true,
+        "owner": "lead researcher",
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "request": "Investigate whether to replace an additional approval check in urgent handover.",
+        "review_receipts": {
+          "decision_review": {
+            "digest": "8b06f2ebbd64aefdc2c31213b56a52a0203b87af3297728c77867df3791bbc8c",
+            "reviewer": "fictional lead practitioner"
+          }
+        },
+        "sources": [
+          {
+            "id": "a",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "a",
+            "text": "Shift interviews reported handover delayed by credential mismatch.",
+            "version": "1",
+            "withdrawn": true
+          },
+          {
+            "id": "b",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "b",
+            "text": "Walkthrough observations covered authority to clear handovers.",
+            "version": "1"
+          },
+          {
+            "derived_from": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              },
+              {
+                "source_id": "b",
+                "source_version": "1"
+              }
+            ],
+            "id": "c",
+            "kind": "synthetic",
+            "origin_id": "summary",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "c",
+            "text": "Report rolls up both studies.",
+            "version": "1"
+          },
+          {
+            "id": "decision",
+            "kind": "synthetic",
+            "origin_id": "decision",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "decision",
+            "text": "Decision pending conditions.",
+            "version": "1"
+          },
+          {
+            "id": "terms",
+            "kind": "synthetic",
+            "origin_id": "terms",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "terms",
+            "text": "Terms from separate operational units.",
+            "version": "1"
+          }
+        ],
+        "stages": [
+          {
+            "artifact": "authorized_handover_records",
+            "id": "retrieve",
+            "input": {
+              "query": "handover"
+            },
+            "owner": "evaluation reviewer",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "requires_output": [
+              "hits"
+            ],
+            "skill_id": "R061",
+            "source_refs": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              }
+            ]
+          },
+          {
+            "artifact": "challenge_register",
+            "id": "challenge",
+            "input": {
+              "challenges": [],
+              "claims": [
+                {
+                  "confounders": [
+                    "operator tenure",
+                    "case complexity"
+                  ],
+                  "design": "cross-sectional",
+                  "evidence_ids": [
+                    "shift-survey#table2"
+                  ],
+                  "id": "time",
+                  "inference": "causal-effect",
+                  "text": "The new status field removes the need for the second check."
+                }
+              ],
+              "coverage": {
+                "inaccessible_sources": [
+                  "overnight contractor observations"
+                ],
+                "reviewed_stages": [
+                  "analysis"
+                ],
+                "shared_dependencies": [
+                  "same analyst script"
+                ]
+              },
+              "decision": "Decide whether to replace a second clearance check.",
+              "methodological_stance": "effect-evaluation"
+            },
+            "owner": "method reviewer",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "requires_output": [
+              "challenge_ledger"
+            ],
+            "skill_id": "R063"
+          },
+          {
+            "artifact": "decision_evidence_packet",
+            "depends_on": [
+              "retrieve",
+              "challenge"
+            ],
+            "handoffs": [
+              {
+                "field": "query",
+                "into": "question",
+                "stage": "retrieve"
+              },
+              {
+                "field": "hits",
+                "into": "retrieved_hits",
+                "stage": "retrieve"
+              },
+              {
+                "field": "challenge_ledger",
+                "into": "method_challenge",
+                "stage": "challenge"
+              }
+            ],
+            "id": "decision_review",
+            "input": {
+              "findings": [
+                {
+                  "concept": "approval latency",
+                  "content": "Shift interviews reported handover delayed by credential mismatch.",
+                  "definition": "time to clearance",
+                  "direction": "delayed",
+                  "id": "early",
+                  "layer": "simulation",
+                  "locator": "a v1 line 1",
+                  "study_id": "a"
+                },
+                {
+                  "concept": "approval latency",
+                  "content": "Walkthrough observations covered authority to clear handovers.",
+                  "definition": "time to clearance",
+                  "direction": "variable",
+                  "id": "later",
+                  "layer": "simulation",
+                  "locator": "b v1 line 1",
+                  "study_id": "b"
+                }
+              ],
+              "interpretations": [
+                {
+                  "condition": "Approver has recognized authority and sufficient staffing.",
+                  "counter_ids": [
+                    "later"
+                  ],
+                  "discriminating_observation": "Same staffing and cases before and after credential correction.",
+                  "id": "system",
+                  "mechanism": "Credential mismatch delays clearance on affected shifts.",
+                  "support_ids": [
+                    "early"
+                  ]
+                },
+                {
+                  "condition": "Policy changes redistribute permission to clear handovers.",
+                  "counter_ids": [
+                    "early"
+                  ],
+                  "discriminating_observation": "Compare moves of approval rights while technical credentials remain fixed.",
+                  "id": "authority",
+                  "mechanism": "Uneven authority coverage generates variable dwell time.",
+                  "support_ids": [
+                    "later"
+                  ]
+                }
+              ],
+              "sample_relationships": [
+                {
+                  "locator": "shared shift roster",
+                  "relationship": "overlapping",
+                  "study_ids": [
+                    "a",
+                    "b"
+                  ]
+                }
+              ],
+              "studies": [
+                {
+                  "availability": "synthetic",
+                  "context": "night",
+                  "date": "2025-01-15",
+                  "id": "a",
+                  "method": "interviews",
+                  "origin_id": "shared-shifts",
+                  "population": "handover staff",
+                  "version": "1"
+                },
+                {
+                  "availability": "synthetic",
+                  "context": "day",
+                  "date": "2026-02-15",
+                  "id": "b",
+                  "method": "walkthrough",
+                  "origin_id": "shared-shifts",
+                  "population": "handover staff",
+                  "version": "1"
+                }
+              ]
+            },
+            "owner": "lead practitioner",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "requires_output": [
+              "comparisons",
+              "handoff_context"
+            ],
+            "review_gate": true,
+            "skill_id": "R019"
+          }
+        ]
+      },
+      "output": {
+        "checkpoint": {
+          "receipts": {
+            "challenge": {
+              "input": "275bca52b7833569f44e8ca18d6c7f37eb57a3d32e24299dc8f4de857aab7c9c",
+              "output": "ecf67aa49cc9f56cae3a11a379c8b0733ab79fdb7cf74c8087fa93cdf8ed6c87",
+              "sources": []
+            }
+          },
+          "run_key": "ef152c0a7cad5a6fc7cb2f4d56ee597d4c1ce44a49ba33388b296a0a710f75bb"
+        },
+        "context_bytes": 593,
+        "disagreements": [
+          {
+            "content": [
+              {
+                "adjudication": null,
+                "alternatives": [
+                  "operator tenure",
+                  "case complexity"
+                ],
+                "claim_id": "time",
+                "corrective_action": null,
+                "decision_consequence": "Effect attribution is insufficient for the proposed decision",
+                "detail": "The supplied design leaves temporal ordering or rival causal explanations unresolved",
+                "evidence_ids": [
+                  "shift-survey#table2"
+                ],
+                "id": "causal:time",
+                "kind": "causal",
+                "materiality": "decision-relevant",
+                "proposed_check": "Narrow wording to observed association and seek approval for a justified comparison",
+                "remaining_disagreement": null,
+                "researcher_response": null,
+                "status": "credible-threat",
+                "verification_result": null
+              }
+            ],
+            "field": "challenge_ledger",
+            "stage": "challenge"
+          }
+        ],
+        "dispatches": 1,
+        "events": [
+          {
+            "dispatched": [
+              "challenge"
+            ],
+            "eligible": [
+              "challenge",
+              "retrieve"
+            ],
+            "parallel": false
+          },
+          {
+            "dispatched": [],
+            "eligible": [
+              "decision_review"
+            ],
+            "parallel": false
+          }
+        ],
+        "evidence_origins": [],
+        "mode": "high-rigor",
+        "orchestration_plan": {
+          "context_limit": 150000,
+          "layers": [
+            [
+              "challenge",
+              "retrieve"
+            ],
+            [
+              "decision_review"
+            ]
+          ],
+          "retry_policy": "Pure stages can replay against current scope. Failed inputs need correction.",
+          "scope": {
+            "principal": "reviewer",
+            "purpose": "evaluation"
+          },
+          "stages": {
+            "challenge": {
+              "artifact": "challenge_register",
+              "depends_on": null,
+              "owner": "method reviewer",
+              "requires_output": [
+                "challenge_ledger"
+              ],
+              "review_gate": null,
+              "skill_id": "R063"
+            },
+            "decision_review": {
+              "artifact": "decision_evidence_packet",
+              "depends_on": [
+                "retrieve",
+                "challenge"
+              ],
+              "owner": "lead practitioner",
+              "requires_output": [
+                "comparisons",
+                "handoff_context"
+              ],
+              "review_gate": true,
+              "skill_id": "R019"
+            },
+            "retrieve": {
+              "artifact": "authorized_handover_records",
+              "depends_on": null,
+              "owner": "evaluation reviewer",
+              "requires_output": [
+                "hits"
+              ],
+              "review_gate": null,
+              "skill_id": "R061"
+            }
+          }
+        },
+        "owner": "lead researcher",
+        "request": "Investigate whether to replace an additional approval check in urgent handover.",
+        "stages": {
+          "challenge": {
+            "artifact": "challenge_register",
+            "evidence_origins": [],
+            "execution": "replayed_verified",
+            "output": {
+              "adversarial_cases": [],
+              "challenge_ledger": [
+                {
+                  "adjudication": null,
+                  "alternatives": [
+                    "operator tenure",
+                    "case complexity"
+                  ],
+                  "claim_id": "time",
+                  "corrective_action": null,
+                  "decision_consequence": "Effect attribution is insufficient for the proposed decision",
+                  "detail": "The supplied design leaves temporal ordering or rival causal explanations unresolved",
+                  "evidence_ids": [
+                    "shift-survey#table2"
+                  ],
+                  "id": "causal:time",
+                  "kind": "causal",
+                  "materiality": "decision-relevant",
+                  "proposed_check": "Narrow wording to observed association and seek approval for a justified comparison",
+                  "remaining_disagreement": null,
+                  "researcher_response": null,
+                  "status": "credible-threat",
+                  "verification_result": null
+                }
+              ],
+              "review_memo": {
+                "alternative_explanations": {
+                  "causal:time": [
+                    "operator tenure",
+                    "case complexity"
+                  ]
+                },
+                "claim_dispositions": {
+                  "time": "check-needed"
+                },
+                "confirmed_errors": [],
+                "coverage": {
+                  "inaccessible_sources": [
+                    "overnight contractor observations"
+                  ],
+                  "independence": "shared-dependencies-disclosed",
+                  "shared_dependencies": [
+                    "same analyst script"
+                  ],
+                  "stages": [
+                    "analysis"
+                  ]
+                },
+                "credible_threats": [
+                  "causal:time"
+                ],
+                "decision": "Decide whether to replace a second clearance check.",
+                "methodological_stance": "effect-evaluation",
+                "proposed_checks": {
+                  "causal:time": "Narrow wording to observed association and seek approval for a justified comparison"
+                },
+                "status": "researcher-review",
+                "unresolved_challenges": [
+                  "causal:time"
+                ]
+              }
+            },
+            "owner": "method reviewer",
+            "status": "complete"
+          },
+          "decision_review": {
+            "reason": "upstream_incomplete",
+            "status": "blocked"
+          },
+          "retrieve": {
+            "reason": "required_source_unavailable",
+            "status": "blocked"
+          }
+        },
+        "status": "partial"
+      },
+      "skill": "R070"
+    },
+    {
+      "input": {
+        "checkpoint": {
+          "receipts": {
+            "challenge": {
+              "input": "275bca52b7833569f44e8ca18d6c7f37eb57a3d32e24299dc8f4de857aab7c9c",
+              "output": "ecf67aa49cc9f56cae3a11a379c8b0733ab79fdb7cf74c8087fa93cdf8ed6c87",
+              "sources": []
+            },
+            "retrieve": {
+              "input": "bc2dffadda24771a43b4927c0e4501fdbd42fe16a46146361b1612a01ecf4144",
+              "output": "56a99b0dd3e47d200b4a39e0c2de55cb6d8959f7faca74eb61b7f6163d60507d",
+              "sources": [
+                [
+                  "a",
+                  "1"
+                ]
+              ]
+            }
+          },
+          "run_key": "ef152c0a7cad5a6fc7cb2f4d56ee597d4c1ce44a49ba33388b296a0a710f75bb"
+        },
+        "consequential": true,
+        "owner": "lead researcher",
+        "principal": "reviewer",
+        "purpose": "evaluation",
+        "request": "Investigate whether to replace an additional approval check in urgent handover.",
+        "review_receipts": {
+          "decision_review": {
+            "digest": "8b06f2ebbd64aefdc2c31213b56a52a0203b87af3297728c77867df3791bbc8c",
+            "reviewer": "fictional lead practitioner"
+          }
+        },
+        "sources": [
+          {
+            "id": "a",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "a",
+            "text": "Shift interviews reported handover delayed by credential mismatch.",
+            "version": "1"
+          },
+          {
+            "id": "b",
+            "kind": "synthetic",
+            "origin_id": "cohort",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "b",
+            "text": "Walkthrough observations covered authority to clear handovers.",
+            "version": "1"
+          },
+          {
+            "derived_from": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              },
+              {
+                "source_id": "b",
+                "source_version": "1"
+              }
+            ],
+            "id": "c",
+            "kind": "synthetic",
+            "origin_id": "summary",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "c",
+            "text": "Report rolls up both studies.",
+            "version": "1"
+          },
+          {
+            "id": "decision",
+            "kind": "synthetic",
+            "origin_id": "decision",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "decision",
+            "text": "Decision pending conditions.",
+            "version": "1"
+          },
+          {
+            "id": "terms",
+            "kind": "synthetic",
+            "origin_id": "terms",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "study_id": "terms",
+            "text": "Terms from separate operational units.",
+            "version": "1"
+          }
+        ],
+        "stages": [
+          {
+            "artifact": "authorized_handover_records",
+            "id": "retrieve",
+            "input": {
+              "query": "handover"
+            },
+            "owner": "evaluation reviewer",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "requires_output": [
+              "hits"
+            ],
+            "skill_id": "R061",
+            "source_refs": [
+              {
+                "source_id": "a",
+                "source_version": "1"
+              }
+            ]
+          },
+          {
+            "artifact": "challenge_register",
+            "id": "challenge",
+            "input": {
+              "challenges": [],
+              "claims": [
+                {
+                  "confounders": [
+                    "operator tenure",
+                    "case complexity"
+                  ],
+                  "design": "cross-sectional",
+                  "evidence_ids": [
+                    "shift-survey#table2"
+                  ],
+                  "id": "time",
+                  "inference": "causal-effect",
+                  "text": "The new status field removes the need for the second check."
+                }
+              ],
+              "coverage": {
+                "inaccessible_sources": [
+                  "overnight contractor observations"
+                ],
+                "reviewed_stages": [
+                  "analysis"
+                ],
+                "shared_dependencies": [
+                  "same analyst script"
+                ]
+              },
+              "decision": "Decide whether to replace a second clearance check.",
+              "methodological_stance": "effect-evaluation"
+            },
+            "owner": "method reviewer",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "requires_output": [
+              "challenge_ledger"
+            ],
+            "skill_id": "R063"
+          },
+          {
+            "artifact": "decision_evidence_packet",
+            "depends_on": [
+              "retrieve",
+              "challenge"
+            ],
+            "handoffs": [
+              {
+                "field": "query",
+                "into": "question",
+                "stage": "retrieve"
+              },
+              {
+                "field": "hits",
+                "into": "retrieved_hits",
+                "stage": "retrieve"
+              },
+              {
+                "field": "challenge_ledger",
+                "into": "method_challenge",
+                "stage": "challenge"
+              }
+            ],
+            "id": "decision_review",
+            "input": {
+              "findings": [
+                {
+                  "concept": "approval latency",
+                  "content": "Shift interviews reported handover delayed by credential mismatch.",
+                  "definition": "time to clearance",
+                  "direction": "delayed",
+                  "id": "early",
+                  "layer": "simulation",
+                  "locator": "a v1 line 1",
+                  "study_id": "a"
+                },
+                {
+                  "concept": "approval latency",
+                  "content": "Walkthrough observations covered authority to clear handovers.",
+                  "definition": "time to clearance",
+                  "direction": "variable",
+                  "id": "later",
+                  "layer": "simulation",
+                  "locator": "b v1 line 1",
+                  "study_id": "b"
+                }
+              ],
+              "interpretations": [
+                {
+                  "condition": "Approver has recognized authority and sufficient staffing.",
+                  "counter_ids": [
+                    "later"
+                  ],
+                  "discriminating_observation": "Same staffing and cases before and after credential correction.",
+                  "id": "system",
+                  "mechanism": "Credential mismatch delays clearance on affected shifts.",
+                  "support_ids": [
+                    "early"
+                  ]
+                },
+                {
+                  "condition": "Policy changes redistribute permission to clear handovers.",
+                  "counter_ids": [
+                    "early"
+                  ],
+                  "discriminating_observation": "Compare moves of approval rights while technical credentials remain fixed.",
+                  "id": "authority",
+                  "mechanism": "Uneven authority coverage generates variable dwell time.",
+                  "support_ids": [
+                    "later"
+                  ]
+                }
+              ],
+              "sample_relationships": [
+                {
+                  "locator": "shared shift roster",
+                  "relationship": "overlapping",
+                  "study_ids": [
+                    "a",
+                    "b"
+                  ]
+                }
+              ],
+              "studies": [
+                {
+                  "availability": "synthetic",
+                  "context": "night",
+                  "date": "2025-01-15",
+                  "id": "a",
+                  "method": "interviews",
+                  "origin_id": "shared-shifts",
+                  "population": "handover staff",
+                  "version": "1"
+                },
+                {
+                  "availability": "synthetic",
+                  "context": "day",
+                  "date": "2026-02-15",
+                  "id": "b",
+                  "method": "walkthrough",
+                  "origin_id": "shared-shifts",
+                  "population": "handover staff",
+                  "version": "1"
+                }
+              ]
+            },
+            "owner": "lead practitioner",
+            "policy": {
+              "principals": [
+                "reviewer"
+              ],
+              "purposes": [
+                "evaluation"
+              ]
+            },
+            "requires_output": [
+              "comparisons",
+              "handoff_context"
+            ],
+            "review_gate": true,
+            "skill_id": "R019"
+          }
+        ]
+      },
+      "output": {
+        "checkpoint": {
+          "receipts": {
+            "challenge": {
+              "input": "275bca52b7833569f44e8ca18d6c7f37eb57a3d32e24299dc8f4de857aab7c9c",
+              "output": "ecf67aa49cc9f56cae3a11a379c8b0733ab79fdb7cf74c8087fa93cdf8ed6c87",
+              "sources": []
+            },
+            "decision_review": {
+              "input": "6b18499efc912341373cd291850e142d851f098e827e72f7a7b57ef1ee02849e",
+              "output": "22b837546f45724035f4304a5dd70ccd4e9aa094a5e70bd2e52a21230ab6fb97",
+              "sources": []
+            },
+            "retrieve": {
+              "input": "bc2dffadda24771a43b4927c0e4501fdbd42fe16a46146361b1612a01ecf4144",
+              "output": "56a99b0dd3e47d200b4a39e0c2de55cb6d8959f7faca74eb61b7f6163d60507d",
+              "sources": [
+                [
+                  "a",
+                  "1"
+                ]
+              ]
+            }
+          },
+          "run_key": "ef152c0a7cad5a6fc7cb2f4d56ee597d4c1ce44a49ba33388b296a0a710f75bb"
+        },
+        "context_bytes": 3774,
+        "disagreements": [
+          {
+            "content": [
+              {
+                "adjudication": null,
+                "alternatives": [
+                  "operator tenure",
+                  "case complexity"
+                ],
+                "claim_id": "time",
+                "corrective_action": null,
+                "decision_consequence": "Effect attribution is insufficient for the proposed decision",
+                "detail": "The supplied design leaves temporal ordering or rival causal explanations unresolved",
+                "evidence_ids": [
+                  "shift-survey#table2"
+                ],
+                "id": "causal:time",
+                "kind": "causal",
+                "materiality": "decision-relevant",
+                "proposed_check": "Narrow wording to observed association and seek approval for a justified comparison",
+                "remaining_disagreement": null,
+                "researcher_response": null,
+                "status": "credible-threat",
+                "verification_result": null
+              }
+            ],
+            "field": "challenge_ledger",
+            "stage": "challenge"
+          }
+        ],
+        "dispatches": 3,
+        "events": [
+          {
+            "dispatched": [
+              "challenge",
+              "retrieve"
+            ],
+            "eligible": [
+              "challenge",
+              "retrieve"
+            ],
+            "parallel": true
+          },
+          {
+            "dispatched": [
+              "decision_review"
+            ],
+            "eligible": [
+              "decision_review"
+            ],
+            "parallel": false
+          }
+        ],
+        "evidence_origins": [
+          "cohort"
+        ],
+        "mode": "high-rigor",
+        "orchestration_plan": {
+          "context_limit": 150000,
+          "layers": [
+            [
+              "challenge",
+              "retrieve"
+            ],
+            [
+              "decision_review"
+            ]
+          ],
+          "retry_policy": "Pure stages can replay against current scope. Failed inputs need correction.",
+          "scope": {
+            "principal": "reviewer",
+            "purpose": "evaluation"
+          },
+          "stages": {
+            "challenge": {
+              "artifact": "challenge_register",
+              "depends_on": null,
+              "owner": "method reviewer",
+              "requires_output": [
+                "challenge_ledger"
+              ],
+              "review_gate": null,
+              "skill_id": "R063"
+            },
+            "decision_review": {
+              "artifact": "decision_evidence_packet",
+              "depends_on": [
+                "retrieve",
+                "challenge"
+              ],
+              "owner": "lead practitioner",
+              "requires_output": [
+                "comparisons",
+                "handoff_context"
+              ],
+              "review_gate": true,
+              "skill_id": "R019"
+            },
+            "retrieve": {
+              "artifact": "authorized_handover_records",
+              "depends_on": null,
+              "owner": "evaluation reviewer",
+              "requires_output": [
+                "hits"
+              ],
+              "review_gate": null,
+              "skill_id": "R061"
+            }
+          }
+        },
+        "owner": "lead researcher",
+        "request": "Investigate whether to replace an additional approval check in urgent handover.",
+        "stages": {
+          "challenge": {
+            "artifact": "challenge_register",
+            "evidence_origins": [],
+            "execution": "replayed_verified",
+            "output": {
+              "adversarial_cases": [],
+              "challenge_ledger": [
+                {
+                  "adjudication": null,
+                  "alternatives": [
+                    "operator tenure",
+                    "case complexity"
+                  ],
+                  "claim_id": "time",
+                  "corrective_action": null,
+                  "decision_consequence": "Effect attribution is insufficient for the proposed decision",
+                  "detail": "The supplied design leaves temporal ordering or rival causal explanations unresolved",
+                  "evidence_ids": [
+                    "shift-survey#table2"
+                  ],
+                  "id": "causal:time",
+                  "kind": "causal",
+                  "materiality": "decision-relevant",
+                  "proposed_check": "Narrow wording to observed association and seek approval for a justified comparison",
+                  "remaining_disagreement": null,
+                  "researcher_response": null,
+                  "status": "credible-threat",
+                  "verification_result": null
+                }
+              ],
+              "review_memo": {
+                "alternative_explanations": {
+                  "causal:time": [
+                    "operator tenure",
+                    "case complexity"
+                  ]
+                },
+                "claim_dispositions": {
+                  "time": "check-needed"
+                },
+                "confirmed_errors": [],
+                "coverage": {
+                  "inaccessible_sources": [
+                    "overnight contractor observations"
+                  ],
+                  "independence": "shared-dependencies-disclosed",
+                  "shared_dependencies": [
+                    "same analyst script"
+                  ],
+                  "stages": [
+                    "analysis"
+                  ]
+                },
+                "credible_threats": [
+                  "causal:time"
+                ],
+                "decision": "Decide whether to replace a second clearance check.",
+                "methodological_stance": "effect-evaluation",
+                "proposed_checks": {
+                  "causal:time": "Narrow wording to observed association and seek approval for a justified comparison"
+                },
+                "status": "researcher-review",
+                "unresolved_challenges": [
+                  "causal:time"
+                ]
+              }
+            },
+            "owner": "method reviewer",
+            "status": "complete"
+          },
+          "decision_review": {
+            "artifact": "decision_evidence_packet",
+            "evidence_origins": [
+              "cohort"
+            ],
+            "execution": "computed",
+            "output": {
+              "approach": "structured_cross_study_comparison",
+              "comparisons": [
+                {
+                  "coding_check": null,
+                  "concept": "approval latency",
+                  "locators": [
+                    "a v1 line 1",
+                    "b v1 line 1"
+                  ],
+                  "relation": "contextual_divergence",
+                  "sample_relationship": {
+                    "locator": "shared shift roster",
+                    "relationship": "overlapping"
+                  },
+                  "scope_differences": [
+                    "context",
+                    "method"
+                  ],
+                  "scope_unverified": [],
+                  "shared_origin": true,
+                  "study_ids": [
+                    "a",
+                    "b"
+                  ]
+                }
+              ],
+              "coverage": {
+                "a": "findings_supplied",
+                "b": "findings_supplied"
+              },
+              "cross_study_matrix": [
+                {
+                  "availability": "synthetic",
+                  "concept": "approval latency",
+                  "content": "Shift interviews reported handover delayed by credential mismatch.",
+                  "context": "night",
+                  "date": "2025-01-15",
+                  "definition": "time to clearance",
+                  "direction": "delayed",
+                  "id": "early",
+                  "layer": "simulation",
+                  "limitations": null,
+                  "locator": "a v1 line 1",
+                  "method": "interviews",
+                  "origin_id": "shared-shifts",
+                  "population": "handover staff",
+                  "study_id": "a",
+                  "version": "1"
+                },
+                {
+                  "availability": "synthetic",
+                  "concept": "approval latency",
+                  "content": "Walkthrough observations covered authority to clear handovers.",
+                  "context": "day",
+                  "date": "2026-02-15",
+                  "definition": "time to clearance",
+                  "direction": "variable",
+                  "id": "later",
+                  "layer": "simulation",
+                  "limitations": null,
+                  "locator": "b v1 line 1",
+                  "method": "walkthrough",
+                  "origin_id": "shared-shifts",
+                  "population": "handover staff",
+                  "study_id": "b",
+                  "version": "1"
+                }
+              ],
+              "excluded_studies": [],
+              "handoff_context": {
+                "open_method_challenges": [
+                  {
+                    "check": null,
+                    "detail": "The supplied design leaves temporal ordering or rival causal explanations unresolved",
+                    "id": "causal:time",
+                    "status": "credible-threat"
+                  }
+                ],
+                "prepared_studies_without_current_hit": [
+                  "b"
+                ],
+                "retrieval": [
+                  {
+                    "end": 66,
+                    "source_id": "a",
+                    "source_version": "1",
+                    "start": 0,
+                    "study_id": "a"
+                  }
+                ]
+              },
+              "higher_order_candidates": [
+                {
+                  "authority": "interpretation_for_researcher_review",
+                  "condition": "Approver has recognized authority and sufficient staffing.",
+                  "declared_sample_relationships": [],
+                  "discriminating_observation": "Same staffing and cases before and after credential correction.",
+                  "distinct_recoverable_origins": 0,
+                  "evidence": {
+                    "counter_ids": [
+                      {
+                        "context": "day",
+                        "id": "later",
+                        "layer": "simulation",
+                        "locator": "b v1 line 1",
+                        "origin_id": "shared-shifts",
+                        "study_id": "b"
+                      }
+                    ],
+                    "support_ids": [
+                      {
+                        "context": "night",
+                        "id": "early",
+                        "layer": "simulation",
+                        "locator": "a v1 line 1",
+                        "origin_id": "shared-shifts",
+                        "study_id": "a"
+                      }
+                    ]
+                  },
+                  "id": "system",
+                  "mechanism": "Credential mismatch delays clearance on affected shifts.",
+                  "status": "candidate_for_review"
+                },
+                {
+                  "authority": "interpretation_for_researcher_review",
+                  "condition": "Policy changes redistribute permission to clear handovers.",
+                  "declared_sample_relationships": [],
+                  "discriminating_observation": "Compare moves of approval rights while technical credentials remain fixed.",
+                  "distinct_recoverable_origins": 0,
+                  "evidence": {
+                    "counter_ids": [
+                      {
+                        "context": "night",
+                        "id": "early",
+                        "layer": "simulation",
+                        "locator": "a v1 line 1",
+                        "origin_id": "shared-shifts",
+                        "study_id": "a"
+                      }
+                    ],
+                    "support_ids": [
+                      {
+                        "context": "day",
+                        "id": "later",
+                        "layer": "simulation",
+                        "locator": "b v1 line 1",
+                        "origin_id": "shared-shifts",
+                        "study_id": "b"
+                      }
+                    ]
+                  },
+                  "id": "authority",
+                  "mechanism": "Uneven authority coverage generates variable dwell time.",
+                  "status": "candidate_for_review"
+                }
+              ],
+              "identified_origin_count": 0,
+              "question": "handover",
+              "review": "Verify independence, semantic equivalence, source access and limits before higher-order synthesis.",
+              "study_registry": [
+                {
+                  "availability": "synthetic",
+                  "context": "night",
+                  "date": "2025-01-15",
+                  "id": "a",
+                  "method": "interviews",
+                  "origin_id": "shared-shifts",
+                  "origin_status": "identified",
+                  "population": "handover staff",
+                  "version": "1"
+                },
+                {
+                  "availability": "synthetic",
+                  "context": "day",
+                  "date": "2026-02-15",
+                  "id": "b",
+                  "method": "walkthrough",
+                  "origin_id": "shared-shifts",
+                  "origin_status": "identified",
+                  "population": "handover staff",
+                  "version": "1"
+                }
+              ],
+              "synthetic_origin_count": 1
+            },
+            "owner": "lead practitioner",
+            "review_receipt": {
+              "digest": "8b06f2ebbd64aefdc2c31213b56a52a0203b87af3297728c77867df3791bbc8c",
+              "reviewer": "fictional lead practitioner"
+            },
+            "status": "complete"
+          },
+          "retrieve": {
+            "artifact": "authorized_handover_records",
+            "evidence_origins": [
+              "cohort"
+            ],
+            "execution": "replayed_verified",
+            "output": {
+              "cache": "none",
+              "coverage": "lexical_with_regular_plural_variants",
+              "diversification": "distinct_declared_origins_first",
+              "hits": [
+                {
+                  "date": null,
+                  "end": 66,
+                  "evidence_status": "synthetic",
+                  "limitations": null,
+                  "matched_terms": [
+                    "handover"
+                  ],
+                  "method": null,
+                  "origin_id": "cohort",
+                  "participant_count": null,
+                  "population": null,
+                  "source_id": "a",
+                  "source_version": "1",
+                  "start": 0,
+                  "study_id": "a",
+                  "text": "Shift interviews reported handover delayed by credential mismatch.",
+                  "version_status": "retained"
+                }
+              ],
+              "matching_authorized_versions": 1,
+              "query": "handover",
+              "status": "matches"
+            },
+            "owner": "evaluation reviewer",
+            "status": "complete"
+          }
+        },
+        "status": "complete"
+      },
+      "skill": "R070"
+    }
+  ]
+}

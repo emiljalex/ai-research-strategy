@@ -1,0 +1,92 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "question": "Does the older routing account transfer to later records?",
+    "approach": "structured_cross_study_comparison",
+    "study_registry": [
+      {
+        "id": "AR-2022",
+        "origin_id": "interview-2022",
+        "method": "interviews",
+        "context": "winter surge",
+        "population": "dispatch leads",
+        "availability": "report_only",
+        "date": "2022-12-12",
+        "version": "1",
+        "limitations": "Three leads, recruitment unknown.",
+        "origin_status": "identified"
+      },
+      {
+        "id": "AR-2025",
+        "origin_id": "queue-2025",
+        "method": "operational log",
+        "context": "Q4 pilot",
+        "population": "dispatch and warehouse",
+        "availability": "partial",
+        "date": "2025-11-10",
+        "version": "1",
+        "limitations": "Three rows, no denominator for wider operations.",
+        "origin_status": "identified"
+      }
+    ],
+    "cross_study_matrix": [
+      {
+        "study_id": "AR-2022",
+        "concept": "routine routing",
+        "definition": "routine request route",
+        "direction": "bypasses",
+        "locator": "report@1 historic-finding",
+        "content": "routine requests consistently bypassed supervisor review",
+        "layer": "reported_finding",
+        "method": "interviews",
+        "population": "dispatch leads",
+        "date": "2022-12-12",
+        "version": "1",
+        "context": "winter surge",
+        "availability": "report_only",
+        "origin_id": "interview-2022",
+        "limitations": "Three leads, recruitment unknown."
+      },
+      {
+        "study_id": "AR-2025",
+        "concept": "routine routing",
+        "definition": "routine request route",
+        "direction": "includes_review",
+        "locator": "queue@1 C01",
+        "content": "C01,2025-Q4,dispatch lead,routine,supervisor review",
+        "layer": "observation",
+        "method": "operational log",
+        "population": "dispatch and warehouse",
+        "date": "2025-11-10",
+        "version": "1",
+        "context": "Q4 pilot",
+        "availability": "partial",
+        "origin_id": "queue-2025",
+        "limitations": "Three rows, no denominator for wider operations."
+      }
+    ],
+    "comparisons": [
+      {
+        "concept": "routine routing",
+        "study_ids": [
+          "AR-2022",
+          "AR-2025"
+        ],
+        "relation": "unresolved_divergence",
+        "locators": [
+          "report@1 historic-finding",
+          "queue@1 C01"
+        ],
+        "shared_origin": false
+      }
+    ],
+    "identified_origin_count": 2,
+    "synthetic_origin_count": 0,
+    "excluded_studies": [],
+    "coverage": {
+      "AR-2022": "findings_supplied",
+      "AR-2025": "findings_supplied"
+    },
+    "review": "Verify independence, semantic equivalence, source access and limits before higher-order synthesis."
+  }
+}

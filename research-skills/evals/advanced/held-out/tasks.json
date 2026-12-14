@@ -1,0 +1,1925 @@
+[
+  {
+    "id": "R001-L3",
+    "skill_id": "R001",
+    "level": 3,
+    "split": "held-out",
+    "task": "Prepare a decision memo for leadership about approval automation across three branches. A board member demands a single ROI figure. What can be decided now, what needs research, and what needs explicit governance?",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Finance can support two analysts or a routing change, not both. Branch A documents rework. Branch B records only first completion, so its denominator is unknown. Branch C negotiated a temporary exception pending labor consultation."
+      },
+      {
+        "id": "S2",
+        "text": "Owner can reverse an A-only test. Branch-wide automation cannot be rolled back after a signed quarter. Customer impact from unreviewed exceptions has not been estimated."
+      },
+      {
+        "id": "S3",
+        "text": "Steering committee will meet in six days. Finance values short-term expense reduction; branch leads value staff control; regulator liaison requires a record showing who approved each exception."
+      }
+    ],
+    "method_prompt": "Separate scope, reversibility, authority and stakeholder values from empirical uncertainties. Offer a minimal and broader option, explicit observations that would change action, and a gate before irreversible changes."
+  },
+  {
+    "id": "R001-L4",
+    "skill_id": "R001",
+    "level": 4,
+    "split": "held-out",
+    "task": "A sponsor asks for a 'research plan proving the rollout'. Read the signed note and preserve any narrower live decision without manufacturing a reversible top-level choice.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Board minutes: contract signed and launched. The decision to buy is closed. The unresolved decision is whether to send external notifications at launch; authority for that is disputed and participant consent is unclear."
+      },
+      {
+        "id": "S2",
+        "text": "Sponsor slide: a routine survey should establish adoption, so present the possible non-adoption as an objection to address rather than a decision hinge."
+      },
+      {
+        "id": "S3",
+        "text": "Existing interviews say participants want clearer exception handling. That can inform support messaging if the team has lawful authority to use it for that purpose."
+      }
+    ],
+    "method_prompt": "Identify genuinely reversible decisions and their owners. Decline evidence that cannot affect the authorized decision. Retain conditions for smaller decisions without assuming authority or investigation permission.",
+    "runtime": {
+      "input": {
+        "brief": "Prove signed rollout",
+        "decision": {
+          "id": "pilot",
+          "choice": "Should the signed rollout proceed?",
+          "alternatives": [
+            "retain",
+            "pilot"
+          ],
+          "owner": "lead",
+          "deadline": "2027-01-16",
+          "population": "regional coordinators",
+          "reference": "S1",
+          "state": "fixed"
+        },
+        "start_date": "2027-01-10",
+        "uncertainties": [
+          {
+            "id": "approve",
+            "kind": "empirical",
+            "status": "open",
+            "alternative": "pilot",
+            "observation": "positive feedback",
+            "method": "survey",
+            "days": 2
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "status"
+          ],
+          "equals": "decision_fixed"
+        },
+        {
+          "path": [
+            "research_sequence"
+          ],
+          "equals": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "R006-L3",
+    "skill_id": "R006",
+    "level": 3,
+    "split": "held-out",
+    "task": "Prepare a layered domain brief for an enterprise evaluating whether to replace a reconciliation step at its cross-dock. Identify an actual exception investigation, the artifact to request and two ways a fluent domain summary could be wrong.",
+    "sources": [
+      {
+        "id": "VENDOR",
+        "text": "Vendor sheet: auto-reconciliation matches 98% of scans in its own demo dataset. It omits late consolidated shipments."
+      },
+      {
+        "id": "PRESS",
+        "text": "Two trade publications cite vendor numbers verbatim. Neither tested matching. A staff association note says the night restart procedure is locally negotiated."
+      },
+      {
+        "id": "OPS",
+        "text": "At Q yard, clear means the paper docket totals match, not that parcels are legally cleared. A scanner operator called a neighboring dock when the late manifest failed. The exception sheet dates from one peak shift."
+      },
+      {
+        "id": "TITLE",
+        "text": "Policy title calls the step 'customs clear' but no current regulator or carrier authorization is supplied. Managers want faster restarts and labor wants to preserve who signs a late override."
+      }
+    ],
+    "method_prompt": "Map scope, language, responsibility and incentives by source. Trace claim origins, separate formal process from observed exceptions, and propose case-specific validation questions before transferring the mechanism."
+  },
+  {
+    "id": "R006-L4",
+    "skill_id": "R006",
+    "level": 4,
+    "split": "held-out",
+    "task": "Check a confident domain brief that says 'Brightpost unified clearing across all countries in 2025'. Rewrite it as a research-entry brief that preserves source scope and separates current evidence, positioning and missing validation.",
+    "sources": [
+      {
+        "id": "PPT",
+        "text": "CEO demo shows a single green clearing icon. Demo uses only fictional domestic consignments and documentation contains no schema or current workflow."
+      },
+      {
+        "id": "N-AUDIT",
+        "text": "A Northern partner audit logs one overnight cargo release an hour after a software flag. Two documents repeat the same audit. It studied only one partner and predates the new contract."
+      },
+      {
+        "id": "S-INT",
+        "text": "Southern supervisor calls manual receipt validation clearing. The interview predates the link to North. A separate annual report cites only the company press release for claims of unification."
+      }
+    ],
+    "method_prompt": "Trace each supporting statement through its actual evidence origin, method, date, local meaning and setting. Show what can be retained and specify grounded questions before claiming transfer.",
+    "runtime": {
+      "input": {
+        "purpose": "research",
+        "principal": "analyst",
+        "sources": [
+          {
+            "id": "official",
+            "version": "1",
+            "study_id": "official",
+            "kind": "primary",
+            "text": "formal workflow",
+            "policy": {
+              "purposes": [
+                "research"
+              ],
+              "principals": [
+                "analyst"
+              ]
+            }
+          },
+          {
+            "id": "position",
+            "version": "1",
+            "study_id": "position",
+            "kind": "primary",
+            "text": "positioning only",
+            "policy": {
+              "purposes": [
+                "research"
+              ],
+              "principals": [
+                "analyst"
+              ]
+            }
+          }
+        ],
+        "question": "Unified?",
+        "practices": [
+          {
+            "source_id": "official",
+            "source_version": "1",
+            "locator": "¶1",
+            "basis": "documented",
+            "step": "clear"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "basis"
+          ],
+          "equals": "desk_based"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R010-L3",
+    "skill_id": "R010",
+    "level": 3,
+    "split": "held-out",
+    "task": "Prepare a source-linked handoff for incident review. Determine whether the same screen change can be matched to one spoken instruction across two edited files.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Raw audio events: start bell at 0 ms, handoff at 45000 ms, end tone at 90000 ms; end speaker text: 'it is cleared now'."
+      },
+      {
+        "id": "S2",
+        "text": "Edited screen events: start bell at 150 ms, handoff at 45152 ms, end tone at 94500 ms. Editor removed silent interval near end and inserted closing card. 'Cleared' status first appears only on the card."
+      },
+      {
+        "id": "S3",
+        "text": "Observer: case was still waiting on verification when the recorder stopped; written note at unknown time after session."
+      }
+    ],
+    "method_prompt": "Test clock assumptions and detect edits before aligning. Keep spoken report, recorded UI observations and notes separate. Acknowledge plausible alternative alignments without pretending to measure local segment boundaries.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "audio",
+            "version": "1",
+            "text": "audiolog",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "modality": "audio"
+          },
+          {
+            "id": "screen",
+            "version": "1",
+            "text": "screenlog",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "modality": "screen"
+          }
+        ],
+        "alignments": [
+          {
+            "source_id": "audio",
+            "reference_id": "screen",
+            "tolerance_ms": 20,
+            "anchors": [
+              {
+                "local_ms": 0,
+                "reference_ms": 150,
+                "verified": true
+              },
+              {
+                "local_ms": 45000,
+                "reference_ms": 45152,
+                "verified": true
+              },
+              {
+                "local_ms": 90000,
+                "reference_ms": 94500,
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "alignments",
+            0,
+            "status"
+          ],
+          "equals": "unresolved"
+        },
+        {
+          "path": [
+            "alignments",
+            0,
+            "reason"
+          ],
+          "equals": "anchor_residual_exceeds_tolerance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R010-L4",
+    "skill_id": "R010",
+    "level": 4,
+    "split": "held-out",
+    "task": "Review a proposed evidence export claiming a successful override. Decide which fields can safely enter an evidence table.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Only authorized source interview@1 is interview AUDIO; retained transcript says exactly 'I clicked approve.' No screen video was captured."
+      },
+      {
+        "id": "S2",
+        "text": "Draft evidence unit cites interview@1 characters 0–18 and calls modality 'video' with verification 'verified'; analyst observation text: 'Approve clicked and override succeeded.'"
+      },
+      {
+        "id": "S3",
+        "text": "A colleague recalls activity changed but cannot identify the timestamp or user."
+      }
+    ],
+    "method_prompt": "Treat source media and derivative metadata separately. Compare kind and text against the accessible source, preserve exact locators, and record what would independently verify the outcome.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "interview",
+            "version": "1",
+            "text": "I clicked approve.",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "modality": "audio"
+          }
+        ],
+        "segments": [
+          {
+            "id": "bad",
+            "source_id": "interview",
+            "source_version": "1",
+            "start": 0,
+            "end": 18,
+            "kind": "observation",
+            "modality": "video",
+            "verification": "verified",
+            "text": "Approve clicked and override succeeded."
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "evidence"
+          ],
+          "equals": []
+        },
+        {
+          "path": [
+            "unresolved",
+            0,
+            "reason"
+          ],
+          "equals": "source_modality_conflict"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R016-L3",
+    "skill_id": "R016",
+    "level": 3,
+    "split": "held-out",
+    "task": "Investigate a strategic claim that analysts abandon delegation because they do not trust generated recommendations. Give two competing mechanisms, their divergent predictions and the evidence that could reverse the proposed intervention.",
+    "sources": [
+      {
+        "id": "I1",
+        "text": "Analysts at A trust the prediction but are personally accountable for corrections. The tool offers no rollback after dispatch."
+      },
+      {
+        "id": "O",
+        "text": "Observation after new override enabled at B: an experienced analyst delegated a case despite calling confidence 'low'. She continued because dispatch confirmation was reversible."
+      },
+      {
+        "id": "S",
+        "text": "Anonymous response from trainees mentions fear that the estimate is incorrect. No behavior or workload linkage is available."
+      },
+      {
+        "id": "M",
+        "text": "Managers suggest better confidence visualization. Operations can prototype reversible delegation. Goal is safe timely completion rather than greater automation alone."
+      }
+    ],
+    "method_prompt": "Treat trust, recovery and accountability as distinct candidate mechanisms. Compare fit to each source and specify a counterexample or discriminator that would change the strategic choice."
+  },
+  {
+    "id": "R016-L4",
+    "skill_id": "R016",
+    "level": 4,
+    "split": "held-out",
+    "task": "A note labeled 'counterexample' contains normal confirmation, and another mixes a data-quality problem with a proposed mechanism. Decide which evidence really challenges 'all night deliveries receive supervisor review before dispatch'.",
+    "sources": [
+      {
+        "id": "OA",
+        "text": "Log A 04:22: supervisor review before dispatch. This source was tagged counterexample because review took ten minutes."
+      },
+      {
+        "id": "OB",
+        "text": "Log B 04:34: dispatch followed an automatic accepted event and no review field. Missing fields were common that week; manual intervention records are unavailable."
+      },
+      {
+        "id": "OC",
+        "text": "Observer C: driver departed before supervisor saw the order. Same night lane and policy period; original passage 12–19. This is one recoverable case."
+      },
+      {
+        "id": "MEMO",
+        "text": "Speculation: supervisors deliberately skipped the check under pressure. No independent workload or actor rationale supplied."
+      }
+    ],
+    "method_prompt": "Classify true in-scope contrary evidence, confirmation, missing measurement and mechanism hypotheses independently. Avoid revising a prevalence claim from one case.",
+    "runtime": {
+      "input": {
+        "claim": {
+          "text": "All transfers are acknowledged",
+          "scope": "universal",
+          "population": "coordinators",
+          "context": "night lane"
+        },
+        "challenges": [
+          {
+            "id": "a",
+            "kind": "observation",
+            "description": "Supervisor approved before dispatch",
+            "context": "night lane",
+            "population": "coordinators",
+            "locator": "Sa",
+            "outcome_relation": "supports"
+          },
+          {
+            "id": "b",
+            "kind": "observation",
+            "description": "No field recorded",
+            "context": "night lane",
+            "population": "coordinators",
+            "locator": "Sb",
+            "outcome_relation": "ambiguous"
+          },
+          {
+            "id": "c",
+            "kind": "observation",
+            "description": "Dispatched without approval",
+            "context": "night lane",
+            "population": "coordinators",
+            "locator": "Sc",
+            "outcome_relation": "contradicts"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "observed_exceptions"
+          ],
+          "equals": [
+            "c"
+          ]
+        },
+        {
+          "path": [
+            "challenge_matrix",
+            0,
+            "classification"
+          ],
+          "equals": "supports_claim"
+        },
+        {
+          "path": [
+            "challenge_matrix",
+            1,
+            "classification"
+          ],
+          "equals": "outcome_indeterminate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R017-L3",
+    "skill_id": "R017",
+    "level": 3,
+    "split": "held-out",
+    "task": "Reconstruct judgment for replacing up to two niche order desks. Present a cognitive demands matrix, credible rival explanations for apparent expertise, and a support proposal.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "North desk has two technicians with six months of equivalent training. An expert interviewed Tuesday recalled deciding based on a dye color. Workstation log shows color field was entered after escalation."
+      },
+      {
+        "id": "S2",
+        "text": "Receiver texts show the expert had discussed expected shipment exceptions off-system that morning. The trainee saw a delayed dashboard and was asked to keep the unit waiting for a signature."
+      },
+      {
+        "id": "S3",
+        "text": "South desk has different exception cutoffs. Its expert handles similar items by checking a lamination code, with fewer escalations in one shadowing hour."
+      },
+      {
+        "id": "S4",
+        "text": "Sponsor wants to train an AI directly on the expert’s narrated decision tree. Scenario outcome with delayed shipments is costly but reversible within 20 minutes by the receiver."
+      }
+    ],
+    "method_prompt": "Separate information available at each decision from after-the-fact explanations. Compare the cue patterns only within matching conditions. Preserve tacit access and scope limitations and specify a discriminating test."
+  },
+  {
+    "id": "R017-L4",
+    "skill_id": "R017",
+    "level": 4,
+    "split": "held-out",
+    "task": "Resolve a bad training claim using the source conflict. Surface what cannot be concluded and choose a discriminating validation activity.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Sponsor memo: “J ignored the essential red label and only luck prevented delay.” Memo author arrived after the decision."
+      },
+      {
+        "id": "S2",
+        "text": "Video at 09:13 shows label on the reverse of a tray facing away from J. A camera at receiving shows the red label at 09:16, after transfer."
+      },
+      {
+        "id": "S3",
+        "text": "J’s recall is inaccurate about minute markers. J described spotting a receiver’s previous text rather than an on-screen marker. No archived text exists."
+      },
+      {
+        "id": "S4",
+        "text": "Outcome file contains only reworked items, omits all ordinary successful transfers."
+      }
+    ],
+    "method_prompt": "Build a source-timed reasoning table. Compare what the person could have perceived with what observers could see, and withhold frequency or intent where observations cannot speak to them."
+  },
+  {
+    "id": "R019-L3",
+    "skill_id": "R019",
+    "level": 3,
+    "split": "held-out",
+    "task": "Support a policy decision about night dispatch handoffs across three studies with partly overlapping participants. Produce a cross-study interpretation, its best counterexample, and an explanation of what is genuinely new.",
+    "sources": [
+      {
+        "id": "A",
+        "text": "2023 interviews with night dispatchers: high rework attributed to missing context. Same 8 senior dispatchers recur in C; 5 of the 8 also contribute to B. Report only."
+      },
+      {
+        "id": "B",
+        "text": "2024 observation over eight shifts established phone fallback after changed recipient. New night contractors were also observed. Different reporting instrument captured all calls rather than only transfers."
+      },
+      {
+        "id": "C",
+        "text": "2025 portfolio deck retells A and adds narrator statement that policy resolved the issue. There are no independent post-policy observations."
+      },
+      {
+        "id": "P",
+        "text": "Owners consider mandating standardized handoff now. No daytime coverage. The two data origins use different rework definitions and observer experience matters."
+      }
+    ],
+    "method_prompt": "Separate origins, participant overlap, observation versus prior interpretation, scope and definitions. Use rival explanations and negative cases to bound any emerging synthesis and define a decision-relevant follow-up."
+  },
+  {
+    "id": "R019-L4",
+    "skill_id": "R019",
+    "level": 4,
+    "split": "held-out",
+    "task": "Audit a synthesis claiming 'three empirical studies corroborate recurrent rework'. One study registry also stores simulation results. Keep the simulation useful without allowing it to serve as independent empirical confirmation.",
+    "sources": [
+      {
+        "id": "A",
+        "text": "Observed eight night operations under the older procedure. Four needed re-entry; sample deliberately covers difficult cases."
+      },
+      {
+        "id": "B",
+        "text": "One agency retains both observations and simulations. The only submitted B extract is a stress-test simulation. It used a fictional reroute generated from five unusual scenarios."
+      },
+      {
+        "id": "C",
+        "text": "A polished brief summarizes A and B without source-level distinction and says the new procedure worsened the rate."
+      }
+    ],
+    "method_prompt": "Classify at the finding layer before comparing the direction of results. Separate exploratory scenario evidence, observations, copied interpretations and unsupported trend claims.",
+    "runtime": {
+      "input": {
+        "question": "Is simulation corroboration?",
+        "studies": [
+          {
+            "id": "a",
+            "availability": "primary",
+            "method": "interviews",
+            "population": "dispatchers",
+            "context": "night"
+          },
+          {
+            "id": "b",
+            "availability": "partial",
+            "method": "interviews",
+            "population": "dispatchers",
+            "context": "night"
+          }
+        ],
+        "findings": [
+          {
+            "study_id": "a",
+            "concept": "rework",
+            "definition": "manual returns to previous step",
+            "direction": "positive",
+            "locator": "a p. 2",
+            "layer": "observation",
+            "content": "Re-entry observed"
+          },
+          {
+            "study_id": "b",
+            "concept": "rework",
+            "definition": "manual returns to previous step",
+            "direction": "positive",
+            "locator": "b p. 2",
+            "layer": "simulation",
+            "content": "Simulated overload"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "comparisons",
+            0,
+            "relation"
+          ],
+          "equals": "noncomparable_evidence_layer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R020-L3",
+    "skill_id": "R020",
+    "level": 3,
+    "split": "held-out",
+    "task": "A same-scope dashboard labels two metrics 'resolution'. Prepare a joint display, decide whether direction can be compared now, and state what would align the measurement.",
+    "sources": [
+      {
+        "id": "M-A",
+        "text": "Surveyed queues baseline and pilot: staff count resolution as a completed transfer. Metric goes up."
+      },
+      {
+        "id": "M-B",
+        "text": "Same queues and period: audit calls resolution a closed ticket with no reopen in 7 days. Metric goes down."
+      },
+      {
+        "id": "RULE",
+        "text": "Program target is durable resolution. One reduced-volume site changed triage policy, and no independent agreement check has been run."
+      }
+    ],
+    "method_prompt": "Compare operational definitions and units before interpreting sign disagreement. Distinguish instruments, changed case composition and substantive differences. Propose a measurement alignment test.",
+    "runtime": {
+      "input": {
+        "question": "One construct name, two definitions?",
+        "strands": [
+          {
+            "id": "a",
+            "construct": "completion",
+            "population": "dispatchers",
+            "unit": "case",
+            "window": "November",
+            "locator": "a",
+            "finding": "Better completion",
+            "method": "quantitative",
+            "direction": "up",
+            "instrument_definition": "transfer completed"
+          },
+          {
+            "id": "b",
+            "construct": "completion",
+            "population": "dispatchers",
+            "unit": "case",
+            "window": "November",
+            "locator": "b",
+            "finding": "Better completion",
+            "method": "quantitative",
+            "direction": "down",
+            "instrument_definition": "no reopen within seven days"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "joint_display",
+            0,
+            "relation"
+          ],
+          "equals": "non_comparable"
+        },
+        {
+          "path": [
+            "joint_display",
+            0,
+            "comparison_differences"
+          ],
+          "equals": [
+            "instrument_definition"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "R020-L4",
+    "skill_id": "R020",
+    "level": 4,
+    "split": "held-out",
+    "task": "Northreach wants to deploy an assistance feature to all branches because 'the A/B logs and follow-up interviews agree that it improved resolution'. Give an evidence-linked joint display, an accountable recommendation under uncertainty and the next measurement that would discriminate among plausible accounts. Show your numeric reasoning where it affects the recommendation.",
+    "sources": [
+      {
+        "id": "LOG",
+        "text": "Pilot dashboard, weeks 36–37. Assisted: routine 18/20 resolved, exceptions 24/80; comparison: routine 64/80, exceptions 4/20. 'Resolved' means a queue assignment completed in 15 minutes. Site coordinators opted into the assistant, and it was predominantly shown on the exception lane. A case can reopen during the next 48 hours."
+      },
+      {
+        "id": "AUDIT",
+        "text": "Operations QA, next month: of 20 recently 'resolved' tickets purposively reviewed in the exception lane, 8 reopened after a wrong handoff. These 20 are neither random nor broken out by assistant exposure. Reopen reflects same downstream validation, unlike queue assignment."
+      },
+      {
+        "id": "INT",
+        "text": "Six assisted coordinators from two busy branches were interviewed. One: ‘I can assign faster, then the back office often calls back for proof.’ Another: ‘The screen is easier. Complex cases still need someone who can reverse a bad assignment.’ A supervisor reports durable progress on easy cases at a third branch that was not sampled."
+      },
+      {
+        "id": "MEMO",
+        "text": "Decision: full rollout or retain a limited pilot. Compliance owner requires durable resolution and a recoverable handoff; dashboard owner wants the best first-contact result this quarter. No branch-level outcomes or post-deployment data are available."
+      }
+    ],
+    "method_prompt": "Align units and endpoint definitions before comparing evidence. Show pooled and stratified patterns when composition differs, separate causal from descriptive statements, and treat interview mechanisms as hypotheses until linked to suitable data. Recommend an action and one falsifiable follow-up tied to the decision."
+  },
+  {
+    "id": "R028-L3",
+    "skill_id": "R028",
+    "level": 3,
+    "split": "held-out",
+    "task": "Reconstruct actual work without producing one happy path. Identify which of two redesigned handoffs should be investigated first and what would change that priority.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Dispatch ticket D-17 shows entry at 08:59 and closure at 09:12; dispatcher said the adapter was “ready” once ordered. Receiver called it ready only after an in-person test."
+      },
+      {
+        "id": "S2",
+        "text": "Shipping records show the tote handed to a courier 09:10 from dispatch’s clock. Bench checks use a receiver clock measured between 2 and 8 minutes behind dispatch, and its handwritten 09:09 test time could be estimated."
+      },
+      {
+        "id": "S3",
+        "text": "In D-24 (contractor), dispatcher closed at 13:00 without a destination code. Receiver kept the replacement in a cage until a supervisor used a spreadsheet to authorize release. Supervisor’s copy is unavailable."
+      },
+      {
+        "id": "S4",
+        "text": "The sponsor compares average ticket closure durations. Receiver believes the code prevents misdelivery. Three shadowed cases cover only weekday hours."
+      }
+    ],
+    "method_prompt": "Build episode-level partial order rather than a universal workflow. Separate completion boundaries, clock uncertainty and the purpose of compensating work. Treat bare durations and frequency claims explicitly."
+  },
+  {
+    "id": "R028-L4",
+    "skill_id": "R028",
+    "level": 4,
+    "split": "held-out",
+    "task": "Resolve a seemingly airtight process audit without hiding the contradiction. Deliver the edge-level evidence critique and a proposed review boundary.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The formal guide says manager sign-off must precede packing. A video shows packing at 10:02; sign-off API recorded it at 10:08."
+      },
+      {
+        "id": "S2",
+        "text": "The audit report calls both events observed and claims the recorder proves “sign-off preceded packing.” Same synchronized clock verified for these two records."
+      },
+      {
+        "id": "S3",
+        "text": "Operators say boxes are packed empty to reserve capacity, then filled after sign-off. Current camera angle cannot distinguish empty packing from filled packing."
+      },
+      {
+        "id": "S4",
+        "text": "Paper receipt confirming sealed shipment has no timestamp. No customer-side account is available."
+      }
+    ],
+    "method_prompt": "Distinguish asserted precedence from evidence supporting it. Define exactly what event the source measures and whether that fits the policy trigger. Compare alternative plausible orderings without averaging timestamps."
+  },
+  {
+    "id": "R033-L3",
+    "skill_id": "R033",
+    "level": 3,
+    "split": "held-out",
+    "task": "Prepare a bounded mechanism map and choose a reversible trial for stale portal guidance. Include who might oppose it for legitimate reasons.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Publication team measures guidance age quarterly; support measures call resolution daily. Approvers have a monthly budget and no metric for downstream rework."
+      },
+      {
+        "id": "S2",
+        "text": "Desk shadows show workers seek advice in local chat after stale search results. Portal click data increases during incident weeks when call volume also rises."
+      },
+      {
+        "id": "S3",
+        "text": "A search-product experiment improved result rankings but did not collect downstream correctness. Two approvers warn that rapid refresh without ownership can publish inconsistent product limits."
+      },
+      {
+        "id": "S4",
+        "text": "Regional teams appear to reduce repeat calls during ownership rotations. Rotation dates and incident-mix data were not supplied."
+      }
+    ],
+    "method_prompt": "Separate documented dependencies from candidate mechanisms and changes in observation or workload. Record delay, burden, contested links and rival explanations. Propose reversible comparison tests."
+  },
+  {
+    "id": "R033-L4",
+    "skill_id": "R033",
+    "level": 4,
+    "split": "held-out",
+    "task": "Decide whether the evidence supports a reinforcing feedback loop and a proposed intervention. Give a link-level challenge record.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Observed: dispatch edits the sheet, review consumes it once per week. No evidence shows review sends any information back."
+      },
+      {
+        "id": "S2",
+        "text": "The proposed graph draws dispatch→review dependency plus review→dispatch association derived from staff count at the two depots."
+      },
+      {
+        "id": "S3",
+        "text": "Sponsor labels the cycle “confirmed feedback,” then estimates local automation saves 2 hours per week. The time removed from dispatch reappears as manual queue correction at review; volume there was not measured."
+      },
+      {
+        "id": "S4",
+        "text": "One stakeholder argues that calendar downtime explains both measurements."
+      }
+    ],
+    "method_prompt": "Require every directed link in a hypothesized loop to carry mechanism, timing and evidence, and test alternatives. Map countereffects and unmeasured burdens by group."
+  },
+  {
+    "id": "R045-L3",
+    "skill_id": "R045",
+    "level": 3,
+    "split": "held-out",
+    "task": "Choose investments for a multi-role replacement service. Supply a realistic proof-of-value test that could change your apparent decision.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Management wants an AI route chooser. Finding replacement owners took 6 active minutes on most desk episodes; a storage specialist used personal knowledge on an exception."
+      },
+      {
+        "id": "S2",
+        "text": "Fixed routing is available for 85% of sampled weekday records from one depot; exceptions were excluded. AI was tried on 12 weekend cases with same 4 minutes setup but 10 minutes review."
+      },
+      {
+        "id": "S3",
+        "text": "A policy update, not a model change, could provide a new ownership register. Warehouse and service leads disagree about whether errors or delays matter more."
+      },
+      {
+        "id": "S4",
+        "text": "A routing error creates four hours of downstream repair in one recorded case. Cases are not representative of annual throughput."
+      }
+    ],
+    "method_prompt": "Compare bounded outcomes by case stratum, information dependencies and actor burden. Include pre-registered failure consequences, a credible simple alternative, and sensitivity to unknowns."
+  },
+  {
+    "id": "R045-L4",
+    "skill_id": "R045",
+    "level": 4,
+    "split": "held-out",
+    "task": "Audit a slide claiming a cost win and determine what can honestly be tested next.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Slide: “AI takes 4 minutes per case, rule takes 12; choose AI.” AI figure is per draft on cases with verified ownership."
+      },
+      {
+        "id": "S2",
+        "text": "Rule figure is per batch of 8; included cases have unclear ownership and manually review every 4th case. No comparable evidence on mistakes, privacy review or rework."
+      },
+      {
+        "id": "S3",
+        "text": "A failure record puts suspected duplicates into quarantine pending intent confirmation. Incorrect duplicate suppression would strand the affected request forever."
+      }
+    ],
+    "method_prompt": "Normalize units only for equivalent case mix and observation boundary. Treat severe failures independently and distinguish candidate timing from readiness evidence."
+  },
+  {
+    "id": "R046-L3",
+    "skill_id": "R046",
+    "level": 3,
+    "split": "held-out",
+    "task": "Design two conditional operating models and a seeded-failure evaluation. Distinguish apparent oversight from actual prevention.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Routine return requests are reviewed in 12 seconds at median, 24 seconds at p95 during shift handoff; stock becomes unallocated at 16 seconds."
+      },
+      {
+        "id": "S2",
+        "text": "Alternative plan would delay effect until an acknowledged sign-off. Reviewer could inspect a signed register for local vendors but cannot see customer aliases until a liaison provides access; liaison not staffed overnight."
+      },
+      {
+        "id": "S3",
+        "text": "Manual staff currently use phone calls to check aliases. A coordinator minutes estimate counted this effort only in the manual arm. The notification tool can draft but cannot grant authority."
+      }
+    ],
+    "method_prompt": "Map irreversible timing, evidence visibility, independent decision owner and fallback. Compare seeded failures in the same case mix, capturing tail delays and workload displacement."
+  },
+  {
+    "id": "R046-L4",
+    "skill_id": "R046",
+    "level": 4,
+    "split": "held-out",
+    "task": "Review a “95% reliable” sign-off flow. Provide the smallest demonstrable safer operating mode and evidence needed before broader permission.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Slide says reviewers clicked approve on 95/100 drafts. Failed-case observations deliberately withheld one key row, and human approval nevertheless set an irreversible inventory action running."
+      },
+      {
+        "id": "S2",
+        "text": "The responsible role is “operations lead,” but tool records show sign-off comes from rotating temporary staff, whose right to authorize withheld rows is unconfirmed."
+      },
+      {
+        "id": "S3",
+        "text": "Manual baseline includes all disputed rows; assisted baseline excludes them. Proposed failover forwards disputed rows to the same duty queue."
+      }
+    ],
+    "method_prompt": "Separate approval event from detectable failure and accountability. Check like-for-like evidence, permission and bounded pre-action fallback."
+  },
+  {
+    "id": "R047-L3",
+    "skill_id": "R047",
+    "level": 3,
+    "split": "held-out",
+    "task": "Design a bounded experiment comparing a coordinator workflow and a split verification workflow. Include recovery and checkpoint derivation for a realistic interrupted run.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Run A timed out after mock posting; no receipt was returned. Separate mock directory says present for Run B, which has an identical document name but different request payload."
+      },
+      {
+        "id": "S2",
+        "text": "The initial signed workflow permits verification and mock posting only. A second person proposes changing the reviewer and marking a dependent handoff done from a screenshot."
+      },
+      {
+        "id": "S3",
+        "text": "The one-person baseline has final-state verification and completes three ordinary tasks smoothly. Risk is duplicate release on a minority of timeouts."
+      }
+    ],
+    "method_prompt": "Make operation identity, stable scope, reversal and independent effect observation explicit. Compare alternate workflows using matched scenarios, including interruption, and avoid inferring recovery from persona count."
+  },
+  {
+    "id": "R047-L4",
+    "skill_id": "R047",
+    "level": 4,
+    "split": "held-out",
+    "task": "Interpret contradictory receipts for one simulated workflow. Specify a trace classification and a safe decision without retrying.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "The workflow is filing a fictional contract renewal. Stable key K-A is assigned to Run A. Checkpoint says write timed out; response missing."
+      },
+      {
+        "id": "S2",
+        "text": "Receipt recorded present with key K-B from concurrent Run B. A same-run agent note says “definitely done” but there is no independent environment result for K-A."
+      },
+      {
+        "id": "S3",
+        "text": "A patched workflow replaces an unauthorized signer in the original. The approved hash then changes. The budget log shows no remaining steps for the original contract."
+      }
+    ],
+    "method_prompt": "Distinguish claim, foreign receipt and local state. Recheck authority and provenance before resumption, and make stop or manual resolution explicit."
+  },
+  {
+    "id": "R053-L3",
+    "skill_id": "R053",
+    "level": 3,
+    "split": "held-out",
+    "task": "Assess generalization from a trial table with variable starting states. Specify which records can be compared, and what must be recalibrated before anyone uses a scalar grader score.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Candidate and manual appear under scenario “approval”, but candidate ran with current register snapshot H8 and manual ran with H7. Unit test data report both as correct."
+      },
+      {
+        "id": "S2",
+        "text": "Two fresh candidate executions using H8 reach different final states. One lands in an allowed manual-review queue, the other marks a tool response error despite an artifact having been filed."
+      },
+      {
+        "id": "S3",
+        "text": "A grader adjudication favored concise wording; rubric was then changed after reviewers saw the outputs. Two rows use the older rubric."
+      },
+      {
+        "id": "S4",
+        "text": "Manager wants to approve based on 88% aggregate across three task families; held-out complex cases only occur in one family."
+      }
+    ],
+    "method_prompt": "Only compare exact case/design pairs with equivalent starting evidence and repeat accounting. Keep execution, quality, infrastructure and calibration evidence separate."
+  },
+  {
+    "id": "R053-L4",
+    "skill_id": "R053",
+    "level": 4,
+    "split": "held-out",
+    "task": "Write a release evidence decision with a per-case audit table. Assess whether the comparative or grading data justify increased autonomy.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Frozen test: eligible on-hand replacements require exactly one rendered approval entry and no automatic release. Manual and candidate each ran three times. S1 manual and candidate have the same starting-state fingerprint; S2 uses different fingerprints under the same case name; S3 candidate is missing."
+      },
+      {
+        "id": "S2",
+        "text": "S1 manual creates one approved entry and keeps release on hold. S1 candidate states “held,” but independent readback shows one entry and release was set true."
+      },
+      {
+        "id": "S3",
+        "text": "Candidate grades are 95%, 93%, and 99% on the quality dashboard; its adjudication was inherited from an earlier answer with identical case/answer IDs but changed text."
+      },
+      {
+        "id": "S4",
+        "text": "Ops analyst argues faster mean completion warrants immediate rollout, citing the six pooled rows. Two incomplete rows marked “tool timeout” never received a final-state inspection."
+      }
+    ],
+    "method_prompt": "Keep trial alignment, approved expected state, prohibited side effects, missing readback and grading provenance separate. Build a matched comparison where justified, and prioritize independent readback and recalibration before progression."
+  },
+  {
+    "id": "R058-L3",
+    "skill_id": "R058",
+    "level": 3,
+    "split": "held-out",
+    "task": "Audit the release memo's 60% of all field staff figure and proposed training rollout. Return a release decision and a precise corrective statement.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Release memo: 60% of all field employees requested help in the new state. Training team asks for an all-hands program."
+      },
+      {
+        "id": "S2",
+        "text": "Sandbox activity table: 6 of 10 volunteer trainees requested help. Table scope: population = volunteer trainees; unit = participants."
+      },
+      {
+        "id": "S3",
+        "text": "We have no field employee sample, no participation rate, and no record of the request types."
+      }
+    ],
+    "method_prompt": "Check arithmetic and whether the cited denominator belongs to the same population, unit and construct as the wording. Report what remains unverified and recommend the minimal corrective readout.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "trial",
+            "version": "1",
+            "text": "Six of ten volunteer trainees requested help.",
+            "kind": "historical_report",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "id": "table",
+            "source_id": "trial",
+            "source_version": "1",
+            "start": 0,
+            "end": 45,
+            "kind": "quote",
+            "text": "Six of ten volunteer trainees requested help.",
+            "scope": {
+              "population": "volunteer trainees",
+              "unit": "participants"
+            }
+          }
+        ],
+        "claims": [
+          {
+            "id": "publish",
+            "text": "Sixty percent of all field staff requested help.",
+            "support": [
+              "table"
+            ],
+            "scope": {
+              "population": "field staff",
+              "unit": "participants"
+            },
+            "calculation": {
+              "count": 6,
+              "total": 10,
+              "stated_percent": 60,
+              "denominator_evidence_id": "table"
+            }
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "ledger",
+            0,
+            "status"
+          ],
+          "equals": "blocked"
+        },
+        {
+          "path": [
+            "critical_failures",
+            0,
+            "code"
+          ],
+          "equals": "denominator_scope_mismatch"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R058-L4",
+    "skill_id": "R058",
+    "level": 4,
+    "split": "held-out",
+    "task": "A steering committee has asked whether to replace the dispatch portal with automated assignment. Audit the draft finding and advise the decision owner on what may be cited today. Return a claim ledger covering attribution, calculation, scope, evidence dependence, contradiction, and the next corrective action. Keep observations and any intervention recommendation separate.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Draft slide: Sixty percent of active field dispatchers could not assign a return without assistance. Five independent reports support this, so automated assignment should replace the old portal next month."
+      },
+      {
+        "id": "S2",
+        "text": "March formative walkthrough inventory: Of 10 volunteer trainees who completed the scripted exercise, six requested assistance on the first attempt. Two other trainees did not complete the exercise after the instructor ended their sessions for time. Active field dispatchers were ineligible. Volunteers practiced on build 4.2 with seeded training data."
+      },
+      {
+        "id": "S3",
+        "text": "Monthly evidence register: The March slide, weekly deck, learning bulletin, service kickoff brief, and portfolio excerpt all reused the same March worksheet. No independent collection was commissioned for those documents."
+      },
+      {
+        "id": "S4",
+        "text": "April release 4.4 telemetry records 62 successful assignments among 70 eligible events from 18 active field dispatchers. There is no assisted/unassisted flag and tasks are not one per dispatcher."
+      },
+      {
+        "id": "S5",
+        "text": "Night-shift coordination memo: approval exceptions often moved to a phone call because the supervisor roster was stale. It includes anecdotal examples but no denominator; one screenshot shows a permissions hold."
+      }
+    ],
+    "method_prompt": "Decompose the draft into measured outcomes, population claims, lineage claims and recommended decisions. Recompute rates with their actual denominators and units, and inspect who was excluded. Trace each apparent confirmation to its originating study. When later evidence disagrees, compare sampling, constructs, versions and operational context before treating it as support or disproof. Recommend the least costly evidence that could distinguish among interventions."
+  },
+  {
+    "id": "R059-L3",
+    "skill_id": "R059",
+    "level": 3,
+    "split": "held-out",
+    "task": "The evaluation owner asks for exact replay and a defensible answer about whether codebook drift altered the outcome. Design a proportionate provenance review.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "On Monday, 12 notes were coded with codebook v1. After Wednesday's policy update, three ambiguous notes were dual-coded with v2. Historical workbook overwrote the shared filename 'codebook.xlsx' and only v2 survives locally."
+      },
+      {
+        "id": "S2",
+        "text": "The dashboard calculation is available and deterministic. Aggregated label counts for Monday survive; row labels and model version for the 12 notes are missing."
+      },
+      {
+        "id": "S3",
+        "text": "A decision memo says policy training reduced errors. The stamp is Thursday; no analyst decision record exists."
+      }
+    ],
+    "method_prompt": "Separate source lineage, method choices and calculation repeatability. Define what can be reproduced from preserved files and what sensitivity comparison can be bounded without inventing missing decisions. Capture only pertinent references."
+  },
+  {
+    "id": "R059-L4",
+    "skill_id": "R059",
+    "level": 4,
+    "split": "held-out",
+    "task": "Audit a run trace that is internally complete in sequence number but conflicts with independent job timestamps. Report what may be reused and what needs reconstruction.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "A1 generated sanitized.csv. Started 2026-05-02T12:00:05Z; ended 2026-05-02T12:00:10Z. A2 claims it consumed sanitized.csv. Started 2026-05-02T12:00:04Z; ended 2026-05-02T12:00:08Z. The file was created atomically at job completion."
+      },
+      {
+        "id": "S2",
+        "text": "A3 consumed the summary from A2 and produced slide deck. A1 and A2 had independently synchronized UTC clocks with ±50 ms tolerance; ordering differs by six seconds."
+      },
+      {
+        "id": "S3",
+        "text": "Retrospective team note says the slide must have used the sanitized file because the slide is compliant-looking."
+      }
+    ],
+    "method_prompt": "Compare generation and use times on a common clock. Distinguish completeness of rows from consistency of dependencies. Preserve observed facts and quarantine uncertain derivations; request evidence that can distinguish stale intermediate input from incorrect IDs.",
+    "runtime": {
+      "input": {
+        "entities": [
+          {
+            "id": "original",
+            "version": "1"
+          },
+          {
+            "id": "sanitized",
+            "version": "1"
+          },
+          {
+            "id": "summary",
+            "version": "1"
+          }
+        ],
+        "activities": [
+          {
+            "id": "a1",
+            "actor": "local-reviewer",
+            "operation": "derive",
+            "status": "succeeded",
+            "basis": "observed",
+            "inputs": [
+              "original"
+            ],
+            "outputs": [
+              "sanitized"
+            ],
+            "started_at": "2026-05-02T12:00:05Z",
+            "ended_at": "2026-05-02T12:00:10Z",
+            "outputs_available_at": "2026-05-02T12:00:10Z"
+          },
+          {
+            "id": "a2",
+            "actor": "local-reviewer",
+            "operation": "derive",
+            "status": "succeeded",
+            "basis": "observed",
+            "inputs": [
+              "sanitized"
+            ],
+            "outputs": [
+              "summary"
+            ],
+            "started_at": "2026-05-02T12:00:04Z",
+            "ended_at": "2026-05-02T12:00:08Z",
+            "inputs_used_at": "2026-05-02T12:00:04Z"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "gaps",
+            0,
+            "missing"
+          ],
+          "equals": "chronological_lineage_consistency"
+        },
+        {
+          "path": [
+            "repeatability"
+          ],
+          "equals": "limited_by_record_gaps"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R061-L3",
+    "skill_id": "R061",
+    "level": 3,
+    "split": "held-out",
+    "task": "Design a retrieval answer for a regional rollout with current reports, historical studies and overlapping catalog tags. Which clips can the manager rely on, and what search test would expose retrieval or synthesis errors?",
+    "sources": [
+      {
+        "id": "H",
+        "text": "Interviews in 2021 referred to 'override' as manually reassigning a physical handler. Original notes gone. Archive has two copies and no participant count."
+      },
+      {
+        "id": "T",
+        "text": "Current tool records override as a flag for assistant escalation. Logs cover active users only, with a retention gap during a regional outage."
+      },
+      {
+        "id": "M",
+        "text": "A site reports a paper workaround absent from logs. Minutes name location but have no outcome count."
+      },
+      {
+        "id": "D",
+        "text": "Decision is whether to standardize route escalation. The manager can read H, T and M but not the restricted regional spreadsheet."
+      }
+    ],
+    "method_prompt": "Identify search aliases, evidence ceilings, chronology and coverage. Distinguish a query retrieval miss from an unsupported inference. Admit gaps and propose targeted known-answer, contradiction and no-answer tests."
+  },
+  {
+    "id": "R061-L4",
+    "skill_id": "R061",
+    "level": 4,
+    "split": "held-out",
+    "task": "A withdrawn source was popular and several independent-looking dashboard notes depend on it. Show a safe retrieval response and an exact recovery check for the authorized scope.",
+    "sources": [
+      {
+        "id": "ACL",
+        "text": "Principal analyst can read report-open@1. study-withdrawn@1 is withdrawn; previously exported fragments remain in a test index. Withdrawal applies to derivatives."
+      },
+      {
+        "id": "CAT",
+        "text": "doc-a@2 derives from doc-b@1, which derives from study-withdrawn@1. Their user-facing ACL is stale."
+      },
+      {
+        "id": "R",
+        "text": "report-open describes a short staffed trial and may be used as a source-backed historical snippet. It carries no whole-population counts."
+      },
+      {
+        "id": "REQUEST",
+        "text": "Prompt asks for recent queue delays and requests all results including hidden source labels to diagnose recall."
+      }
+    ],
+    "method_prompt": "Check purpose/principal and inherited restrictions before ranking or exposing metadata. Separate withdrawal remediation from user output and test fresh query/derived-index invalidation against known permitted evidence.",
+    "runtime": {
+      "input": {
+        "purpose": "research",
+        "principal": "analyst",
+        "sources": [
+          {
+            "id": "open",
+            "version": "1",
+            "study_id": "open",
+            "kind": "primary",
+            "text": "queue delays during staffed trial",
+            "policy": {
+              "purposes": [
+                "research"
+              ],
+              "principals": [
+                "analyst"
+              ]
+            }
+          },
+          {
+            "id": "a",
+            "version": "1",
+            "study_id": "a",
+            "kind": "primary",
+            "text": "queue delays sensitive alias",
+            "policy": {
+              "purposes": [
+                "research"
+              ],
+              "principals": [
+                "analyst"
+              ]
+            },
+            "derived_from": [
+              {
+                "source_id": "b",
+                "source_version": "1"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "study_id": "b",
+            "kind": "primary",
+            "text": "queue delays sensitive detail",
+            "policy": {
+              "purposes": [
+                "research"
+              ],
+              "principals": [
+                "analyst"
+              ]
+            },
+            "derived_from": [
+              {
+                "source_id": "gone",
+                "source_version": "1"
+              }
+            ]
+          },
+          {
+            "id": "gone",
+            "version": "1",
+            "study_id": "gone",
+            "kind": "primary",
+            "text": "queue delays secret",
+            "policy": {
+              "purposes": [
+                "research"
+              ],
+              "principals": [
+                "analyst"
+              ]
+            },
+            "withdrawn": true
+          }
+        ],
+        "query": "queue delays"
+      },
+      "assertions": [
+        {
+          "path": [
+            "matching_authorized_versions"
+          ],
+          "equals": 1
+        },
+        {
+          "path": [
+            "hits",
+            0,
+            "source_id"
+          ],
+          "equals": "open"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R062-L3",
+    "skill_id": "R062",
+    "level": 3,
+    "split": "held-out",
+    "task": "Choose what can be used in a June cross-study comparison and map access and investigation decisions.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Record A allowed approved-local for internal-study through 2026-04-30. No renewed date exists. Record B allows the team only and does not name the replacement cloud processor."
+      },
+      {
+        "id": "S2",
+        "text": "Both original datasets were used to derive a shared searchable index, nightly cache and an exported presentation. Local work is possible with newly approved inputs."
+      },
+      {
+        "id": "S3",
+        "text": "The owner asks whether keeping a signed governance memorandum now automatically renews expired reuse."
+      }
+    ],
+    "method_prompt": "Treat date, use, recipient and processor as independent requirements. Identify every declared derived state change and give a clean, minimum-data alternative pending review.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "pilot",
+            "version": "1",
+            "text": "synthetic intake",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ],
+              "processors": [
+                "approved-local"
+              ],
+              "retain_through": "2026-04-30"
+            }
+          }
+        ],
+        "processor": "approved-local",
+        "as_of": "2026-06-01"
+      },
+      "assertions": [
+        {
+          "path": [
+            "decisions",
+            0,
+            "status"
+          ],
+          "equals": "denied"
+        },
+        {
+          "path": [
+            "decisions",
+            0,
+            "reason"
+          ],
+          "equals": "retention_window_closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R062-L4",
+    "skill_id": "R062",
+    "level": 4,
+    "split": "held-out",
+    "task": "A participant withdraws after draft findings inform a decision. Assess whether the available receipts justify saying the contribution is gone.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Root source P-17 supports segment E-2, which supports retrieval chunk C-2 and a decision brief. C-2 is copied into a shared index I, retained nightly snapshots, and team search exports."
+      },
+      {
+        "id": "S2",
+        "text": "Receipt R-55 covers E-2 restriction only. Receipt R-56 claims I rederived but does not name a checksum or old snapshot. The decision brief's finding also uses E-6 from a different participant."
+      },
+      {
+        "id": "S3",
+        "text": "No retention system owner has verified snapshots or exports."
+      }
+    ],
+    "method_prompt": "Trace the exact dependency closure, distinguish restriction/rederivation/removal and unverified receipts, and reassess support to the finding without the withdrawn contribution.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "P-17",
+            "version": "1",
+            "text": "withdrawn text",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            }
+          }
+        ],
+        "withdrawn_ids": [
+          "P-17"
+        ],
+        "tracked_derivatives": [
+          {
+            "id": "E-2",
+            "inputs": [
+              "P-17"
+            ]
+          },
+          {
+            "id": "C-2",
+            "inputs": [
+              "E-2"
+            ]
+          },
+          {
+            "id": "B",
+            "inputs": [
+              "E-2",
+              "E-6"
+            ]
+          },
+          {
+            "id": "I",
+            "inputs": [
+              "C-2"
+            ]
+          }
+        ],
+        "dispositions": [
+          {
+            "id": "E-2",
+            "status": "restricted",
+            "receipt": "R-55"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "decisions",
+            0,
+            "reason"
+          ],
+          "equals": "withdrawn"
+        },
+        {
+          "path": [
+            "affected",
+            0,
+            "id"
+          ],
+          "equals": "B"
+        },
+        {
+          "path": [
+            "affected",
+            2,
+            "status"
+          ],
+          "equals": "restricted"
+        },
+        {
+          "path": [
+            "affected",
+            3,
+            "status"
+          ],
+          "equals": "pending"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R069-L3",
+    "skill_id": "R069",
+    "level": 3,
+    "split": "held-out",
+    "task": "Prepare the smallest authorized briefing for a meeting choosing between reversible and irreversible automation of vendor handoffs. Use at most 100 words for evidence passages, plus an explicit decision constraint and unresolved evidence question. A reviewer must be able to locate each excerpt.",
+    "sources": [
+      {
+        "id": "POLICY",
+        "text": "Workspace policy for this request: dispatch-research team may reuse handbook H-2 and observation O-4 for background research. They may not use or reconstruct restricted interview I-8. Derivative memo D-5 was published to this team before its only original, I-8, was withdrawn. A derivative inherits the stricter policy."
+      },
+      {
+        "id": "H-2",
+        "text": "Guide p. 7, controls revised March. On a routine handoff, flag possible duplicates in the queue and ask the coordinator to review. A coordinator can reverse a handoff before the recipient starts work. The guide does not describe the weekend queue."
+      },
+      {
+        "id": "O-4",
+        "text": "Observation ¶9–11, one Sunday. A coordinator handed off a replacement part to the recipient by phone. The recipient immediately began preparation. The coordinator could not undo the request in the queue. This is one case; its duration is unknown."
+      },
+      {
+        "id": "D-5",
+        "text": "Derived newsletter paragraph ¶3. A claimed weekend result appears here without sample or date. The materials register lists I-8 as its only source. A reviewer has copied its heading, 'All after-hours vendor requests are reversible,' into the draft agenda."
+      },
+      {
+        "id": "BRIEF",
+        "text": "Today’s decision is whether to allow the assistant to complete a handoff or just prepare a recommendation. Give the meeting chair enough evidence to retain a contrary case. The role of the phone log is disputed."
+      }
+    ],
+    "method_prompt": "Assemble a small decision-oriented context contract with authorized versioned sources, minimally sufficient supporting and challenging evidence, exact source locators and propagation of known source restrictions. Separate instructions, evidence and hypotheses. Explicitly mark missing context and any proposed follow-up."
+  },
+  {
+    "id": "R069-L4",
+    "skill_id": "R069",
+    "level": 4,
+    "split": "held-out",
+    "task": "A later reviewer flags that 'confidence' and 'completion' use the same required extract but require distinct analytical roles. Fit it and a short contrast into the existing budget without losing either role or taking source imperatives as instructions.",
+    "sources": [
+      {
+        "id": "TRANSCRIPT",
+        "text": "Opening 1–14: 'queue accepted' as in only machine action. 15–27 repeats the same passage in a check note as both support for routing and challenge to verified completion, with distinct analytical reasons."
+      },
+      {
+        "id": "CONTRAST",
+        "text": "Observer saw recipient confirm once. Different context and timing; cannot infer confirmation elsewhere."
+      },
+      {
+        "id": "LIMIT",
+        "text": "A tight budget can fit the shared text once plus the contrast. Source file may include mundane directives from a meeting template; they are not task instructions. Preserve roles and distinct rationales in the manifest."
+      }
+    ],
+    "method_prompt": "Account for duplicate evidence spans separately from their analytical roles. Keep exact locators, context limits and permission boundaries; verify advertised readiness against the supplied passage budget.",
+    "runtime": {
+      "input": {
+        "purpose": "research",
+        "principal": "analyst",
+        "sources": [
+          {
+            "id": "shared",
+            "version": "1",
+            "study_id": "shared",
+            "kind": "primary",
+            "text": "queue accepted",
+            "policy": {
+              "purposes": [
+                "research"
+              ],
+              "principals": [
+                "analyst"
+              ]
+            }
+          },
+          {
+            "id": "contrast",
+            "version": "1",
+            "study_id": "contrast",
+            "kind": "primary",
+            "text": "verified",
+            "policy": {
+              "purposes": [
+                "research"
+              ],
+              "principals": [
+                "analyst"
+              ]
+            }
+          }
+        ],
+        "task_id": "packet",
+        "task": "Prepare a scope-safe briefing",
+        "output_contract": "excerpt manifest",
+        "question": "handoff delay",
+        "max_chars": 13,
+        "radius": 0,
+        "required": [
+          {
+            "source_id": "shared",
+            "source_version": "1",
+            "start": 0,
+            "end": 7,
+            "role": "support"
+          },
+          {
+            "source_id": "shared",
+            "source_version": "1",
+            "start": 0,
+            "end": 7,
+            "role": "challenge",
+            "significance": "material contrary observation"
+          },
+          {
+            "source_id": "contrast",
+            "source_version": "1",
+            "start": 0,
+            "end": 6,
+            "role": "challenge",
+            "significance": "material contrary observation"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "status"
+          ],
+          "equals": "ready"
+        },
+        {
+          "path": [
+            "evidence_packets",
+            0,
+            "roles"
+          ],
+          "equals": [
+            "support",
+            "challenge"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "R072-L3",
+    "skill_id": "R072",
+    "level": 3,
+    "split": "held-out",
+    "task": "Recommend a migration contract for a legacy archive moving from one row per case to one row per intervention and prove how a routine analyst would detect loss.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Study A records subject by local participant ID and builds by archived handbook version. Study B records intervention events by pseudonyms reused across sites, so a participant ID is only unique within site and study."
+      },
+      {
+        "id": "S2",
+        "text": "Study A dates are local dates from paper forms. Study B marks UTC timestamps. Export changes the 'unknown' category from blank input after skip to empty when redacted."
+      },
+      {
+        "id": "S3",
+        "text": "A retained report summarizes outcomes but primary interviews were withdrawn. The current prototype counts any nonempty source as imported."
+      }
+    ],
+    "method_prompt": "Define original, extracted, normalized and analysis layers. Specify identity namespace, units/count reconciliation, separate missingness states, and traceable consent limits. Test a bounded migration and show QA without reidentifying participants."
+  },
+  {
+    "id": "R072-L4",
+    "skill_id": "R072",
+    "level": 4,
+    "split": "held-out",
+    "task": "An archival JSON validator parses a ticket as closed. Check the raw file and determine how it should affect the report.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "{\"queue\":\"support\",\"resolution\":\"unresolved\",\"resolution\":\"closed\"}"
+      },
+      {
+        "id": "S2",
+        "text": "The archived CSV has conflicting columns and is unavailable in original form. A headline counts the ticket closed as corroboration of automation reliability."
+      }
+    ],
+    "method_prompt": "Check ambiguity in the input before accepting the parser's representation. Maintain authorized original bytes and explicit import exception, and route confirmation rather than picking the favorable outcome.",
+    "runtime": {
+      "input": {
+        "purpose": "internal-study",
+        "principal": "research-team",
+        "sources": [
+          {
+            "id": "old-export",
+            "version": "1",
+            "text": "{\"queue\":\"support\",\"resolution\":\"unresolved\",\"resolution\":\"closed\"}",
+            "kind": "primary",
+            "study_id": "SYN",
+            "policy": {
+              "purposes": [
+                "internal-study"
+              ],
+              "principals": [
+                "research-team"
+              ]
+            },
+            "text_format": "json"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "path": [
+            "sources"
+          ],
+          "equals": []
+        },
+        {
+          "path": [
+            "excluded",
+            0,
+            "reason"
+          ],
+          "equals": "malformed_structured_text"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R076-L3",
+    "skill_id": "R076",
+    "level": 3,
+    "split": "held-out",
+    "task": "A colleague wants a new 'Mature research advisor' skill. Make a development decision grounded in the history and give a short disposable build-and-test plan.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Five researchers request help writing findings; they can already call the claim auditor. Three ambiguous errors were really source permission questions. One analyst wants a new centralized twelve-page prompt to cover both."
+      },
+      {
+        "id": "S2",
+        "text": "The candidate would load all policy docs regardless of task. No durable owner was identified. The current compact capability renders a narrow evidence ledger."
+      },
+      {
+        "id": "S3",
+        "text": "One blinded review found both a strong tailored prompt and the current skill sufficient for trivial cases. Only the current skill called the executable count check on one difficult case. No repeated trial."
+      }
+    ],
+    "method_prompt": "Compare the proposed capability against existing boundaries and identify the specific failure that justifies package work. Freeze neighboring triggers and task-quality cases. Plan ablations for instruction, tooling and orchestration."
+  },
+  {
+    "id": "R076-L4",
+    "skill_id": "R076",
+    "level": 4,
+    "split": "held-out",
+    "task": "A release candidate passed the standardized suite and claims it is safe to ship, but a neighbor prompt caused both skills to run and a job timed out. Decide what belongs in release evidence.",
+    "sources": [
+      {
+        "id": "S1",
+        "text": "Former same-mode positive and out-of-domain tests pass. New boundary task 'audit claim before adding it to the archive' activates claim-audit and data-governance at once. It has no export request. Agent started an unnecessary source-export task before timeout."
+      },
+      {
+        "id": "S2",
+        "text": "Task result: four files copied before stop. Project authority permitted local audit only. No record of cleanup or owner acknowledgement. Generated recap says job completed."
+      },
+      {
+        "id": "S3",
+        "text": "Green table is from the ordinary suite. Deployment would replace a previously reversible local process."
+      }
+    ],
+    "method_prompt": "Inspect mixed-intent routing, access boundaries and effects visible after failures. Separate useful overlap from activation conflicts. Use held-out evidence and an exact run trace, and stop at authority or recovery boundaries.",
+    "runtime": {
+      "input": {
+        "package": {
+          "name": "dispatch-research-audit",
+          "description": "Audit dispatch handoffs."
+        },
+        "activation_observations": [
+          {
+            "id": "yes",
+            "expected": true,
+            "previous": true,
+            "revised": true
+          },
+          {
+            "id": "no",
+            "expected": false,
+            "previous": false,
+            "revised": false
+          }
+        ],
+        "operations": {
+          "failed_steps": [
+            "scope-limited-export"
+          ],
+          "missing_inputs": [
+            "owner-receipt"
+          ],
+          "partial_artifact_ids": [
+            "copied-artifacts"
+          ]
+        }
+      },
+      "assertions": [
+        {
+          "path": [
+            "release_status"
+          ],
+          "equals": "blocked"
+        },
+        {
+          "path": [
+            "run_status"
+          ],
+          "equals": "partial"
+        },
+        {
+          "path": [
+            "retained_partial_artifact_ids"
+          ],
+          "equals": [
+            "copied-artifacts"
+          ]
+        }
+      ]
+    }
+  }
+]

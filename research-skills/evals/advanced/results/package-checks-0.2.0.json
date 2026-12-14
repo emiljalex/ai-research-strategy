@@ -1,0 +1,122 @@
+[
+  {
+    "id": "R001",
+    "manifest": "skills/rs-001-decision-first-research-architect/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R006",
+    "manifest": "skills/rs-006-deep-domain-immersion/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R010",
+    "manifest": "skills/rs-010-multimodal-research-evidence-processor/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R016",
+    "manifest": "skills/rs-016-negative-case-contradiction-investigator/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R017",
+    "manifest": "skills/rs-017-cognitive-task-analysis/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R019",
+    "manifest": "skills/rs-019-cross-study-meta-synthesis/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R020",
+    "manifest": "skills/rs-020-mixed-methods-triangulation/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R028",
+    "manifest": "skills/rs-028-work-reconstruction/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R033",
+    "manifest": "skills/rs-033-sociotechnical-systems-mapping/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R045",
+    "manifest": "skills/rs-045-ai-opportunity-discovery/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R046",
+    "manifest": "skills/rs-046-human-ai-division-of-labor/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R047",
+    "manifest": "skills/rs-047-agentic-workflow-architecture/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R053",
+    "manifest": "skills/rs-053-ai-product-evaluation/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R058",
+    "manifest": "skills/rs-058-evidence-provenance-claim-auditor/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R059",
+    "manifest": "skills/rs-059-process-provenance-architect/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R061",
+    "manifest": "skills/rs-061-research-repository-intelligence/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R062",
+    "manifest": "skills/rs-062-research-ethics-data-governance/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R069",
+    "manifest": "skills/rs-069-research-context-engineer/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R072",
+    "manifest": "skills/rs-072-research-data-pipeline-engineer/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  },
+  {
+    "id": "R076",
+    "manifest": "skills/rs-076-research-skill-engineering-maintenance/SKILL.md",
+    "structure": "passed",
+    "example_run": "passed"
+  }
+]

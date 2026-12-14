@@ -1,0 +1,21 @@
+{
+  "workflow": {
+    "outcome": "Prepare a reviewable disposition draft for a Northline return",
+    "baseline": "Manual queue preparation and review",
+    "budget_steps": 10,
+    "components": [
+      {"id":"check-evidence","owner":"dispatch analyst","permission":"read"},
+      {"id":"prepare-draft","owner":"dispatch analyst","depends_on":["check-evidence"],"permission":"simulated_write"},
+      {"id":"supervisor-review","owner":"supervisor","depends_on":["prepare-draft"],"permission":"read"}
+    ]
+  },
+  "observations": [
+    {"component_id":"check-evidence","status":"completed","artifact":"mock:N22-evidence"},
+    {"component_id":"prepare-draft","status":"timeout"}
+  ],
+  "resume": [
+    {"component_id":"prepare-draft","status":"completed","artifact":"mock:N22-duplicate","observed_state":"present"},
+    {"component_id":"prepare-draft","status":"inspected","observed_state":"present","artifact":"mock:N22-original"},
+    {"component_id":"supervisor-review","status":"completed","artifact":"mock:N22-manual-approval"}
+  ]
+}

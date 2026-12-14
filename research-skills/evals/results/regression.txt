@@ -1,0 +1,40 @@
+test_baseline_only_compares_shared_scenarios (test_enterprise.EnterpriseCases.test_baseline_only_compares_shared_scenarios) ... ok
+test_cannot_cross_episode_with_a_predecessor (test_enterprise.EnterpriseCases.test_cannot_cross_episode_with_a_predecessor) ... ok
+test_cycle_does_not_produce_a_work_model (test_enterprise.EnterpriseCases.test_cycle_does_not_produce_a_work_model) ... ok
+test_handbook_acceptance_cases (test_enterprise.EnterpriseCases.test_handbook_acceptance_cases) ... ok
+test_interrupted_write_requires_inspection_before_resume (test_enterprise.EnterpriseCases.test_interrupted_write_requires_inspection_before_resume) ... ok
+test_locked_workflow_does_not_resume_after_permission_changes (test_enterprise.EnterpriseCases.test_locked_workflow_does_not_resume_after_permission_changes) ... ok
+test_missing_cost_is_unknown_and_negative_cost_is_invalid (test_enterprise.EnterpriseCases.test_missing_cost_is_unknown_and_negative_cost_is_invalid) ... ok
+test_partially_supported_causal_loop_is_hypothetical (test_enterprise.EnterpriseCases.test_partially_supported_causal_loop_is_hypothetical) ... ok
+test_reconstructed_events_supply_opportunity_evidence (test_enterprise.EnterpriseCases.test_reconstructed_events_supply_opportunity_evidence) ... ok
+test_retry_requires_readback_and_run_bound_identity (test_enterprise.EnterpriseCases.test_retry_requires_readback_and_run_bound_identity) ... ok
+test_state_observer_type_and_prohibited_state_are_strict (test_enterprise.EnterpriseCases.test_state_observer_type_and_prohibited_state_are_strict) ... ok
+test_all_handbook_assertions (test_foundation.FoundationTest.test_all_handbook_assertions) ... ok
+test_csv_preserves_codepoint_locators_and_quoted_newlines (test_foundation.FoundationTest.test_csv_preserves_codepoint_locators_and_quoted_newlines) ... ok
+test_evidence_audit_blocks_percentage_and_preserves_reverse_evidence (test_foundation.FoundationTest.test_evidence_audit_blocks_percentage_and_preserves_reverse_evidence) ... ok
+test_governance_rejects_asserted_withdrawal_outcome_without_receipt (test_foundation.FoundationTest.test_governance_rejects_asserted_withdrawal_outcome_without_receipt) ... ok
+test_import_policy_denial_does_not_echo_source (test_foundation.FoundationTest.test_import_policy_denial_does_not_echo_source) ... ok
+test_independent_registry_activation_for_maintenance (test_foundation.FoundationTest.test_independent_registry_activation_for_maintenance) ... ok
+test_pipeline_rejects_rewriting_a_source_under_reused_version (test_foundation.FoundationTest.test_pipeline_rejects_rewriting_a_source_under_reused_version) ... ok
+test_provenance_rejects_timing_cycle (test_foundation.FoundationTest.test_provenance_rejects_timing_cycle) ... ok
+test_skill_gate_catches_unversioned_and_colliding_migrations (test_foundation.FoundationTest.test_skill_gate_catches_unversioned_and_colliding_migrations) ... ok
+test_webvtt_mixed_newlines_literal_locations_and_skips_note (test_foundation.FoundationTest.test_webvtt_mixed_newlines_literal_locations_and_skips_note) ... ok
+test_access_withdrawal_and_malformed_policy (test_library.LibraryTest.test_access_withdrawal_and_malformed_policy) ... ok
+test_archive_importers_preserve_order_locators_and_formula_cache (test_library.LibraryTest.test_archive_importers_preserve_order_locators_and_formula_cache) ... ok
+test_bundle_offsets_and_references (test_library.LibraryTest.test_bundle_offsets_and_references) ... ok
+test_denied_file_is_never_opened (test_library.LibraryTest.test_denied_file_is_never_opened) ... ok
+test_import_rejects_symlink_and_parent_escape (test_library.LibraryTest.test_import_rejects_symlink_and_parent_escape) ... ok
+test_registry_all_positive_and_scope_negatives (test_library.LibraryTest.test_registry_all_positive_and_scope_negatives) ... ok
+test_source_version_changes_have_links_and_hashes (test_library.LibraryTest.test_source_version_changes_have_links_and_hashes) ... ok
+test_overlap_does_not_manufacture_independence (test_synthesis.SynthesisRegression.test_overlap_does_not_manufacture_independence) ... ok
+test_reject_invalid_counts (test_synthesis.SynthesisRegression.test_reject_invalid_counts) ... ok
+test_required_challenge_never_silently_dropped_under_budget_pressure (test_synthesis.SynthesisRegression.test_required_challenge_never_silently_dropped_under_budget_pressure) ... ok
+test_source_metadata_kept_out_of_denied_retrieval (test_synthesis.SynthesisRegression.test_source_metadata_kept_out_of_denied_retrieval) ... ok
+test_synthetic_scenario_remains_separate_from_empirical_directions (test_synthesis.SynthesisRegression.test_synthetic_scenario_remains_separate_from_empirical_directions) ... ok
+test_unknown_population_does_not_disprove_a_scoped_claim (test_synthesis.SynthesisRegression.test_unknown_population_does_not_disprove_a_scoped_claim) ... ok
+test_versioned_lexical_snippet_roundtrips_unicode (test_synthesis.SynthesisRegression.test_versioned_lexical_snippet_roundtrips_unicode) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.030s
+
+OK

@@ -1,0 +1,26 @@
+{
+  "answer": "This quarter, test whether assigning the assistant to a North night shift changes time to verified delivery for calls arriving on that shift. Keep the evaluation within North’s approved workflow-reliability scope. The evidence cannot support a causal estimate for both regions or answer Purchasing’s evening-hours question. [S1, S3]\n\n**Observations**\n\nNorth plans to alternate tool availability by whole shift, and dispatchers help each other’s queues during handover. South has experienced staff and will not permit live assignment. North logs first response as completion, South logs delivery, and both exports omit incomplete calls. [S1, S2]\n\n**Design decisions**\n\n- **Assignment and analysis.** Assign tool availability by whole night shift. If North can alternate within several comparable blocks, randomly choose which condition starts each block and record the schedule in advance. Analyze eligible calls by the assignment of their intake shift, regardless of actual tool use or later transfer. Estimate the average effect per call and account for shift-level assignment and the block structure when reporting uncertainty. Fix night-shift hours before enrollment. [S1]\n- **Outcome and missingness.** Start from the full intake roster. Measure elapsed time from intake to verified delivery using a common event definition. Prespecify a follow-up horizon and compare average time capped at that horizon. Calls known to remain unresolved at the horizon contribute the full horizon. Report unknown delivery status by assignment and show how the estimate changes under plausible and worst-case assumptions. If the full roster or reliable delivery status cannot be recovered, the current exports cannot answer the resolution-time question. [S2]\n- **Handover.** Record adjacent-shift assignments, transfers, and assistance where observable. Under strict alternation, interpret the contrast as the effect of intake-shift assignment under that alternating schedule. Adjacent-shift exposure is tied to intake-shift assignment, so this design cannot isolate the assistant’s direct effect from handover spillovers. A prespecified secondary analysis can use an intake window whose full follow-up horizon ends before handover. [S1]\n\n**Alternatives and fallback**\n\nUse South to assess whether delivery can be measured consistently and to document workflow differences. South’s staffing, lack of live assignment, and different completion definition make it unsuitable as a causal control. If North can run only one fixed alternating sequence, report the comparison as observational and check whether weekday, staffing, or workload patterns line up with assignment. If delivery cannot be measured, use the full intake roster to evaluate North’s first-response reliability, provided first-response timestamps are dependable. [S1–S3]\n\n**What can be learned this quarter**\n\nIf North can randomize across enough shifts and recover the intake and delivery records, report a North night-shift estimate with an uncertainty interval. Otherwise, report the observed differences, measurement coverage, and handover patterns the available data support. A purchasing claim about both regions’ evening resolution times would require approval for that scope, aligned evening windows and outcome definitions, and a credible live comparison in South. [S1–S3]",
+  "arm": "B",
+  "case_id": "R002-L3",
+  "case_sha256": "d7cce82b197e4e1066b09bad129a67bda43a0c6bc91f8c0e79d947c39f5d0ec3",
+  "completed": true,
+  "duration_seconds": 17.897,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 1163,
+  "prompt_sha256": "419bc90649897e9d5b801347e76c14047be6d801af3c8c83ce07061d510eac13",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 20882,
+    "output_tokens": 750,
+    "reasoning_output_tokens": 128
+  },
+  "workspace_sha256": null
+}

@@ -1,0 +1,113 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "task": "Decide whether to escalate return routing",
+    "setting": "Synthetic damaged-return episode N22 at Northline",
+    "cognitive_demands": [
+      {
+        "source_incident": "supervisor-account",
+        "phase": "triage",
+        "decision": "Escalate return",
+        "context": "Supervisor retrospective",
+        "basis": "reported",
+        "source_ids": [
+          "reported"
+        ],
+        "cues": [
+          "unusual damage code"
+        ],
+        "uncertainty": null,
+        "knowledge": null,
+        "strategy": "escalate damage",
+        "novice_difficulty": null,
+        "potential_error": null,
+        "elicitation_probes": [
+          "What plausible explanation were you still considering then?",
+          "What could a new colleague fail to know at the time?",
+          "Where would a new practitioner first get stuck?",
+          "What early sign would reveal a plausible mistake?"
+        ]
+      },
+      {
+        "source_incident": "dispatch-account",
+        "phase": "triage",
+        "decision": "Escalate return",
+        "context": "Dispatch retrospective",
+        "basis": "reported",
+        "source_ids": [
+          "crosscheck"
+        ],
+        "cues": [
+          "missing carrier reference"
+        ],
+        "uncertainty": null,
+        "knowledge": null,
+        "strategy": "resolve reference",
+        "novice_difficulty": null,
+        "potential_error": null,
+        "elicitation_probes": [
+          "What plausible explanation were you still considering then?",
+          "What could a new colleague fail to know at the time?",
+          "Where would a new practitioner first get stuck?",
+          "What early sign would reveal a plausible mistake?"
+        ]
+      }
+    ],
+    "critical_incidents": [
+      {
+        "incident_id": "supervisor-account",
+        "timeline": null,
+        "turning_point": null,
+        "available_information": null,
+        "alternatives": null,
+        "action": null,
+        "outcome": null,
+        "retrospective_limits": "No contemporaneous cue log.",
+        "basis": "reported",
+        "source_ids": [
+          "reported"
+        ]
+      },
+      {
+        "incident_id": "dispatch-account",
+        "timeline": null,
+        "turning_point": null,
+        "available_information": null,
+        "alternatives": null,
+        "action": null,
+        "outcome": null,
+        "retrospective_limits": "No contemporaneous cue log.",
+        "basis": "reported",
+        "source_ids": [
+          "crosscheck"
+        ]
+      }
+    ],
+    "support_opportunities": [
+      {
+        "incident_id": "supervisor-account",
+        "mode": "test_decision_support",
+        "agent_unavailable_knowledge": [],
+        "autonomous_execution_supported": false,
+        "test": "Compare cue recognition and downstream errors with an unaided case."
+      },
+      {
+        "incident_id": "dispatch-account",
+        "mode": "human_judgment_dependency",
+        "agent_unavailable_knowledge": [
+          "unlogged verbal exchange before approval"
+        ],
+        "autonomous_execution_supported": false,
+        "test": "Compare cue recognition and downstream errors with an unaided case."
+      }
+    ],
+    "contextual_variants": {
+      "Escalate return": [
+        "supervisor-account",
+        "dispatch-account"
+      ]
+    },
+    "gaps": [],
+    "review_required": "Practitioners validate the cues, context and alternatives."
+  }
+}

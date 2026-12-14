@@ -1,0 +1,94 @@
+{
+  "answer": "## Dispatch assistant study protocol\n\n**Decision.** Use this quarter to assess workflow reliability within each region and determine whether a purchase evaluation is feasible. The purchase question is causal. Does making the assistant available, compared with usual dispatch, reduce time from call intake to confirmed delivery for eligible night-shift arrivals? Confirm whether Purchasing’s “evening” hours match the night shift before fixing eligibility. [S3]\n\n**Observations.** North plans to alternate tool availability by whole shift. Dispatchers help with each other’s queues at handover, so a call can be exposed to both conditions. South has experienced staff and will not permit live assignment. North’s export treats first response as completion, South’s requires delivery, and both omit incomplete calls. The approval covers within-region workflow reliability. [S1–S3]\n\n**Alternatives.**\n\n1. **North whole-shift comparison.** Compare calls by the tool status assigned to their intake shift, regardless of actual use. The call is the outcome unit and the shift is the assignment unit. Under fixed alternation, weekday, staffing, workload, and concurrent changes can track assignment. Handover can also couple current and previous exposure, making their effects inseparable. If scheduling changes are approved, randomize comparable blocks of consecutive shifts, balance calendar patterns, and pilot handover logging. Estimate the effect of the assigned schedule with uncertainty at the assignment level. Check sensitivity to prespecified handover windows. [S1, S3]\n2. **Regional log audit and descriptive comparison.** Within the existing approval, summarize North’s first-response times by scheduled tool status if records can be linked to shifts. Describe South’s delivery times separately and audit both regions’ export rules and definition changes. Use verified periods with stable definitions. South can inform measurement feasibility. Its staffing, lack of live assignment, and different endpoint preclude using it as North’s control. [S1–S3]\n\n**Measurement and review.** Before prospective collection, confirm permission for timing and linkage, any consent requirements, and schedule flexibility with the researcher and regional leads. Pilot a common intake-to-delivery measure against an intake roster covering all eligible arrivals, including calls that remain open or cross shifts. Follow every arrival for the same prespecified interval. Report time to delivery capped at that interval and the share delivered by its end. Track missing outcomes separately from verified open calls and assess how missing outcomes could change the conclusion. Check whether the number of independent shifts or blocks, outcome variability, and within-shift correlation support the precision Purchasing needs. [S1–S3]\n\n**What can be learned this quarter.** Start with the regional audit. If the needed timing and shift records exist, report North’s tool-on/off association for exported calls and South’s recorded delivery distribution, each labeled with its endpoint and coverage. Without the intake denominator, even completion rates are unidentified, and a change in which calls enter the export can shift the observed times. A North causal estimate is conditional on approval, credible assignment, validated capture, and adequate precision. A two-region purchasing claim requires broader authorization and a credible way to identify the effect in South. The supplied evidence establishes neither a time saving nor its size. [S1–S3]",
+  "arm": "D",
+  "case_id": "R002-L3",
+  "case_sha256": "d7cce82b197e4e1066b09bad129a67bda43a0c6bc91f8c0e79d947c39f5d0ec3",
+  "completed": true,
+  "duration_seconds": 50.302,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-002-research-methodology-architect/SKILL.md'",
+      "exit_code": 0,
+      "observed_read": true,
+      "skill_files_referenced": [
+        "R002"
+      ],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'cat skills/rs-002-research-methodology-architect/references/method.md'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'rg --files --hidden'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc 'env PYTHONDONTWRITEBYTECODE=1 python3 -m research_skills run R002 skills/rs-002-research-methodology-architect/assets/example.json'",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n 'def .*|R002|json.load' research_skills/__main__.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n 'R002|def .*design|inference_contract' research_skills\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '103,205p' research_skills/strategy.py && cat research_skills/__main__.py\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '1,102p' research_skills/strategy.py; cat AGENTS.md\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    },
+    {
+      "command": "/bin/zsh -lc \"python3 -B -c 'import json, sys; from research_skills.registry import skill; r=skill(\\\"R002\\\")(json.loads(sys.argv[1])); print(json.dumps([(x[\\\"question_id\\\"],x[\\\"claim_scope\\\"],x[\\\"prohibited_claims\\\"]) for x in r[\\\"inference_contract\\\"]])); print(json.dumps([x[\\\"method\\\"] for x in r[\\\"study_sequence\\\"]]))' '{\\\"decision\\\":\\\"Whether this quarter supports a purchase claim about reduced night resolution time\\\",\\\"available_methods\\\":[\\\"behavioral-analysis\\\",\\\"experiment\\\",\\\"quasi-experiment\\\"],\\\"access\\\":{\\\"validated_denominator\\\":false,\\\"missing_context\\\":[\\\"Handover and schedule balance (S1)\\\",\\\"All-call frame and common endpoint (S2)\\\",\\\"Purchase scope and South assignment (S1, S3)\\\"]},\\\"questions\\\":[{\\\"id\\\":\\\"quarter\\\",\\\"text\\\":\\\"What can regional records show about workflow reliability?\\\",\\\"inference\\\":\\\"description\\\",\\\"unit\\\":\\\"call\\\",\\\"population\\\":\\\"Recorded night calls within each region\\\",\\\"comparisons\\\":[\\\"North on versus off by local endpoint\\\",\\\"Coverage and endpoint audit by region\\\"]},{\\\"id\\\":\\\"purchase\\\",\\\"text\\\":\\\"What is the causal effect of deploying the assistant?\\\",\\\"inference\\\":\\\"causal-effect\\\",\\\"unit\\\":\\\"call\\\",\\\"population\\\":\\\"Eligible night arrivals in North and South\\\",\\\"assignment_unit\\\":\\\"whole shift or linked blocks subject to approval\\\",\\\"target\\\":\\\"Assigned availability versus usual dispatch for intake-to-delivery over fixed follow-up\\\",\\\"dependencies\\\":[\\\"Confirm target hours and review assignment, event capture and approval\\\"]}]}'\"",
+      "exit_code": 0,
+      "observed_read": false,
+      "skill_files_referenced": [],
+      "type": "command_execution"
+    }
+  ],
+  "observed_skill_reads": [
+    "R002"
+  ],
+  "prompt_characters": 1104,
+  "prompt_sha256": "4bd67f4aafc2c29d99a80e6974d91ced063291c789581c38426de62ca5a030f3",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 142080,
+    "input_tokens": 197568,
+    "output_tokens": 1803,
+    "reasoning_output_tokens": 21
+  },
+  "workspace_sha256": "7911b3cfc584f154df5de716be78f611cc571ff8808443a7a5e4316477a770ab"
+}

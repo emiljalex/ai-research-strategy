@@ -1,0 +1,139 @@
+{
+  "activities": [
+    {
+      "input_sha256": "a96ac3af5adfefb8d8d1f9f8ba2c092adc37acae81a26f4dcdf015722c19ddaf",
+      "inputs": [
+        "legacy-note.txt",
+        "legacy-slide-copy.txt",
+        "field-log.txt",
+        "context-notes.txt",
+        "queue-telemetry.csv",
+        "nyc311-aggregate.json"
+      ],
+      "operation": "run-archive-pilot",
+      "output_sha256": "0fc0edf7eace8fcedd45692407c2bb74e25d3ad2478f4976209f7fb428a64f76",
+      "stage": "A01-archive-packet"
+    },
+    {
+      "input_sha256": "3d063c4de89f7df53f13b67ad1b63c352c35497bd38fbf3e8a80e5d4c95e0e24",
+      "inputs": [
+        "queue-telemetry.csv"
+      ],
+      "operation": "stratify",
+      "output_sha256": "1ca46489bb5ddd115587cd27a96121ead824c98812c6b1f129e38c1af4909e5c",
+      "stage": "A02-stratified-receipt-calculation"
+    },
+    {
+      "input_sha256": "722202a49117878d2304b9d718bf565d9decebed0e69ce7c9bd654e8c767cd8e",
+      "inputs": [
+        "A01-archive-packet",
+        "A02-stratified-receipt-calculation"
+      ],
+      "operation": "R020",
+      "output_sha256": "8a487492c2cdf1f1ea9422b2f86accc4457876d695d338bd4b8524df5e7ad998",
+      "stage": "A03-mixed-method-review"
+    },
+    {
+      "input_sha256": "80948afa9df03f4e8d4322a805466c6b2b153c874cd31f7ff9734cd6435514f0",
+      "inputs": [
+        "A01-archive-packet",
+        "A02-stratified-receipt-calculation",
+        "nyc311-aggregate.json"
+      ],
+      "operation": "R019",
+      "output_sha256": "aa1063b7aaae3ccb7681860f8f622bbd8962bdab955af76451f2839674b655f5",
+      "stage": "A04-transfer-assessment"
+    },
+    {
+      "input_sha256": "998b8f370cb394e1bd07c0883d20172fe0656af0bdc514b164c04b5b97fcc1f1",
+      "inputs": [
+        "field-log.txt"
+      ],
+      "operation": "R017",
+      "output_sha256": "c79a9f91d69d6bc88dc2b70e23037b7d14bd53568b6abf0558c3c9289a9190ca",
+      "stage": "B01-cognitive-work"
+    },
+    {
+      "input_sha256": "d0d2c263429bfaf07d4e52d58e1c55f7d42e417aa6e6460a22e948ba683b342c",
+      "inputs": [
+        "field-log.txt",
+        "context-notes.txt",
+        "B01-cognitive-work"
+      ],
+      "operation": "R028",
+      "output_sha256": "d75a2b27b9de8c9c4faa3aa5d183c2a6c85236186b557906375fbb75e22bb75c",
+      "stage": "B02-work-reconstruction"
+    },
+    {
+      "input_sha256": "1ab286ac60b7faf58bdede9a96f9721476edacf6d04f609c3791f1e5de093e4a",
+      "inputs": [
+        "B02-work-reconstruction",
+        "A02-stratified-receipt-calculation"
+      ],
+      "operation": "R033",
+      "output_sha256": "ee92b5cd9fb63c194eab2d8637e34ba42ec2ea45dd4c6f76c6a3cda13eae1bef",
+      "stage": "B03-sociotechnical-map"
+    },
+    {
+      "input_sha256": "6fe9ad8f0bb50e8e7784e84b1b6a3dd28bf14c19692f791cb85a1ba908f2b037",
+      "inputs": [
+        "B02-work-reconstruction",
+        "B03-sociotechnical-map"
+      ],
+      "operation": "R045",
+      "output_sha256": "202631ac70bf9a3d3126cca32443d9ded3dc2dede143c8719f20f487ca8941f3",
+      "stage": "C01-intervention-options"
+    },
+    {
+      "input_sha256": "d0f2f736c9d304b42c9ebb64b0ec44f11d38533bbf8895f9120d8848a43274f7",
+      "inputs": [
+        "C01-intervention-options"
+      ],
+      "operation": "R046",
+      "output_sha256": "712452dcb12a115f83779b17067dde0260f0d119e91c23c37aa267d97c2da568",
+      "stage": "C02-responsibility-and-latency"
+    },
+    {
+      "input_sha256": "85f17cd537b88e6313687c6f114191cbe8c603cbdda8c199406bc4738d6a77e0",
+      "inputs": [
+        "C02-responsibility-and-latency"
+      ],
+      "operation": "R047",
+      "output_sha256": "6e950b31c5faf34e8d6d9b733c41e3bb5b069859627154e6fb04c963aee94000",
+      "stage": "C03-timeout-checkpoint"
+    },
+    {
+      "input_sha256": "b6824a5877fc390195d8be44ced3189fe685cfe49bb24d7ddae84f9ee4de3038",
+      "inputs": [
+        "C03-timeout-checkpoint"
+      ],
+      "operation": "R047",
+      "output_sha256": "4d6d2005a96e6fbfdce3247ae9a4f6677c64418c67ae89756d75bd30ad067965",
+      "stage": "C04-readback-interpretation"
+    },
+    {
+      "input_sha256": "929ee7a4c08f7dd21161bfd653a57e0bf72d731151dc3bd836aeff2b562edd99",
+      "inputs": [
+        "C01-intervention-options",
+        "C02-responsibility-and-latency",
+        "C04-readback-interpretation"
+      ],
+      "operation": "R053",
+      "output_sha256": "6cc2721e97b879ea31c5728f7fa1b96d7edb02aa194110939a9ebace0ae22195",
+      "stage": "C05-counterfactual-replay"
+    }
+  ],
+  "data_class": "fictional except separately labelled NYC comparator",
+  "evaluation": "observed scripted check pass",
+  "field_inference": "Unverified. New observations and accountable owner required.",
+  "implementation_version": "0.2.0",
+  "input_sha256": {
+    "context-notes.txt": "c85beb3b744d943c505ddea82656eef25fd685d4f7a024899cf029a1ccf2312a",
+    "field-log.txt": "0295a5cd14247c1dcee0cc2148bdce0cd8e2f881383d7569589f1d1dde985745",
+    "legacy-note.txt": "1aeffb7dc59ec0dd717410189e06cfc21e35e7ae9b96e6d6fd06b0a92aa648db",
+    "legacy-slide-copy.txt": "1aeffb7dc59ec0dd717410189e06cfc21e35e7ae9b96e6d6fd06b0a92aa648db",
+    "nyc311-aggregate.json": "a601b5710d9a39e7f8f36bd3a32fb64fa76c17b1922e66cdd6595c9a300c4692",
+    "queue-telemetry.csv": "eb7e4155d486aab32fc4c7a60885da7988f84ef4c6c193daf16a3325ba218a4f"
+  },
+  "model": null
+}

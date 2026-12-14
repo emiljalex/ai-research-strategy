@@ -1,0 +1,69 @@
+{
+  "entities": [
+    {
+      "id": "codebook-v1",
+      "version": "1"
+    },
+    {
+      "id": "codebook-v2",
+      "version": "2"
+    },
+    {
+      "id": "segment-a",
+      "version": "1"
+    },
+    {
+      "id": "segment-b",
+      "version": "1"
+    },
+    {
+      "id": "finding",
+      "version": "1"
+    }
+  ],
+  "activities": [
+    {
+      "id": "code-a",
+      "operation": "code-a",
+      "actor": "Researcher A",
+      "status": "succeeded",
+      "basis": "observed",
+      "inputs": [
+        "codebook-v1"
+      ],
+      "outputs": [
+        "segment-a"
+      ]
+    },
+    {
+      "id": "code-b",
+      "operation": "code-b",
+      "actor": "Researcher A",
+      "status": "succeeded",
+      "basis": "observed",
+      "inputs": [
+        "codebook-v2"
+      ],
+      "outputs": [
+        "segment-b"
+      ]
+    },
+    {
+      "id": "synthesize",
+      "operation": "synthesize",
+      "actor": "Researcher A",
+      "status": "succeeded",
+      "basis": "observed",
+      "inputs": [
+        "segment-a",
+        "segment-b"
+      ],
+      "outputs": [
+        "finding"
+      ]
+    }
+  ],
+  "changed_ids": [
+    "codebook-v1"
+  ]
+}

@@ -1,0 +1,25 @@
+======================================================================
+FAIL: test_verified_link_that_resolves_to_different_title_is_held (evals.test_wave5_strategy.SecondaryResearchTest.test_verified_link_that_resolves_to_different_title_is_held)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_wave5_strategy.py", line 140, in test_verified_link_that_resolves_to_different_title_is_held
+    self.assertEqual(result["evidence_table"][0]["screening"], "reference-mismatch")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'included' != 'reference-mismatch'
+- included
++ reference-mismatch
+
+
+======================================================================
+FAIL: test_recomputes_reported_rate_with_explicit_tolerance (evals.test_wave5_strategy.MethodologicalChallengeTest.test_recomputes_reported_rate_with_explicit_tolerance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_wave5_strategy.py", line 154, in test_recomputes_reported_rate_with_explicit_tolerance
+    self.assertIn("rate:time:reported", result["review_memo"]["credible_threats"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'rate:time:reported' not found in ['causal:time']
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+FAILED (failures=2)

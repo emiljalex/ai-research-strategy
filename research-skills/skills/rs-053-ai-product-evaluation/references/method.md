@@ -1,0 +1,7 @@
+# AI Product Evaluation Scientist method notes
+
+Define both task and trial. A plausible completion message can coexist with an unchanged environment, an incorrect result or a duplicate effect. Check observed outcome and prohibited state independently of presentation, use independent expert ratings for interpretive quality, and preserve disagreements for adjudication. Report variability with actual denominators, stratifying by task family and retaining infrastructure failures. Compare repeated paired cases under equivalent conditions. Use confidence intervals or uncertainty analysis appropriate to the sampling plan when making general claims.
+
+A small synthetic suite is useful for regression but cannot justify deployment quality. The model, tools, case coverage, baseline and assessor conditions belong in the review record. [Anthropic, Demystifying Evals for AI Agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+
+Matched-start counts cover observed pairs in the supplied trial ledger. Record plausible differences in task materials, tools, rubric, environment and assessor behavior even if a start fingerprint agrees. Record all critical errors and unverified readback separately from successful prose. State results conditionally until independent observation and calibrated grading are available. [Anthropic’s primary engineering discussion of outcome versus transcript](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)

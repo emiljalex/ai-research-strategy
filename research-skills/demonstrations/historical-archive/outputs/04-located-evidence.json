@@ -1,0 +1,64 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "evidence": [
+      {
+        "id": "historical-finding",
+        "source_id": "report",
+        "source_version": "1",
+        "start": 111,
+        "end": 167,
+        "kind": "quote",
+        "text": "routine requests consistently bypassed supervisor review",
+        "modality": "unknown",
+        "speaker": null,
+        "verification": "verified",
+        "study_id": "AR-2022",
+        "session_id": null,
+        "extraction_method": "supplied_text_locator"
+      },
+      {
+        "id": "pilot-exception",
+        "source_id": "queue",
+        "source_version": "1",
+        "start": 35,
+        "end": 86,
+        "kind": "observation",
+        "text": "C01,2025-Q4,dispatch lead,routine,supervisor review",
+        "modality": "unknown",
+        "speaker": null,
+        "verification": "pending",
+        "study_id": "AR-2025",
+        "session_id": null,
+        "extraction_method": "supplied_text_locator"
+      }
+    ],
+    "unresolved": [],
+    "excluded": [],
+    "alignments": [],
+    "cues": [
+      {
+        "source_id": "clip",
+        "source_version": "1",
+        "start": 38,
+        "end": 86,
+        "start_ms": 9000,
+        "end_ms": 11000,
+        "text": "The supervisor checked the damaged-item request.",
+        "speaker": null,
+        "verification": "pending"
+      },
+      {
+        "source_id": "clip",
+        "source_version": "1",
+        "start": 118,
+        "end": 159,
+        "start_ms": 11000,
+        "end_ms": 14000,
+        "text": "[Overlapping speech, sentence incomplete]",
+        "speaker": null,
+        "verification": "pending"
+      }
+    ]
+  }
+}

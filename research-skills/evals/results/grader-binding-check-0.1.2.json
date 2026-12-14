@@ -1,0 +1,9 @@
+{
+  "scenario_id": "S-roster",
+  "fixture": "evals/fixtures/grader-calibration-0.1.2-v2.json",
+  "mutation": "answer text changed with same IDs and saved ratings",
+  "observed_exit_code": 2,
+  "observed_error": "research-skills: expert_assessments has stale or missing answer_sha256",
+  "unchanged_technical_gate": "passed",
+  "unchanged_comparative_use": "blocked"
+}

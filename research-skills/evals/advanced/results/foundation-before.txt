@@ -1,0 +1,121 @@
+test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) ...
+  test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R010-L4') ... FAIL
+  test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R058-L3') ... FAIL
+  test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R059-L4') ... ERROR
+  test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R062-L1') ... FAIL
+  test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R062-L3') ... FAIL
+  test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R072-L4') ... FAIL
+  test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R076-L2') ... FAIL
+
+======================================================================
+ERROR: test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R059-L4')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_advanced_foundation.py", line 23, in test_supplied_runtime_projections
+    value = value[step]
+            ~~~~~^^^^^^
+IndexError: list index out of range
+
+======================================================================
+FAIL: test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R010-L4')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_advanced_foundation.py", line 25, in test_supplied_runtime_projections
+    self.assertEqual(value, assertion["equals"], assertion["path"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [{'id': 'bad', 'source_id': 'interview', '[265 chars]or'}] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+{'id': 'bad', 'source_id': 'interview', 'source_version': '1', 'start': 0, 'end': 18, 'kind': 'observation', 'text': 'Approve clicked and override succeeded.', 'modality': 'video', 'speaker': None, 'verification': 'verified', 'study_id': 'SYN', 'session_id': None, 'extraction_method': 'supplied_text_locator'}
+
++ []
+- [{'end': 18,
+-   'extraction_method': 'supplied_text_locator',
+-   'id': 'bad',
+-   'kind': 'observation',
+-   'modality': 'video',
+-   'session_id': None,
+-   'source_id': 'interview',
+-   'source_version': '1',
+-   'speaker': None,
+-   'start': 0,
+-   'study_id': 'SYN',
+-   'text': 'Approve clicked and override succeeded.',
+-   'verification': 'verified'}] : ['evidence']
+
+======================================================================
+FAIL: test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R058-L3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_advanced_foundation.py", line 25, in test_supplied_runtime_projections
+    self.assertEqual(value, assertion["equals"], assertion["path"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'method_review_required' != 'blocked'
+- method_review_required
++ blocked
+ : ['ledger', 0, 'status']
+
+======================================================================
+FAIL: test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R062-L1')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_advanced_foundation.py", line 25, in test_supplied_runtime_projections
+    self.assertEqual(value, assertion["equals"], assertion["path"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'allowed_for_declared_scope' != 'denied'
+- allowed_for_declared_scope
++ denied
+ : ['decisions', 0, 'status']
+
+======================================================================
+FAIL: test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R062-L3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_advanced_foundation.py", line 25, in test_supplied_runtime_projections
+    self.assertEqual(value, assertion["equals"], assertion["path"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'allowed_for_declared_scope' != 'denied'
+- allowed_for_declared_scope
++ denied
+ : ['decisions', 0, 'status']
+
+======================================================================
+FAIL: test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R072-L4')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_advanced_foundation.py", line 25, in test_supplied_runtime_projections
+    self.assertEqual(value, assertion["equals"], assertion["path"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [{'id': 'old-export', 'version': '1', 'tex[264 chars]d'}}] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+{'id': 'old-export', 'version': '1', 'text': '{"queue":"support","resolution":"unresolved","resolution":"closed"}', 'kind': 'primary', 'study_id': 'SYN', 'policy': {'purposes': ['internal-study'], 'principals': ['research-team']}, 'text_format': 'json', 'parsed': {'queue': 'support', 'resolution': 'closed'}}
+
++ []
+- [{'id': 'old-export',
+-   'kind': 'primary',
+-   'parsed': {'queue': 'support', 'resolution': 'closed'},
+-   'policy': {'principals': ['research-team'], 'purposes': ['internal-study']},
+-   'study_id': 'SYN',
+-   'text': '{"queue":"support","resolution":"unresolved","resolution":"closed"}',
+-   'text_format': 'json',
+-   'version': '1'}] : ['sources']
+
+======================================================================
+FAIL: test_supplied_runtime_projections (test_advanced_foundation.FoundationBenchmarks.test_supplied_runtime_projections) (case='R076-L2')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_advanced_foundation.py", line 25, in test_supplied_runtime_projections
+    self.assertEqual(value, assertion["equals"], assertion["path"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'field_handoff_pass' != 'field_handoff_blocked'
+- field_handoff_pass
++ field_handoff_blocked
+ : ['compatibility', 'status']
+
+----------------------------------------------------------------------
+Ran 1 test in 0.012s
+
+FAILED (failures=6, errors=1)

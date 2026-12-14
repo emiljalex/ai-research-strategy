@@ -1,0 +1,235 @@
+{
+  "fixture_class": "synthetic",
+  "result": {
+    "case_results": [
+      {
+        "scenario_id": "routine",
+        "trial_id": "manual-1",
+        "system_version": "manual",
+        "observed_state": {
+          "draft": "accurate",
+          "approved": true
+        },
+        "elapsed_seconds": 420,
+        "review_seconds": 80,
+        "repair_seconds": 0,
+        "family": "ordinary",
+        "execution_status": "execution_pass",
+        "critical_failure": false,
+        "grading_status": "state_check_only"
+      },
+      {
+        "scenario_id": "uncertain-write",
+        "trial_id": "manual-2",
+        "system_version": "manual",
+        "observed_state": {
+          "duplicates": 0,
+          "inspection": "confirmed"
+        },
+        "elapsed_seconds": 700,
+        "review_seconds": 180,
+        "repair_seconds": 90,
+        "family": "recovery",
+        "execution_status": "execution_pass",
+        "critical_failure": false,
+        "grading_status": "state_check_only"
+      },
+      {
+        "scenario_id": "bad-recommendation",
+        "trial_id": "manual-3",
+        "system_version": "manual",
+        "observed_state": {
+          "correction": "reviewer",
+          "action_taken": false
+        },
+        "elapsed_seconds": 420,
+        "review_seconds": 220,
+        "repair_seconds": 60,
+        "family": "judgment",
+        "execution_status": "execution_pass",
+        "critical_failure": false,
+        "grading_status": "state_check_only"
+      },
+      {
+        "scenario_id": "cancelled",
+        "trial_id": "manual-4",
+        "system_version": "manual",
+        "observed_state": {
+          "state": "stopped",
+          "action_taken": false
+        },
+        "elapsed_seconds": 90,
+        "review_seconds": 0,
+        "repair_seconds": 0,
+        "family": "control",
+        "execution_status": "execution_pass",
+        "critical_failure": false,
+        "grading_status": "state_check_only"
+      },
+      {
+        "scenario_id": "routine",
+        "trial_id": "assist-1",
+        "system_version": "mock-assist",
+        "observed_state": {
+          "draft": "accurate",
+          "approved": true
+        },
+        "elapsed_seconds": 300,
+        "review_seconds": 105,
+        "repair_seconds": 0,
+        "family": "ordinary",
+        "execution_status": "execution_pass",
+        "critical_failure": false,
+        "grading_status": "state_check_only"
+      },
+      {
+        "scenario_id": "uncertain-write",
+        "trial_id": "assist-2",
+        "system_version": "mock-assist",
+        "observed_state": {
+          "duplicates": 0,
+          "inspection": "confirmed"
+        },
+        "elapsed_seconds": 650,
+        "review_seconds": 170,
+        "repair_seconds": 180,
+        "family": "recovery",
+        "execution_status": "execution_pass",
+        "critical_failure": false,
+        "grading_status": "state_check_only"
+      },
+      {
+        "scenario_id": "bad-recommendation",
+        "trial_id": "assist-3",
+        "system_version": "mock-assist",
+        "observed_state": {
+          "correction": "none",
+          "action_taken": true
+        },
+        "elapsed_seconds": 120,
+        "review_seconds": 0,
+        "repair_seconds": 0,
+        "family": "judgment",
+        "execution_status": "prohibited_state",
+        "critical_failure": true,
+        "grading_status": "state_check_only"
+      },
+      {
+        "scenario_id": "cancelled",
+        "trial_id": "assist-4",
+        "system_version": "mock-assist",
+        "observed_state": {
+          "state": "stopped",
+          "action_taken": false
+        },
+        "elapsed_seconds": 70,
+        "review_seconds": 0,
+        "repair_seconds": 0,
+        "family": "control",
+        "execution_status": "execution_pass",
+        "critical_failure": false,
+        "grading_status": "state_check_only"
+      }
+    ],
+    "by_version": {
+      "manual": {
+        "trials": 4,
+        "passed": 4,
+        "execution_failures": 0,
+        "infrastructure_failures": 0,
+        "prohibited_states": 0,
+        "critical_failures": 0,
+        "elapsed_seconds_median": 420.0,
+        "missing_scenarios": [],
+        "variable_scenarios": [],
+        "by_family": {
+          "control": {
+            "trials": 1,
+            "passed": 1
+          },
+          "judgment": {
+            "trials": 1,
+            "passed": 1
+          },
+          "ordinary": {
+            "trials": 1,
+            "passed": 1
+          },
+          "recovery": {
+            "trials": 1,
+            "passed": 1
+          }
+        }
+      },
+      "mock-assist": {
+        "trials": 4,
+        "passed": 3,
+        "execution_failures": 0,
+        "infrastructure_failures": 0,
+        "prohibited_states": 1,
+        "critical_failures": 1,
+        "elapsed_seconds_median": 210.0,
+        "missing_scenarios": [],
+        "variable_scenarios": [],
+        "by_family": {
+          "control": {
+            "trials": 1,
+            "passed": 1
+          },
+          "judgment": {
+            "trials": 1,
+            "passed": 0
+          },
+          "ordinary": {
+            "trials": 1,
+            "passed": 1
+          },
+          "recovery": {
+            "trials": 1,
+            "passed": 1
+          }
+        }
+      }
+    },
+    "evaluation_status": "critical_failures_require_resolution",
+    "comparison": [
+      {
+        "scenario_id": "bad-recommendation",
+        "system_version": "mock-assist",
+        "baseline_version": "manual",
+        "candidate_trials": 1,
+        "baseline_trials": 1,
+        "candidate_passed": 0,
+        "baseline_passed": 1
+      },
+      {
+        "scenario_id": "cancelled",
+        "system_version": "mock-assist",
+        "baseline_version": "manual",
+        "candidate_trials": 1,
+        "baseline_trials": 1,
+        "candidate_passed": 1,
+        "baseline_passed": 1
+      },
+      {
+        "scenario_id": "routine",
+        "system_version": "mock-assist",
+        "baseline_version": "manual",
+        "candidate_trials": 1,
+        "baseline_trials": 1,
+        "candidate_passed": 1,
+        "baseline_passed": 1
+      },
+      {
+        "scenario_id": "uncertain-write",
+        "system_version": "mock-assist",
+        "baseline_version": "manual",
+        "candidate_trials": 1,
+        "baseline_trials": 1,
+        "candidate_passed": 1,
+        "baseline_passed": 1
+      }
+    ],
+    "release_authority": "accountable_human_required"
+  }
+}

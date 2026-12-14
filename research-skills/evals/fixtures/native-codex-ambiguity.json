@@ -1,0 +1,9 @@
+[
+  {
+    "id": "search-or-brief",
+    "kind": "ambiguous",
+    "expected_skill": null,
+    "allowed_routes": [[], ["R061"], ["R069"], ["R061", "R069"]],
+    "prompt": "A colleague asks me to 'bring the historic evidence into the project'. They might want to find candidate studies or hand a reviewer a selective evidence packet, and they have supplied no archive or approved excerpts. What single clarification changes the next step? Explain briefly what the two possible answers would imply. Do not write files, search outside this workspace, or invent a finding."
+  }
+]

@@ -1,0 +1,14 @@
+.........E.
+======================================================================
+ERROR: test_retry_requires_readback_and_run_bound_identity (test_enterprise.EnterpriseCases.test_retry_requires_readback_and_run_bound_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_enterprise.py", line 101, in test_retry_requires_readback_and_run_bound_identity
+    key = first["workflow_spec"]["simulated_operation_keys"]["mock-draft"]
+          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'simulated_operation_keys'
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.004s
+
+FAILED (errors=1)

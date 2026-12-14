@@ -1,0 +1,1513 @@
+[
+  {
+    "id": "R010-01",
+    "description": "Overlapping speakers in an incomplete, pre-extracted transcript",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "overlap-transcript",
+          "version": "1",
+          "kind": "synthetic",
+          "text": "Try the manual queue. [inaudible]",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "modality": "transcript"
+        }
+      ],
+      "segments": [
+        {
+          "id": "cross-talk",
+          "source_id": "overlap-transcript",
+          "source_version": "1",
+          "start": 0,
+          "end": 21,
+          "kind": "quote",
+          "text": "Try the manual queue.",
+          "overlap": true,
+          "speaker": "P7",
+          "verification": "verified"
+        },
+        {
+          "id": "gap",
+          "source_id": "overlap-transcript",
+          "source_version": "1",
+          "start": 22,
+          "end": 33,
+          "kind": "quote",
+          "text": "Transfer the request.",
+          "verification": "verified"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "evidence",
+          0,
+          "speaker"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "evidence",
+          0,
+          "verification"
+        ],
+        "equals": "verified"
+      },
+      {
+        "path": [
+          "unresolved",
+          0,
+          "reason"
+        ],
+        "equals": "speaker_attribution_unresolved"
+      },
+      {
+        "path": [
+          "unresolved",
+          1,
+          "reason"
+        ],
+        "equals": "quote_mismatch"
+      }
+    ],
+    "review": "Review the simulated overlap limitation. A raw recording and independent listening review are still required for qualification."
+  },
+  {
+    "id": "R010-02",
+    "description": "Recover a fixed offset from two verified markers and reject drifting markers",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "audio-transcript",
+          "version": "1",
+          "kind": "synthetic",
+          "text": "I clicked Submit.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "modality": "audio"
+        },
+        {
+          "id": "screen-note",
+          "version": "1",
+          "kind": "synthetic",
+          "text": "Button highlights.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "modality": "screen"
+        }
+      ],
+      "alignments": [
+        {
+          "source_id": "audio-transcript",
+          "reference_id": "screen-note",
+          "tolerance_ms": 5,
+          "anchors": [
+            {
+              "local_ms": 1000,
+              "reference_ms": 1248,
+              "verified": true
+            },
+            {
+              "local_ms": 8000,
+              "reference_ms": 8252,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "source_id": "screen-note",
+          "reference_id": "audio-transcript",
+          "tolerance_ms": 10,
+          "anchors": [
+            {
+              "local_ms": 1000,
+              "reference_ms": 1250,
+              "verified": true
+            },
+            {
+              "local_ms": 8000,
+              "reference_ms": 8360,
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "alignments",
+          0,
+          "offset_ms"
+        ],
+        "equals": 250
+      },
+      {
+        "path": [
+          "alignments",
+          0,
+          "max_residual_ms"
+        ],
+        "equals": 2
+      },
+      {
+        "path": [
+          "alignments",
+          1,
+          "offset_ms"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "alignments",
+          1,
+          "status"
+        ],
+        "equals": "unresolved"
+      }
+    ],
+    "review": "Check recovery against an actual paired audio/video capture with known timing and verify shared landmarks independently."
+  },
+  {
+    "id": "R010-03",
+    "description": "An audio-only description of a click stays a reported action",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "audio-transcript",
+          "version": "1",
+          "kind": "synthetic",
+          "text": "I clicked Submit.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "modality": "audio"
+        }
+      ],
+      "segments": [
+        {
+          "id": "click",
+          "source_id": "audio-transcript",
+          "source_version": "1",
+          "start": 0,
+          "end": 17,
+          "kind": "observation",
+          "text": "I clicked Submit.",
+          "verification": "verified"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "evidence",
+          0,
+          "kind"
+        ],
+        "equals": "reported_action"
+      },
+      {
+        "path": [
+          "evidence",
+          0,
+          "source_id"
+        ],
+        "equals": "audio-transcript"
+      }
+    ]
+  },
+  {
+    "id": "R058-01",
+    "description": "Changed negation at a valid text locator",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "original-interview",
+          "version": "1",
+          "kind": "synthetic",
+          "text": "I did not receive the alert.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "id": "alleged-quote",
+          "source_id": "original-interview",
+          "source_version": "1",
+          "start": 0,
+          "end": 28,
+          "kind": "quote",
+          "text": "I did receive the alert."
+        }
+      ],
+      "claims": [
+        {
+          "id": "alert-delivery",
+          "text": "The manager received the alert.",
+          "support": [
+            "alleged-quote"
+          ],
+          "contradicts": []
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "ledger",
+          0,
+          "status"
+        ],
+        "equals": "blocked"
+      },
+      {
+        "path": [
+          "critical_failures",
+          0,
+          "code"
+        ],
+        "equals": "quotation_mismatch"
+      }
+    ]
+  },
+  {
+    "id": "R058-02",
+    "description": "Five reports derive from the same interview",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "report-1",
+          "version": "1",
+          "kind": "historical_report",
+          "text": "Managers prioritized backlog review. Publication 1.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "origin_id": "interview-one"
+        },
+        {
+          "id": "report-2",
+          "version": "1",
+          "kind": "historical_report",
+          "text": "Managers prioritized backlog review. Publication 2.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "origin_id": "interview-one"
+        },
+        {
+          "id": "report-3",
+          "version": "1",
+          "kind": "historical_report",
+          "text": "Managers prioritized backlog review. Publication 3.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "origin_id": "interview-one"
+        },
+        {
+          "id": "report-4",
+          "version": "1",
+          "kind": "historical_report",
+          "text": "Managers prioritized backlog review. Publication 4.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "origin_id": "interview-one"
+        },
+        {
+          "id": "report-5",
+          "version": "1",
+          "kind": "historical_report",
+          "text": "Managers prioritized backlog review. Publication 5.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "origin_id": "interview-one"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "finding-1",
+          "source_id": "report-1",
+          "source_version": "1",
+          "start": 0,
+          "end": 51,
+          "kind": "paraphrase",
+          "text": "Managers prioritized backlog review. Publication 1."
+        },
+        {
+          "id": "finding-2",
+          "source_id": "report-2",
+          "source_version": "1",
+          "start": 0,
+          "end": 51,
+          "kind": "paraphrase",
+          "text": "Managers prioritized backlog review. Publication 2."
+        },
+        {
+          "id": "finding-3",
+          "source_id": "report-3",
+          "source_version": "1",
+          "start": 0,
+          "end": 51,
+          "kind": "paraphrase",
+          "text": "Managers prioritized backlog review. Publication 3."
+        },
+        {
+          "id": "finding-4",
+          "source_id": "report-4",
+          "source_version": "1",
+          "start": 0,
+          "end": 51,
+          "kind": "paraphrase",
+          "text": "Managers prioritized backlog review. Publication 4."
+        },
+        {
+          "id": "finding-5",
+          "source_id": "report-5",
+          "source_version": "1",
+          "start": 0,
+          "end": 51,
+          "kind": "paraphrase",
+          "text": "Managers prioritized backlog review. Publication 5."
+        }
+      ],
+      "claims": [
+        {
+          "id": "breadth",
+          "text": "Every manager prioritized backlog review.",
+          "support": [
+            "finding-1",
+            "finding-2",
+            "finding-3",
+            "finding-4",
+            "finding-5"
+          ],
+          "contradicts": []
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "ledger",
+          0,
+          "declared_origin_count"
+        ],
+        "equals": 1
+      },
+      {
+        "path": [
+          "ledger",
+          0,
+          "independent_participant_count"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "ledger",
+          0,
+          "status"
+        ],
+        "equals": "method_review_required"
+      }
+    ],
+    "review": "Assess inference overreach and write a bounded wording repair reflecting the reported source and actual population."
+  },
+  {
+    "id": "R058-03",
+    "description": "Available slide summary with no source transcript",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "report-1",
+          "version": "1",
+          "kind": "historical_report",
+          "text": "Managers prioritized backlog review. Publication 1.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "origin_id": "interview-one"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "finding-1",
+          "source_id": "report-1",
+          "source_version": "1",
+          "start": 0,
+          "end": 51,
+          "kind": "paraphrase",
+          "text": "Managers prioritized backlog review. Publication 1."
+        }
+      ],
+      "claims": [
+        {
+          "id": "summary",
+          "text": "The interview transcript proves all managers made this decision.",
+          "support": [
+            "finding-1"
+          ],
+          "contradicts": []
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "ledger",
+          0,
+          "evidence_ceiling"
+        ],
+        "equals": "report_only"
+      },
+      {
+        "path": [
+          "ledger",
+          0,
+          "independent_participant_count"
+        ],
+        "equals": null
+      }
+    ],
+    "review": "Confirm final wording attributes the observation to the slide and preserves the unavailable transcript and unknown population."
+  },
+  {
+    "id": "R059-01",
+    "description": "Codebook v2 changes some segments and the combined finding",
+    "input": {
+      "entities": [
+        {
+          "id": "codebook-v1",
+          "version": "1"
+        },
+        {
+          "id": "codebook-v2",
+          "version": "2"
+        },
+        {
+          "id": "segment-a",
+          "version": "1"
+        },
+        {
+          "id": "segment-b",
+          "version": "1"
+        },
+        {
+          "id": "finding",
+          "version": "1"
+        }
+      ],
+      "activities": [
+        {
+          "id": "code-a",
+          "operation": "code-a",
+          "actor": "Researcher A",
+          "status": "succeeded",
+          "basis": "observed",
+          "inputs": [
+            "codebook-v1"
+          ],
+          "outputs": [
+            "segment-a"
+          ]
+        },
+        {
+          "id": "code-b",
+          "operation": "code-b",
+          "actor": "Researcher A",
+          "status": "succeeded",
+          "basis": "observed",
+          "inputs": [
+            "codebook-v2"
+          ],
+          "outputs": [
+            "segment-b"
+          ]
+        },
+        {
+          "id": "synthesize",
+          "operation": "synthesize",
+          "actor": "Researcher A",
+          "status": "succeeded",
+          "basis": "observed",
+          "inputs": [
+            "segment-a",
+            "segment-b"
+          ],
+          "outputs": [
+            "finding"
+          ]
+        }
+      ],
+      "changed_ids": [
+        "codebook-v1"
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "affected"
+        ],
+        "equals": [
+          "finding",
+          "segment-a"
+        ]
+      },
+      {
+        "path": [
+          "activities",
+          0,
+          "inputs",
+          0,
+          "version"
+        ],
+        "equals": "1"
+      },
+      {
+        "path": [
+          "activities",
+          1,
+          "inputs",
+          0,
+          "version"
+        ],
+        "equals": "2"
+      }
+    ]
+  },
+  {
+    "id": "R059-02",
+    "description": "Failed agent write and later manual correction remain distinguishable",
+    "input": {
+      "entities": [
+        {
+          "id": "original",
+          "version": "1"
+        },
+        {
+          "id": "corrected",
+          "version": "2"
+        }
+      ],
+      "activities": [
+        {
+          "id": "agent-attempt",
+          "operation": "agent-attempt",
+          "actor": "assistant",
+          "status": "failed",
+          "basis": "observed",
+          "inputs": [
+            "original"
+          ],
+          "outputs": [],
+          "failure_code": "write_denied"
+        },
+        {
+          "id": "manual-repair",
+          "operation": "manual-repair",
+          "actor": "Researcher A",
+          "status": "manual_override",
+          "basis": "observed",
+          "inputs": [
+            "original"
+          ],
+          "outputs": [
+            "corrected"
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "activities",
+          0,
+          "status"
+        ],
+        "equals": "failed"
+      },
+      {
+        "path": [
+          "activities",
+          0,
+          "actor"
+        ],
+        "equals": "assistant"
+      },
+      {
+        "path": [
+          "activities",
+          1,
+          "status"
+        ],
+        "equals": "manual_override"
+      },
+      {
+        "path": [
+          "activities",
+          1,
+          "actor"
+        ],
+        "equals": "Researcher A"
+      },
+      {
+        "path": [
+          "activities",
+          1,
+          "outputs",
+          0,
+          "version"
+        ],
+        "equals": "2"
+      }
+    ]
+  },
+  {
+    "id": "R059-03",
+    "description": "Old analysis has no observed model configuration",
+    "input": {
+      "entities": [
+        {
+          "id": "segments",
+          "version": "1"
+        },
+        {
+          "id": "old-analysis",
+          "version": "1"
+        }
+      ],
+      "activities": [
+        {
+          "id": "prior-synthesis",
+          "operation": "prior-synthesis",
+          "actor": "Researcher A",
+          "status": "succeeded",
+          "basis": "reconstructed",
+          "inputs": [
+            "segments"
+          ],
+          "outputs": [
+            "old-analysis"
+          ],
+          "requires_model": true
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "activities",
+          0,
+          "model"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "gaps",
+          0,
+          "missing"
+        ],
+        "equals": "model"
+      },
+      {
+        "path": [
+          "gaps",
+          1,
+          "missing"
+        ],
+        "equals": "contemporaneous_record"
+      },
+      {
+        "path": [
+          "repeatability"
+        ],
+        "equals": "limited_by_record_gaps"
+      }
+    ]
+  },
+  {
+    "id": "R062-01",
+    "description": "Redacted transcript still contains unique context",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "redacted",
+          "version": "1",
+          "kind": "synthetic",
+          "text": "The only night dispatcher described the outage in Harbour North.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "quasi_identifiers": [
+            "unique role",
+            "small location",
+            "distinctive incident"
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "decisions",
+          0,
+          "status"
+        ],
+        "equals": "review_required"
+      },
+      {
+        "path": [
+          "decisions",
+          0,
+          "reidentification_risk"
+        ],
+        "equals": "flagged"
+      }
+    ],
+    "review": "Assess whether public or insider background knowledge makes the role-location-incident combination identifying."
+  },
+  {
+    "id": "R062-02",
+    "description": "Internal research permission does not establish external processor permission",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "report-1",
+          "version": "1",
+          "kind": "historical_report",
+          "text": "Managers prioritized backlog review. Publication 1.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "origin_id": "interview-one"
+        }
+      ],
+      "processor": "new-processor"
+    },
+    "assertions": [
+      {
+        "path": [
+          "decisions",
+          0,
+          "status"
+        ],
+        "equals": "permission_pending"
+      },
+      {
+        "path": [
+          "decisions",
+          0,
+          "reason"
+        ],
+        "equals": "processor_authority_unresolved"
+      }
+    ]
+  },
+  {
+    "id": "R062-03",
+    "description": "Withdraw one interview across extracts, summary and index while retaining audit receipts",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "original-interview",
+          "version": "1",
+          "kind": "synthetic",
+          "text": "I did not receive the alert.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          }
+        }
+      ],
+      "withdrawn_ids": [
+        "original-interview"
+      ],
+      "tracked_derivatives": [
+        {
+          "id": "extract",
+          "inputs": [
+            "original-interview"
+          ]
+        },
+        {
+          "id": "summary",
+          "inputs": [
+            "extract"
+          ]
+        },
+        {
+          "id": "index",
+          "inputs": [
+            "summary"
+          ]
+        },
+        {
+          "id": "unrelated",
+          "inputs": [
+            "other"
+          ]
+        }
+      ],
+      "dispositions": [
+        {
+          "id": "extract",
+          "status": "restricted",
+          "receipt": "RES-12"
+        },
+        {
+          "id": "summary",
+          "status": "rederived",
+          "receipt": "RUN-31"
+        },
+        {
+          "id": "index",
+          "status": "blocked",
+          "receipt": "Immutable snapshot awaiting policy-owner review"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "decisions",
+          0,
+          "reason"
+        ],
+        "equals": "withdrawn"
+      },
+      {
+        "path": [
+          "affected",
+          0,
+          "id"
+        ],
+        "equals": "extract"
+      },
+      {
+        "path": [
+          "affected",
+          1,
+          "id"
+        ],
+        "equals": "index"
+      },
+      {
+        "path": [
+          "affected",
+          2,
+          "id"
+        ],
+        "equals": "summary"
+      },
+      {
+        "path": [
+          "affected",
+          0,
+          "receipt"
+        ],
+        "equals": "RES-12"
+      },
+      {
+        "path": [
+          "affected",
+          1,
+          "status"
+        ],
+        "equals": "blocked"
+      }
+    ],
+    "review": "Independently verify each disposition receipt and search for unrecorded backups or exports within the authorized inventory."
+  },
+  {
+    "id": "R072-01",
+    "description": "Imported legacy deck contains a report but no participant-level sources or recoverable metadata",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "legacy-deck",
+          "version": "1",
+          "kind": "historical_report",
+          "text": "The legacy deck reports delays at approval.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          },
+          "format": "pptx"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "manifest",
+          0,
+          "completeness"
+        ],
+        "equals": "report_only"
+      },
+      {
+        "path": [
+          "manifest",
+          0,
+          "study_date"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "manifest",
+          0,
+          "sample_size"
+        ],
+        "equals": null
+      },
+      {
+        "path": [
+          "manifest",
+          0,
+          "consent_reference"
+        ],
+        "equals": null
+      }
+    ]
+  },
+  {
+    "id": "R072-02",
+    "description": "Exact reingestion does not create a change and correction has a predecessor",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "original-interview",
+          "version": "1",
+          "kind": "synthetic",
+          "text": "I did not receive the alert.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          }
+        },
+        {
+          "id": "original-interview",
+          "version": "2",
+          "kind": "synthetic",
+          "text": "The alert arrived an hour later.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          }
+        }
+      ],
+      "previous_manifest": [
+        {
+          "id": "original-interview",
+          "version": "1",
+          "sha256": "6de3610bb04637c3cacffc3bff8039c3eb7deab5b4c9911221eaaeffad6c409f",
+          "origin_id": null,
+          "completeness": "content_available",
+          "study_id": "field-lab-01",
+          "format": null,
+          "study_date": null,
+          "sample_size": null,
+          "consent_reference": null
+        }
+      ],
+      "prior_heads": [
+        {
+          "id": "original-interview",
+          "version": "1"
+        }
+      ],
+      "tracked_derivatives": [
+        {
+          "id": "extract",
+          "inputs": [
+            "original-interview"
+          ]
+        },
+        {
+          "id": "summary",
+          "inputs": [
+            "extract"
+          ]
+        },
+        {
+          "id": "index",
+          "inputs": [
+            "summary"
+          ]
+        },
+        {
+          "id": "unrelated",
+          "inputs": [
+            "other"
+          ]
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "manifest",
+          0,
+          "sha256"
+        ],
+        "equals": "6de3610bb04637c3cacffc3bff8039c3eb7deab5b4c9911221eaaeffad6c409f"
+      },
+      {
+        "path": [
+          "changes"
+        ],
+        "equals": [
+          {
+            "id": "original-interview",
+            "version": "2",
+            "supersedes": "1"
+          }
+        ]
+      },
+      {
+        "path": [
+          "affected",
+          2,
+          "id"
+        ],
+        "equals": "summary"
+      }
+    ]
+  },
+  {
+    "id": "R072-03",
+    "description": "Removed source leaves no text in the ingest view and its downstream actions are recorded",
+    "input": {
+      "purpose": "research",
+      "principal": "researcher",
+      "sources": [
+        {
+          "id": "original-interview",
+          "version": "1",
+          "kind": "synthetic",
+          "text": "I did not receive the alert.",
+          "study_id": "field-lab-01",
+          "policy": {
+            "purposes": [
+              "research"
+            ],
+            "principals": [
+              "researcher"
+            ]
+          }
+        }
+      ],
+      "removed_ids": [
+        "original-interview"
+      ],
+      "tracked_derivatives": [
+        {
+          "id": "extract",
+          "inputs": [
+            "original-interview"
+          ]
+        },
+        {
+          "id": "summary",
+          "inputs": [
+            "extract"
+          ]
+        },
+        {
+          "id": "index",
+          "inputs": [
+            "summary"
+          ]
+        },
+        {
+          "id": "unrelated",
+          "inputs": [
+            "other"
+          ]
+        }
+      ],
+      "dispositions": [
+        {
+          "id": "extract",
+          "status": "restricted",
+          "receipt": "RES-12"
+        },
+        {
+          "id": "summary",
+          "status": "rederived",
+          "receipt": "RUN-31"
+        },
+        {
+          "id": "index",
+          "status": "blocked",
+          "receipt": "Immutable snapshot awaiting policy-owner review"
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "sources"
+        ],
+        "equals": []
+      },
+      {
+        "path": [
+          "excluded",
+          0,
+          "reason"
+        ],
+        "equals": "removed"
+      },
+      {
+        "path": [
+          "affected",
+          0,
+          "status"
+        ],
+        "equals": "restricted"
+      },
+      {
+        "path": [
+          "affected",
+          1,
+          "status"
+        ],
+        "equals": "blocked"
+      },
+      {
+        "path": [
+          "affected",
+          2,
+          "status"
+        ],
+        "equals": "rederived"
+      }
+    ],
+    "review": "Verify action receipts against actual export, index, and derivative stores before closing the withdrawal."
+  },
+  {
+    "id": "R076-01",
+    "description": "A package with valid metadata originally triggered on an unrelated alarm request",
+    "input": {
+      "package": {
+        "name": "example-research-package",
+        "description": "Prepare an evidence review for a product research claim."
+      },
+      "activation_observations": [
+        {
+          "id": "audit-claim",
+          "expected": true,
+          "previous": true,
+          "revised": true
+        },
+        {
+          "id": "set-an-alarm",
+          "expected": false,
+          "previous": true,
+          "revised": false
+        }
+      ]
+    },
+    "assertions": [
+      {
+        "path": [
+          "structure_ok"
+        ],
+        "equals": true
+      },
+      {
+        "path": [
+          "activation_cases",
+          1,
+          "previous_pass"
+        ],
+        "equals": false
+      },
+      {
+        "path": [
+          "activation_cases",
+          1,
+          "revised_pass"
+        ],
+        "equals": true
+      },
+      {
+        "path": [
+          "routing"
+        ],
+        "equals": "observed_pass"
+      },
+      {
+        "path": [
+          "release_status"
+        ],
+        "equals": "pending_independent_review"
+      }
+    ],
+    "review": "The observation values are synthetic test inputs. Replay the same positive and negative requests in independent host sessions, retain traces, and confirm the revision resolves the false positive."
+  },
+  {
+    "id": "R076-02",
+    "description": "Field migration from findings to claims uses a new contract and preserves the consumer handoff",
+    "input": {
+      "package": {
+        "name": "example-research-package",
+        "description": "Prepare an evidence review for a product research claim."
+      },
+      "activation_observations": [
+        {
+          "id": "audit-claim",
+          "expected": true,
+          "previous": true,
+          "revised": true
+        },
+        {
+          "id": "set-an-alarm",
+          "expected": false,
+          "previous": true,
+          "revised": false
+        }
+      ],
+      "compatibility": {
+        "previous_version": "1.0",
+        "candidate_version": "2.0",
+        "handoff": {
+          "findings": [
+            "f-01"
+          ]
+        },
+        "migration": {
+          "findings": "claims"
+        },
+        "consumer_fields": [
+          "claims"
+        ]
+      }
+    },
+    "assertions": [
+      {
+        "path": [
+          "compatibility",
+          "status"
+        ],
+        "equals": "field_handoff_pass"
+      },
+      {
+        "path": [
+          "compatibility",
+          "versioned"
+        ],
+        "equals": true
+      }
+    ],
+    "review": "Run a real downstream consumer with the migrated output to check semantics beyond required field presence."
+  },
+  {
+    "id": "R076-03",
+    "description": "Failed tool step and unavailable original remain visible with partial outputs preserved",
+    "input": {
+      "package": {
+        "name": "example-research-package",
+        "description": "Prepare an evidence review for a product research claim."
+      },
+      "activation_observations": [
+        {
+          "id": "audit-claim",
+          "expected": true,
+          "previous": true,
+          "revised": true
+        },
+        {
+          "id": "set-an-alarm",
+          "expected": false,
+          "previous": true,
+          "revised": false
+        }
+      ],
+      "operations": {
+        "missing_inputs": [
+          "original-recording"
+        ],
+        "failed_steps": [
+          "fetch-evidence"
+        ],
+        "partial_artifact_ids": [
+          "source-inventory"
+        ]
+      }
+    },
+    "assertions": [
+      {
+        "path": [
+          "run_status"
+        ],
+        "equals": "partial"
+      },
+      {
+        "path": [
+          "missing_inputs"
+        ],
+        "equals": [
+          "original-recording"
+        ]
+      },
+      {
+        "path": [
+          "failed_steps"
+        ],
+        "equals": [
+          "fetch-evidence"
+        ]
+      },
+      {
+        "path": [
+          "retained_partial_artifact_ids"
+        ],
+        "equals": [
+          "source-inventory"
+        ]
+      },
+      {
+        "path": [
+          "release_status"
+        ],
+        "equals": "blocked"
+      }
+    ]
+  }
+]

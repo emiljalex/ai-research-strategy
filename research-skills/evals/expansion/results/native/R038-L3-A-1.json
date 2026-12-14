@@ -1,0 +1,26 @@
+{
+  "answer": "# Contractor badge intake decision brief\n\n**Decision.** Stage the portal through a time-limited, opt-in pilot for desktop renewals by incumbent coordinators at the two observed sites. Keep phone intake available and name a local owner and backup for assisted intake, including urgent night placements. Confirm that the exception route is staffed and that individual approvals can be recorded before starting. If the route fails, pause the pilot and direct renewals back to phone intake. Return to the board before expanding eligibility or mandating portal use. [S1, S3, S4]\n\n## Observations\n\n- Thirteen of 20 incumbent coordinators found renewal status faster in the portal. Eight of those 13 used delegated single sign-on. This supports testing the portal in the same renewal segment. [S1]\n- Seven of nine sampled callers from small suppliers without managed identity called for sponsorship rather than using the portal. Oversight said late contract amendments may explain some calls. [S2]\n- Three urgent placements used shared host identities when the night shift lacked a sponsor. Site accounts disagree on whether this was an authorized exception or a workaround. [S3]\n\n## Alternatives\n\n| Option | Board trade-off |\n|---|---|\n| Retain phone intake | Preserves a familiar route and leaves the observed portal advantage untested. Use this option if assisted coverage cannot be confirmed. [S1, S4] |\n| Stage a segment-specific pilot | Tests the observed benefit while preserving phone access for suppliers and shifts outside the pilot. [S1–S4] |\n| Mandate portal cutover | Requires evidence that suppliers can complete intake and that local exceptions are staffed and controlled. The supplied evidence leaves both questions open. [S2–S4] |\n\n## Review before expansion\n\nCompare portal and phone cases within the eligible renewal segment using the same definitions for time to confirm status, completion, and staff assistance. Record identity setup and late amendments so the board can interpret differences. Review urgent exceptions for sponsor availability, routing, and individual approval records. Agree on review criteria before enrollment. [S1–S4]\n\n## Material limitations\n\nThe renewal observation covered two sites and excluded outage shifts and first-time suppliers. The callback sample cannot establish how often small suppliers need assistance, and the incident records cannot establish total night demand. Procurement expects savings, but no wage, supplier loss, bid, or commercial measures were supplied. The evidence supports a bounded pilot decision without establishing sitewide readiness or savings. [S1–S4]",
+  "arm": "A",
+  "case_id": "R038-L3",
+  "case_sha256": "56263e89b87d8fd5fd97f7d98f8639dfe62a2208b0898279765762c4789ff0a6",
+  "completed": true,
+  "duration_seconds": 13.946,
+  "exit_code": 0,
+  "host": "codex-cli 0.171.0-alpha.13.2",
+  "isolated": true,
+  "observable_events": [],
+  "observed_skill_reads": [],
+  "prompt_characters": 1709,
+  "prompt_sha256": "ec05113ddd7db2b8c96426ba19605b50d1001c3e28b8a78966c30e585119f868",
+  "reasoning_effort": "medium",
+  "repetition": 1,
+  "requested_model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 20994,
+    "output_tokens": 540,
+    "reasoning_output_tokens": 26
+  },
+  "workspace_sha256": null
+}

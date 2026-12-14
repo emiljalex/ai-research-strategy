@@ -1,0 +1,23 @@
+FF.......
+======================================================================
+FAIL: test_archive_inherits_restrictions_before_opening_derivative (test_archive_pilot.ArchivePilotTests.test_archive_inherits_restrictions_before_opening_derivative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_archive_pilot.py", line 103, in test_archive_inherits_restrictions_before_opening_derivative
+    self.assertNotIn(("archive-copy.txt",), [item.args[1] for item in reads.call_args_list])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('archive-copy.txt',) unexpectedly found in [('archive-report.md',), ('archive-copy.txt',), ('queue-pilot.csv',), ('shift-notes.vtt',)]
+
+======================================================================
+FAIL: test_archive_passes_audience_and_retention_to_governance (test_archive_pilot.ArchivePilotTests.test_archive_passes_audience_and_retention_to_governance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "research-skills/evals/test_archive_pilot.py", line 116, in test_archive_passes_audience_and_retention_to_governance
+    self.assertEqual(reads.call_count, 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3 != 2
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.022s
+
+FAILED (failures=2)

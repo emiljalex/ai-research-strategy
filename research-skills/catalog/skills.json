@@ -1,0 +1,3821 @@
+[
+  {
+    "id": "R001",
+    "title": "Decision-First Research Architect",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R001.md",
+    "related": [
+      "R002",
+      "R003",
+      "R004",
+      "R005",
+      "R038",
+      "R068"
+    ],
+    "foundations": [
+      "S101"
+    ],
+    "slug": "rs-001-decision-first-research-architect",
+    "wave": 2,
+    "dependencies": [],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-001-decision-first-research-architect/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/archive-pilot-0.1.2.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-synthesis.md"
+    }
+  },
+  {
+    "id": "R002",
+    "title": "Research Methodology Architect",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R002.md",
+    "related": [
+      "R001",
+      "R008",
+      "R009",
+      "R020",
+      "R021",
+      "R026"
+    ],
+    "foundations": [
+      "S101",
+      "S110",
+      "S116"
+    ],
+    "slug": "rs-002-research-methodology-architect",
+    "wave": 5,
+    "dependencies": [
+      "R001"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-002-research-methodology-architect/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 4,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": "evals/expansion/results/native-summary-0.3.0.json",
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R003",
+    "title": "Assumption Excavator",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R003.md",
+    "related": [
+      "R001",
+      "R004",
+      "R016",
+      "R045",
+      "R063",
+      "R068"
+    ],
+    "foundations": [
+      "S101"
+    ],
+    "slug": "rs-003-assumption-excavator",
+    "wave": 5,
+    "dependencies": [
+      "R001"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-003-assumption-excavator/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R004",
+    "title": "Organizational Knowledge Gap Mapper",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R004.md",
+    "related": [
+      "R001",
+      "R005",
+      "R019",
+      "R057",
+      "R060",
+      "R061"
+    ],
+    "foundations": [
+      "S101",
+      "S109"
+    ],
+    "slug": "rs-004-organizational-knowledge-gap-mapper",
+    "wave": 5,
+    "dependencies": [
+      "R061"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-004-organizational-knowledge-gap-mapper/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R005",
+    "title": "Research Portfolio Strategist",
+    "domain": "Research Strategy & Problem Framing",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R005.md",
+    "related": [
+      "R001",
+      "R004",
+      "R038",
+      "R067",
+      "R068",
+      "R073"
+    ],
+    "foundations": [
+      "S101"
+    ],
+    "slug": "rs-005-research-portfolio-strategist",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R006",
+    "title": "Deep Domain Immersion",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R006.md",
+    "related": [
+      "R007",
+      "R011",
+      "R017",
+      "R028",
+      "R031",
+      "R069"
+    ],
+    "foundations": [
+      "S102",
+      "S103"
+    ],
+    "slug": "rs-006-deep-domain-immersion",
+    "wave": 2,
+    "dependencies": [
+      "R001"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-006-deep-domain-immersion/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/provisional-recheck-0.1.1.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-synthesis.md"
+    }
+  },
+  {
+    "id": "R007",
+    "title": "Systematic Secondary Research",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R007.md",
+    "related": [
+      "R006",
+      "R019",
+      "R036",
+      "R058",
+      "R060",
+      "R074"
+    ],
+    "foundations": [
+      "S102"
+    ],
+    "slug": "rs-007-systematic-secondary-research",
+    "wave": 5,
+    "dependencies": [
+      "R002",
+      "R062"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-007-systematic-secondary-research/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R008",
+    "title": "Research Protocol Designer",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R008.md",
+    "related": [
+      "R002",
+      "R009",
+      "R010",
+      "R021",
+      "R040",
+      "R048"
+    ],
+    "foundations": [
+      "S101",
+      "S103",
+      "S111"
+    ],
+    "slug": "rs-008-research-protocol-designer",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R009",
+    "title": "Participant Sampling Strategist",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R009.md",
+    "related": [
+      "R002",
+      "R008",
+      "R018",
+      "R021",
+      "R022",
+      "R025"
+    ],
+    "foundations": [
+      "S105",
+      "S116"
+    ],
+    "slug": "rs-009-participant-sampling-strategist",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R010",
+    "title": "Multimodal Research Evidence Processor",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R010.md",
+    "related": [
+      "R011",
+      "R013",
+      "R040",
+      "R058",
+      "R059",
+      "R072"
+    ],
+    "foundations": [
+      "S104",
+      "S103"
+    ],
+    "slug": "rs-010-multimodal-research-evidence-processor",
+    "wave": 1,
+    "dependencies": [
+      "R072"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-010-multimodal-research-evidence-processor/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/media-observations.json",
+        "evals/results/archive-pilot-0.1.2.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 4,
+      "deterministic_fail": 0,
+      "method_only_task_count": 0,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-foundation.md"
+    }
+  },
+  {
+    "id": "R011",
+    "title": "Contextual Inquiry Analyst",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R011.md",
+    "related": [
+      "R010",
+      "R015",
+      "R017",
+      "R028",
+      "R030",
+      "R033"
+    ],
+    "foundations": [
+      "S103"
+    ],
+    "slug": "rs-011-contextual-inquiry-analyst",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R012",
+    "title": "Voice-of-Customer Intelligence",
+    "domain": "Research Execution & Evidence Acquisition",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R012.md",
+    "related": [
+      "R004",
+      "R019",
+      "R024",
+      "R034",
+      "R058",
+      "R073"
+    ],
+    "foundations": [
+      "S105"
+    ],
+    "slug": "rs-012-voice-of-customer-intelligence",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R013",
+    "title": "Qualitative Coding Engine",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R013.md",
+    "related": [
+      "R010",
+      "R014",
+      "R015",
+      "R058",
+      "R063",
+      "R075"
+    ],
+    "foundations": [
+      "S106",
+      "S107"
+    ],
+    "slug": "rs-013-qualitative-coding-engine",
+    "wave": 6,
+    "dependencies": [
+      "R010"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-013-qualitative-coding-engine/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R014",
+    "title": "Reflexive Thematic Analysis Partner",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R014.md",
+    "related": [
+      "R011",
+      "R013",
+      "R015",
+      "R016",
+      "R019",
+      "R059"
+    ],
+    "foundations": [
+      "S106"
+    ],
+    "slug": "rs-014-reflexive-thematic-analysis-partner",
+    "wave": 6,
+    "dependencies": [
+      "R010"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-014-reflexive-thematic-analysis-partner/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 3,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 4,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": "evals/expansion/results/native-summary-0.3.0.json",
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R015",
+    "title": "Cross-Case Comparative Analysis",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R015.md",
+    "related": [
+      "R009",
+      "R011",
+      "R013",
+      "R016",
+      "R018",
+      "R020"
+    ],
+    "foundations": [
+      "S107"
+    ],
+    "slug": "rs-015-cross-case-comparative-analysis",
+    "wave": 6,
+    "dependencies": [
+      "R010"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-015-cross-case-comparative-analysis/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R016",
+    "title": "Negative Case & Contradiction Investigator",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R016.md",
+    "related": [
+      "R003",
+      "R014",
+      "R015",
+      "R019",
+      "R060",
+      "R063"
+    ],
+    "foundations": [
+      "S107",
+      "S109"
+    ],
+    "slug": "rs-016-negative-case-contradiction-investigator",
+    "wave": 2,
+    "dependencies": [
+      "R058"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-016-negative-case-contradiction-investigator/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/provisional-recheck-0.1.1.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-synthesis.md"
+    }
+  },
+  {
+    "id": "R017",
+    "title": "Cognitive Task Analysis",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R017.md",
+    "related": [
+      "R006",
+      "R011",
+      "R028",
+      "R045",
+      "R046",
+      "R050"
+    ],
+    "foundations": [
+      "S108",
+      "S103"
+    ],
+    "slug": "rs-017-cognitive-task-analysis",
+    "wave": 3,
+    "dependencies": [
+      "R010",
+      "R006"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-017-cognitive-task-analysis/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/provisional-recheck-0.1.1.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 2,
+      "deterministic_fail": 0,
+      "method_only_task_count": 2,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-enterprise.md"
+    }
+  },
+  {
+    "id": "R018",
+    "title": "Behavioral Archetype & Segmentation Builder",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R018.md",
+    "related": [
+      "R009",
+      "R015",
+      "R020",
+      "R024",
+      "R031",
+      "R048"
+    ],
+    "foundations": [
+      "S107",
+      "S105"
+    ],
+    "slug": "rs-018-behavioral-archetype-segmentation-builder",
+    "wave": 6,
+    "dependencies": [
+      "R015"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-018-behavioral-archetype-segmentation-builder/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 3,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R019",
+    "title": "Cross-Study Meta-Synthesis",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R019.md",
+    "related": [
+      "R004",
+      "R007",
+      "R015",
+      "R016",
+      "R020",
+      "R061"
+    ],
+    "foundations": [
+      "S109"
+    ],
+    "slug": "rs-019-cross-study-meta-synthesis",
+    "wave": 2,
+    "dependencies": [
+      "R061",
+      "R016"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-019-cross-study-meta-synthesis/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/provisional-recheck-0.1.1.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-synthesis.md"
+    }
+  },
+  {
+    "id": "R020",
+    "title": "Mixed-Methods Triangulation",
+    "domain": "Qualitative Analysis & Sensemaking",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R020.md",
+    "related": [
+      "R002",
+      "R015",
+      "R019",
+      "R021",
+      "R022",
+      "R024"
+    ],
+    "foundations": [
+      "S110"
+    ],
+    "slug": "rs-020-mixed-methods-triangulation",
+    "wave": 2,
+    "dependencies": [
+      "R019"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-020-mixed-methods-triangulation/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/provisional-recheck-0.1.1.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 4,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": "evals/advanced/results/native-summary.json",
+      "audit": "docs/audit-synthesis.md"
+    }
+  },
+  {
+    "id": "R021",
+    "title": "Survey Science & Instrument Design",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R021.md",
+    "related": [
+      "R002",
+      "R008",
+      "R009",
+      "R020",
+      "R022",
+      "R025"
+    ],
+    "foundations": [
+      "S111",
+      "S105"
+    ],
+    "slug": "rs-021-survey-science-instrument-design",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R022",
+    "title": "Statistical Analysis Scientist",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R022.md",
+    "related": [
+      "R009",
+      "R020",
+      "R021",
+      "R023",
+      "R025",
+      "R026",
+      "R027"
+    ],
+    "foundations": [
+      "S112"
+    ],
+    "slug": "rs-022-statistical-analysis-scientist",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R023",
+    "title": "Preference & Trade-Off Modeling",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R023.md",
+    "related": [
+      "R009",
+      "R021",
+      "R022",
+      "R034",
+      "R041",
+      "R056"
+    ],
+    "foundations": [
+      "S113",
+      "S112"
+    ],
+    "slug": "rs-023-preference-trade-off-modeling",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R024",
+    "title": "Behavioral Analytics Investigator",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R024.md",
+    "related": [
+      "R012",
+      "R020",
+      "R022",
+      "R025",
+      "R029",
+      "R073"
+    ],
+    "foundations": [
+      "S114",
+      "S112"
+    ],
+    "slug": "rs-024-behavioral-analytics-investigator",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R025",
+    "title": "UX Measurement & Benchmarking",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R025.md",
+    "related": [
+      "R009",
+      "R021",
+      "R022",
+      "R024",
+      "R026",
+      "R040"
+    ],
+    "foundations": [
+      "S114",
+      "S112"
+    ],
+    "slug": "rs-025-ux-measurement-benchmarking",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R026",
+    "title": "Experimentation & Causal Inference",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R026.md",
+    "related": [
+      "R002",
+      "R009",
+      "R022",
+      "R024",
+      "R025",
+      "R056"
+    ],
+    "foundations": [
+      "S115",
+      "S112"
+    ],
+    "slug": "rs-026-experimentation-causal-inference",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R027",
+    "title": "Quantitative Data Quality Auditor",
+    "domain": "Quantitative Research & Behavioral Intelligence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R027.md",
+    "related": [
+      "R021",
+      "R022",
+      "R024",
+      "R025",
+      "R058",
+      "R060",
+      "R063",
+      "R072"
+    ],
+    "foundations": [
+      "S201"
+    ],
+    "slug": "rs-027-quantitative-data-quality-auditor",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R028",
+    "title": "Work Reconstruction Engine",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R028.md",
+    "related": [
+      "R010",
+      "R011",
+      "R017",
+      "R029",
+      "R030",
+      "R033",
+      "R045",
+      "R047"
+    ],
+    "foundations": [
+      "S202",
+      "S203"
+    ],
+    "slug": "rs-028-work-reconstruction",
+    "wave": 3,
+    "dependencies": [
+      "R010",
+      "R017"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-028-work-reconstruction/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 2,
+      "deterministic_fail": 0,
+      "method_only_task_count": 2,
+      "native_trials": 4,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": "evals/advanced/results/native-summary.json",
+      "audit": "docs/audit-enterprise.md"
+    }
+  },
+  {
+    "id": "R029",
+    "title": "Process & Task Mining Analyst",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R029.md",
+    "related": [
+      "R024",
+      "R027",
+      "R028",
+      "R030",
+      "R045",
+      "R062",
+      "R072",
+      "R073"
+    ],
+    "foundations": [
+      "S202",
+      "S201"
+    ],
+    "slug": "rs-029-process-task-mining-analyst",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R030",
+    "title": "Enterprise Service Blueprint Architect",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R030.md",
+    "related": [
+      "R028",
+      "R029",
+      "R031",
+      "R033",
+      "R035",
+      "R038",
+      "R066",
+      "R068"
+    ],
+    "foundations": [
+      "S203"
+    ],
+    "slug": "rs-030-enterprise-service-blueprint-architect",
+    "wave": 7,
+    "dependencies": [
+      "R028"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-030-enterprise-service-blueprint-architect/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R031",
+    "title": "Information Architecture & Ontology Designer",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R031.md",
+    "related": [
+      "R018",
+      "R028",
+      "R030",
+      "R057",
+      "R061",
+      "R069",
+      "R072"
+    ],
+    "foundations": [
+      "S204"
+    ],
+    "slug": "rs-031-information-architecture-ontology-designer",
+    "wave": 7,
+    "dependencies": [
+      "R006"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-031-information-architecture-ontology-designer/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R032",
+    "title": "Jobs-to-be-Done Investigator",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R032.md",
+    "related": [
+      "R008",
+      "R011",
+      "R017",
+      "R018",
+      "R028",
+      "R034",
+      "R041"
+    ],
+    "foundations": [
+      "S205"
+    ],
+    "slug": "rs-032-jobs-to-be-done-investigator",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R033",
+    "title": "Sociotechnical Systems Mapper",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R033.md",
+    "related": [
+      "R017",
+      "R028",
+      "R030",
+      "R035",
+      "R037",
+      "R038",
+      "R045",
+      "R067"
+    ],
+    "foundations": [
+      "S206"
+    ],
+    "slug": "rs-033-sociotechnical-systems-mapping",
+    "wave": 3,
+    "dependencies": [
+      "R028"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-033-sociotechnical-systems-mapping/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 2,
+      "deterministic_fail": 0,
+      "method_only_task_count": 2,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-enterprise.md"
+    }
+  },
+  {
+    "id": "R034",
+    "title": "Opportunity Space Architect",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R034.md",
+    "related": [
+      "R001",
+      "R003",
+      "R004",
+      "R019",
+      "R032",
+      "R035",
+      "R038",
+      "R041",
+      "R068"
+    ],
+    "foundations": [
+      "S207"
+    ],
+    "slug": "rs-034-opportunity-space-architect",
+    "wave": 7,
+    "dependencies": [
+      "R019"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-034-opportunity-space-architect/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R035",
+    "title": "Strategic Intervention Designer",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R035.md",
+    "related": [
+      "R026",
+      "R028",
+      "R030",
+      "R033",
+      "R034",
+      "R038",
+      "R045",
+      "R056",
+      "R068"
+    ],
+    "foundations": [
+      "S206",
+      "S207"
+    ],
+    "slug": "rs-035-strategic-intervention-designer",
+    "wave": 7,
+    "dependencies": [
+      "R034"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-035-strategic-intervention-designer/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R036",
+    "title": "Product & Competitive Experience Intelligence",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R036.md",
+    "related": [
+      "R006",
+      "R007",
+      "R039",
+      "R045",
+      "R048",
+      "R051",
+      "R054",
+      "R074"
+    ],
+    "foundations": [
+      "S209",
+      "S211"
+    ],
+    "slug": "rs-036-product-competitive-experience-intelligence",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R037",
+    "title": "Strategic Foresight & Scenario Planning",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R037.md",
+    "related": [
+      "R003",
+      "R006",
+      "R007",
+      "R033",
+      "R035",
+      "R038",
+      "R045",
+      "R074"
+    ],
+    "foundations": [
+      "S208"
+    ],
+    "slug": "rs-037-strategic-foresight-scenario-planning",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R038",
+    "title": "Research-to-Strategy Translator",
+    "domain": "Enterprise Systems & Strategic UX",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R038.md",
+    "related": [
+      "R001",
+      "R005",
+      "R020",
+      "R034",
+      "R035",
+      "R060",
+      "R064",
+      "R067",
+      "R068"
+    ],
+    "foundations": [
+      "S207",
+      "S206"
+    ],
+    "slug": "rs-038-research-to-strategy-translator",
+    "wave": 7,
+    "dependencies": [
+      "R035",
+      "R019"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-038-research-to-strategy-translator/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 4,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": "evals/expansion/results/native-summary-0.3.0.json",
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R039",
+    "title": "Multimodal UX Evaluation",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R039.md",
+    "related": [
+      "R008",
+      "R036",
+      "R040",
+      "R042",
+      "R044",
+      "R048",
+      "R051",
+      "R054"
+    ],
+    "foundations": [
+      "S209",
+      "S210",
+      "S211"
+    ],
+    "slug": "rs-039-multimodal-ux-evaluation",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R040",
+    "title": "Usability Study Analysis Engine",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R040.md",
+    "related": [
+      "R008",
+      "R010",
+      "R013",
+      "R025",
+      "R027",
+      "R039",
+      "R042",
+      "R058"
+    ],
+    "foundations": [
+      "S209"
+    ],
+    "slug": "rs-040-usability-study-analysis-engine",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R041",
+    "title": "Concept Testing & Differentiation",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R041.md",
+    "related": [
+      "R008",
+      "R009",
+      "R023",
+      "R032",
+      "R034",
+      "R038",
+      "R042",
+      "R043"
+    ],
+    "foundations": [
+      "S209",
+      "S207"
+    ],
+    "slug": "rs-041-concept-testing-differentiation",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R042",
+    "title": "Evidence-Driven Prototype Builder",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R042.md",
+    "related": [
+      "R003",
+      "R008",
+      "R039",
+      "R040",
+      "R041",
+      "R044",
+      "R053",
+      "R071",
+      "R073"
+    ],
+    "foundations": [
+      "S209",
+      "S210",
+      "S211"
+    ],
+    "slug": "rs-042-evidence-driven-prototype-builder",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R043",
+    "title": "Synthetic Scenario Stress Tester",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R043.md",
+    "related": [
+      "R003",
+      "R008",
+      "R016",
+      "R041",
+      "R042",
+      "R044",
+      "R051",
+      "R053",
+      "R063"
+    ],
+    "foundations": [
+      "S214"
+    ],
+    "slug": "rs-043-synthetic-scenario-stress-tester",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R044",
+    "title": "Accessibility & Inclusive Experience Investigator",
+    "domain": "Design Evaluation & Experience Development",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R044.md",
+    "related": [
+      "R008",
+      "R009",
+      "R030",
+      "R039",
+      "R040",
+      "R042",
+      "R043",
+      "R062"
+    ],
+    "foundations": [
+      "S210",
+      "S209"
+    ],
+    "slug": "rs-044-accessibility-inclusive-experience-investigator",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R045",
+    "title": "AI Opportunity Discovery",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R045.md",
+    "related": [
+      "R017",
+      "R028",
+      "R029",
+      "R033",
+      "R035",
+      "R046",
+      "R047",
+      "R053",
+      "R056"
+    ],
+    "foundations": [
+      "S211",
+      "S213",
+      "S216"
+    ],
+    "slug": "rs-045-ai-opportunity-discovery",
+    "wave": 4,
+    "dependencies": [
+      "R028",
+      "R033"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-045-ai-opportunity-discovery/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 2,
+      "deterministic_fail": 0,
+      "method_only_task_count": 2,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-enterprise.md"
+    }
+  },
+  {
+    "id": "R046",
+    "title": "Human-AI Division of Labor",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R046.md",
+    "related": [
+      "R017",
+      "R028",
+      "R045",
+      "R047",
+      "R049",
+      "R050",
+      "R051",
+      "R053",
+      "R056"
+    ],
+    "foundations": [
+      "S211",
+      "S215",
+      "S216"
+    ],
+    "slug": "rs-046-human-ai-division-of-labor",
+    "wave": 4,
+    "dependencies": [
+      "R045"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-046-human-ai-division-of-labor/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/operator-trials-0.1.2.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 2,
+      "deterministic_fail": 0,
+      "method_only_task_count": 2,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-enterprise.md"
+    }
+  },
+  {
+    "id": "R047",
+    "title": "Agentic Workflow Architect",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R047.md",
+    "related": [
+      "R045",
+      "R046",
+      "R050",
+      "R051",
+      "R053",
+      "R059",
+      "R069",
+      "R070",
+      "R072",
+      "R076"
+    ],
+    "foundations": [
+      "S213",
+      "S211"
+    ],
+    "slug": "rs-047-agentic-workflow-architecture",
+    "wave": 4,
+    "dependencies": [
+      "R046",
+      "R059"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-047-agentic-workflow-architecture/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 2,
+      "deterministic_fail": 0,
+      "method_only_task_count": 2,
+      "native_trials": 4,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": "evals/advanced/results/native-summary.json",
+      "audit": "docs/audit-enterprise.md"
+    }
+  },
+  {
+    "id": "R048",
+    "title": "AI Mental Model Investigator",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R048.md",
+    "related": [
+      "R039",
+      "R045",
+      "R049",
+      "R050",
+      "R051",
+      "R052",
+      "R054",
+      "R055"
+    ],
+    "foundations": [
+      "S212",
+      "S211"
+    ],
+    "slug": "rs-048-ai-mental-model-investigator",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R049",
+    "title": "Trust & Reliance Calibration",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R049.md",
+    "related": [
+      "R025",
+      "R026",
+      "R046",
+      "R048",
+      "R050",
+      "R051",
+      "R052",
+      "R053",
+      "R056"
+    ],
+    "foundations": [
+      "S215",
+      "S211"
+    ],
+    "slug": "rs-049-trust-reliance-calibration",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R050",
+    "title": "Human-Agent Delegation Research",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R050.md",
+    "related": [
+      "R017",
+      "R046",
+      "R047",
+      "R048",
+      "R049",
+      "R051",
+      "R052",
+      "R055",
+      "R056"
+    ],
+    "foundations": [
+      "S211",
+      "S213",
+      "S215"
+    ],
+    "slug": "rs-050-human-agent-delegation-research",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R051",
+    "title": "AI Failure Mode Investigator",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R051.md",
+    "related": [
+      "R043",
+      "R045",
+      "R046",
+      "R047",
+      "R049",
+      "R050",
+      "R052",
+      "R053",
+      "R056",
+      "R063"
+    ],
+    "foundations": [
+      "S216",
+      "S211",
+      "S213"
+    ],
+    "slug": "rs-051-ai-failure-mode-investigator",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R052",
+    "title": "AI Explainability & Observability Designer",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R052.md",
+    "related": [
+      "R048",
+      "R049",
+      "R050",
+      "R051",
+      "R053",
+      "R059"
+    ],
+    "foundations": [
+      "S301",
+      "S302"
+    ],
+    "slug": "rs-052-ai-explainability-observability-designer",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R053",
+    "title": "AI Product Evaluation Scientist",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R053.md",
+    "related": [
+      "R027",
+      "R049",
+      "R051",
+      "R056",
+      "R063",
+      "R075"
+    ],
+    "foundations": [
+      "S303",
+      "S304"
+    ],
+    "slug": "rs-053-ai-product-evaluation",
+    "wave": 4,
+    "dependencies": [
+      "R047"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-053-ai-product-evaluation/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/grader-calibration-0.1.2.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 2,
+      "deterministic_fail": 0,
+      "method_only_task_count": 2,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-enterprise.md"
+    }
+  },
+  {
+    "id": "R054",
+    "title": "AI Interaction Pattern Intelligence",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R054.md",
+    "related": [
+      "R036",
+      "R039",
+      "R048",
+      "R050",
+      "R052",
+      "R074"
+    ],
+    "foundations": [
+      "S301",
+      "S302"
+    ],
+    "slug": "rs-054-ai-interaction-pattern-intelligence",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R055",
+    "title": "Intelligent Product Adoption Investigator",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R055.md",
+    "related": [
+      "R011",
+      "R028",
+      "R046",
+      "R049",
+      "R056",
+      "R067"
+    ],
+    "foundations": [
+      "S301",
+      "S312"
+    ],
+    "slug": "rs-055-intelligent-product-adoption-investigator",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R056",
+    "title": "AI Value Realization Analyst",
+    "domain": "AI Product Strategy & Human-Agent Interaction",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R056.md",
+    "related": [
+      "R025",
+      "R026",
+      "R028",
+      "R053",
+      "R055",
+      "R068"
+    ],
+    "foundations": [
+      "S303",
+      "S304"
+    ],
+    "slug": "rs-056-ai-value-realization-analyst",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R057",
+    "title": "Research Knowledge Graph Architect",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R057.md",
+    "related": [
+      "R019",
+      "R031",
+      "R058",
+      "R059",
+      "R061",
+      "R072"
+    ],
+    "foundations": [
+      "S305",
+      "S307"
+    ],
+    "slug": "rs-057-research-knowledge-graph-architect",
+    "wave": 8,
+    "dependencies": [
+      "R031",
+      "R059"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-057-research-knowledge-graph-architect/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 4,
+      "deterministic_fail": 0,
+      "method_only_task_count": 0,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R058",
+    "title": "Evidence Provenance & Claim Auditor",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R058.md",
+    "related": [
+      "R010",
+      "R019",
+      "R027",
+      "R059",
+      "R060",
+      "R063"
+    ],
+    "foundations": [
+      "S307",
+      "S308"
+    ],
+    "slug": "rs-058-evidence-provenance-claim-auditor",
+    "wave": 1,
+    "dependencies": [
+      "R010"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-058-evidence-provenance-claim-auditor/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/native-codex-activation.json",
+        "evals/results/archive-pilot-0.1.2.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 6,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": "evals/advanced/results/native-summary.json",
+      "audit": "docs/audit-foundation.md"
+    }
+  },
+  {
+    "id": "R059",
+    "title": "Process Provenance Architect",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R059.md",
+    "related": [
+      "R057",
+      "R058",
+      "R062",
+      "R069",
+      "R070",
+      "R072"
+    ],
+    "foundations": [
+      "S307",
+      "S306"
+    ],
+    "slug": "rs-059-process-provenance-architect",
+    "wave": 1,
+    "dependencies": [],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-059-process-provenance-architect/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/archive-pilot-0.1.2.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-foundation.md"
+    }
+  },
+  {
+    "id": "R060",
+    "title": "Research Confidence & Uncertainty Assessor",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R060.md",
+    "related": [
+      "R016",
+      "R019",
+      "R020",
+      "R058",
+      "R063",
+      "R068"
+    ],
+    "foundations": [
+      "S308",
+      "S306"
+    ],
+    "slug": "rs-060-research-confidence-uncertainty-assessor",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R061",
+    "title": "Research Repository Intelligence",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R061.md",
+    "related": [
+      "R004",
+      "R019",
+      "R057",
+      "R058",
+      "R062",
+      "R072"
+    ],
+    "foundations": [
+      "S305",
+      "S306",
+      "S309"
+    ],
+    "slug": "rs-061-research-repository-intelligence",
+    "wave": 2,
+    "dependencies": [
+      "R072",
+      "R062"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-061-research-repository-intelligence/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/native-codex-ambiguity.json",
+        "evals/results/withdrawal-observed-0.1.1.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-synthesis.md"
+    }
+  },
+  {
+    "id": "R062",
+    "title": "Research Ethics & Data Governance",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R062.md",
+    "related": [
+      "R009",
+      "R010",
+      "R058",
+      "R059",
+      "R061",
+      "R072"
+    ],
+    "foundations": [
+      "S309",
+      "S304"
+    ],
+    "slug": "rs-062-research-ethics-data-governance",
+    "wave": 1,
+    "dependencies": [],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-062-research-ethics-data-governance/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/withdrawal-observed-0.1.1.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 4,
+      "deterministic_fail": 0,
+      "method_only_task_count": 0,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-foundation.md"
+    }
+  },
+  {
+    "id": "R063",
+    "title": "Methodological Red Team",
+    "domain": "Research Knowledge Architecture & Integrity",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R063.md",
+    "related": [
+      "R002",
+      "R016",
+      "R020",
+      "R026",
+      "R058",
+      "R060"
+    ],
+    "foundations": [
+      "S308",
+      "S303"
+    ],
+    "slug": "rs-063-methodological-red-team",
+    "wave": 8,
+    "dependencies": [
+      "R058"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-063-methodological-red-team/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "method_only_task_count": 4,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R064",
+    "title": "Executive Intelligence Briefing",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R064.md",
+    "related": [
+      "R038",
+      "R058",
+      "R060",
+      "R065",
+      "R067",
+      "R068"
+    ],
+    "foundations": [
+      "S310",
+      "S308"
+    ],
+    "slug": "rs-064-executive-intelligence-briefing",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R065",
+    "title": "Research Information Design",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R065.md",
+    "related": [
+      "R020",
+      "R025",
+      "R030",
+      "R033",
+      "R057",
+      "R064"
+    ],
+    "foundations": [
+      "S310",
+      "S307"
+    ],
+    "slug": "rs-065-research-information-design",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R066",
+    "title": "Strategic Workshop Architect",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R066.md",
+    "related": [
+      "R001",
+      "R033",
+      "R035",
+      "R046",
+      "R064",
+      "R067"
+    ],
+    "foundations": [
+      "S311",
+      "S310"
+    ],
+    "slug": "rs-066-strategic-workshop-architect",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R067",
+    "title": "Stakeholder Intelligence & Alignment",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R067.md",
+    "related": [
+      "R001",
+      "R005",
+      "R033",
+      "R055",
+      "R064",
+      "R066"
+    ],
+    "foundations": [
+      "S310",
+      "S311"
+    ],
+    "slug": "rs-067-stakeholder-intelligence-alignment",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R068",
+    "title": "Decision Intelligence & Research Impact",
+    "domain": "Strategic Communication & Organizational Influence",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R068.md",
+    "related": [
+      "R001",
+      "R005",
+      "R038",
+      "R056",
+      "R060",
+      "R064"
+    ],
+    "foundations": [
+      "S310",
+      "S312"
+    ],
+    "slug": "rs-068-decision-intelligence-research-impact",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R069",
+    "title": "Research Context Engineer",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R069.md",
+    "related": [
+      "R010",
+      "R019",
+      "R059",
+      "R061",
+      "R070",
+      "R072"
+    ],
+    "foundations": [
+      "S313",
+      "S305"
+    ],
+    "slug": "rs-069-research-context-engineer",
+    "wave": 2,
+    "dependencies": [
+      "R061"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-069-research-context-engineer/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/native-codex-activation.json",
+        "evals/results/native-codex-ambiguity.json",
+        "evals/results/provisional-recheck-0.1.1.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 6,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": "evals/advanced/results/native-summary.json",
+      "audit": "docs/audit-synthesis.md"
+    }
+  },
+  {
+    "id": "R070",
+    "title": "Research Agent Orchestrator",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R070.md",
+    "related": [
+      "R047",
+      "R053",
+      "R059",
+      "R069",
+      "R075",
+      "R076"
+    ],
+    "foundations": [
+      "S315",
+      "S303"
+    ],
+    "slug": "rs-070-research-agent-orchestrator",
+    "wave": 8,
+    "dependencies": [
+      "R069",
+      "R063"
+    ],
+    "implementation_version": "0.3.0",
+    "implementation": "skills/rs-070-research-agent-orchestrator/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 0,
+      "runtime_report": "evals/expansion/results/expansion-runtime-0.3.0.json",
+      "native_report": null,
+      "audit": "docs/report-0.3.0.md"
+    }
+  },
+  {
+    "id": "R071",
+    "title": "Research Tool & Application Builder",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R071.md",
+    "related": [
+      "R042",
+      "R058",
+      "R065",
+      "R069",
+      "R072",
+      "R076"
+    ],
+    "foundations": [
+      "S316",
+      "S314"
+    ],
+    "slug": "rs-071-research-tool-application-builder",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R072",
+    "title": "Research Data Pipeline Engineer",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R072.md",
+    "related": [
+      "R010",
+      "R057",
+      "R059",
+      "R061",
+      "R062",
+      "R069"
+    ],
+    "foundations": [
+      "S305",
+      "S306",
+      "S307"
+    ],
+    "slug": "rs-072-research-data-pipeline-engineer",
+    "wave": 1,
+    "dependencies": [
+      "R062"
+    ],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-072-research-data-pipeline-engineer/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 1,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/withdrawal-observed-0.1.1.json",
+        "evals/results/archive-pilot-0.1.2.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-foundation.md"
+    }
+  },
+  {
+    "id": "R073",
+    "title": "Continuous Research & Instrumentation",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R073.md",
+    "related": [
+      "R012",
+      "R024",
+      "R025",
+      "R053",
+      "R055",
+      "R068"
+    ],
+    "foundations": [
+      "S312",
+      "S304"
+    ],
+    "slug": "rs-073-continuous-research-instrumentation",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R074",
+    "title": "AI Research Tool Intelligence",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R074.md",
+    "related": [
+      "R007",
+      "R036",
+      "R054",
+      "R061",
+      "R072",
+      "R075"
+    ],
+    "foundations": [
+      "S303",
+      "S316"
+    ],
+    "slug": "rs-074-ai-research-tool-intelligence",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R075",
+    "title": "Model & Workflow Benchmarking",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R075.md",
+    "related": [
+      "R027",
+      "R053",
+      "R058",
+      "R069",
+      "R070",
+      "R076"
+    ],
+    "foundations": [
+      "S303",
+      "S313"
+    ],
+    "slug": "rs-075-model-workflow-benchmarking",
+    "wave": null,
+    "dependencies": [],
+    "implementation_version": null,
+    "implementation": null,
+    "environments": [],
+    "maturity": "Specified",
+    "latest_evaluation": {
+      "cases": 0,
+      "deterministic_pass": 0,
+      "deterministic_fail": 0,
+      "review_pending": 0,
+      "report": null,
+      "supplemental_evidence": []
+    },
+    "outstanding_tests": [
+      "Implement and translate three handbook cases"
+    ],
+    "known_issues": [],
+    "human_review": "Assign an owner before development.",
+    "next_action": "Define inputs, prerequisites and three evaluation cases from the specification."
+  },
+  {
+    "id": "R076",
+    "title": "Research Skill Engineering & Maintenance",
+    "domain": "AI-Native Research Infrastructure",
+    "specification_version": "1.0",
+    "specification": "specifications/individual/R076.md",
+    "related": [
+      "R053",
+      "R059",
+      "R069",
+      "R070",
+      "R071",
+      "R075"
+    ],
+    "foundations": [
+      "S314",
+      "S303",
+      "S315"
+    ],
+    "slug": "rs-076-research-skill-engineering-maintenance",
+    "wave": 1,
+    "dependencies": [],
+    "implementation_version": "0.2.0",
+    "implementation": "skills/rs-076-research-skill-engineering-maintenance/SKILL.md",
+    "environments": [
+      "local Python",
+      "Codex project"
+    ],
+    "maturity": "Prototyped",
+    "latest_evaluation": {
+      "cases": 3,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "review_pending": 2,
+      "report": "evals/results/acceptance-0.3.0.json",
+      "supplemental_evidence": [
+        "evals/results/native-codex-activation.json",
+        "evals/results/migration-observed-0.1.1.json",
+        "evals/results/review-assessment-0.1.2.json"
+      ]
+    },
+    "outstanding_tests": [
+      "Method review",
+      "Repeated host evaluation"
+    ],
+    "known_issues": [
+      "See docs/report-0.3.0.md and package method boundaries"
+    ],
+    "human_review": "Researcher signs off on method, scope and consequential inferences.",
+    "next_action": "Run independent supervised pilot with named reviewers.",
+    "advanced_evaluation": {
+      "case_count": 4,
+      "held_out": 2,
+      "deterministic_pass": 3,
+      "deterministic_fail": 0,
+      "method_only_task_count": 1,
+      "native_trials": 0,
+      "runtime_report": "evals/advanced/results/advanced-runtime-0.2.0.json",
+      "native_report": null,
+      "audit": "docs/audit-foundation.md"
+    }
+  }
+]

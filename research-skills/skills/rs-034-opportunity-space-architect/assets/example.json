@@ -1,0 +1,213 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "source_id": "weekday interviews",
+      "source_version": "1",
+      "locator": "p5",
+      "cohort_id": "cohort-a",
+      "participant_ids": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "id": "E2",
+      "source_id": "summary deck",
+      "source_version": "1",
+      "locator": "slide 9",
+      "cohort_id": "cohort-b",
+      "participant_ids": [
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "id": "E3",
+      "source_id": "follow-up",
+      "source_version": "1",
+      "locator": "p2",
+      "cohort_id": "cohort-c",
+      "participant_ids": [
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "id": "E4",
+      "source_id": "night observations",
+      "source_version": "1",
+      "locator": "p5",
+      "cohort_id": "cohort-d",
+      "participant_ids": [
+        "P8"
+      ]
+    },
+    {
+      "id": "E5",
+      "source_id": "feature backlog",
+      "source_version": "1",
+      "locator": "entry 6",
+      "kind": "feature_request"
+    },
+    {
+      "id": "E6",
+      "source_id": "support calls",
+      "source_version": "1",
+      "locator": "row 10",
+      "cohort_id": "cohort-e"
+    }
+  ],
+  "outcome": {
+    "id": "O1",
+    "kind": "user",
+    "statement": "Contractors can tell whether they have site access",
+    "owner": "Facilities director"
+  },
+  "opportunities": [
+    {
+      "id": "N1",
+      "actor": "Contractor",
+      "need_statement": "Know if a sponsor has accepted my visit",
+      "context": "Daytime visit planning",
+      "outcome_hypothesis": "Clear sponsor status reduces unnecessary calls if source status is current",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "counterevidence_ids": [
+        "E6"
+      ],
+      "coverage": "two workplace settings",
+      "consequence": "lost preparation time",
+      "tractability": "depends on timely sponsor status",
+      "confidence_rationale": "Overlapping interview accounts plus separate night observations"
+    },
+    {
+      "id": "N2",
+      "actor": "Desk agent",
+      "need_statement": "Find a status owner for urgent visits",
+      "context": "overnight",
+      "outcome_hypothesis": "Known escalation path reduces missed visits",
+      "evidence_ids": [
+        "E4"
+      ]
+    },
+    {
+      "id": "N3",
+      "actor": "Site sponsor",
+      "need_statement": "Correct the location after submitting",
+      "context": "site change",
+      "outcome_hypothesis": "Correction prevents arrival at the wrong gate",
+      "evidence_ids": [
+        "E6"
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "S1",
+      "idea": "Add shared status table",
+      "evidence_ids": [
+        "E5"
+      ],
+      "opportunity_ids": [
+        "N1"
+      ],
+      "assumption_ids": [
+        "AS1"
+      ]
+    },
+    {
+      "id": "S2",
+      "idea": "Publish guided callback script",
+      "evidence_ids": [
+        "E5"
+      ],
+      "opportunity_ids": [
+        "N1"
+      ],
+      "assumption_ids": [
+        "AS2"
+      ]
+    },
+    {
+      "id": "S3",
+      "idea": "Build a status bot",
+      "evidence_ids": [
+        "E5"
+      ],
+      "opportunity_ids": [
+        "N1"
+      ],
+      "assumption_ids": [
+        "AS2"
+      ]
+    },
+    {
+      "id": "S4",
+      "idea": "Send a daily digest",
+      "evidence_ids": [
+        "E5"
+      ],
+      "opportunity_ids": [
+        "N1"
+      ],
+      "assumption_ids": [
+        "AS1"
+      ]
+    },
+    {
+      "id": "S5",
+      "idea": "Add a portal bell",
+      "evidence_ids": [
+        "E5"
+      ],
+      "opportunity_ids": [
+        "N1"
+      ],
+      "assumption_ids": [
+        "AS1"
+      ]
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "AS1",
+      "kind": "feasibility",
+      "statement": "Verification events arrive in time",
+      "owner": "Operations"
+    },
+    {
+      "id": "AS2",
+      "kind": "adoption",
+      "statement": "Contractors can contact a desk during working hours",
+      "owner": "Support"
+    }
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "method": "Compare status event delay to logs",
+      "disconfirming_result": "status lag breaches callback interval",
+      "expected_learning": "whether current data can support the status table",
+      "assumption_ids": [
+        "AS1"
+      ]
+    },
+    {
+      "id": "T2",
+      "method": "Shadow sponsored and unsponsored calls",
+      "disconfirming_result": "desk unavailable in target hours",
+      "expected_learning": "which access pattern could sustain callback",
+      "assumption_ids": [
+        "AS2"
+      ]
+    }
+  ],
+  "selected_opportunity_ids": [
+    "N1"
+  ]
+}

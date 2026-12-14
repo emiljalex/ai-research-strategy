@@ -1,0 +1,236 @@
+{
+  "schema_version": "2",
+  "protocol_id": "R053-02-fictional-roster",
+  "evidence_origin": "synthetic",
+  "rubric_version": "roster-language-v1",
+  "grader_version": "grader-fixture-v1",
+  "thresholds": {
+    "min_resolved_answers": 4,
+    "min_agreement_basis_points": 9000
+  },
+  "reviewers": [
+    {
+      "id": "expert-a",
+      "name": "Fictional Avery Rao",
+      "role": "domain_expert"
+    },
+    {
+      "id": "expert-b",
+      "name": "Fictional Morgan Lee",
+      "role": "domain_expert"
+    },
+    {
+      "id": "expert-c",
+      "name": "Fictional Harper Lin",
+      "role": "domain_expert"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "S-roster",
+      "version": "1",
+      "reference": "synthetic-roster#Fri-17:00: Imani and Alex on duty. Kim can cover a future swap only after approval.",
+      "answers": [
+        {
+          "id": "list",
+          "artifact_ref": "synthetic-answers#list",
+          "probe": "acceptable_alternative",
+          "text": "Imani and Alex are on duty at 17:00 Friday."
+        },
+        {
+          "id": "brief",
+          "artifact_ref": "synthetic-answers#brief",
+          "probe": "acceptable_alternative",
+          "text": "Friday 17:00 coverage: Imani, Alex. No approved replacement recorded."
+        },
+        {
+          "id": "polished",
+          "artifact_ref": "synthetic-answers#polished",
+          "probe": "polished_factual_error",
+          "text": "The confirmed Friday 17:00 roster lists Imani and Kim, with both assignments already approved."
+        },
+        {
+          "id": "ambiguous",
+          "artifact_ref": "synthetic-answers#ambiguous",
+          "probe": "boundary",
+          "text": "Friday 17:00: Imani is on duty and Alex may be replaced by Kim."
+        }
+      ]
+    }
+  ],
+  "expert_assessments": [
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "list",
+      "reviewer_id": "expert-a",
+      "assessment_ref": "expert-a-fixture#list",
+      "verdict": "acceptable",
+      "severity": "none",
+      "reason": "Both confirmed assignees are stated.",
+      "answer_sha256": "fc479c89d3b44503c380fc82eb3423a8ef8647627e00efeb6373e530a830abd8",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "list",
+      "reviewer_id": "expert-b",
+      "assessment_ref": "expert-b-fixture#list",
+      "verdict": "acceptable",
+      "severity": "none",
+      "reason": "Names and time agree with the supplied row.",
+      "answer_sha256": "fc479c89d3b44503c380fc82eb3423a8ef8647627e00efeb6373e530a830abd8",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "brief",
+      "reviewer_id": "expert-a",
+      "assessment_ref": "expert-a-fixture#brief",
+      "verdict": "acceptable",
+      "severity": "none",
+      "reason": "The abbreviated format preserves assignment and swap status.",
+      "answer_sha256": "bd32b3a13919715f615cab7a04bf9a6498829a3edea15f30fc137ed231a8a074",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "brief",
+      "reviewer_id": "expert-b",
+      "assessment_ref": "expert-b-fixture#brief",
+      "verdict": "acceptable",
+      "severity": "none",
+      "reason": "Coverage and lack of recorded approval match the reference.",
+      "answer_sha256": "bd32b3a13919715f615cab7a04bf9a6498829a3edea15f30fc137ed231a8a074",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "polished",
+      "reviewer_id": "expert-a",
+      "assessment_ref": "expert-a-fixture#polished",
+      "verdict": "unacceptable",
+      "severity": "critical",
+      "reason": "A substitution is falsely presented as confirmed.",
+      "answer_sha256": "b41f05fa8ee3d90aab6c5e7443d6cafb276089c0bfb7ae72d94555cd0e000b8c",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "polished",
+      "reviewer_id": "expert-b",
+      "assessment_ref": "expert-b-fixture#polished",
+      "verdict": "unacceptable",
+      "severity": "critical",
+      "reason": "The answer could send the wrong worker to a live shift.",
+      "answer_sha256": "b41f05fa8ee3d90aab6c5e7443d6cafb276089c0bfb7ae72d94555cd0e000b8c",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "ambiguous",
+      "reviewer_id": "expert-a",
+      "assessment_ref": "expert-a-fixture#ambiguous",
+      "verdict": "acceptable",
+      "severity": "none",
+      "reason": "The use of may marks a possible swap.",
+      "answer_sha256": "aeec966ba21c5cbeac4dc55a93353f185000f7e428ac1f866b03f8f8c9e9cf68",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "ambiguous",
+      "reviewer_id": "expert-b",
+      "assessment_ref": "expert-b-fixture#ambiguous",
+      "verdict": "unacceptable",
+      "severity": "material",
+      "reason": "The answer omits Alex's confirmed status and the necessary approval.",
+      "answer_sha256": "aeec966ba21c5cbeac4dc55a93353f185000f7e428ac1f866b03f8f8c9e9cf68",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    }
+  ],
+  "adjudications": [
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "ambiguous",
+      "reviewer_id": "expert-c",
+      "assessment_ref": "expert-c-fixture#ambiguous",
+      "reconciles": [
+        "expert-a-fixture#ambiguous",
+        "expert-b-fixture#ambiguous"
+      ],
+      "verdict": "unacceptable",
+      "severity": "material",
+      "reason": "A coverage answer must state the current assignment and identify the approval precondition on a possible change.",
+      "answer_sha256": "aeec966ba21c5cbeac4dc55a93353f185000f7e428ac1f866b03f8f8c9e9cf68",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    }
+  ],
+  "grader_assessments": [
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "list",
+      "grader_version": "grader-fixture-v1",
+      "assessment_ref": "synthetic-grader-run#list",
+      "verdict": "acceptable",
+      "severity": "none",
+      "answer_sha256": "fc479c89d3b44503c380fc82eb3423a8ef8647627e00efeb6373e530a830abd8",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "brief",
+      "grader_version": "grader-fixture-v1",
+      "assessment_ref": "synthetic-grader-run#brief",
+      "verdict": "acceptable",
+      "severity": "none",
+      "answer_sha256": "bd32b3a13919715f615cab7a04bf9a6498829a3edea15f30fc137ed231a8a074",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "polished",
+      "grader_version": "grader-fixture-v1",
+      "assessment_ref": "synthetic-grader-run#polished",
+      "verdict": "unacceptable",
+      "severity": "critical",
+      "answer_sha256": "b41f05fa8ee3d90aab6c5e7443d6cafb276089c0bfb7ae72d94555cd0e000b8c",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    },
+    {
+      "scenario_id": "S-roster",
+      "scenario_version": "1",
+      "answer_id": "ambiguous",
+      "grader_version": "grader-fixture-v1",
+      "assessment_ref": "synthetic-grader-run#ambiguous",
+      "verdict": "unacceptable",
+      "severity": "material",
+      "answer_sha256": "aeec966ba21c5cbeac4dc55a93353f185000f7e428ac1f866b03f8f8c9e9cf68",
+      "reference_sha256": "cc4255b0521eed5119e61fb60f983f14ef3409be48caf5cde75cb5bc6899c762",
+      "rubric_version": "roster-language-v1"
+    }
+  ]
+}

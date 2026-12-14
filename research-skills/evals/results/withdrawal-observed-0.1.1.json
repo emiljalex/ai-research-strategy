@@ -1,0 +1,138 @@
+{
+  "dataset": "disposable synthetic fixture",
+  "manifest": {
+    "purpose": "withdrawal-review",
+    "principal": "synthetic-owner",
+    "source_ids": [
+      "withdrawn"
+    ],
+    "withdrawn_ids": [
+      "withdrawn"
+    ],
+    "scopes": [
+      {
+        "id": "outputs",
+        "directory": "approved-outputs",
+        "policy": {
+          "purposes": [
+            "withdrawal-review"
+          ],
+          "principals": [
+            "synthetic-owner"
+          ]
+        }
+      }
+    ],
+    "tracked_derivatives": [
+      {
+        "id": "export",
+        "file": "export.json",
+        "inputs": [
+          "withdrawn"
+        ],
+        "scope_id": "outputs",
+        "policy": {
+          "purposes": [
+            "withdrawal-review"
+          ],
+          "principals": [
+            "synthetic-owner"
+          ]
+        }
+      },
+      {
+        "id": "replacement-index",
+        "file": "index.json",
+        "inputs": [
+          "export"
+        ],
+        "scope_id": "outputs",
+        "policy": {
+          "purposes": [
+            "withdrawal-review"
+          ],
+          "principals": [
+            "synthetic-owner"
+          ]
+        }
+      }
+    ],
+    "dispositions": [
+      {
+        "id": "export",
+        "status": "removed",
+        "receipt": "synthetic-remove"
+      },
+      {
+        "id": "replacement-index",
+        "status": "rederived",
+        "receipt": "synthetic-regenerate",
+        "sha256": "c6b9a085bfe5351d1d4f0cb7562e90c2a791b8240377f884d2e88999230d9699"
+      }
+    ]
+  },
+  "before_fixture_owner_action": {
+    "affected": [
+      {
+        "id": "export",
+        "scope_id": "outputs",
+        "claimed_disposition": "removed",
+        "receipt_recorded": true,
+        "local_observation": "present",
+        "assessment": "receipt_contradicted"
+      },
+      {
+        "id": "replacement-index",
+        "scope_id": "outputs",
+        "claimed_disposition": "rederived",
+        "receipt_recorded": true,
+        "local_observation": "digest_matches",
+        "assessment": "local_observation_agrees"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "outputs",
+        "state": "inventoried",
+        "unlisted_files": 0,
+        "uninspected_entries": 0,
+        "entries_examined": 2
+      }
+    ],
+    "status": "review_required",
+    "closure": "owner_review_required"
+  },
+  "after_fixture_owner_action": {
+    "affected": [
+      {
+        "id": "export",
+        "scope_id": "outputs",
+        "claimed_disposition": "removed",
+        "receipt_recorded": true,
+        "local_observation": "absent",
+        "assessment": "local_observation_agrees"
+      },
+      {
+        "id": "replacement-index",
+        "scope_id": "outputs",
+        "claimed_disposition": "rederived",
+        "receipt_recorded": true,
+        "local_observation": "digest_matches",
+        "assessment": "local_observation_agrees"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "outputs",
+        "state": "inventoried",
+        "unlisted_files": 0,
+        "uninspected_entries": 0,
+        "entries_examined": 1
+      }
+    ],
+    "status": "local_checks_pass",
+    "closure": "owner_review_required"
+  },
+  "scope": "local directory and graph supplied in the manifest",
+  "verification_is_read_only": true
+}
