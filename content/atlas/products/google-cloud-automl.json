@@ -6,11 +6,6 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Review current plan entitlements and usage economics",
-    "Verify governance controls and contractual details",
-    "Complete deeper help-center feature inventory"
-  ],
   "last_verified_date": "2026-11-25",
   "website": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/tabular-data/overview",
   "identity_sources": [

@@ -6,9 +6,9 @@
   "ai_class": "ai_native",
   "product_status": "unknown",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Official homepage returned HTTP 404; no official closure announcement was located.",
-    "Dataset provenance, model dependencies, evaluation methodology, current pricing and participant-simulation features remain unknown."
+  "adoption_guidance": [
+    "Current availability is unknown. Confirm account access before relying on this service.",
+    "Ask which data and models power the service, how it was evaluated, what simulation features it offers and how usage is priced."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://personadeck.io/",

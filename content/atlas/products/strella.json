@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Numeric subscription rates",
-    "SOC 2 report type and scope",
-    "Retention and residency details",
-    "Native panel integration mechanics and API entitlements"
+  "adoption_guidance": [
+    "Ask about numeric subscription rates.",
+    "Request the SOC 2 report and confirm its type and scope.",
+    "Ask about retention and residency details.",
+    "Confirm how the panel integration works and what the API permits on your plan."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.strella.io",
@@ -63,8 +63,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Instant highlight reel. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Instant highlight reel.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -76,8 +76,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Query for insights. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Query for insights.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -102,8 +102,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Upload interviews. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Upload interviews.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -128,8 +128,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Streamlined incentives. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Streamlined incentives.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -245,8 +245,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Multilingual. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Multilingual.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -258,8 +258,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Screen & video recording. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Screen & video recording.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

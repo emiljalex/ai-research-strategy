@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Standard versus 360 quotas, pricing, governance and raw-data exports require separate verification."
+  "adoption_guidance": [
+    "Compare quotas, pricing, governance controls and raw-data exports separately for Standard and 360."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://marketingplatform.google.com/about/analytics/",
@@ -56,8 +56,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Explorations. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Explorations.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

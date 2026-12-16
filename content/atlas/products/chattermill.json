@@ -6,8 +6,8 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Obtain current commercial terms; audit security, data residency, exact connectors and response traceability."
+  "adoption_guidance": [
+    "Request commercial, security and data residency terms. Check which connectors are supported and whether responses link to their sources."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://chattermill.com/",

@@ -7,8 +7,8 @@
   "product_status": "winding_down",
   "research_level": "profiled",
   "ownership_notes": "No signups or renewals after November 30, 2025. Full shutdown and data deletion scheduled December 1, 2026.",
-  "verification_gaps": [
-    "Confirm final shutdown after December 1, 2026; historical capabilities not reassessed."
+  "adoption_guidance": [
+    "The vendor scheduled closure for December 1, 2026. Confirm export or account access directly if you still rely on this service."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://gummysearch.com/",

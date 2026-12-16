@@ -6,10 +6,10 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Confirm current contractual pricing and minimum seats.",
-    "Review exact retention, residency and model-training contract terms.",
-    "Research-specific provenance and study-level synthesis need validation."
+  "adoption_guidance": [
+    "Check contractual pricing and minimum seats.",
+    "Check retention, residency and model-training contract terms.",
+    "Test whether synthesis links findings to their underlying studies and original evidence."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.glean.com",
@@ -58,8 +58,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Data analysis and research. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Data analysis and research.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -110,8 +110,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Natural language data analysis. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Natural language data analysis.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -123,8 +123,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Interactive data. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Interactive data.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -265,7 +265,7 @@
   ],
   "limits": [
     {
-      "description": "Some advertised security controls are beta or coming soon; availability must be checked by feature.",
+      "description": "Some security controls have limited availability. Confirm which controls apply to your plan.",
       "claim_status": "vendor_reported",
       "sources": [
         "knowledge-glean-security"

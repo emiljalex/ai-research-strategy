@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify dynamic annual price display, plan gating, source quotes and security terms."
+  "adoption_guidance": [
+    "Check dynamic annual price display, plan gating, source quotes and security terms."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.typeform.com/",

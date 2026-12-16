@@ -6,10 +6,10 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Resolve simulation feature availability.",
-    "Inspect trust-center reports and model data handling.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Ask which simulation features are available on the plan you are considering.",
+    "Check trust-center reports and model data handling.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.confident-ai.com",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "description": "Pricing page lists chat simulations under Starter while navigation says simulation coming soon; exact availability needs confirmation.",
+      "description": "The pricing page lists chat simulations under Starter. Other vendor pages describe general simulation as planned. Confirm access for your account.",
       "claim_status": "conflicting",
       "sources": [
         "knowledge-confident-ai-pricing"

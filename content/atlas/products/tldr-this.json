@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Current paid-plan billing toggle and currency are not established; amounts deliberately omitted.",
-    "Resolve current versus v1 feature availability and legal ownership."
+  "adoption_guidance": [
+    "Confirm the currency and billing interval for your paid plan.",
+    "Confirm which features belong to the current version, and which entity provides it."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.tldrthis.com/",
@@ -31,8 +31,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Article Metadata Extraction, Upload file. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Article Metadata Extraction, Upload file.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -43,8 +43,8 @@
       "capability_id": "feature_extraction",
       "coverage": "partial",
       "delivery": "native",
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Important Keywords Detection. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Important Keywords Detection.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

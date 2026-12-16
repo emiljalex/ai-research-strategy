@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Exact ISO currency and tier token allowances",
-    "Independently validated behavioral fidelity by domain",
-    "Original-human evidence traceability",
-    "API entitlements and retention contract"
+  "adoption_guidance": [
+    "Confirm the currency and how many tokens each tier includes.",
+    "Request independent evidence that predictions match observed behaviour in your domain.",
+    "Check whether a generated result links to the original participant evidence.",
+    "Ask about API entitlements and retention contract."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.syntheticusers.com",

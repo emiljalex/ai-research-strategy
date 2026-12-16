@@ -6,11 +6,11 @@ status: example
 order: 50
 series: The rollout rehearsal
 ---
-A product team is considering a shift-swap service. A worker asks a colleague to take a shift. A supervisor has twenty minutes to confirm before the opening expires. In two day-crew rehearsals, the supervisor replied after eight and fourteen minutes. Both swaps met the deadline.
+In this fictional shift-swap rehearsal, a product team is considering a new service. A worker asks a colleague to take a shift. A supervisor has twenty minutes to confirm before the opening expires. In two day-crew rehearsals, the supervisor replied after eight and fourteen minutes. Both swaps met the deadline.
 
 Give those results to a rule and ask whether the day crew can try a pilot. The evidence goes forward to the product owner. Change a single word in the decision, from *day* to *both*. Every source record stays exactly the same. Now the work goes back to the researcher.
 
-This note records a reproducible change in the browser study. The staffing service, people and records are invented. You can inspect every input and replay the difference. [Open the rollout rehearsal.](/lab/rollout-rehearsal/)
+In the browser, replay the change and inspect the records the rule uses. [Open the rollout rehearsal.](/lab/rollout-rehearsal/)
 
 ## Hold the evidence still
 
@@ -36,6 +36,6 @@ A researcher could observe how a worker learns the swap has cleared, whether the
 
 ## What carries into real work
 
-The repeatable result is limited and useful. Scope alone can change a handoff. The presence of a record and its suitability are different checks. A human authorization can expire when either its scope or its supporting packet changes. The code and the rows are small enough to inspect independently. [Read the decision rule.](/assets/rollout-model.js)
+A change in scope can redirect the work even when the evidence stays fixed. Check which crews have records and whether those records meet the deadline. Authorize a particular scope and evidence packet so the team can revisit the decision when either changes. [Read the decision rule.](/assets/rollout-model.js)
 
-Whether this arrangement improves a team’s decisions remains an open research question. A field comparison would require real owners, comparable commitments and permission to observe what happens after a recommendation. It would also have to capture the cost of returning work. A system that sends everything back may avoid premature approvals while making a pilot impossible to start. That trade-off belongs in the evaluation.
+To evaluate the rule in practice, follow comparable pilot decisions through implementation with the people authorized to make them. Track early approvals, outcomes and the cost of sending work back. An approval rule must catch consequential gaps without making a sound pilot impractical to start.

@@ -6,8 +6,8 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Retrieve dynamic paid prices, reconcile free quota and inspect actual security policy."
+  "adoption_guidance": [
+    "Ask for paid pricing, the free plan allowance and the applicable security policy."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.scholarcy.com",

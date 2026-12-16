@@ -6,8 +6,8 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Resolve pricing conflict, evidence-grading plan eligibility and governance."
+  "adoption_guidance": [
+    "Ask which plans include evidence grading and governance controls. Published pricing is inconsistent."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://answerthis.io",

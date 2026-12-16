@@ -6,10 +6,9 @@
   "ai_class": "ai_native",
   "product_status": "unknown",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Official homepage returned HTTP 503. Automatic pattern detection was described as a future release in the 2023 founder post.",
-    "A French government company-registry URL returned no readable content. No legal dissolution or product shutdown date was established.",
-    "This record concerns qualitative research software, not the unrelated smart-building business using a similar name."
+  "adoption_guidance": [
+    "Automatic pattern detection was announced in 2023. Its availability is unknown.",
+    "This profile covers the qualitative research software. A smart-building business uses a similar name."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://ween.ai/",

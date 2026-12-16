@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "No human participant-testing capability was established.",
-    "Verify current licensing, supported application stacks, execution limits and security terms."
+  "adoption_guidance": [
+    "Visual comparisons do not measure performance with human participants.",
+    "Check licensing, supported application stacks, execution limits and security terms."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://applitools.com/",
@@ -275,7 +275,7 @@
   ],
   "requirements": [
     {
-      "requirement": "Configure browser/device environments and establish reviewed baseline images.",
+      "requirement": "Configure browser and device environments, then validate the baseline images.",
       "claim_status": "vendor_reported",
       "sources": [
         "r2-behavior-applitools-grid"

@@ -6,9 +6,9 @@
   "ai_class": "ai_native",
   "product_status": "unknown",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Official domain returned HTTP 503; current pricing, security, feature names and operating status remain unknown.",
-    "This record identifies intellibase.io, not Teradata IntelliBase, IntelliServices, intel-base.ai or other similarly named businesses."
+  "adoption_guidance": [
+    "Confirm that the service is operating and ask for current features, pricing and security terms before relying on it.",
+    "This profile covers the product from intellibase.io. Several unrelated companies have similar names."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.intellibase.io/",

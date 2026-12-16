@@ -6,10 +6,10 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Current ISO 27001 completion status, homepage still says coming soon",
-    "Numeric rates and plan quotas",
-    "Native PowerPoint export beyond earlier coming-soon announcement"
+  "adoption_guidance": [
+    "Ask whether an ISO 27001 certificate is available and request its scope.",
+    "Ask about numeric rates and plan quotas.",
+    "Confirm whether native PowerPoint export is available on your plan."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://tellet.ai",
@@ -46,8 +46,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Key Quotes. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Key Quotes.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -85,8 +85,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Verbatim Transcripts. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Verbatim Transcripts.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -98,8 +98,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Design.. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Design..",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -137,8 +137,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Quantified Responses, Segmentation Filters. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Quantified Responses, Segmentation Filters.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

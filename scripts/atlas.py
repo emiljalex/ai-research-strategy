@@ -8,11 +8,12 @@ import shutil
 COMPARE = '/tools/compare/'
 FEATURED = ('dscout', 'maze', 'dovetail', 'outset', 'condens', 'great-question')
 SOURCE = 'https://github.com/emiljalex/ai-research-strategy/tree/main/content/atlas'
-LABELS = {'in_depth': 'In-depth documentation', 'profiled': 'Profiled', 'discovered': 'Discovery record',
+LABELS = {'in_depth': 'Detailed evidence', 'profiled': 'Standard coverage', 'discovered': 'Basic coverage',
           'unknown': 'Unknown', 'product_family': 'Shared product-family mark', 'parent_brand': 'Parent brand',
           'successor_brand': 'Successor brand', 'historical_product': 'Historical product mark',
-          'product': 'Product mark', 'page_open': 'Page reviewed', 'search_result': 'Indexed extract',
-          'vendor_reported': 'Vendor-reported', 'editorial_assessment': 'Editorial assessment',
+          'product': 'Product mark', 'page_open': 'Full page', 'search_result': 'Search extract',
+          'vendor_reported': 'Vendor-reported', 'editorial_assessment': 'Atlas assessment',
+          'vendor_label': 'Vendor term', 'normalized_label': 'Atlas term',
           'general_purpose': 'General purpose', 'active': 'Active', 'ai_native': 'AI-native'}
 
 
@@ -63,7 +64,7 @@ def index(products, taxonomy):
         tid = tool['tool_id']
         available = [c['capability_id'] for c in tool['capabilities'] if c['coverage'] in ('full','partial')]
         activities = list(dict.fromkeys(caps[c]['parent_capability_id'] for c in available))
-        primary = cats.get(tool.get('primary_category'), 'Classification open')
+        primary = cats.get(tool.get('primary_category'), 'Category unknown')
         facets = {'task':' '.join(available), 'activity':' '.join(activities), 'category':' '.join(tool['categories']),
                   'status':tool['product_status'],'depth':tool['research_level'],'scope':tool['scope']}
         attrs = ' '.join(f'data-{k}="{e(v)}"' for k,v in facets.items())
@@ -76,12 +77,12 @@ def index(products, taxonomy):
     activity = select_control('activity','Research activity',[(k,n) for _,k,n in groups],prompt='All activities')
     filters = [select_control('task','Specific task',tasks,prompt='All tasks'),
                select_control('category','Product category',sorted(cats.items(),key=lambda x:x[1]),prompt='All categories')]
-    for key, pretty in [('status','Product status'),('depth','Profile depth'),('scope','Research relevance')]:
+    for key, pretty in [('status','Product status'),('depth','Evidence depth'),('scope','Research relevance')]:
         raw = {'status':'product_status','depth':'research_level','scope':'scope'}[key]
         opts = sorted({p[raw] for p in products})
         filters.append(select_control(key,pretty,[(k,label(k)) for k in opts],prompt='All'))
     return f'''<div class="wrap atlas-page"><header class="atlas-head"><p class="kicker">Tools Intelligence Hub</p>
-    <h1>Research tools atlas<span>.</span></h1><p class="deck">Explore {len(products)} products by the work you need to do. Open a profile to see what the sources support, where a feature fits, and what still needs testing.</p>
+    <h1>Research tools atlas<span>.</span></h1><p class="deck">Explore {len(products)} products by research task. Each profile describes documented capabilities, practical requirements and limits.</p>
     <div class="atlas-meta"><a href="{COMPARE}">Compare two products</a><a href="/sources/#tools">How to read the catalogue</a></div></header>
     <section aria-label="Selected product profiles" class="sample-strip">{samples(products)}</section>
     <form id="catalog-filters" class="atlas-filters" hidden><div class="filter-main"><label class="search-label">Search the catalogue<input name="q" type="search" placeholder="Product, task, or keyword" autocomplete="off"></label>{activity}</div>
@@ -110,15 +111,15 @@ def profile(tool, taxonomy, sources):
         return f'<details class="profile-fold"><summary>{title} <small>({len(values)})</small></summary><ul>{"".join("<li>"+v+"</li>" for v in values)}</ul></details>'
     categories = ', '.join(cats[c] for c in tool['categories']) or 'Unknown'
     status = e(label(tool['product_status']))+' '+cites(tool['product_status_sources'])
-    attributes = ''.join([attr('Product status',status),attr('Profile depth',e(label(tool['research_level']))),
-                          attr('Catalogue scope',e(label(tool['scope']))),attr('Snapshot date',e(tool['last_verified_date']))])
+    attributes = ''.join([attr('Product status',status),attr('Evidence depth',e(label(tool['research_level']))),
+                          attr('Research relevance',e(label(tool['scope']))),attr('As of',e(tool['last_verified_date']))])
     capability_rows = []
     for c in sorted(tool['capabilities'],key=lambda c:caps[c['capability_id']]['name']):
         task=caps[c['capability_id']]
-        links=cites(c['sources']) or '<span class="dim">No public citation recorded.</span>'
+        links=cites(c['sources']) or '<span class="dim">Citation unavailable.</span>'
         capability_rows.append(f'''<tr><th scope="row"><a href="/tools/?task={e(c['capability_id'])}">{e(task['name'])}</a><small>{e(caps[task["parent_capability_id"]]["name"])}</small></th>
         <td>{e(c.get("scope_notes") or task["description"])} {links}<small>{e(label(c["coverage"]))} coverage · {e(label(c["delivery"]))} · {e(label(c["claim_status"]))}</small></td></tr>''')
-    cap_table = ('<table class="facts"><thead><tr><th>Research task</th><th>Documented scope and evidence</th></tr></thead><tbody>'+''.join(capability_rows)+'</tbody></table>') if capability_rows else '<p>Task coverage is still open in this snapshot.</p>'
+    cap_table = ('<table class="facts"><thead><tr><th>Research task</th><th>Documented scope and evidence</th></tr></thead><tbody>'+''.join(capability_rows)+'</tbody></table>') if capability_rows else '<p>No documented task coverage.</p>'
     defs = {f['feature_id']: f['name'] for f in tool['features']}
     features = []
     for f in tool['features']:
@@ -128,29 +129,29 @@ def profile(tool, taxonomy, sources):
     integrations = [f'<strong>{e(i["name"])}</strong> · {e(label(i["delivery"]))}. {e(i.get("scope_notes",""))} {cites(i["sources"])}' for i in tool['integrations']]
     limits = [e(i['description'])+' '+cites(i['sources']) for i in tool['limits']]
     reqs = [e(i['requirement'])+' '+cites(i['sources']) for i in tool['requirements']]
-    gaps = [e(g) for g in tool.get('verification_gaps',[])]
+    guidance = [e(item) for item in tool.get('adoption_guidance', [])]
     a=tool.get('mark')
     if a:
         source_link = a.get('source_url') or a.get('source_page_url')
-        mark_note=f'{e(label(a["branding_scope"]))}. {e(a.get("identity_notes") or "")} Artwork retrieved {e(a["retrieved_date"])}. Usage rights {e(a["rights_status"])}.'
+        mark_note=f'{e(label(a["branding_scope"]))}. {e(a.get("identity_notes") or "")} Artwork as of {e(a["retrieved_date"])}. Usage rights: {e(label(a["rights_status"]))}.'
         if source_link:
             mark_note+=f' <a href="{e(source_link)}">Artwork source</a>.'
     else:
-        mark_note='No reviewed artwork was available for this product in the catalogue.'
+        mark_note='No artwork available for this product.'
     refs=[]
     for k in ordered:
         s=sources[k]
-        refs.append(f'''<li id="s{numbers[k]}"><a href="{e(s["url"])}">{e(s["title"])}</a><small>{e(s.get("publisher") or "Publisher unrecorded")} · {e(label(s["source_type"]))} · {e(label(s["retrieval_method"]))} · accessed {e(s.get("access_date","date unknown"))}</small></li>''')
+        refs.append(f'''<li id="s{numbers[k]}"><a href="{e(s["url"])}">{e(s["title"])}</a><small>{e(s.get("publisher") or "Publisher unknown")} · {e(label(s["source_type"]))} · {e(label(s["retrieval_method"]))} · accessed {e(s.get("access_date","date unknown"))}</small></li>''')
     website=f'<a href="{e(tool["website"])}">Product website</a>' if tool['website'] else ''
-    license_line=e(tool.get('license','Unrecorded'))+' '+cites(tool['license_sources'])
+    license_line=e(tool.get('license','Unknown'))+' '+cites(tool['license_sources'])
     return f'''<div class="wrap profile-page"><header class="profile-head"><a class="back-link" href="/tools/">Tools atlas</a><div class="profile-title">{mark(tool,True)}<div><p class="kicker">{e(categories)}</p><h1>{name}</h1></div></div>
     <p class="deck">{e(tool["description"])} {cites(tool['description_sources'])}</p>
     <div class="atlas-meta">{website}<a href="{COMPARE}?a={e(tid)}&amp;b={'maze' if tid=='condens' else 'condens'}">Compare this product</a></div></header>
     <dl class="fact-bar">{attributes}</dl><div class="profile-body"><section><h2>What it can support</h2>{cap_table}
-    {fold('Documented features',features)}{fold('Integrations',integrations)}{fold('Prerequisites',reqs)}{fold('Limitations',limits)}{fold('Open questions',gaps)}
-    </section><aside><h2>Reading this profile</h2><p>Task coverage reflects the cited documentation at the snapshot date. An unrecorded task remains unknown. Product effectiveness has not been independently tested.</p>
+    {fold('Documented features',features)}{fold('Integrations',integrations)}{fold('Prerequisites',reqs)}{fold('Limitations',limits)}{fold('Before adopting',guidance)}
+    </section><aside><h2>Reading this profile</h2><p>Coverage reflects the cited documentation and applies to the task as described. Tasks outside that scope have unknown coverage. Use a representative trial to evaluate performance.</p>
     <h3>Licence and identity</h3><p>Product licence: {license_line}.</p><p>{mark_note}</p><a href="/sources/#tools">Catalogue methodology</a></aside></div>
-    <section class="references"><h2>Sources for {name}</h2>{'<ol>'+''.join(refs)+'</ol>' if refs else '<p>No public claim-level citations were available in the snapshot.</p>'}
+    <section class="references"><h2>Sources for {name}</h2>{'<ol>'+''.join(refs)+'</ol>' if refs else '<p>No public citations available.</p>'}
     <a href="{SOURCE}/products/{e(tid)}.json">Inspect the profile record</a></section></div>'''
 
 
@@ -159,7 +160,7 @@ def comparison(products, views):
     controls=select_control('a','First product',opts,'dovetail')+select_control('b','Second product',opts,'condens')+select_control('view','Compare by',[(k,v['title']) for k,v in views.items()],'m08_repositories')
     files=''.join(f'<li><a href="/data/comparisons/{e(k)}.csv">{e(v["title"])}</a></li>' for k,v in views.items())
     return f'''<div class="wrap compare-page"><header class="atlas-head"><a class="back-link" href="/tools/">Tools atlas</a><h1>Compare tools<span>.</span></h1>
-    <p class="deck">Read two profiles against the same question. Each view preserves the scope and unknowns recorded in the catalogue.</p></header>
+    <p class="deck">Compare two products by documented tasks, integrations, pricing, requirements or security.</p></header>
     <form id="comparison" hidden>{controls}</form><p id="comparison-status" role="status"></p><div id="comparison-result"></div>
     <noscript><p>Interactive comparison uses JavaScript. All comparison tables are also available below.</p></noscript>
     <details class="profile-fold"><summary>Download the 30 comparison tables</summary><ul>{files}</ul></details></div>'''

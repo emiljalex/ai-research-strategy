@@ -6,9 +6,9 @@
   "ai_class": "ai_native",
   "product_status": "unknown",
   "research_level": "discovered",
-  "verification_gaps": [
-    "The current askviable.com search result showed unrelated casino content. Do not treat that domain as a current product signup route.",
-    "No official shutdown date, successor or acquisition was verified. Historical integrations and model references were not promoted to current capabilities."
+  "adoption_guidance": [
+    "The former askviable.com domain no longer provides a product sign-up route.",
+    "The service’s availability and any official successor are unknown. Confirm current integrations and model support directly."
   ],
   "last_verified_date": "2026-11-25",
   "website": null,

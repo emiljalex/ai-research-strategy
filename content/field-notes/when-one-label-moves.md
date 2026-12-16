@@ -1,16 +1,16 @@
 ---
 title: What changes when one label moves?
-description: A reproducible bench note on a narrow correction that changes a proposed next step.
+description: Change one label in a synthetic dataset and trace the resulting recommendation.
 kind: Bench note
 status: example
 order: 10
 series: Interpretation at work
 ---
-This is a bench note about the [Intervention Lab](/lab/#workbench). The accounts are invented. The labels and decision rule are fixed in the example, so anyone can reproduce the result.
+In the [Intervention Lab](/lab/#workbench), one changed label can redirect a recommendation. The Lab uses three fictional accounts and a fixed decision rule so you can trace the effect of that single edit.
 
 ## Set up the comparison
 
-Start from the original state. Two accounts carry the label “Finding the entrance.” One carries “Hold expiration.” The example proposes testing an entrance cue because its rule selects a response only when one label has a unique lead. That rule is deliberately simple enough to inspect.
+Start from the original state. Two accounts carry the label “Finding the entrance.” One carries “Hold expiration.” The rule proposes testing an entrance cue because it selects a response only when one label leads.
 
 ## Make one edit
 
@@ -24,4 +24,4 @@ The original source text stays in place. Each of the three explanations now has 
 
 A real account can support several interpretations at once. A change that serves a single reader might matter more than one that serves a larger group. Counting labels answers neither question. A reviewer can correct a label inside this model, but cannot correct the model's assumption that each account belongs in exactly one category.
 
-A next experiment would let a reviewer retain two interpretations of the same passage. The interesting observation would be whether a downstream decision can preserve that disagreement all the way to the person who must act.
+If a passage supports two consequential interpretations, carry both readings and their supporting evidence to the person deciding what to do. Use the disagreement to identify evidence that would favor one action over the other.

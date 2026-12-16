@@ -7,9 +7,9 @@
   "product_status": "acquired",
   "research_level": "profiled",
   "ownership_notes": "Heap joined Contentsquare; separate Heap trial and login remain marketed.",
-  "verification_gaps": [
-    "Parent also markets Product Analytics as formerly Heap; migration and contract mapping require review.",
-    "Illuminate automation is not automatically classified as generative AI."
+  "adoption_guidance": [
+    "Contentsquare also markets Product Analytics as formerly Heap. Ask which product and terms apply to your Heap account.",
+    "Illuminate offers automated analysis. Check which tasks, if any, use generative models."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.heap.io/",
@@ -45,8 +45,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Session Replay Summaries. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Session Replay Summaries.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -58,8 +58,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Session Replay. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Session Replay.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

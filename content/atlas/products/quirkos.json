@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Confirm current licenses, transcription prices and self-hosted/offline feature differences."
+  "adoption_guidance": [
+    "Check licenses, transcription prices and self-hosted/offline feature differences."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.quirkos.com/",

@@ -6,11 +6,11 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Verify current per-trace and LSU conversion rates.",
-    "Resolve region detail differences between pricing and trust-center pages.",
-    "Collect SSO, audit-log and training clauses from contract.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Check per-trace and LSU conversion rates.",
+    "The pricing and trust-center pages differ on hosting regions. Confirm which region your contract supports.",
+    "Ask for contractual terms covering SSO, audit logs and model training.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.langchain.com/langsmith",

@@ -6,8 +6,8 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Inspect report scope, retention, MCP implementation, data residency and contract terms."
+  "adoption_guidance": [
+    "Check report scope, retention, MCP implementation, data residency and contract terms."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.getguru.com",

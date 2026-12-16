@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Inspect commercial platform distinction, governance and hosted pricing.",
-    "Calibrate metrics against domain-expert judgments and observed user outcomes."
+  "adoption_guidance": [
+    "Check commercial platform distinction, governance and hosted pricing.",
+    "Calibrate automated metrics against domain experts’ judgments and observed user outcomes."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://docs.ragas.io",

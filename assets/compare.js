@@ -21,7 +21,7 @@
     if (!value || value === 'unknown') return 'Unknown';
     if (value === 'false') return 'No';
     if (value === 'true') return 'Yes';
-    return value.replaceAll('_', ' ');
+    return value.replaceAll('editorial_assessment', 'Atlas assessment').replaceAll('_', ' ');
   }
   function productLink(select) {
     const link = el('a', select.selectedOptions[0].textContent);
@@ -45,11 +45,11 @@
     const records = [form.elements.a.value, form.elements.b.value].map(id => byProduct[id] || []);
     const multi = records.some(group => group.length > 1);
     if (multi) {
-      const row=body.insertRow(), title=el('th', 'Recorded entries');
+      const row=body.insertRow(), title=el('th', 'Details');
       title.scope='row'; row.append(title);
       for (const group of records) {
         const cell=row.insertCell();
-        if (!group.length) cell.textContent='No entry recorded';
+        if (!group.length) cell.textContent='No documented information';
         for (const values of group) {
           const dl=el('dl');
           for (const col of columns) {
@@ -65,7 +65,7 @@
         for (const group of records) {
           const value=group[0]?.[col.index];
           const cell=row.insertCell();
-          cell.textContent=group.length ? valueText(value) : 'No entry recorded';
+          cell.textContent=group.length ? valueText(value) : 'No documented information';
           if (!value || value==='unknown') cell.classList.add('unknown');
         }
       }
@@ -100,9 +100,11 @@
   }
   function restore() {
     const params=new URLSearchParams(location.search);
+    const legacyName = {a:'left', b:'right'};
     form.reset();
     for (const control of form.querySelectorAll('select')) {
-      const requested=params.get(control.name);
+      const alias=legacyName[control.name];
+      const requested=params.get(control.name) ?? (alias ? params.get(alias) : null);
       if ([...control.options].some(option=>option.value===requested)) control.value=requested;
     }
     update(false);

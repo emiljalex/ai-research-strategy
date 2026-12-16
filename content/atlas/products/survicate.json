@@ -7,8 +7,8 @@
   "product_status": "active",
   "research_level": "profiled",
   "ownership_notes": "Research Hub replaces and expands Insights Hub.",
-  "verification_gaps": [
-    "Verify live pricing calculator, source-level citations, AI Agent versus Research Assistant and governance."
+  "adoption_guidance": [
+    "Check the calculator for your needs, test whether citations link to original evidence, and confirm which plans include AI Agent and Research Assistant and with what governance controls."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://survicate.com/",

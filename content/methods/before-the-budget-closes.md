@@ -1,7 +1,7 @@
 ---
 title: Before the budget closes
-description: A working brief for a researcher and the person who can still change an investment.
-kind: Working sheet
+description: A worksheet for a researcher and the person who can still change an investment.
+kind: Worksheet
 status: example
 order: 50
 ---
@@ -27,4 +27,4 @@ Retain an explicit empty field for questions the project cannot answer. A questi
 
 ## Try the smallest version
 
-Use this sheet once, before commissioning a study. Return after the commitment and compare the owner’s account with the initial brief. If the study could never have moved the named choice, record when it closed and what the research did achieve. This is a proposed working method. Its value in a real organization still has to be tested.
+Complete the sheet before commissioning a study. After the commitment, compare the owner’s rationale with the initial brief. If the study arrived after the choice closed, record when that happened and which decisions the evidence can still inform.

@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Video interview availability conflict",
-    "Public prices and contract structure",
-    "SOC 2 and ISO certification scope",
-    "Named CRM connectors"
+  "adoption_guidance": [
+    "Product documentation differs on video interview availability. Confirm whether your plan can record video.",
+    "Ask about public prices and contract structure.",
+    "Ask about SOC 2 and ISO certification scope.",
+    "Ask about named CRM connectors."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://quals.ai",
@@ -132,7 +132,7 @@
   ],
   "limits": [
     {
-      "description": "Same interview page labels video both available and coming soon; video recording availability remains unresolved.",
+      "description": "The interview page gives conflicting information on video recording. Confirm access before scheduling a video study.",
       "claim_status": "conflicting",
       "sources": [
         "ainative-quals-ai-interviews"

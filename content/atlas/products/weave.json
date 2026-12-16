@@ -6,10 +6,10 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Confirm current ownership via formal announcement.",
+  "adoption_guidance": [
+    "Check ownership via formal announcement.",
     "Check edition-specific hosting, security and ingestion allowance.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://wandb.ai/site/weave",

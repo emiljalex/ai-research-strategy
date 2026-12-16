@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Inspect exact license, security report scope and remote red-team service data handling."
+  "adoption_guidance": [
+    "Check license, security report scope and remote red-team service data handling."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.promptfoo.dev",

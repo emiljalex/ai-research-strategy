@@ -18,9 +18,9 @@ ROUTES = {
     "/craft/": ("craft", "Craft", "Research methods and practices for investigating how AI changes work."),
     "/systems/": ("systems", "Systems", "The infrastructure, evidence and workflows research depends on."),
     "/influence/": ("influence", "Influence", "How research changes organizational decisions."),
-    "/skills/": ("skills", "Research Skills Library", "Browse 76 research skill specifications and 36 Prototyped packages."),
+    "/skills/": ("skills", "Research Skills Library", "Browse 76 research skill specifications and download 36 prototypes."),
     "/tools/": ("tools", "Research Tools Intelligence", "Browse 245 research tools by task, capability and evidence."),
-    "/perspectives/": ("perspectives", "Perspectives", "Investigations and working sheets on Craft, Systems and Influence."),
+    "/perspectives/": ("perspectives", "Perspectives", "Research investigations, worksheets and examples on Craft, Systems and Influence."),
     "/rdm/": ("rdm", "Research Data Management", "Organize objectives, evidence, interpretation and decisions as linked records."),
     "/rdm/example/": ("rdm/example", "Research Data Management Worked Example", "Explore an interactive fictional research workbook."),
     "/rdm/methods/": ("rdm/methods", "Research Data Management Methods", "Methods and skills for building reusable research records."),
@@ -122,10 +122,10 @@ def publish(folder, root, production):
     script = "".join((source / part).read_text(encoding="utf-8") for part in fragments)
     snapshot = root / "research-skills" / "catalog" / "website-integration.json"
     manifest_hash = sha256(snapshot.read_bytes()).hexdigest()
-    script = synchronize_skills(script, snapshot)
-    script = prepare_application(script)
     assets = folder / "assets" / "rc03"
     assets.mkdir()
+    script = synchronize_skills(script, snapshot, assets=assets)
+    script = prepare_application(script)
     script = unpack_media(script, assets)
     if any(marker in shell + script for marker in PREVIEW_MARKERS):
         raise ValueError("Unexpected preview or archived package data in production")

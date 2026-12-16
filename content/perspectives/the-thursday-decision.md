@@ -23,4 +23,4 @@ The Friday team still learned something worth keeping. It identified a class of 
 
 Give it an address. Record the rule under dispute, the roles it affects, and the next occasion when the organization can revise it. Name someone who can challenge that account later. Otherwise the person who remembers an inconvenient finding becomes its only path back into a decision.
 
-This is a thought experiment about timing and authority. A useful test would follow actual commitments through planning, including occasions when the study supported the original choice. The question is whether a reasonable alternative could have been heard while anyone still had the ability to choose it. [Try the working sheet.](/methods/before-the-budget-closes/)
+Trace a real commitment through planning, including cases where the evidence supports the existing choice. Ask whether the decision owner could have acted on a credible alternative when the findings arrived. [Use the decision worksheet.](/methods/before-the-budget-closes/)

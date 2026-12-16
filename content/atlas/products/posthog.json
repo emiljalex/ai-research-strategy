@@ -7,8 +7,8 @@
   "product_status": "active",
   "research_level": "in_depth",
   "license": "MIT deployment documented; verify component-specific licenses.",
-  "verification_gaps": [
-    "Confirm residency, AI retention, event schemas and cloud/self-host feature parity by module."
+  "adoption_guidance": [
+    "Check residency, AI retention, event schemas and cloud/self-host feature parity by module."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://posthog.com/",

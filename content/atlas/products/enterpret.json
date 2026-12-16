@@ -6,8 +6,8 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Public pricing page returned 404; obtain current quote and consumption basis. Resolve ISO alignment versus certification wording. Verify model-training, residency and deletion details."
+  "adoption_guidance": [
+    "Ask for a quote with usage units, the scope of any ISO certification, and the contract terms for model training, residency and deletion."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.enterpret.com/",

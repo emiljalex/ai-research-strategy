@@ -30,7 +30,7 @@ function mountRollout() {
       rows.append(row);
     }
     result.rows.forEach(row => append([row.id, row.crew, row.minutes + " min", !row.inScope ? "Outside scope" : row.minutes > model.windowMinutes ? "Too late" : "In time"]));
-    result.missing.forEach(crew => append(["Pending", crew, "No record", "Missing"]));
+    result.missing.forEach(crew => append(["—", crew, "No record", "Missing"]));
     if (signature) {
       signature.disabled = result.route !== "owner" || state.signed;
       node.querySelector("[data-owner]").textContent = state.signed ? "Authorization recorded for this run." : result.route === "owner" ? "Awaiting an explicit human decision." : "Awaiting the research check.";

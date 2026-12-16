@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Verify detailed model credit rates, available regions and endpoint-specific MCP permissions.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Check model credit rates, available regions and endpoint-specific MCP permissions.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.braintrust.dev",

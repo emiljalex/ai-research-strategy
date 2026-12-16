@@ -6,10 +6,10 @@
   "ai_class": "ai_augmented",
   "product_status": "unknown",
   "research_level": "discovered",
-  "ownership_notes": "Brand retained within Dig One at February2026 launch; standalone commercial availability unverified.",
-  "verification_gaps": [
-    "Standalone sales/support status",
-    "Component-specific pricing and entitlements"
+  "ownership_notes": "The Dig One launch retained the Upsiide brand in February 2026. Confirm whether you can buy Upsiide separately.",
+  "adoption_guidance": [
+    "Ask about standalone sales/support status.",
+    "Ask about component-specific pricing and entitlements."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://support.dig.one",

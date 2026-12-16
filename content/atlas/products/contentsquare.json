@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify current plan-specific capture quotas, processing regions and integration permissions.",
-    "Distinguish legacy Heap/Hotjar contracts from unified Contentsquare plans."
+  "adoption_guidance": [
+    "Check plan-specific capture quotas, processing regions and integration permissions.",
+    "Confirm whether legacy Heap or Hotjar contract terms carry over to a unified Contentsquare plan."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://contentsquare.com/",
@@ -70,8 +70,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Sense Analyst, Session Replay Summaries, Zoning Summaries, Error Summaries. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Sense Analyst, Session Replay Summaries, Zoning Summaries, Error Summaries.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -83,8 +83,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Sentiment analysis. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Sentiment analysis.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -109,8 +109,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Survey generator. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Survey generator.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

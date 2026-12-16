@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Commercial availability and pricing",
-    "Grounding and independent validation",
-    "Integration and export documentation",
-    "Governance and privacy policies"
+  "adoption_guidance": [
+    "Ask about commercial availability and pricing.",
+    "Ask what grounds the outputs and what independent evaluation supports them.",
+    "Ask about integration and export documentation.",
+    "Ask about governance and privacy policies."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://synthetic-humans.ai",

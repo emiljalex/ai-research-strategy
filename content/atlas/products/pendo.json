@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Deep-check Listen, Agent Analytics, exact MCP permissions and plan-specific privacy."
+  "adoption_guidance": [
+    "Compare Listen and Agent Analytics permissions, MCP operations and privacy terms across plans."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.pendo.io/",

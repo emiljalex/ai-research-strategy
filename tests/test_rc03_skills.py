@@ -34,15 +34,16 @@ class SkillsPublicationTests(unittest.TestCase):
         by_id = {row[0]: row for row in atlas}
         self.assertEqual(len(by_id), 76)
         self.assertEqual(len(library["skills"]), 36)
-        self.assertEqual(sum(row[3] == "Specified" for row in atlas), 40)
+        self.assertEqual(sum(row[3] == "Specification" for row in atlas), 40)
         self.assertEqual(library["digest"], hashlib.sha256(self.manifest_path.read_bytes()).hexdigest())
         for skill in self.published["skills"]:
             key = skill["id"]
             with self.subTest(skill=key):
                 self.assertEqual(by_id[key][1], skill["name"])
-                self.assertEqual(by_id[key][3], skill["maturity"])
+                availability = "Downloadable prototype" if skill["implemented"] else "Specification"
+                self.assertEqual(by_id[key][3], availability)
                 self.assertEqual(by_id[key][8], skill["related"])
-                self.assertEqual(library["details"][key]["specification"], skill["specification_url"])
+                self.assertEqual(library["details"][key]["specification"], f"/assets/rc03/skills/{key}.md")
                 if skill["implemented"]:
                     self.assertEqual(library["skills"][key]["source"], skill["source_url"])
                     self.assertEqual(library["skills"][key]["download"], skill["download"])
@@ -56,9 +57,25 @@ class SkillsPublicationTests(unittest.TestCase):
         self.assertNotIn("Download the complete library", self.result)
         self.assertIn("href=\"${p.download.url}\"", self.result)
         self.assertIn("href=\"${p.example}\"", self.result)
-        self.assertIn("Hosted execution unverified", self.result)
+        self.assertIn("Execution unverified", self.result)
+        self.assertNotIn("Runtime validation is pending", self.result)
+        self.assertNotIn("In development", self.result)
         self.assertEqual(const_data(self.result, "TD"), const_data(self.javascript, "TD"))
         self.assertEqual(const_data(self.result, "RDM_EXAMPLE"), const_data(self.javascript, "RDM_EXAMPLE"))
+
+    def test_website_serves_all_clean_specifications(self):
+        with tempfile.TemporaryDirectory() as folder:
+            assets = Path(folder)
+            synchronize_skills(self.javascript, self.manifest_path, assets=assets)
+            files = list((assets / "skills").glob("*.md"))
+            self.assertEqual(len(files), 76)
+            source = self.manifest_path.parents[1] / "specifications" / "individual"
+            for published in files:
+                with self.subTest(skill=published.stem):
+                    self.assertEqual(published.read_bytes(), (source / published.name).read_bytes())
+                    copy = published.read_text(encoding="utf-8")
+                    self.assertIn(f"{published.stem} · Specification", copy)
+                    self.assertNotRegex(copy, r"(?i)specification draft|proposed specification")
 
     def test_manifest_rejects_changed_package_checksum_and_url(self):
         for field, wrong in (("sha256", "0" * 64), ("url", "https://example.com/skill.zip")):

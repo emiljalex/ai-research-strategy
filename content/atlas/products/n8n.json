@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify individual native integrations, exact self-hosted edition controls and model-related charges."
+  "adoption_guidance": [
+    "Check native integrations, exact self-hosted edition controls and model-related charges."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://n8n.io",

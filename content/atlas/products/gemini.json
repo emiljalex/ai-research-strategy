@@ -6,9 +6,9 @@
   "ai_class": "general_purpose",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify local US prices in checkout-independent documentation.",
-    "Inspect managed Workspace terms, regional controls and model-provider dependencies."
+  "adoption_guidance": [
+    "Confirm US pricing and billing terms before purchase.",
+    "Check managed Workspace terms, regional controls and model-provider dependencies."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://gemini.google.com",
@@ -45,8 +45,8 @@
       "coverage": "partial",
       "delivery": "integration",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Export to Docs. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Export to Docs.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -58,8 +58,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Sources, Add files. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Sources, Add files.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -98,8 +98,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Spreadsheet chart generation. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Spreadsheet chart generation.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -124,8 +124,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Edit plan. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Edit plan.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -304,7 +304,7 @@
       ]
     },
     {
-      "description": "Google AI plan prices were not machine-readable in this retrieval.",
+      "description": "Check local pricing for Google AI plans.",
       "claim_status": "unknown",
       "sources": [
         "knowledge-gemini-plans"

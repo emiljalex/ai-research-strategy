@@ -7,11 +7,11 @@
   "product_status": "active",
   "research_level": "in_depth",
   "ownership_notes": "Spaces are now Projects, with persistent files and context.",
-  "verification_gaps": [
-    "Verify current individual plan prices, exact connector permissions and source labels.",
-    "Inspect organization file-retirement migration terms and detailed privacy contracts.",
-    "Confirm ISO currency for dollar-denominated displayed prices.",
-    "Project Brain documentation includes Pro, while general Brain documentation describes a Max and Enterprise Max Research Preview. The capture preserves these distinct scopes; verify account-level entitlement before selection."
+  "adoption_guidance": [
+    "Check individual plan prices, exact connector permissions and source labels.",
+    "Check how organization files are exported or migrated when retired. Request the applicable privacy terms.",
+    "Ask which currency the dollar symbol represents.",
+    "Project Brain documentation includes Pro. The separate Brain Research Preview names Max and Enterprise Max. Confirm which experience your account includes."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.perplexity.ai",
@@ -38,8 +38,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Brain, Skills. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Brain, Skills.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -51,8 +51,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Credential vault. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Credential vault.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -77,8 +77,8 @@
       "coverage": "partial",
       "delivery": "integration",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Save to Drive. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Save to Drive.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -90,8 +90,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Files. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Files.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -155,8 +155,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Projects, Files, Select version. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Projects, Files, Select version.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -195,8 +195,8 @@
       "coverage": "partial",
       "delivery": "unknown",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Automations, Conditional Triggers. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Automations, Conditional Triggers.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

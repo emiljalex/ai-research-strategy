@@ -7,11 +7,10 @@
   "product_status": "active",
   "research_level": "profiled",
   "license": "MIT",
-  "verification_gaps": [
-    "No runtime testing performed",
-    "Persona behavioral validity",
-    "Current dependency compatibility",
-    "Production governance and secure deployment"
+  "adoption_guidance": [
+    "Compare persona behaviour with evidence from the audience you intend to represent.",
+    "Ask about current dependency compatibility.",
+    "Check what your team must configure to deploy and govern the system securely."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://github.com/danielgwilson/humanish",

@@ -1,13 +1,4 @@
-/* ==========================================================================
-   RESEARCH DATA MANAGEMENT · a section of the Systems lens
-   Built beside v4 without changing it: this file adds its own routes
-   (#rdm, #rdm/methods, #rdm/kit, #rdm/build, #rdm/study),
-   side panels and search entries to the objects ars.js already defines.
-   Field lists, templates and skills come from the starter kit (rdm-data.js).
-   There is no worked example: the section explains the practice itself.
-   Navigation follows the site's rule: a click opens a page, a panel from
-   the right or a layer; nothing scrolls to a section.
-   ========================================================================== */
+/* Research data management routes, reference datasets and methods. */
 
 /* ---------- the model: five kinds of information ---------- */
 const RDM_DOMS = [
@@ -30,26 +21,26 @@ const RDM_METHODS = [
     in: 'The decision, the research plan and the questions people intend to ask.', how: ['Establish the unit of analysis.', 'Name the dimensions and the source types.', 'List the queries the data must answer.', 'Set the scope and who may access it.'],
     out: 'A capture plan and a data dictionary.', check: 'Every required field has a purpose.', kit: 'design-research-dataset', sk: ['R001', 'R057'] },
   { n: 'Reconstruct existing research', l: 'Turn past reports and notes into records without inventing what they lack.', doms: [2],
-    in: 'Prior reports, notes, artifacts and their metadata.', how: ['Inventory the sources and their versions.', 'Locate the passages that carry each observation.', 'Extract observations, keeping where they sit.', 'Record what is unknown as unknown.'],
-    out: 'A source register and normalized observations.', check: 'No metadata is invented.', kit: 'reconstruct-research-records', sk: ['R061', 'R019'] },
+    in: 'Prior reports, notes, artifacts and their metadata.', how: ['Record each source and its version.', 'Locate the passages that carry each observation.', 'Extract observations with their source locations.', 'Mark missing metadata explicitly.'],
+    out: 'A source register and normalized observations.', check: 'Check every metadata field against its source.', kit: 'reconstruct-research-records', sk: ['R061', 'R019'] },
   { n: 'Design the working dataset', l: 'Give every record an ID, a type and a rule for what is missing.', doms: [0, 1, 2, 3, 4],
     in: 'The capture plan and real examples.', how: ['Define stable IDs and field types.', 'Separate required from optional fields.', 'Fix categories, units and how missing values are written.', 'Define the relationships between datasets.'],
     out: 'A schema, example rows and validation rules.', check: 'Raw fields are preserved alongside anything derived.', kit: 'design-research-dataset', sk: ['R057', 'R072'] },
-  { n: 'Standardize and classify', l: 'Map messy variants onto one vocabulary, and log every mapping.', doms: [2, 3],
+  { n: 'Standardize and classify', l: 'Use a common vocabulary and keep a record of each mapping.', doms: [2, 3],
     in: 'Raw records and a controlled vocabulary.', how: ['Map variants to canonical fields.', 'Label ambiguities instead of resolving them silently.', 'Version every transformation.'],
     out: 'A normalized dataset and a mapping log.', check: 'Record counts reconcile, and a sample of mappings is checked by hand.', kit: null, sk: ['R072', 'R059'] },
   { n: 'Assess against criteria', l: 'Rate against anchored criteria, keeping who rated and why.', doms: [3],
     in: 'Requirements, observations and the decision they serve.', how: ['Define the rubric and its anchors.', 'Rate each criterion on its own.', 'Keep the assessor, the rationale and any dissent.'],
     out: 'An assessment register.', check: 'An ordinal rating is never read as prevalence or certainty.', kit: 'assess-research-records', sk: ['R060'] },
-  { n: 'Aggregate and compare', l: 'Count what can be counted, with its denominator in view.', doms: [3],
+  { n: 'Aggregate and compare', l: 'Compare records with compatible units and report each denominator.', doms: [3],
     in: 'Eligible records with compatible units.', how: ['Filter by scope.', 'Deduplicate where it is appropriate.', 'Tally, keeping the denominators.', 'Inspect the exceptions.'],
     out: 'A comparison view.', check: 'Link counts, distinct sources and participant counts are never merged.', kit: 'build-research-decision-view', sk: ['R060', 'R063'] },
-  { n: 'Connect and trace', l: 'Join records with typed links: supports, challenges, contextualizes.', doms: [2, 3, 4],
+  { n: 'Connect and trace', l: 'Label each link according to whether it supports, challenges or contextualizes a claim.', doms: [2, 3, 4],
     in: 'IDs, records and the decision questions.', how: ['Create explicit, typed links.', 'Include the evidence that challenges and the evidence that only contextualizes.', 'Review each link for relevance.'],
     out: 'A relationship register.', check: 'Every link has a rationale and a review status.', kit: 'link-research-evidence', sk: ['R058', 'R059'] },
   { n: 'Activate and maintain', l: 'Use the linked records for a decision, then record what happened.', doms: [4, 0],
-    in: 'Linked datasets, a question, a decision and its owner.', how: ['Retrieve the eligible records.', 'Compare and propose bounded next steps.', 'Have the decision owner review.', 'Update outcomes as they are measured.'],
-    out: 'A decision view, a human approval and a follow-up.', check: 'Revisions are recorded without erasing history.', kit: 'build-research-decision-view', sk: ['R068', 'R069', 'R073'] },
+    in: 'Linked datasets, a question, a decision and its owner.', how: ['Retrieve the eligible records.', 'Compare and propose bounded next steps.', 'Confirm the action with the decision owner.', 'Update outcomes as they are measured.'],
+    out: 'A decision view with the chosen action, owner and follow-up.', check: 'Revisions are recorded without erasing history.', kit: 'build-research-decision-view', sk: ['R068', 'R069', 'R073'] },
 ];
 /* the starter kit's skills, matched to the skill in the library each sits closest to */
 const RDM_SK_NEAR = { 'design-research-dataset': 'R057', 'reconstruct-research-records': 'R061', 'assess-research-records': 'R060', 'link-research-evidence': 'R058', 'build-research-decision-view': 'R068' };
@@ -73,8 +64,8 @@ const rdmDs = t => RDM_DS.find(d => d.t === t);
 /* ---------- rules the kit keeps ---------- */
 const RDM_RULES = [
       ['Blank means unknown.', 'A missing rating is never zero, and it produces no total.'],
-      ['Count links, not people.', 'A link count is not a participant count or a confidence. Sources are counted once.'],
-      ['Only reviewed records count.', 'A link counts when the link, its evidence and its source are all reviewed.'],
+      ['Count links, not people.', 'Report link, distinct-source and participant counts separately. Judge confidence from the evidence and its limitations.'],
+      ['Count only reviewed records.', 'A link counts when the link, its evidence and its source are all reviewed.'],
       ['Keep the raw observation.', 'Never change an observation to fit a decision. Record a change in the change log.'],
       ['Weights are a choice.', 'Equal weighting is a starting point. Agree it, or change it, for each real decision.'],
       ['Proposed is not approved.', 'Record the decision, the implementation and the measured outcome separately.'],
@@ -107,7 +98,7 @@ const rdmFrameworkMd = () => {
   L.push('## Datasets', '', '| Dataset | Kind | Holds | Joins |', '|---|---|---|---|',
     ...RDM_DS.map(d => `| ${d.n} | ${RDM_DOMS[d.d].n} | ${d.l} | ${d.joins.map(j => rdmDs(j).n).join(', ') || '—'} |`), '');
   L.push('## Rules', '', ...RDM_RULES.map(([h, p], i) => `${i + 1}. **${h}** ${p}`), '');
-  L.push('## From workbook to research system', '', 'Start from a working dataset. Add architecture when a real question needs it, never before.', '');
+  L.push('## From workbook to research system', '', 'Start with a working dataset. Use the stages below to decide when you need shared records, retrieval or automation.', '');
   RDM_STAGES.forEach((s, i) => L.push(`### Stage ${i + 1}. ${s.n}`, '', s.adds, '', s.next ? `Move on when: ${s.next}` : `Keep in place: ${s.keep}`, ''));
   return L.join('\n');
 };
@@ -128,23 +119,23 @@ const RDM_QS = [
   { q: 'Which priorities rest on the thinnest evidence?', doms: [0, 1, 2, 3], ds: ['context', 'requirements', 'assessments', 'links', 'evidence', 'sources'],
     gap: 'A repository holds the evidence, but not the priorities it is meant to serve.',
     how: ['Rank research questions by their agreed priority.', 'Follow each one to the reviewed evidence that supports it.', 'Count the distinct sources behind that support, not the links or the participants.'],
-    care: 'Thin is not wrong. A single strong source can carry a narrow question; the point is to see where a big decision rests on little.' },
+    care: 'A single strong source can answer a narrow question. Consider its relevance and scope before relying on it for a consequential decision.' },
   { q: 'What do we already know before running a new study?', doms: [1, 2], ds: ['requirements', 'sources', 'evidence', 'links'],
     gap: 'Without links, past research is found by memory, or by whoever happens to remember it.',
     how: ['Match the new question to past questions that resemble it.', 'Collect the evidence already linked to those questions.', 'Read each source\'s scope, date and method before reusing it.'],
-    care: 'Existing knowledge narrows a new study; it rarely replaces one. Check what each source was gathered on and when.' },
+    care: 'Check each source’s scope and date. Use what holds up to focus the next study on unanswered questions.' },
   { q: 'Which requirements have conflicting evidence?', doms: [2, 3], ds: ['links', 'evidence', 'sources'],
     gap: 'Summaries report the majority view. The evidence that disagrees drops out of sight.',
     how: ['Type every link: supports, challenges or contextualizes.', 'Find the questions with reviewed links on both sides.', 'Read the challenging evidence before anyone acts.'],
-    care: 'A challenge does not cancel support. It narrows what the research can claim.' },
+    care: 'Compare supporting and challenging evidence to see where the conclusion holds.' },
   { q: 'What did research change, and what happened next?', doms: [0, 3, 4], ds: ['decisions', 'requirements', 'links', 'change_log'],
     gap: 'Decisions are rarely recorded where the research lives, so its influence goes unseen.',
     how: ['Record each decision with the research questions it rested on.', 'Record the action, its owner and the measure that will show whether it worked.', 'Return to the record when the outcome is known.'],
-    care: 'Contribution is not attribution. A later improvement does not prove the research caused it.' },
+    care: 'Record how research informed the choice. Establishing what caused a later improvement requires separate evidence.' },
   { q: 'Where should research go next?', doms: [0, 1, 2, 3, 4], ds: ['context', 'requirements', 'assessments', 'links', 'decisions'],
     gap: 'Priorities, evidence, dependencies and decisions each sit with a different owner.',
     how: ['Combine priority with thin or conflicting evidence.', 'Add the open dependencies that block a decision.', 'Turn the result into a short list for the decision owner.'],
-    care: 'A suggestion for the people who decide, never an automatic approval.' },
+    care: 'The decision owner sets priorities using the evidence, dependencies and constraints.' },
 ];
 const rdmJoins = doms => doms.length === 5 ? 'All five' : [...doms].sort().map(d => RDM_DOMS[d].n).join(' · ');
 
@@ -204,26 +195,26 @@ function rdmMethodsPage() {
   ${siteHead('systems')}
   <section class="pg-h rdm-ph">
     <div>${rdmBc('Methods and skills')}<h1>Methods and skills.</h1>
-      <p class="lede">${RDM_METHODS.length} methods take research information from a raw note to a record a decision can rely on. They run in whatever order the work needs, and each ends in a check.</p></div>
+      <p class="lede">${RDM_METHODS.length} methods for turning source materials into records a team can use to make decisions. Each includes its inputs, outputs and a quality check.</p></div>
     <div data-hover-host>${arsFigure('rdmMethods', 'rdm-pf')}</div>
   </section>
   <ol class="rdm-ms">${RDM_METHODS.map((m, i) => `<li>${pa(`rdmm:${i}`, `<span class="rdm-mn">${String(i + 1).padStart(2, '0')}</span><b>${m.n}</b><em>${m.l}</em><span class="rdm-mo"><span class="kick">Produces</span>${esc(m.out)}</span><span class="rdm-md">${rdmDots(m.doms)}</span>`, 'rdm-m')}</li>`).join('')}</ol>
 
   <section class="sec" aria-labelledby="rdm-skh">
     <div class="sec-h"><div><p class="kick">Skills</p><h2 id="rdm-skh">Skills from the library.</h2></div>
-      <p class="lede">Research data management is wider than any one skill. These skills from the library each carry part of it; open one for what it takes in and produces.</p></div>
+      <p class="lede">Find guidance on designing datasets, preserving provenance and carrying findings into decisions.</p></div>
     <div class="chips rdm-lib">${[...new Set(RDM_METHODS.flatMap(m => m.sk))].map(skill).filter(Boolean).map(skChip).join('')}</div>
-    <h3 class="rdm-h3">Drafted with the kit</h3>
-    <p class="rdm-p">Five narrower skills written alongside the starter kit. Each sits close to a skill in the library, and may join it.</p>
-    <div class="sh-g rdm-sks">${RDM_KIT.skills.map(s => pa(`rdmsk:${s.id}`, `<span class="skc-t"><span class="sr-id">${s.title}</span></span><b>${esc(s.desc)}</b><em>Closest in the library: ${esc((skill(RDM_SK_NEAR[s.id]) || [, ''])[1])}</em>`, 'skc')).join('')}</div>
+    <h3 class="rdm-h3">Starter kit instructions</h3>
+    <p class="rdm-p">Download five Markdown guides for designing datasets, reconstructing records, assessing them, linking evidence and preparing a decision view.</p>
+    <div class="sh-g rdm-sks">${RDM_KIT.skills.map(s => pa(`rdmsk:${s.id}`, `<span class="skc-t"><span class="sr-id">${s.title}</span></span><b>${esc(s.desc)}</b><em>Related library skill: ${esc((skill(RDM_SK_NEAR[s.id]) || [, ''])[1])}</em>`, 'skc')).join('')}</div>
   </section>
 
   <section class="sec" aria-labelledby="rdm-tlh">
     <div class="sec-h"><div><p class="kick">Tools</p><h2 id="rdm-tlh">Tools for the work.</h2></div>
-      <p class="lede">The kit's own tools come first. Repository products come from the tools atlas, with what each costs, needs and depends on.</p></div>
+      <p class="lede">Set up your own workbook, follow a worked example or compare research repositories in the Tools Atlas.</p></div>
     <div class="rdm-tools">
-      <div class="rdm-tk"><p class="kick">In the starter kit</p><ul>${[['The workbook', 'Nine linked sheets with formulas for priority and reviewed links.'], ['The link register', 'Requirements joined to evidence, each link typed, reasoned and reviewed.'], ['The rubric', 'Anchored criteria and the rules for what may be counted.'], ['The decision view', 'Priorities and reviewed evidence side by side, kept separate.']].map(([b, p]) => `<li><b>${b}</b>${p}</li>`).join('')}</ul><a class="tlink" href="#rdm/kit">Open the kit ${arrow}</a></div>
-      <div class="rdm-tk"><p class="kick">Worth building next</p><ul>${[['Schema designer', 'From a decision and example records to a data dictionary.'], ['Mapping assistant', 'Proposes canonical fields; a person accepts each mapping.'], ['Link validator', 'Finds broken IDs, duplicate pairs and unreviewed links.'], ['Rubric comparison', 'Shows where two assessors disagree, criterion by criterion.'], ['Evidence tracer', 'Follows one question from its objective to the evidence and the decision.'], ['Readiness audit', 'Checks whether a body of research can be reconstructed.']].map(([b, p]) => `<li><b>${b}</b>${p}</li>`).join('')}</ul></div>
+      <div class="rdm-tk"><p class="kick">In the starter kit</p><ul>${[['The workbook', 'Nine linked datasets and a decision view with formulas for priority and reviewed links.'], ['The link register', 'Requirements joined to evidence, each link typed, reasoned and reviewed.'], ['The rubric', 'Anchored criteria and the rules for what may be counted.'], ['The decision view', 'Priorities and reviewed evidence side by side, kept separate.']].map(([b, p]) => `<li><b>${b}</b>${p}</li>`).join('')}</ul><a class="tlink" href="#rdm/kit">Open the kit ${arrow}</a></div>
+      <div class="rdm-tk"><p class="kick">Worked example</p><ul><li><b>Trace a question</b>Follow a fictional employee service project from its objective to reviewed evidence and a proposed decision.</li><li><b>Inspect the worksheet</b>Change a rating or exclude a link to see which scores and counts move.</li></ul><a class="tlink" href="#rdm/example">Open the example ${arrow}</a></div>
       ${typeof groupCard === 'function' && TGROUPS.find(g => g.k === 'knowledge') ? groupCard(TGROUPS.find(g => g.k === 'knowledge'), 6) : ''}
     </div>
   </section>
@@ -238,13 +229,13 @@ function rdmKitPage() {
   ${siteHead('systems')}
   <section class="pg-h rdm-ph">
     <div>${rdmBc('Starter kit')}<h1>The starter kit.</h1>
-      <p class="lede">A workbook and templates for ${RDM_DS.length} linked datasets, to copy for your own research. Nothing in it depends on one spreadsheet or one AI platform.</p></div>
+      <p class="lede">An Excel workbook and templates for ${RDM_DS.length} linked datasets. Use the CSV templates to work in another tool.</p></div>
     <div data-hover-host>${arsFigure('rdmKit', 'rdm-pf')}</div>
   </section>
   <div class="rdm-dls">
-    <div class="rdm-dl1"><p class="kick">Workbook · .xlsx · ${Math.round(RDM_KIT.xlsx.length * 0.75 / 1024)} KB</p><h2>The workbook.</h2><p>Eight empty sheets, a starting rubric and a decision view, with the formulas in place. Add your records and the decision view fills in.</p>${rdmDl('Research_Data_Management_Workbook.xlsx', rdmXlsxHref(), 'Download the workbook')}</div>
-    <div class="rdm-dl1"><p class="kick">Framework · .md</p><h2>The framework.</h2><p>The model, the methods, the rules and the build path, as one plain document.</p>${rdmDl('Research_Data_Management_Framework.md', rdmMdHref(rdmFrameworkMd()), 'Download the framework')}</div>
-    <div class="rdm-dl1"><p class="kick">Skills · SKILL.md</p><h2>The skills.</h2><p>${RDM_KIT.skills.length} instruction packages. Open one to read it and download it.</p><a class="tlink" href="#rdm/methods">See the skills ${arrow}</a></div>
+    <div class="rdm-dl1"><p class="kick">Workbook · .xlsx</p><h2>The workbook.</h2><p>Enter records in eight tables and adapt the supplied rubric. The decision view calculates priority scores and counts reviewed links.</p>${rdmDl('Research_Data_Management_Workbook.xlsx', rdmXlsxHref(), 'Download the workbook')}</div>
+    <div class="rdm-dl1"><p class="kick">Framework · .md</p><h2>The framework.</h2><p>A Markdown reference for the model, methods, counting rules and stages of implementation.</p>${rdmDl('Research_Data_Management_Framework.md', rdmMdHref(rdmFrameworkMd()), 'Download the framework')}</div>
+    <div class="rdm-dl1"><p class="kick">Skills · SKILL.md</p><h2>The skills.</h2><p>${RDM_KIT.skills.length} Markdown guides for common research data tasks.</p><a class="tlink" href="#rdm/methods">See the skills ${arrow}</a></div>
   </div>
 
   <section class="sec" aria-labelledby="rdm-dsh">
@@ -254,8 +245,7 @@ function rdmKitPage() {
   </section>
 
   <section class="sec" aria-labelledby="rdm-ruh">
-    <div class="sec-h"><div><p class="kick">Rules the kit keeps</p><h2 id="rdm-ruh">Six rules.</h2></div>
-      <p class="lede">They hold in a workbook, and in any system built after it.</p></div>
+    <div class="sec-h"><div><p class="kick">Rules the kit keeps</p><h2 id="rdm-ruh">Six rules.</h2></div></div>
     <ol class="rules rdm-rules">${RDM_RULES.map(([h, p], i) => `<li><span class="rn">${i + 1}</span><h3>${h}</h3><p>${p}</p></li>`).join('')}</ol>
   </section>
   ${rdmNext('kit')}
@@ -269,14 +259,14 @@ function rdmBuildPage() {
   ${siteHead('systems')}
   <section class="pg-h rdm-bh">
     ${rdmBc('From workbook to system')}<h1>From workbook to research system.</h1>
-    <p class="lede">Start from a working dataset. Add architecture when a real question needs it, never before.</p>
+    <p class="lede">Start with a working dataset. Use the stages below to decide when you need shared records, retrieval or automation.</p>
   </section>
   <div class="rdm-build" data-hover-host>${arsFigure('rdmBuild', 'rdm-bf')}</div>
   <ol class="rdm-stages">${RDM_STAGES.map((s, i) => `<li data-stage="${i}"><p class="kick">Stage ${i + 1}</p><h3>${s.n}</h3><p>${s.adds}</p><div class="rdm-nx"><p class="kick">${s.next ? 'Move on when' : 'Keep in place'}</p><p>${s.next || s.keep}</p></div></li>`).join('')}</ol>
   <section class="rdm-band" aria-labelledby="rdm-bdh">
     <h2 id="rdm-bdh">At every stage.</h2>
     <ul>
-      <li><b>The original record is the source of truth.</b> A vector index helps people find things. It is never where a fact lives.</li>
+      <li><b>The original record is the source of truth.</b> Use a vector index to find the record and cite the record itself.</li>
       <li><b>Permissions come before retrieval.</b> Scope and access are enforced before an agent sees a record.</li>
       <li><b>Each result says how it was made.</b> Which records, which steps, who reviewed it, so it can be corrected.</li>
     </ul>
@@ -322,23 +312,22 @@ Object.assign(PANELS, {
       <h3 class="dr-h3">How</h3><ol class="rdm-how">${m.how.map(s => `<li>${s}</li>`).join('')}</ol>
       <div class="dr-ex"><p class="kick">The check</p><p>${m.check}</p></div>
       <h3 class="dr-h3">Skills from the library</h3><div class="chips">${m.sk.map(skill).filter(Boolean).map(skChip).join('')}</div>
-      ${k ? `<h3 class="dr-h3">Drafted with the kit</h3><div class="rrs">${rdmRow(`rdmsk:${k.id}`, 'Skill', k.title, esc(k.desc))}</div>` : ''}
+      ${k ? `<h3 class="dr-h3">Starter kit instructions</h3><div class="rrs">${rdmRow(`rdmsk:${k.id}`, 'Guide', k.title, esc(k.desc))}</div>` : ''}
       ${i < RDM_METHODS.length - 1 ? `<p class="rdm-pn">${pa(`rdmm:${i + 1}`, `Next: ${RDM_METHODS[i + 1].n} ${arrow}`, 'tlink')}</p>` : ''}`;
   },
   rdmsk(id) {
     const s = rdmSkill(id), near = skill(RDM_SK_NEAR[id]);
     const steps = s.steps.split(/(?<=\.)\s+/).filter(Boolean);
     const ms = RDM_METHODS.map((m, j) => [m, j]).filter(([m]) => m.kit === id);
-    return `<p class="kick"><i class="sw b"></i> Research data management · Skill</p>
+    return `<p class="kick"><i class="sw b"></i> Research data management · Starter kit</p>
       <h2 id="dr-h">${s.title}</h2>
       <p class="dr-lede">${esc(s.desc)}</p>
       <div class="dr-2"><div><h3>Takes in</h3><p>${esc(s.inputs)}</p></div><div><h3>Produces</h3><p>${esc(s.outputs)}</p></div></div>
       <h3 class="dr-h3">Steps</h3><ol class="rdm-how">${steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>
-      <div class="dr-ex"><p class="kick">Before anyone relies on it</p><p>${esc(s.gate)}</p></div>
-      <div class="uw-pk"><p class="uw-z"><b>${s.name}</b> · SKILL.md</p>${rdmDl(`${s.name}-SKILL.md`, rdmMdHref(s.md), 'Download')}</div>
+      <div class="dr-ex"><p class="kick">Quality checks</p><p>${esc(s.gate)}</p></div>
+      <div class="uw-pk"><p class="uw-z"><b>${s.name}</b> · SKILL.md</p>${rdmDl(`${s.name}-SKILL.md`, rdmMdHref(s.md), 'Download instructions')}</div>
       ${ms.length ? `<h3 class="dr-h3">Carries</h3><div class="rrs">${ms.map(([m, j]) => rdmRow(`rdmm:${j}`, `Method ${j + 1}`, m.n, m.l)).join('')}</div>` : ''}
-      ${near ? `<h3 class="dr-h3">Closest in the skills library</h3><div class="chips">${skChip(near)}</div>` : ''}
-      <p class="dr-note">Instructions drafted with the starter kit. They have not been run in Claude Code or Codex.</p>`;
+      ${near ? `<h3 class="dr-h3">Related library skill</h3><div class="chips">${skChip(near)}</div>` : ''}`;
   },
   rdmds(t) {
     const d = rdmDs(t), H = RDM_KIT.headers[t];
@@ -353,7 +342,7 @@ Object.assign(PANELS, {
 
 /* ================= routes ================= */
 VIEWS.rdm = arg => {
-  const [p, a] = (arg || '').split('/');
+  const p = (arg || '').split('/')[0];
   return p === 'methods' ? rdmMethodsPage() : p === 'kit' ? rdmKitPage() : p === 'build' ? rdmBuildPage() : rdmHome();
 };
 WIRE.rdm = root => {
@@ -370,11 +359,9 @@ WIRE.rdm = root => {
   });
 };
 
-/* ================= glue into v4 (to become edits to ars.js on merge) ================= */
-/* 1 · the Systems shift card no longer says "in development" */
+/* ================= Systems navigation and search ================= */
+/* Link the Systems shift to the research data management section. */
 {
-  const sh = LENSES[1].shifts.find(s => s[0] === 'Research data management');
-  if (sh) { sh[1] = 'Objectives, requirements, evidence and decisions, kept as linked records.'; sh[2] = 'Framework'; sh.length = 4; }
   const shiftPanel = PANELS.shift;
   PANELS.shift = key => {
     const [i, j] = key.split('.').map(Number);
@@ -400,12 +387,12 @@ WIRE.rdm = root => {
   buildIndex = () => [
     ...base(),
     { type: 'Page', label: 'Research data management', sub: 'Systems · the model, questions, methods and kit', go: '#rdm', hay: 'rdm data management repository records datasets workbook ' + RDM_DEF },
-    { type: 'Page', label: 'Research data starter kit', sub: 'Workbook, datasets and skills to download', go: '#rdm/kit', hay: 'kit workbook xlsx csv download template' },
+    { type: 'Page', label: 'Research data starter kit', sub: 'Workbook, dataset templates and instructions', go: '#rdm/kit', hay: 'kit workbook xlsx csv download template' },
     { type: 'Page', label: 'From workbook to research system', sub: 'Research data management · four stages', go: '#rdm/build', hay: 'architecture database vector retrieval agents stages' },
     ...RDM_DOMS.map((d, i) => ({ type: 'Data', label: d.n, sub: `Research data management · ${d.q}`, panel: `rdmdom:${i}`, hay: d.recs.join(' ') + ' ' + d.does })),
     ...RDM_QS.map((x, i) => ({ type: 'Question', label: x.q, sub: 'Research data management', panel: `rdmq:${i}`, hay: '' })),
     ...RDM_METHODS.map((m, i) => ({ type: 'Method', label: m.n, sub: `Research data management · ${m.l}`, panel: `rdmm:${i}`, hay: m.in + ' ' + m.out + ' ' + m.how.join(' ') })),
-    ...RDM_KIT.skills.map(s => ({ type: 'Skill', label: s.title, sub: 'Research data management · draft skill', panel: `rdmsk:${s.id}`, hay: s.desc })),
+    ...RDM_KIT.skills.map(s => ({ type: 'Guide', label: s.title, sub: 'Research data management · Starter kit', panel: `rdmsk:${s.id}`, hay: s.desc })),
     ...RDM_DS.map(d => ({ type: 'Dataset', label: d.n, sub: 'Research data management · starter kit', panel: `rdmds:${d.t}`, hay: d.l })),
   ];
 }

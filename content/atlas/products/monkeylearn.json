@@ -7,9 +7,9 @@
   "product_status": "acquired",
   "research_level": "discovered",
   "ownership_notes": "Acquired by Medallia in February 2022.",
-  "verification_gaps": [
-    "The archived company page verifies historical functions, not current subscription availability.",
-    "Homepage web retrieval redirected to Medallia. Current Medallia functionality was not attributed to MonkeyLearn."
+  "adoption_guidance": [
+    "The company archive describes historical features. Confirm whether subscriptions are still available.",
+    "The MonkeyLearn website redirects to Medallia. Check product features and migration terms separately."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://monkeylearn.com/",

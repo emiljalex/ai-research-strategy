@@ -6,9 +6,9 @@
   "ai_class": "ai_native",
   "product_status": "discontinued",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify privacy, data retention, API availability, export formats and high-stakes source handling.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Check privacy, data retention, API availability, export formats and high-stakes source handling.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.webhound.ai",

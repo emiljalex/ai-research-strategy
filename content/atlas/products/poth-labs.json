@@ -6,12 +6,12 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Connector-level implementation and entitlements",
-    "Pricing",
-    "Governance and retention",
-    "MCP/API status",
-    "Recruitment and incentive workflow"
+  "adoption_guidance": [
+    "Confirm each connector’s data access and eligible plans.",
+    "Ask about pricing.",
+    "Ask about governance and retention.",
+    "Ask which MCP and API operations are available.",
+    "Ask about recruitment and incentive workflow."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://pothlabs.com",

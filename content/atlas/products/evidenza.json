@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Commercial rates and minimums",
-    "Security certifications, retention and model providers",
-    "Export entitlements and API",
-    "Independent validity by research task"
+  "adoption_guidance": [
+    "Ask about commercial rates and minimums.",
+    "Ask about security certifications, retention and model providers.",
+    "Ask about export entitlements and API.",
+    "Ask for independent validation for the specific research task you intend to run."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.evidenza.ai",
@@ -72,7 +72,7 @@
   "integrations": [],
   "limits": [
     {
-      "description": "Self-service offering is advertised as coming soon with a waitlist, despite broad self-service positioning.",
+      "description": "The vendor directs readers to a waitlist for self-service access.",
       "claim_status": "vendor_reported",
       "sources": [
         "ainative-evidenza-home"

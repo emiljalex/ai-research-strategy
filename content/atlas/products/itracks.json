@@ -6,10 +6,10 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify AI provider/training policies and citation fidelity.",
-    "Obtain full suite prices and geographic hosting options.",
-    "Inspect security reports and recruitment economics."
+  "adoption_guidance": [
+    "Check AI provider/training policies and citation fidelity.",
+    "Check full suite prices and geographic hosting options.",
+    "Check security reports and recruitment economics."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.itracks.com/",

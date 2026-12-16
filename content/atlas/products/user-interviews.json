@@ -7,10 +7,10 @@
   "product_status": "active",
   "research_level": "in_depth",
   "ownership_notes": "Acquired by UserTesting in January 2026; remains directly purchasable.",
-  "verification_gaps": [
-    "Clarify displayed audience-specific recruitment prices.",
-    "Verify AI analysis tier eligibility, source limits and model-retention terms.",
-    "Confirm Project creation agent launch status; indexed and directly opened product text differ."
+  "adoption_guidance": [
+    "Ask for the recruitment price for your intended audience.",
+    "Check AI analysis tier eligibility, source limits and model-retention terms.",
+    "The product page and indexed extract differ on the project creation agent. Confirm access in your workspace."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.userinterviews.com/",
@@ -51,8 +51,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Shareable clips with citations. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Shareable clips with citations.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -64,8 +64,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Data consent notice. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Data consent notice.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -103,8 +103,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Data grid. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Data grid.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

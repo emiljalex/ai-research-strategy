@@ -6,11 +6,6 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Review current plan entitlements and usage economics",
-    "Verify governance controls and contractual details",
-    "Complete deeper help-center feature inventory"
-  ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.sheetai.app/",
   "identity_sources": [

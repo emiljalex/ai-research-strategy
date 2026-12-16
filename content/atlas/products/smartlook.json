@@ -7,9 +7,9 @@
   "product_status": "winding_down",
   "research_level": "profiled",
   "ownership_notes": "Cisco subsidiary; selected functionality continues in Splunk Digital Experience Analytics.",
-  "verification_gaps": [
-    "AI functions of the Splunk successor are not attributed to Smartlook.",
-    "Legacy contract limits require customer-specific review."
+  "adoption_guidance": [
+    "Check AI features separately for legacy Smartlook and Splunk Digital Experience Analytics.",
+    "Confirm the limits in your existing Smartlook contract."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.smartlook.com/",

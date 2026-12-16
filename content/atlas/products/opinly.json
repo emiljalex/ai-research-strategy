@@ -6,9 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify current prices, data providers, market coverage and governance.",
-    "Image label Op inly interpreted as Opinly; no separate product inferred."
+  "adoption_guidance": [
+    "Check prices, data providers, market coverage and governance."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://opinly.ai/",
@@ -57,8 +56,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Content Generation & Scheduler. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Content Generation & Scheduler.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

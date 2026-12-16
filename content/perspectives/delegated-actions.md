@@ -15,10 +15,10 @@ Once an invitation goes out, reversing the calendar entry and reversing the soci
 
 ## Observe the point of intervention
 
-Run the same scenario with review before sending and with notification after sending. Record when the person notices the mismatch, what they can still change, who else has been affected, and how long recovery takes. Ask what cues made the assistant’s interpretation visible. The comparison is a proposed research exercise with fictional records.
+Run the same scenario with review before sending and with notification after sending. Record when the person notices the mismatch, what they can still change, who else has been affected, and how long recovery takes. Ask what cues made the assistant’s interpretation visible.
 
 Google’s People + AI Guidebook describes how feedback and control shape a person’s ability to steer a system. This scheduling exercise applies that question to one observable action. [Read the PAIR guidance](https://pair.withgoogle.com/guidebook-v2/chapter/feedback-controls/)
 
 ## Try a correction after handoff
 
-The Intervention Lab makes one of those questions inspectable. Change the way a fictional service request was interpreted. See whether the recommendation changes and which earlier evidence still applies. [Open the Intervention Lab](/lab/#workbench)
+In the Intervention Lab, revise one interpretation of a fictional library pickup account and trace the effect on the recommendation. [Open the Intervention Lab](/lab/#workbench)

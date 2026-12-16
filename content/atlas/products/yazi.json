@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "ISO currency and project versus monthly term",
-    "MCP protocol details, assistant connector documented but protocol not independently identified",
-    "Sample coverage by country and dialect",
-    "Certification completion"
+  "adoption_guidance": [
+    "Confirm the currency and whether payment is per project or per month.",
+    "Check which protocol the assistant connector uses and whether it supports your MCP client.",
+    "Ask about sample coverage by country and dialect.",
+    "Request the certificate and confirm which products or services it covers."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.askyazi.com",

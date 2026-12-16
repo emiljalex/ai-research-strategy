@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Inspect participant notice, AI model providers/training and client agreement.",
-    "Verify exports, APIs, SSO and certification scope."
+  "adoption_guidance": [
+    "Check the notice participants receive, which providers process their data and what the client agreement permits for training.",
+    "Check exports, APIs, SSO and certification scope."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://incling.com/",

@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Retrieve annual contract terms, Pulse price and integration entitlement; verify governance."
+  "adoption_guidance": [
+    "Ask for annual contract terms, Pulse pricing, included integrations and governance controls."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.alchemer.com/",

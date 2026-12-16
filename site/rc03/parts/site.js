@@ -1,11 +1,3 @@
-/* ==========================================================================
-   AI RESEARCH STRATEGY · a study of the site in the Assemblies language.
-   v4: three lenses are the backbone (Craft, Systems, Influence). Navigation
-   never scrolls the page to a section: a click opens a new page, a panel from
-   the right, or a layer that closes when you click outside it.
-   Skills and workflows come from ars-data.js, generated from the real
-   sources by sync-ars-data.mjs. Nothing here is published.
-   ========================================================================== */
 const arrow = '<span class="arr" aria-hidden="true">→</span>';
 const ICON_SEARCH = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
 /* a control that opens a side panel; never navigates or scrolls */
@@ -14,28 +6,27 @@ const pa = (key, inner, cls = '') => `<a href="#" role="button" class="${cls}" d
 /* ---------- the three lenses ---------- */
 const LENSES = [
   { k: 'craft', n: 'Craft', c: 'y', sub: 'How the craft of research is evolving in the age of AI', q: 'How do I do research now?',
-    t: 'AI takes on collection and first-pass analysis. The craft moves to judgment: what to ask, what the evidence can carry, and which case disagrees.',
+    t: 'AI can assist with collection and first-pass analysis. Researchers decide what to ask, which interpretations the evidence supports, and which cases challenge them.',
     doms: [1, 2, 3, 5, 6], wfs: ['ai-interviews', 'generative-study', 'feedback-at-scale', 'agent-evaluation'],
     shifts: [
       ['AI-moderated interviews', 'More conversations, and less control over the next question.', 'Workflow', [['wf', 'ai-interviews'], ['pc', 0], ['task', 'ai_moderation'], ['sk', 'R008']]],
-      ['Synthesis that stays traceable', 'Themes arrive in minutes. Checking them against the sessions is the work.', 'Skill', [['sk', 'R014'], ['sk', 'R016'], ['task', 'thematic_analysis']]],
+      ['Synthesis that stays traceable', 'Check AI-generated themes against the sessions and trace each interpretation to its source.', 'Skill', [['sk', 'R014'], ['sk', 'R016'], ['task', 'thematic_analysis']]],
       ['Evaluating AI experiences', 'Where an agent loses context, oversteps, or leaves someone unable to recover.', 'Workflow', [['wf', 'agent-evaluation'], ['sk', 'R053'], ['sk', 'R049'], ['pc', 1]]],
     ] },
   { k: 'systems', n: 'Systems', c: 'b', sub: 'The systems research needs to have impact at scale', q: 'What does research run on?',
-    t: 'Research now runs on a stack of tools, repositories, pipelines and agents. How it is built decides what a team can find, trust and reuse.',
+    t: 'Tools, repositories and automated workflows shape which evidence a team can find, trust and reuse.',
     doms: [7, 9], wfs: ['historical-synthesis', 'knowledge-system'],
     shifts: [
       ['Repositories that answer back', 'Knowledge systems that return the original finding, with its permissions.', 'Workflow', [['wf', 'knowledge-system'], ['sk', 'R061'], ['sk', 'R057']]],
       ['Provenance for every claim', 'Keep the steps between a source, an interpretation and a decision.', 'Perspective', [['pc', 2], ['sk', 'R059'], ['sk', 'R058'], ['task', 'source_traceability']]],
-      ['Research data management', 'Rules for what is kept, who may see it, and when it is deleted.', 'In development', [['sk', 'R062'], ['wf', 'knowledge-system']],
-        'A framework and process for research data management is in development. It is not published yet.'],
+      ['Research data management', 'Organize evidence and decisions, with rules for access and retention.', 'Framework', [['sk', 'R062'], ['wf', 'knowledge-system']]],
     ] },
   { k: 'influence', n: 'Influence', c: 'r', sub: 'How research shapes the decisions that matter', q: 'What does research change?',
-    t: 'Decisions move faster than studies. Research earns its place by reaching the choice while it is open, with claims a team can trace.',
+    t: 'Identify which decisions are open, when evidence needs to arrive, and how decision owners can trace the claims they use.',
     doms: [0, 4, 8], wfs: ['research-to-strategy'],
     shifts: [
       ['Decision-first research', 'Start from the choice and the evidence that could change it.', 'Skill', [['sk', 'R001'], ['pc', 6], ['sk', 'R003']]],
-      ['Evidence that arrives in time', 'A sound finding that lands after the decision changes nothing.', 'Perspective', [['pc', 4], ['sk', 'R068'], ['sk', 'R064']]],
+      ['Evidence that arrives in time', 'Plan when findings must reach a decision owner to inform the choice.', 'Perspective', [['pc', 4], ['sk', 'R068'], ['sk', 'R064']]],
       ['Strategy from evidence', 'Which strategic choice would change if an important claim proved wrong?', 'Workflow', [['wf', 'research-to-strategy'], ['sk', 'R038'], ['pc', 3]]],
     ] },
 ];
@@ -55,11 +46,8 @@ const DOM_LINE = [
 ];
 
 /* the library's public home; every skill links to its folder or specification there */
-const REPO = 'https://github.com/emiljalex/ai-research-strategy';
-const SKILL_RELEASE = 'research-skills-v0.3.0';
-const GH = 'https://github.com/emiljalex/ai-research-strategy/tree/research-skills-v0.3.0/research-skills';
-const GH_RELEASE = 'https://github.com/emiljalex/ai-research-strategy/releases/tag/research-skills-v0.3.0';
-const GH_DOWNLOAD = 'https://github.com/emiljalex/ai-research-strategy/releases/download/research-skills-v0.3.0';
+const GH = LIB.libraryUrl;
+const GH_RELEASE = LIB.releaseUrl;
 
 /* ---------- data helpers ---------- */
 const skill = id => ATLAS_SKILLS.find(s => s[0] === id);
@@ -80,27 +68,26 @@ const WF_SKILLS = {
 /* tool support in each workflow step is the step's Tools Atlas task (see ars-tools.js) */
 const HOME_TOOLS = ['dovetail', 'dscout', 'outset', 'marvin', 'maze', 'elicit', 'notebooklm', 'qualtrics', 'lookback', 'user-interviews', 'perplexity', 'condens'];
 
-/* the guide's pieces, from the live site, filed by lens */
-const DELEGATED_CREAM = 'A calendar grid on a paper platform. One blue entry slides to a new day, and invitations land on three attendee seats beside it. On one seat a red marker stays: a change someone already made that an undo cannot reverse.';
+const DELEGATED_CREAM = 'On a calendar grid, an entry moves to a new day and invitations reach three attendees. A red marker stays on one seat to represent a change an attendee has already made.';
 const PIECES = [
-  { t: 'What does an interview uncover?', k: 'Methods investigation', l: 0, d: 'Two studies of AI moderation measured different things. Their choice of measure matters when designing a study of your own.', fig: () => arsFigure('practice', '', '', 'cream') },
-  { t: 'When software makes the change', k: 'Product investigation', l: 0, d: 'Follow a scheduling request past the interface to see where a person can inspect, interrupt, and repair an action.', fig: () => arsFigure('delegated', '', '', 'cream', DELEGATED_CREAM) },
-  { t: 'Process provenance in AI-enabled research', k: 'Systems proposal', l: 1, d: 'Preserve the steps between a source, an interpretation, and a decision so a team can revisit the work after something changes.', fig: () => atlasFigure('R059', 7) },
-  { t: 'When the brief changes', k: 'Organizational investigation', l: 2, d: 'A government service team made a form shorter. Measuring the time people spent exposed work outside the interface.', fig: () => arsFigure('service', '', '', 'cream') },
-  { t: 'The Thursday decision', k: 'Thought experiment', l: 2, d: 'A sound research finding that arrives after the choice it could have changed.', fig: () => arsFigure('thursday') },
-  { t: 'The decision inside the summary', k: 'Investigation', l: 2, d: 'A library pickup notice shows how a small interpretive choice can become a product decision.', fig: () => arsFigure('lab') },
-  { t: 'Before the budget closes', k: 'Working sheet', l: 2, d: 'A working brief for a researcher and the person who can still change an investment.' },
-  { t: 'Map one handoff', k: 'Worksheet', l: 0, d: 'A five-part worksheet for recording what crosses a boundary and who may revise it.' },
-  { t: 'Two clean trials. One unsupported rollout.', k: 'Experiment record', l: 2, d: 'Two fictional shift swaps cleared a deadline. Widen the proposed pilot by one crew and watch what happens to the recommendation.' },
-  { t: 'What changes when one label moves?', k: 'Bench note', l: 0, d: 'A reproducible bench note on a narrow correction that changes a proposed next step.' },
-  { t: 'The Intervention Lab', k: 'Interactive study', l: 2, d: 'Change one interpretation and follow what happens to the decision. Fictional material, run in your browser.' },
+  { id: 'interview-measures', t: 'What does an interview uncover?', k: 'Method note', l: 0, d: 'Compare AI-moderated and human-led interviews on the evidence your study needs.', fig: () => arsFigure('practice', '', '', 'cream') },
+  { id: 'software-acts', t: 'When software makes the change', k: 'Product investigation', l: 0, d: 'Follow a scheduling request to see where people can inspect, interrupt and recover from an action.', fig: () => arsFigure('delegated', '', '', 'cream', DELEGATED_CREAM) },
+  { id: 'process-provenance', t: 'Process provenance in AI-enabled research', k: 'Systems proposal', l: 1, d: 'Keep the steps between a source, an interpretation and a decision so the team can revisit its work when evidence changes.', fig: () => atlasFigure('R059', 7) },
+  { id: 'brief-changes', t: 'When the brief changes', k: 'Method note', l: 2, d: 'A fictional service redesign shows what teams can learn by measuring the work beyond the interface.', fig: () => arsFigure('service', '', '', 'cream') },
+  { id: 'thursday-decision', t: 'The Thursday decision', k: 'Thought experiment', l: 2, d: 'A sound finding arrives after the choice it could have changed.', fig: () => arsFigure('thursday') },
+  { id: 'decision-in-summary', t: 'The decision inside the summary', k: 'Illustrative investigation', l: 2, d: 'A fictional library pickup notice shows how one interpretation can steer a product decision.', fig: () => arsFigure('lab') },
+  { id: 'before-budget', t: 'Before the budget closes', k: 'Worksheet', l: 2, d: 'Record what evidence could change an investment decision before the commitment is made.' },
+  { id: 'map-handoff', t: 'Map one handoff', k: 'Worksheet', l: 0, d: 'Record what crosses a boundary, who can revise it and what depends on it.' },
+  { id: 'unsupported-rollout', t: 'Two clean trials. One unsupported rollout.', k: 'Experiment design', l: 2, d: 'Two fictional shift swaps meet the deadline. Test what changes when the proposed pilot adds another crew.' },
+  { id: 'label-correction', t: 'What changes when one label moves?', k: 'Bench note', l: 0, d: 'Reclassify one account in a synthetic dataset and trace how the recommended action changes.' },
+  { id: 'intervention-lab', t: 'The Intervention Lab', k: 'Interactive example', l: 2, d: 'Change a judgment or evidence link in a fictional employee service study and trace the effect on decision priorities.' },
 ];
 const RULES = [
   ['Start from the decision.', 'Agree with the decision owner on what evidence could change the choice, before any tool runs.', 'R001'],
   ['Keep every claim traceable.', 'Follow each consequential claim to its source, and keep observation apart from interpretation.', 'R058'],
   ['Read the case that disagrees.', 'Fast synthesis favours the majority pattern. Look for the account that does not fit.', 'R016'],
   ['Label synthetic evidence.', 'Generated participants and invented material are marked wherever they appear, and never counted as findings.', 'R043'],
-  ['Test a tool on your own material.', 'A listing is a documented capability, not a tested one. Try it on a study you already understand.', null],
+  ['Test a tool on your own material.', 'Use the cited documentation to shortlist products. Test the capability on a study you already understand.', null],
 ];
 
 /* ---------- chrome ---------- */
@@ -173,13 +160,13 @@ function viewHome() {
       <p class="lede">Three connected perspectives on how research is conducted, what makes it dependable, and how it informs decisions.</p></div>
     <div class="lens3">${LENSES.map((l, i) => `<article class="lx ${l.c}">
       ${lensCard(l, i)}
-      <ul class="shift">${l.shifts.map(([h, p, tag], j) => `<li>${pa(`shift:${i}.${j}`, `<span><b>${h}</b><em>${p}</em></span><i class="tag${tag === 'In development' ? ' dev' : ''}">${tag}</i>`)}</li>`).join('')}</ul>
+      <ul class="shift">${l.shifts.map(([h, p, tag], j) => `<li>${pa(`shift:${i}.${j}`, `<span><b>${h}</b><em>${p}</em></span><i class="tag">${tag}</i>`)}</li>`).join('')}</ul>
     </article>`).join('')}</div>
   </section>
 
   <section class="sec" aria-labelledby="work-h">
     <div class="sec-h"><div><p class="kick">Workflows</p><h2 id="work-h">Start from your work.</h2></div>
-      <p class="lede">Seven research workflows for AI-assisted practice. Every step names what a tool can take on, and what a person still has to check.</p></div>
+      <p class="lede">Seven workflows show where AI can help and what the researcher checks at each step.</p></div>
     <div class="wf">
       <div class="wf-tabs" role="tablist" aria-label="Workflows">${LENSES.map(l => `<p class="kick">${l.n}</p>${l.wfs.map(id => `<button type="button" role="tab" id="wft-${id}" aria-controls="wf-panel" aria-selected="${id === firstWf}" data-wf="${id}"><i class="sw ${l.c}"></i>${wfById(id).t}</button>`).join('')}`).join('')}</div>
       <div class="wf-panel" id="wf-panel" role="tabpanel" aria-labelledby="wft-${firstWf}" aria-live="polite">${wfPanelBody(firstWf)}</div>
@@ -192,7 +179,7 @@ function viewHome() {
     <div class="lib">
       <div class="sk">
         <div class="sk-top"><div><p class="kick">Skills atlas</p><h3>${ATLAS_SKILLS.length} research skills</h3></div>
-          <p>Each skill defines one piece of research work for AI-assisted practice: what it takes in, and what it produces. Open a tile for the detail, and download the packaged prototypes.</p></div>
+          <p>Open a skill to see its inputs, outputs and related workflows. Download a prototype where available.</p></div>
         <div class="sk-body">
           <div class="sk-grid">${LENSES.map(l => `<div class="sk-f"><p class="kick"><i class="sw ${l.c}"></i>${l.n}</p>${l.doms.map(di => `<div class="sk-row"><span class="sk-d" title="${esc(ATLAS_DOMAINS[di])}">${SHORT_DOM[di]}</span><span class="tiles">${ATLAS_SKILLS.filter(s => s[2] === di).map(skTile).join('')}</span></div>`).join('')}</div>`).join('')}</div>
           <div class="sk-read" aria-live="polite">${skRead(skill('R001'))}</div>
@@ -201,7 +188,7 @@ function viewHome() {
       </div>
       <div class="tl">
         <p class="kick">Tools atlas</p><h3>${N_TOOLS} AI research tools</h3>
-        <p>The AI tools now on offer for research and strategy, grouped by the job they do, with what to know before you choose.</p>
+        <p>Browse by research task and compare documented capabilities, requirements and limitations.</p>
         <div class="tl-wall" aria-hidden="true">${HOME_TOOLS.map(id => mark(TT.pById[id])).join('')}</div>
         <div class="tl-gs">${TGROUPS.slice(0, 6).map(g => `<a href="#tools/${g.k}"><span>${g.n}</span><b>${g.tools.length}</b></a>`).join('')}</div>
         <div class="acts"><a class="btn btn-g" href="#tools">See all ${TGROUPS.length} groups</a></div>
@@ -225,7 +212,7 @@ function viewHome() {
       <p class="kick">About the project</p>
       <h2>An independent field guide.</h2>
       <p>For researchers and the people who lead them. Written and maintained by Emil Alex, a researcher with a background in industrial design, design strategy and enterprise product research.</p>
-      <p>Every example says whether it is real or invented, and the tools atlas says where its evidence comes from.</p>
+      <p>The guide identifies fictional examples and cites the research and product documentation behind its claims.</p>
       ${pa('about', `About the project ${arrow}`, 'tlink')}
     </div>
   </section>
@@ -252,7 +239,7 @@ function viewLens(i) {
 
   <section class="sec" aria-labelledby="lp-ch">
     <div class="sec-h"><div><p class="kick">What is changing</p><h2 id="lp-ch">Three shifts.</h2></div><p class="lede">Open a shift for the skills, workflows and reading behind it.</p></div>
-    <ul class="shift3">${l.shifts.map(([h, p, tag], j) => `<li>${pa(`shift:${i}.${j}`, `<i class="tag${tag === 'In development' ? ' dev' : ''}">${tag}</i><b>${h}</b><em>${p}</em><span class="tlink sm">Go deeper ${arrow}</span>`)}</li>`).join('')}</ul>
+    <ul class="shift3">${l.shifts.map(([h, p, tag], j) => `<li>${pa(`shift:${i}.${j}`, `<i class="tag">${tag}</i><b>${h}</b><em>${p}</em><span class="tlink sm">Go deeper ${arrow}</span>`)}</li>`).join('')}</ul>
   </section>
 
   <section class="sec" aria-labelledby="lp-ar">
@@ -262,12 +249,12 @@ function viewLens(i) {
   </section>
 
   <section class="sec" aria-labelledby="lp-tl">
-    <div class="sec-h"><div><p class="kick">Tools</p><h2 id="lp-tl">The tools for this work.</h2></div><p class="lede">From the ${N_TOOLS} in the tools atlas, grouped by the job they do. Open a group for what changed, what a person still does, and its tools.</p></div>
+    <div class="sec-h"><div><p class="kick">Tools</p><h2 id="lp-tl">The tools for this work.</h2></div><p class="lede">Open a group to see its tools, the tasks they support and the checks researchers perform.</p></div>
     <div class="tgs tgs-l">${TGROUPS.filter(g => g.l === i).map(g => groupCard(g, 3)).join('')}</div>
   </section>
 
   <section class="sec" aria-labelledby="lp-wf">
-    <div class="sec-h"><div><p class="kick">Workflows</p><h2 id="lp-wf">Work through it.</h2></div><p class="lede">Each workflow pairs what a tool can take on with the check a person still owns.</p></div>
+    <div class="sec-h"><div><p class="kick">Workflows</p><h2 id="lp-wf">Work through it.</h2></div><p class="lede">Each workflow pairs tool support with a check the researcher performs.</p></div>
     <div class="wfc">${l.wfs.map(id => { const w = wfById(id); return pa(`wf:${id}`, `<p class="kick">${w.s.length} steps</p><h3>${w.t}</h3><p class="q">${esc(w.d)}</p><ol>${w.s.map(s => `<li>${esc(s[0])}</li>`).join('')}</ol><span class="tlink sm">Open the workflow ${arrow}</span>`, 'wfcard'); }).join('')}</div>
   </section>
 
@@ -287,15 +274,15 @@ function viewLens(i) {
    Skills sit on shelves by area. On a lens page each shelf is anchored by one
    of its skills' plates; on the atlas page by the area's colour and count. */
 const DOM_PLATE = {}; Object.keys(DIR_C.art).forEach(id => { const d = skill(id)[2]; if (!(d in DOM_PLATE)) DOM_PLATE[d] = id; });
-const PACKAGED = id => typeof LIB !== 'undefined' && LIB.skills[id];
-const skCard = s => pa(`skill:${s[0]}`, `<span class="skc-t"><span class="sr-id">${s[0]}</span>${PACKAGED(s[0]) ? `<span class="pkg-label" title="Downloadable prototype; host checks in detail">Packaged · ${esc(s[3])}</span>` : '<span class="skc-dev">In development</span>'}</span><b>${esc(s[1])}</b><em>${esc(s[4])}</em>`, 'skc');
+const PACKAGED = id => LIB.skills[id];
+const skCard = s => pa(`skill:${s[0]}`, `<span class="skc-t"><span class="sr-id">${s[0]}</span>${PACKAGED(s[0]) ? `<span class="pkg-label">Downloadable prototype</span>` : '<span class="skc-dev">Specification</span>'}</span><b>${esc(s[1])}</b><em>${esc(s[4])}</em>`, 'skc');
 function shelf(d, plate, list = ATLAS_SKILLS.filter(s => s[2] === d)) {
   const l = LENSES[LENS_OF_DOM[d]], f = DOM_PLATE[d];
   return `<section class="shelf ${l.c}">
     <div class="sh-h">
       ${plate && f ? pa(`skill:${f}`, `${atlasFigure(f, 7, 'sh-fig')}<span class="sh-cap">${esc(skill(f)[1])}</span>`, 'sh-pl') : ''}
       ${plate ? `<h3>${SHORT_DOM[d]}</h3><p>${DOM_LINE[d]}</p>` : `<div class="sh-box"><h3>${SHORT_DOM[d]}</h3><p>${DOM_LINE[d]}</p></div>`}
-      <span class="sh-n">${list.length} skill${list.length > 1 ? 's' : ''}${(n => n ? ` · ${n} packaged` : '')(list.filter(x => PACKAGED(x[0])).length)}</span>
+      <span class="sh-n">${list.length} skill${list.length > 1 ? 's' : ''}${(n => n ? ` · ${n} downloadable` : '')(list.filter(x => PACKAGED(x[0])).length)}</span>
     </div>
     <div class="sh-g">${list.map(skCard).join('')}</div>
   </section>`;
@@ -311,7 +298,7 @@ function skList() {
     const l = LENSES[i];
     const shelves = l.doms.map(d => { const list = ATLAS_SKILLS.filter(s => s[2] === d && hit(s)); n += list.length; return list.length ? shelf(d, false, list) : ''; }).join('');
     return shelves ? `<section class="sk-lens">
-      <a class="sk-lb ${l.c}" href="#${l.k}"><span class="sk-lb-n">${l.n}</span><span class="sk-lb-s">${l.sub}</span><span class="sk-lb-c">${lensSkills(i).length} skills · ${lensSkills(i).filter(s => PACKAGED(s[0])).length} packaged</span><span class="sk-lb-go">Open the lens ${arrow}</span></a>
+      <a class="sk-lb ${l.c}" href="#${l.k}"><span class="sk-lb-n">${l.n}</span><span class="sk-lb-s">${l.sub}</span><span class="sk-lb-c">${lensSkills(i).length} skills · ${lensSkills(i).filter(s => PACKAGED(s[0])).length} downloadable</span><span class="sk-lb-go">Open the lens ${arrow}</span></a>
       ${shelves}</section>` : '';
   }).join('');
   return { n, html: html || '<p class="sk-none">No skill matches. Try a method, an output or an ID.</p>' };
@@ -320,17 +307,17 @@ function viewSkills() {
   return `<div class="site">
   ${siteHead('skills')}
   <section class="pg-h tl-h">
-    <div><p class="kick">Library · Skills atlas</p><h1>The new research skillset.</h1></div>
-    <p class="lede">${ATLAS_SKILLS.length} skills for research done with AI, from framing a decision to building the systems behind it. Each one sets out what it takes in, what it produces and the workflows it serves. ${typeof N_BUILT !== 'undefined' ? N_BUILT : ''} are downloadable prototypes. The other ${ATLAS_SKILLS.length - N_BUILT} are published specifications. Platform details are available for each skill.</p>
-    <p class="pg-a"><a class="uw-gh" href="${GH}" target="_blank" rel="noopener">${typeof ICON_GH !== 'undefined' ? ICON_GH : ''} GitHub source</a><a class="uw-gh" href="${GH_RELEASE}" target="_blank" rel="noopener">Release 0.3.0</a></p>
+    <div><p class="kick">Library · Skills atlas</p><h1>Research Skills Library.</h1></div>
+    <p class="lede">Read specifications for ${ATLAS_SKILLS.length} AI-assisted research methods, from framing a decision to building research systems. ${N_BUILT} also include downloadable prototypes with installation instructions and compatibility details.</p>
+    <p class="pg-a"><a class="uw-gh" href="${GH}" target="_blank" rel="noopener">${ICON_GH} GitHub source</a><a class="uw-gh" href="${GH_RELEASE}" target="_blank" rel="noopener">Release ${LIB.version}</a></p>
   </section>
   <section class="ill-s" aria-labelledby="sk-ill">
-    <div class="ill-h"><h2 id="sk-ill">Featured skills</h2><p>Downloadable prototypes to evaluate on your own material.</p></div>
-    <div class="ill">${FEATURED.map(skill).map(s => pa(`skill:${s[0]}`, `${atlasFigure(s[0], 7, 'ill-f')}<span class="ill-n"><i class="sw ${lensOf(s).c}"></i><b>${esc(s[1])}</b></span><span class="ill-d">${esc(s[4])}</span><span class="ill-p"><span class="pkg-label">${esc(s[3])} · Downloadable prototype</span></span>`, 'ill-c')).join('')}</div>
+    <div class="ill-h"><h2 id="sk-ill">Featured skills</h2><p>Try a prototype on research material you already know.</p></div>
+    <div class="ill">${FEATURED.map(skill).map(s => pa(`skill:${s[0]}`, `${atlasFigure(s[0], 7, 'ill-f')}<span class="ill-n"><i class="sw ${lensOf(s).c}"></i><b>${esc(s[1])}</b></span><span class="ill-d">${esc(s[4])}</span><span class="ill-p"><span class="pkg-label">Downloadable prototype</span></span>`, 'ill-c')).join('')}</div>
   </section>
   <section class="wl-bar sk-bar" aria-label="Find a skill">
     <div class="seg" role="group" aria-label="Lens"><button type="button" data-lens="-1" aria-pressed="true">All lenses</button>${LENSES.map((l, i) => `<button type="button" data-lens="${i}" aria-pressed="false"><i class="sw ${l.c}"></i> ${l.n}</button>`).join('')}</div>
-    <div class="seg" role="group" aria-label="Availability"><button type="button" data-avail="0" aria-pressed="true">All ${ATLAS_SKILLS.length}</button><button type="button" data-avail="1" aria-pressed="false">Packaged ${typeof N_BUILT !== 'undefined' ? N_BUILT : ''}</button><button type="button" data-avail="2" aria-pressed="false">In development ${typeof N_BUILT !== 'undefined' ? ATLAS_SKILLS.length - N_BUILT : ''}</button></div>
+    <div class="seg" role="group" aria-label="Availability"><button type="button" data-avail="0" aria-pressed="true">All ${ATLAS_SKILLS.length}</button><button type="button" data-avail="1" aria-pressed="false">Downloadable ${N_BUILT}</button><button type="button" data-avail="2" aria-pressed="false">Specifications only ${ATLAS_SKILLS.length - N_BUILT}</button></div>
     <label class="tb-q sk-q">${ICON_SEARCH}<input type="search" data-skq placeholder="Find a skill by method, output or ID" aria-label="Find a skill" autocomplete="off"></label>
   </section>
   <p class="wl-note" data-skn aria-live="polite"></p>
@@ -338,48 +325,6 @@ function viewSkills() {
   ${siteFoot()}
 </div>`;
 }
-/* ---------- perspectives and an article ---------- */
-function viewPerspectives() {
-  return `<div class="site">
-  ${siteHead('perspectives')}
-  <section class="pg-h">
-    <p class="kick">The guide</p>
-    <h1>Perspectives.</h1>
-    <p class="lede">Investigations into how research is changing, filed by lens.</p>
-  </section>
-  <section class="blk p-grid">${PIECES.slice(0, 6).map(p => `<a class="p-c" href="${articleHref(p)}" data-hover-host>
-    ${p.fig()}
-    <p class="meta"><i class="sw ${LENSES[p.l].c}"></i>${LENSES[p.l].n} · ${p.k}<span>2 min read</span></p>
-    <h3>${p.t}</h3><p>${p.d}</p></a>`).join('')}
-  </section>
-  ${siteFoot()}
-</div>`;
-}
-function viewArticle() {
-  return `<div class="site art-page">
-  ${siteHead('perspectives')}
-  <article class="ar">
-    <header class="ar-h">
-      <p class="kick"><a href="#perspectives">Perspectives</a> · <i class="sw y"></i>Craft · Product investigation · 2 min read</p>
-      <h1>When software makes the change</h1>
-      <p class="lede">Follow a scheduling request past the interface to see where a person can inspect, interrupt, and repair an action.</p>
-    </header>
-    <div class="ar-fig" data-hover-host>${arsFigure('delegated', '', '', 'cream', DELEGATED_CREAM)}</div>
-    <div class="ar-body">
-      <aside class="toc"><p class="kick">In this piece</p><p>Follow the consequences</p><p>Consider recovery after handoff</p>
-        <p class="kick toc-k">Put it to work</p>${pa('wf:agent-evaluation', 'Evaluate an agentic AI experience')}${pa('skill:R050', 'Human-Agent Delegation Research')}</aside>
-      <div class="prose">
-        <p>“Move the review to Monday” sounds like a complete instruction. In this fictional example, two reviews share a name, some attendees work in another time zone, and moving the meeting will notify everyone. Each detail becomes a product decision as soon as an assistant is allowed to act.</p>
-        <h2>Follow the consequences</h2>
-        <p>Before the calendar changes, ask the requester to predict which meeting will move, when it will land, and who will hear about it. Compare that prediction with the proposed operation. A correct guess about the date can coexist with a wrong guess about the audience.</p>
-        <h2>Consider recovery after handoff</h2><p>Once an invitation goes out, reversing the calendar entry and reversing the social consequence are different jobs. A successful undo message on the screen cannot establish that everyone has recovered.</p>
-      </div>
-    </div>
-  </article>
-  ${siteFoot()}
-</div>`;
-}
-
 /* ================= the side panel ================= */
 const refRow = ([kind, id]) => {
   if (kind === 'sk') { const s = skill(id); return pa(`skill:${id}`, `<span class="rr-k">Skill</span><span class="rr-t">${esc(s[1])}<em>${SHORT_DOM[s[2]]}</em></span>${arrow}`, 'rr'); }
@@ -390,19 +335,19 @@ const refRow = ([kind, id]) => {
 };
 const PANELS = {
   skill(id) {
-    const s = skill(id), l = lensOf(s);
+    const s = skill(id), l = lensOf(s), detail = LIB.details[id];
     const inWf = Object.keys(WF_SKILLS).filter(w => WF_SKILLS[w].includes(id));
-    const when = typeof LIB !== 'undefined' && LIB.when[id], pk = PACKAGED(id);
+    const when = LIB.when[id], pk = PACKAGED(id);
     const deps = pk ? pk.deps.map(skill).filter(Boolean) : [];
     return `<div class="dr-hd">
-        <div><p class="kick">${lensTag(l)} · ${SHORT_DOM[s[2]]} · ${id} · ${esc(s[3])}</p>
+        <div><p class="kick">${lensTag(l)} · ${SHORT_DOM[s[2]]} · ${id}</p>
         <h2 id="dr-h">${esc(s[1])}</h2>
-        <p class="dr-lede">${esc(s[4])}</p></div>
+        <p class="dr-lede">${esc(detail.description)}</p></div>
         ${DIR_C.art[id] ? `<div class="dr-thumb" data-hover-host>${atlasFigure(id, 7, 'dr-fig')}</div>` : ''}
       </div>
       <div class="dr-2"><div><h3>Takes in</h3><ul class="bl">${s[5].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>Produces</h3><ul class="bl">${s[6].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
       ${when || deps.length ? `<div class="dr-bf"><h3 class="dr-h3">Before you start</h3>${when ? `<p>${esc(when)}</p>` : ''}${deps.length ? `<p class="dr-dep"><b>Works best after</b></p><div class="chips">${deps.map(skChip).join('')}</div>` : ''}</div>` : ''}
-      ${typeof useWith === 'function' ? useWith(id) : ''}
+      ${useWith(id)}
       ${s[7] ? `<div class="dr-ex"><p class="kick">Example</p><p>${esc(s[7])}</p></div>` : ''}
       ${inWf.length ? `<h3 class="dr-h3">Used in</h3><div class="rrs">${inWf.map(w => refRow(['wf', w])).join('')}</div>` : ''}
       ${s[8].length ? `<h3 class="dr-h3">Related skills</h3><div class="chips">${s[8].map(skill).filter(Boolean).map(skChip).join('')}</div>` : ''}`;
@@ -417,20 +362,19 @@ const PANELS = {
         ${toolSupport(cap)}
         <div class="wf-hu"><p class="kick">Your check</p><p>${esc(h)}</p>${hand ? `<p class="wf-hand"><b>Handoff.</b> ${esc(hand)}</p>` : ''}</div></li>`).join('')}</ol>
       <h3 class="dr-h3">Skills that carry it</h3><div class="chips">${WF_SKILLS[id].map(skill).map(skChip).join('')}</div>
-      <p class="dr-note">Tool counts are the tools in the atlas documented for each step's task.</p>`;
+      <p class="dr-note">Counts reflect documented support for each task.</p>`;
   },
   shift(key) {
-    const [i, j] = key.split('.').map(Number), l = LENSES[i], [h, p, , refs, note] = l.shifts[j];
+    const [i, j] = key.split('.').map(Number), l = LENSES[i], [h, p, , refs] = l.shifts[j];
     return `<p class="kick">${lensTag(l)} · What is changing</p>
       <h2 id="dr-h">${h}</h2>
       <p class="dr-lede">${p}</p>
-      ${note ? `<div class="dr-ex dev"><p class="kick">In development</p><p>${note}</p></div>` : ''}
       <h3 class="dr-h3">Go deeper</h3><div class="rrs">${refs.map(refRow).join('')}</div>
       <a class="tlink" href="#${l.k}">Open the ${l.n} lens ${arrow}</a>`;
   },
   wflist() {
     return `<p class="kick">Workflows</p><h2 id="dr-h">Find a workflow.</h2>
-      <p class="dr-lede">Pick the work in front of you. Each workflow pairs tool support with the check a person still owns.</p>
+      <p class="dr-lede">Choose a workflow by the research decision it supports.</p>
       ${LENSES.map(l => `<h3 class="dr-h3">${lensTag(l)}</h3><div class="rrs">${l.wfs.map(id => refRow(['wf', id])).join('')}</div>`).join('')}`;
   },
   about() {
@@ -438,7 +382,7 @@ const PANELS = {
       <p class="dr-lede">For researchers and the people who lead them.</p>
       <p>Written and maintained by Emil Alex, a researcher with a background in industrial design, design strategy and enterprise product research.</p>
       <h3 class="dr-h3">How to use it</h3>
-      <ol class="how-l"><li>Try a workflow on a question from your own work.</li><li>Download a skill and run it on a study you already understand.</li><li>Open the cited sources and check whether their setting resembles yours.</li><li>Treat a product capability in the atlas as an invitation to examine the documentation and test the fit.</li></ol>
+      <ol class="how-l"><li>Try a workflow on a question from your own work.</li><li>Read a skill specification or try a downloadable prototype on a study you already understand.</li><li>Open the cited sources and check whether their setting resembles yours.</li><li>Use the atlas to compare documented capabilities, then test them on your own material.</li></ol>
       <p class="dr-note">Updated Q4, 2026</p>`;
   },
 };
@@ -478,7 +422,7 @@ let buildIndex = () => [
   ...LENSES.map(l => ({ type: 'Lens', label: l.n, sub: l.sub, go: `#${l.k}`, hay: `${l.t} ${l.shifts.map(s => s[0] + ' ' + s[1]).join(' ')}` })),
   { type: 'Page', label: 'Skills atlas', sub: `${ATLAS_SKILLS.length} research skills`, go: '#skills', hay: 'skills library atlas' },
   { type: 'Page', label: 'Tools atlas', sub: `${N_TOOLS} AI tools in ${TGROUPS.length} groups`, go: '#tools', hay: 'tools products catalogue landscape' },
-  { type: 'Page', label: 'Compare tools', sub: 'Up to four tools: cost, needs, dependencies', go: '#compare', hay: 'compare comparison versus' },
+  { type: 'Page', label: 'Compare tools', sub: 'Compare up to four tools by cost, requirements and dependencies', go: '#compare', hay: 'compare comparison versus' },
   ...LENSES.flatMap((l, i) => l.shifts.map(([h, p], j) => ({ type: 'Shift', label: h, sub: `${l.n} · ${p}`, panel: `shift:${i}.${j}`, hay: '' }))),
   ...WORKFLOWS.map(w => ({ type: 'Workflow', label: w.t, sub: wfLens(w.id).n, panel: `wf:${w.id}`, hay: w.d + ' ' + w.s.map(s => s[0] + ' ' + s[2]).join(' ') })),
   ...ATLAS_SKILLS.map(s => ({ type: 'Skill', label: s[1], sub: `${s[0]} · ${SHORT_DOM[s[2]]}`, panel: `skill:${s[0]}`, hay: s[4] })),
@@ -579,7 +523,8 @@ function wireSkills(root) {
     root.querySelectorAll('[data-lens]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.lens === SK_STATE.lens));
     root.querySelectorAll('[data-avail]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.avail === SK_STATE.avail));
     const r = skList();
-    const cnt = SK_STATE.q || SK_STATE.avail ? ` <b>${r.n}</b> ${['', 'packaged ', 'in-development '][SK_STATE.avail]}skill${r.n === 1 ? '' : 's'}${SK_STATE.q ? (r.n === 1 ? ' matches' : ' match') : ''}.` : '';
+    const label = ['skill', 'downloadable prototype', 'specification'][SK_STATE.avail];
+    const cnt = SK_STATE.q || SK_STATE.avail ? ` <b>${r.n}</b> ${label}${r.n === 1 ? '' : 's'}${SK_STATE.q ? (r.n === 1 ? ' matches' : ' match') : ''}.` : '';
     note.innerHTML = SK_STATE.lens < 0 ? `Three lenses, ten areas.${cnt || ' Open a lens for its workflows, shifts and tools.'}` : `<b>${LENSES[SK_STATE.lens].n}.</b> ${LENSES[SK_STATE.lens].t}${cnt}`;
     list.innerHTML = r.html;
   };
@@ -593,7 +538,7 @@ function wireSkills(root) {
 /* ================= routing ================= */
 const VIEWS = {
   home: viewHome, craft: () => viewLens(0), systems: () => viewLens(1), influence: () => viewLens(2),
-  skills: viewSkills, tools: viewTools, perspectives: viewPerspectives, article: viewArticle,
+  skills: viewSkills, tools: viewTools,
 };
 const WIRE = { home: wireHome, skills: wireSkills };
 function show(route) {
@@ -614,4 +559,4 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 /* every hash is a page; nothing scrolls to an anchor */
 const route = () => show(location.hash.slice(1) || 'home');
 addEventListener('hashchange', route);
-queueMicrotask(route); /* after ars-tools.js has added its pages and panels */
+queueMicrotask(route); /* Run after all page and panel handlers have registered. */

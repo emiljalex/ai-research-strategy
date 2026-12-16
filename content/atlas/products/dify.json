@@ -6,9 +6,9 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify self-hosting license restrictions, deployment instructions, governance and model-provider data terms.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Check self-hosting license restrictions, deployment instructions, governance and model-provider data terms.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://dify.ai",
@@ -103,7 +103,7 @@
     {
       "delivery": "native",
       "direction": "import",
-      "scope_notes": "Provider-specific plugins; catalog not individually audited.",
+      "scope_notes": "Provider-specific plugins are available. Check compatibility for your provider.",
       "claim_status": "vendor_reported",
       "sources": [
         "knowledge-dify-main"

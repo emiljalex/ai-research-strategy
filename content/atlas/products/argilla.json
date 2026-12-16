@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify current ownership, license and deployment governance."
+  "adoption_guidance": [
+    "Check ownership, license and deployment governance."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://argilla.io",

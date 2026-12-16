@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from build import render
+from public_copy import audit_public_copy
 from rc03_site import APPROVED_SOURCE_SHA256, ROUTES, SITEMAP_NS
 from rollout import ROUTE
 
@@ -46,3 +47,20 @@ class Rc03PublicationTest(unittest.TestCase):
             for workbook in ("worked-example.xlsx", "research-data-starter-kit.xlsx"):
                 with ZipFile(dist / "assets/rc03" / workbook) as package:
                     self.assertIsNone(package.testzip())
+
+    def test_public_copy_audit_checks_assembled_surfaces(self):
+        with TemporaryDirectory() as directory:
+            dist = Path(directory)
+            (dist / "index.html").write_text(
+                '<title>A research method</title><p>Working <b>editorial</b> draft for review</p>'
+                '<img alt="Coming soon"><span>Original</span>', encoding="utf-8"
+            )
+            (dist / "site.js").write_text('const caption = "Not published yet";', encoding="utf-8")
+            (dist / "tools.csv").write_text('Task,Pending inventory\n', encoding="utf-8")
+            (dist / "guide.md").write_text('A draft interview guide needs a pilot.\n', encoding="utf-8")
+            with self.assertRaises(ValueError) as captured:
+                audit_public_copy(dist)
+            message = str(captured.exception)
+            for phrase in ("Working editorial draft", "Coming soon", "Original", "Not published yet", "Pending inventory"):
+                self.assertIn(phrase, message)
+            self.assertNotIn("guide.md", message)

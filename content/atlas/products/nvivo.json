@@ -6,10 +6,10 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify current currency, regional pricing and additional-credit costs.",
-    "Reconcile legacy NVivo 15 AI Assistant documentation with AI Cloud.",
-    "Verify cloud export and migration formats."
+  "adoption_guidance": [
+    "Check currency, regional pricing and additional-credit costs.",
+    "Confirm AI Assistant features and entitlements for NVivo 15 and AI Cloud separately.",
+    "Check cloud export and migration formats."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://lumivero.com/products/nvivo/",

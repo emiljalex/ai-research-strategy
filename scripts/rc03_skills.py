@@ -1,8 +1,9 @@
-"""Join the approved RC03 skill views to the published Skills Library manifest."""
+"""Join the skill views to the Skills Library manifest and serve the specifications."""
 
 import hashlib
 import json
 import re
+from shutil import copyfile
 
 
 _REPOSITORY = "https://github.com/emiljalex/ai-research-strategy"
@@ -94,8 +95,8 @@ def _load_manifest(path):
     return manifest, entries, packages, hashlib.sha256(content).hexdigest()
 
 
-def synchronize_skills(javascript, manifest_path):
-    """Use the local, versioned publication artifacts with the original RC03 views."""
+def synchronize_skills(javascript, manifest_path, *, assets=None):
+    """Use the versioned package metadata and the site's reader-facing specifications."""
     manifest, entries, packages, digest = _load_manifest(manifest_path)
     domain_data = json.loads(_constant(javascript, "ATLAS_DOMAINS"))
     row_data = _constant(javascript, "ATLAS_SKILLS")
@@ -108,62 +109,35 @@ def synchronize_skills(javascript, manifest_path):
     for key, _, _, _, summary, inputs, outputs, _, _ in approved_rows:
         record = entries[key]
         rows.append([
-            key, record["name"], domain_data.index(record["domain"]), record["maturity"],
+            key, record["name"], domain_data.index(record["domain"]),
+            "Downloadable prototype" if record["implemented"] else "Specification",
             summary, inputs, outputs, record["example"], record["related"],
         ])
+
+    specifications = manifest_path.parents[1] / "specifications" / "individual"
+    if assets is not None:
+        destination = assets / "skills"
+        destination.mkdir()
+        for key in sorted(entries):
+            filename = f"{key}.md"
+            copyfile(specifications / filename, destination / filename)
 
     data = {
         "version": manifest["library_version"], "sourceRef": manifest["source_ref"], "digest": digest,
         "libraryUrl": manifest["library_url"], "releaseUrl": manifest["release_url"],
-        "evaluationUrl": (f"{_REPOSITORY}/blob/{manifest['source_ref']}/research-skills/"
+        "evaluationUrl": (f"{_REPOSITORY}/blob/main/research-skills/"
                           f"docs/report-{manifest['library_version']}.md"),
         "skills": packages,
         "when": {key: row["when_to_use"] for key, row in entries.items()},
-        "details": {key: {"description": row["description"], "specification": row["specification_url"],
-                          "limitations": row["limitations"]} for key, row in entries.items()},
+        "details": {
+            key: {"description": row["description"], "specification": f"/assets/rc03/skills/{key}.md"}
+            for key, row in entries.items()
+        },
     }
     before = _constant(javascript, "LIB")
     javascript = _swap(javascript, f"const LIB = {before};", f"const LIB = {_js_json(data)};")
     javascript = _swap(javascript, f"const ATLAS_SKILLS = {row_data};", f"const ATLAS_SKILLS = {_js_json(rows)};")
 
-    updates = (
-        (r"const REPO = 'https://github.com/emiljalex/ai-research-strategy';", ""),
-        ("const SKILL_RELEASE = 'research-skills-v0.3.0';", ""),
-        (f"const GH = '{_REPOSITORY}/tree/research-skills-v0.3.0/research-skills';", "const GH = LIB.libraryUrl;"),
-        (f"const GH_RELEASE = '{_REPOSITORY}/releases/tag/research-skills-v0.3.0';", "const GH_RELEASE = LIB.releaseUrl;"),
-        (f"const GH_DOWNLOAD = '{_REPOSITORY}/releases/download/research-skills-v0.3.0';", ""),
-        (">Release 0.3.0</a>", ">Release ${LIB.version}</a>"),
-        ("const s = skill(id), l = lensOf(s);\n    const inWf", "const s = skill(id), l = lensOf(s), detail = LIB.details[id];\n    const inWf"),
-        ('<p class="dr-lede">${esc(s[4])}</p></div>', '<p class="dr-lede">${esc(detail.description)}</p></div>'),
-        ("const ghSkill = id => PKG(id) ? `${GH}/skills/${PKG(id).name}` : `${REPO}/blob/${SKILL_RELEASE}/research-skills/specifications/individual/${id}.md`;",
-         "const ghSkill = id => PKG(id)?.source ?? LIB.details[id].specification;"),
-        ("ok: p => p.ok.claude_code && p.ok.claude", "key: 'claude'"),
-        ("ok: p => p.ok.chatgpt", "key: 'chatgpt'"),
-        ("ok: p => p.ok.codex", "key: 'codex'"),
-        ("const ok = h.ok(p);",
-         "const host = p.platforms[h.key], ok = host.discovery === 'observed';\n"
-         "    const code = h.key === 'claude' && p.platforms.claude_code.host_installation === 'local_links_verified';\n"
-         "    const observed = h.key === 'codex' && host.explicit_instruction_read_in_expansion_trial;"),
-        ("${ok ? 'Recognition recorded' : 'Not confirmed'}", "${ok ? 'Discovery observed' : 'Hosted execution unverified'}"),
-        ('      <a class="uw-dl" href="${p.data}" download="${p.zip}">${ICON_DL} Download prototype ZIP</a>',
-         "      ${code ? '<p class=\"uw-l\">Claude Code project links were verified locally. Runtime validation is pending.</p>' : ''}\n"
-         "      ${observed ? '<p class=\"uw-l\">An explicit skill instruction read was observed in a synthetic Codex trial. This does not establish companion execution.</p>' : ''}\n"
-         '      <a class="uw-dl" href="${p.download.url}">${ICON_DL} Download prototype ZIP</a>'),
-        (" · ${p.kb} KB. The skill's instructions", ". The package contains the skill's instructions"),
-        ('<a class="tlink" href="${GH_DOWNLOAD}/${p.zip}" target="_blank" rel="noopener">Published ZIP ${arrow}</a>',
-         '<a class="tlink" href="${p.download.url}">Published ZIP ${arrow}</a>\n'
-         '        <a class="tlink" href="${LIB.details[id].specification}">Specification ${arrow}</a>\n'
-         '        <a class="tlink" href="${p.example}">Runnable example ${arrow}</a>\n'
-         '        <a class="tlink" href="${LIB.evaluationUrl}">Evaluation and limitations ${arrow}</a>'),
-        ("ATLAS_SKILLS.forEach(s => { s[3] = LIB.skills[s[0]] ? 'Prototyped' : 'Specified'; });", ""),
-    )
-    for original, replacement in updates:
-        javascript = _swap(javascript, original, replacement)
-
-    # This copy belongs to the optional exploration view. The production
-    # builder can omit the view before or after assembling the skill panels.
-    javascript = javascript.replace("read without changes by sync-library.mjs and embedded byte for byte",
-                                    "linked from the published Skills Library release")
     if "data:application/zip;base64" in javascript or "github.com/emiljalex/ai-research-skills" in javascript:
         raise ValueError("Stale embedded Skills Library assets or links remain in RC03")
     return javascript

@@ -7,11 +7,11 @@
   "product_status": "active",
   "research_level": "profiled",
   "ownership_notes": "Dig One combines Upsiide and acquired OneCliq capabilities; component brands retained at launch.",
-  "verification_gaps": [
-    "Current rate card and included consulting",
-    "SOC/ISO evidence and AI training terms",
-    "API/MCP documentation",
-    "Component licensing boundaries"
+  "adoption_guidance": [
+    "Ask about current rate card and included consulting.",
+    "Ask about SOC/ISO evidence and AI training terms.",
+    "Ask about API/MCP documentation.",
+    "Ask about component licensing boundaries."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://diginsights.com/platform/",

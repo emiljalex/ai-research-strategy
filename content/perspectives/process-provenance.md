@@ -23,7 +23,7 @@ That design leaves important questions open. Who may revisit the source? Which d
 
 ## What has precedent
 
-Qualitative audit trails and methodological memos already preserve analytical decisions. W3C PROV supplies a model of entities, activities and agents. The question for contemporary tools is whether that information survives across workspaces and agent handoffs, and whether a team can use it when evidence changes. This is an architectural proposal. [Read the W3C PROV overview](https://www.w3.org/TR/prov-overview/)
+Qualitative audit trails and methodological memos already preserve analytical decisions. W3C PROV supplies a model of entities, activities and agents. The question for contemporary tools is whether that information survives across workspaces and agent handoffs, and whether a team can use it when evidence changes. [Read the W3C PROV overview](https://www.w3.org/TR/prov-overview/)
 
 ## Try it on a small decision
 

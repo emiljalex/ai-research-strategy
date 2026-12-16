@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify tier differences, currency, privacy and source-traceability behavior."
+  "adoption_guidance": [
+    "Check tier differences, currency, privacy and source-traceability behavior."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://trymata.com/",

@@ -7,10 +7,10 @@
   "product_status": "active",
   "research_level": "in_depth",
   "ownership_notes": "Acquired by ClickHouse; announcement commits to continued self-hosting and open-source availability.",
-  "verification_gaps": [
-    "Review license scope for enterprise add-ons and selected version.",
-    "Verify model data handling and configured residency.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Check license scope for enterprise add-ons and selected version.",
+    "Check model data handling and configured residency.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://langfuse.com",

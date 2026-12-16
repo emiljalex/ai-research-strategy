@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Read exact MCP and AI Interviewer scopes.",
-    "Verify currency and current study/recruitment bundles."
+  "adoption_guidance": [
+    "Check MCP and AI Interviewer scopes.",
+    "Check currency and current study/recruitment bundles."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.optimalworkshop.com/",

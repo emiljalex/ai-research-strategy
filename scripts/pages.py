@@ -48,7 +48,7 @@ def home(entries, review, brand_strip):
 COLLECTION_NOTES = {
     "perspectives": ("A question to read with", "Which organizational choices are still open when evidence arrives, and who can reopen one after a correction?", "/lab/", "Follow a decision in the Lab"),
     "methods": ("Use a method", "Choose one recommendation from a piece of work you know. Bring the source, the interpretation, and the person who will act on it.", "/field-notes/when-one-label-moves/", "See a worked example"),
-    "field-notes": ("How to read a bench note", "Look for the fixture, the change, the observed result, and the point where the example stops supporting a conclusion.", "/lab/", "Reproduce the experiment")
+    "field-notes": ("How to read a bench note", "Start with the example records, identify the change, then check what the result can support.", "/lab/", "Reproduce the experiment")
 }
 
 
@@ -75,7 +75,7 @@ def article_page(a, entries=()):
     body, headings = markdown(a.body)
     contents = "".join(f'<li><a href="#{anchor}">{e(label)}</a></li>' for anchor, label in headings)
     if a.slug == "ai-moderated-interviews":
-        body += '<figure class="work-figure"><img src="/assets/figures/analysis-paths.svg" alt="A single analysis path compared with parallel AI-assisted passes that converge on interpretation and review."><figcaption>Illustrative workflow. More interpretations can reach the same review point. No timing or performance comparison is implied.</figcaption></figure>'
+        body += '<figure class="work-figure"><img src="/assets/figures/analysis-paths.svg" alt="A single analysis path compared with parallel AI-assisted passes that converge on interpretation and review."><figcaption>One analysis path and several parallel paths converge on the same review and decision.</figcaption></figure>'
     if a.slug == "delegated-actions":
         body += '''<figure class="action-sequence"><figcaption>Where can someone intervene?</figcaption><ol>
         <li><strong>Interpret</strong><span>The assistant picks a meeting and a date. The requester can correct either.</span></li>

@@ -6,8 +6,8 @@
   "ai_class": "general_purpose",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Recheck current credits against older billing notice; establish data retention and reproducibility."
+  "adoption_guidance": [
+    "Ask which credit schedule and retention terms apply. Check whether you can reproduce an analysis from saved inputs."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://julius.ai/",

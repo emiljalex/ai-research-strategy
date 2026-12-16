@@ -6,8 +6,8 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Check current product focus, prices, model policies and source verification."
+  "adoption_guidance": [
+    "Confirm what the service offers, what it costs, how models handle data and whether findings cite their sources."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://insight7.io/",
@@ -56,7 +56,7 @@
   "integrations": [],
   "limits": [
     {
-      "description": "Marketing says no hallucinations; no independent validation was retrieved.",
+      "description": "The vendor claims its output is free of hallucinations. Check generated claims against original sources.",
       "claim_status": "editorial_assessment",
       "sources": [
         "core-insight7-product"

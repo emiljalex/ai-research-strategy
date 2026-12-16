@@ -6,10 +6,10 @@
   "ai_class": "unknown",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Resolve free map quota and current non-education prices.",
-    "Verify AI mechanism, corpus scope, export and security policies.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Confirm the map allowance on the free plan and prices outside education.",
+    "Check AI mechanism, corpus scope, export and security policies.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.litmaps.com",

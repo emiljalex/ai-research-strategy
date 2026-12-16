@@ -6,11 +6,6 @@
   "ai_class": "ai_native",
   "product_status": "unknown",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Official site could not be retrieved",
-    "Current operational status",
-    "Primary-source functionality, pricing, integrations and governance"
-  ],
   "last_verified_date": "2026-11-25",
   "website": "https://joinblok.co",
   "identity_sources": [

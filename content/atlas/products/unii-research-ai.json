@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Language and international participant coverage",
-    "Security and data-retention terms",
-    "API/MCP and external integrations",
-    "Contract eligibility and optional study-design assistance"
+  "adoption_guidance": [
+    "Ask about language and international participant coverage.",
+    "Ask about security and data-retention terms.",
+    "Ask about API/MCP and external integrations.",
+    "Ask about contract eligibility and optional study-design assistance."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://unii-research.com/business/ai-interview/",

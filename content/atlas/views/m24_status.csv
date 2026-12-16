@@ -1,246 +1,246 @@
-tool_id,name,product_status,ownership_notes,verification_gaps
-aaru,Aaru,active,unknown,Numeric pricing and usage basis | Source grounding and dataset provenance per project | Exports and integrations | Certification report availability
-affectiva,Affectiva,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-aha-discovery,Aha! Discovery,active,unknown,"Deep-check pricing toggles, shared AI-credit allowance, report traceability and governance."
-airops,AirOps,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-airparser,Airparser,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-alchemer,Alchemer,active,unknown,"Retrieve annual contract terms, Pulse price and integration entitlement; verify governance."
-alphasense,AlphaSense,active,unknown,"Deep-check live product documentation, pricing, integrations, governance and source coverage."
-amplitude,Amplitude,active,unknown,Verify Plus calculator and AI consumption limits; audit data handling and Agent Analytics evaluators.
-answerthis,AnswerThis,active,unknown,"Resolve pricing conflict, evidence-grading plan eligibility and governance."
-anypicker,AnyPicker,unknown,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-applitools,Applitools,active,unknown,"No human participant-testing capability was established. | Verify current licensing, supported application stacks, execution limits and security terms."
-argilla,Argilla,active,unknown,"Verify current ownership, license and deployment governance."
-arize-phoenix,Arize Phoenix,active,unknown,Review exact license restrictions and self-hosted access-control setup. | Inspect model-provider data flow and trace deletion defaults.
-ask-rally,Ask Rally,active,unknown,Commercial license wording | Certification and residency | Export formats | Independent predictive validity versus LLM-judge realism
-askable,Askable,active,unknown,AI-Enabled add-on pricing versus all-features marketing | Contractual platform retention and residency | Current ISO27001/SOC2 certificates | Detailed exports and deletion controls
-atlas-ti,ATLAS.ti,active,Acquired by Lumivero in September 2024.,Verify current base license costs and AI credit bundle prices. | Inspect import/export and team collaboration models.
-atlassian-rovo,Atlassian Rovo,active,unknown,"Verify per-product included allowances, connector catalog, permissions, retention and residency."
-attention-insight,Attention Insight,active,unknown,"FAQ contains stale recommendations and benchmarking statements; feature page takes precedence provisionally. | Verify current demographic limits, credit policies, MCP availability and security."
-aurelius,Aurelius,active,unknown,Confirm AI training/retention contract and exact currency. | Resolve pricing page coming-soon multi-dataset AI note against newer blog announcements. | Confirm export completeness and API availability.
-axe-devtools,axe DevTools,active,unknown,"Verify current subscriptions, AI-credit charges, security controls and API entitlements."
-baseplate,Baseplate (LLM backend),unknown,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-behavly,Behavly,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-blok,Blok,unknown,unknown,"Official site could not be retrieved | Current operational status | Primary-source functionality, pricing, integrations and governance"
-bolt-intelligence,Bolt Intelligence,active,"Bolt Intelligence launched May 2026 as successor to BoltChatAI, introduced in 2022.",Numeric or quote-based pricing terms | Integration and export mechanisms | Data training policy and retention | Independent persona validation
+tool_id,name,product_status,ownership_notes,adoption_guidance
+aaru,Aaru,active,unknown,Ask what the service costs and how usage is billed. | Ask how each project’s results link to source data and where those data came from. | Ask about exports and integrations. | Ask about certification report availability.
+affectiva,Affectiva,active,unknown,
+aha-discovery,Aha! Discovery,active,unknown,"Compare monthly and annual pricing, confirm shared AI credits and governance controls, and test whether reports link to the original evidence."
+airops,AirOps,active,unknown,
+airparser,Airparser,active,unknown,
+alchemer,Alchemer,active,unknown,"Ask for annual contract terms, Pulse pricing, included integrations and governance controls."
+alphasense,AlphaSense,active,unknown,
+amplitude,Amplitude,active,unknown,"Estimate cost with the Plus calculator, confirm AI limits and data handling, and test the Agent Analytics evaluators on representative cases."
+answerthis,AnswerThis,active,unknown,Ask which plans include evidence grading and governance controls. Published pricing is inconsistent.
+anypicker,AnyPicker,unknown,unknown,
+applitools,Applitools,active,unknown,"Visual comparisons do not measure performance with human participants. | Check licensing, supported application stacks, execution limits and security terms."
+argilla,Argilla,active,unknown,"Check ownership, license and deployment governance."
+arize-phoenix,Arize Phoenix,active,unknown,Check license restrictions and self-hosted access-control setup. | Check model-provider data flow and trace deletion defaults.
+ask-rally,Ask Rally,active,unknown,Ask about commercial license wording. | Ask about certification and residency. | Ask about export formats. | Ask for independent evidence that predictions match observed outcomes. A model’s realism score answers a different question.
+askable,Askable,active,unknown,Ask how much the AI add-on costs and which advertised features require it. | Ask about contractual platform retention and residency. | Request the applicable ISO 27001 certificate and SOC 2 report. | Ask about detailed exports and deletion controls.
+atlas-ti,ATLAS.ti,active,Acquired by Lumivero in September 2024.,Check base license costs and AI credit bundle prices. | Check import/export and team collaboration models.
+atlassian-rovo,Atlassian Rovo,active,unknown,"Check per-product included allowances, connector catalog, permissions, retention and residency."
+attention-insight,Attention Insight,active,unknown,"Confirm benchmarking support and recommendation scope with the vendor. The FAQ and feature page differ. | Check demographic limits, credit policies, MCP availability and security."
+aurelius,Aurelius,active,unknown,Check AI training/retention contract and exact currency. | The pricing page and product announcements differ on AI analysis across multiple datasets. Ask which plans include it. | Check export completeness and API availability.
+axe-devtools,axe DevTools,active,unknown,"Check subscriptions, AI-credit charges, security controls and API entitlements."
+baseplate,Baseplate (LLM backend),unknown,unknown,
+behavly,Behavly,active,unknown,
+blok,Blok,unknown,unknown,
+bolt-intelligence,Bolt Intelligence,active,"Bolt Intelligence launched May 2026 as successor to BoltChatAI, introduced in 2022.",Request pricing and ask how it varies by usage. | Ask about integration and export mechanisms. | Ask about data training policy and retention. | Ask for independent evidence that the personas reflect the population you intend to study.
 boltchatai,BoltChatAI,discontinued,Legacy product name superseded May 2026; vendor remains active.,
-braintrust,Braintrust,active,unknown,"Verify detailed model credit rates, available regions and endpoint-specific MCP permissions. | Confirm ISO currency for dollar-denominated displayed prices."
-browse-ai,Browse AI,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-canny,Canny,active,unknown,"Deep-check live product documentation, pricing, integrations, governance and source coverage."
-cbinsights,CB Insights,active,unknown,"Deep-check live product documentation, pricing, integrations, governance and source coverage."
-chatgpt,ChatGPT,active,unknown,Verify consumer plan prices and exact current usage allowances. | Audit current MCP/plugin administration separately. | Validate sensitive participant-data contracts and retention.
-chattermill,Chattermill,active,unknown,"Obtain current commercial terms; audit security, data residency, exact connectors and response traceability."
-chattydocs,ChattyDocs,active,unknown,"Verify legal entity, model providers, retention and access controls."
-claude,Claude,active,unknown,Verify consumer data training settings and file export details. | Obtain certification reports and exact residency conditions. | Claude Science is a separate beta desktop experience captured here under the Claude family; consider a separate product record if deeper coverage warrants it.
-clickup,ClickUp,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-coefficient,Coefficient,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-coframe,Coframe,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-coloop,CoLoop,active,unknown,Verify plan-specific integration targets and export formats. | Do not reproduce vendor competitor-accuracy comparisons without independent evaluation.
-condens,Condens,active,unknown,Validate available AI-redaction scope: pricing marks some automation coming soon while security page describes availability. | Obtain exact API and feature entitlements for chosen plan.
-confident-ai,Confident AI,active,unknown,Resolve simulation feature availability. | Inspect trust-center reports and model data handling. | Confirm ISO currency for dollar-denominated displayed prices.
-connected-papers,Connected Papers,active,unknown,"Retrieve current paid prices, algorithm details, data export and privacy terms."
-consensus,Consensus,active,unknown,"Inspect current API/MCP docs, export formats and access controls. | Audit security-policy scope against actual subscription contract. | Confirm ISO currency for dollar-denominated displayed prices."
-contentsquare,Contentsquare,active,unknown,"Verify current plan-specific capture quotas, processing regions and integration permissions. | Distinguish legacy Heap/Hotjar contracts from unified Contentsquare plans."
-conveo,Conveo,active,unknown,Independent emotion-recognition validity | Enterprise prices outside agency offer | Daily free question wording on Foundations page
-cookiy,Cookiy AI,active,unknown,Pricing and recruitment economics | Exact authentication and MCP scope | Security certificates and privacy agreements | Emotion/tone inference validity
-crayon,Crayon,active,unknown,"Deep-check live product documentation, pricing, integrations, governance and source coverage."
-crazy-egg,Crazy Egg,active,unknown,Verify MCP capabilities separately from file export; current package prices and AI limits require review.
-deepeval,DeepEval,active,unknown,Verify model-dependent costs and per-metric inputs. | Audit telemetry and cloud synchronization defaults.
-defog,Defog,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-delve,Delve,active,unknown,"Inspect privacy/retention, AI provider, export formats and AI usage limits."
-descript,Descript,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-dify,Dify,active,unknown,"Verify self-hosting license restrictions, deployment instructions, governance and model-provider data terms. | Confirm ISO currency for dollar-denominated displayed prices."
-dig-one,Dig One,active,Dig One combines Upsiide and acquired OneCliq capabilities; component brands retained at launch.,Current rate card and included consulting | SOC/ISO evidence and AI training terms | API/MCP documentation | Component licensing boundaries
-discuss,Discuss,active,unknown,"Verify integrations, data export and individual AI usage limits. | Separate synthetic persona claims from validation on real participants."
-dovetail,Dovetail,active,"Dovetail One is a platform evolution, not a separate vendor. | Search cache still showed Free/Enterprise; current opened page showed Bronze/Silver/Gold after Dovetail One launch.",Validate credit consumption by feature and Silver/Gold commitments. | Verify independent certification reports and current residency options. | Test evidence retrieval and Digital Twins against controlled research data.
-dscout,Dscout,active,unknown,Verify AI Training/Evals feature details. | Verify MCP endpoint details. | Inspect security scope and geographic availability.
-dualo,Dualo,active,unknown,"Verify current commercial availability, pricing and security. | Investigate citation fidelity and external source corpus."
-electric-twin,Electric Twin,active,unknown,Minimum suitable sample and data freshness | Export formats and named integrations | Data residency and retention contract | Public prices
-elicit,Elicit,active,unknown,Verify monthly prices and overage calculations. | Inspect search coverage and extraction validity for UX/HCI literature. | Confirm ISO currency for dollar-denominated displayed prices.
-enjoyhq,EnjoyHQ,unknown,Competitor claims standalone retirement and replacement by Insights Hub; official docs still document EnjoyHQ.,"Obtain official confirmation of new-sales, maintenance and sunset status. | Verify any current native AI capability; no inferred AI coverage assigned. | Do not migrate users based solely on competitor retirement claims."
-enterpret,Enterpret,active,unknown,"Public pricing page returned 404; obtain current quote and consumption basis. Resolve ISO alignment versus certification wording. Verify model-training, residency and deletion details."
-essense,Essense.io,acquired,Founder announced acquisition by OPTIC; exact announcement date was not exposed in retrieved text.,"Official homepage returned HTTP 503. | Multi-source reports, feedback querying, automatic trends and new integrations were described as future plans in the acquisition post. Current delivery was not verified, so they are not positive capabilities."
-ethos,EthOS,active,unknown,"Verify pricing amounts, security, integrations and participant app requirements."
-evidenza,Evidenza,active,unknown,"Commercial rates and minimums | Security certifications, retention and model providers | Export entitlements and API | Independent validity by research task"
-eyequant,EyeQuant,active,unknown,Product page and pricing differ on benchmarking plan scope; verify with vendor. | No numeric subscription amount adopted from conflicting title; security terms remain unverified.
-fastuna,Fastuna,active,unknown,Governance and exports | Exact current corporate/product relationship to Yasna | Numeric study rates | AI-native features of Fastuna beyond linked interview offer
-fibery,Fibery,active,unknown,"Audit research-specific evidence lineage, model settings, pricing and migration/export formats."
-figjam,FigJam,active,Figma agent became the primary FigJam AI entry point on 2026-11-19.,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-fillout,Fillout,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-fireflies,Fireflies.ai,active,unknown,"Audit consent, AI model training, data deletion, named integrations and research evidence exports."
-flowise,Flowise,discontinued,Official announcement sets end of life at 2026-08-31; repository is archived and no longer accepts security reports.,Verify any surviving cloud service and migration terms independently before considering use.
-flowpoint,Flowpoint,active,unknown,"Reconcile broad homepage no-data-leaves language with cloud-provider prompt processing in terms. | Verify deployment guide, security controls and supported event schema."
-forsta,Forsta Research HX,active,"Acquired by Press Ganey, effective April 26, 2022.","Verify ownership, module boundaries, pricing and data-governance controls. | Do not treat vendor-reported accuracy benchmark as independent comparison."
-fuel-cycle,Fuel Cycle,active,unknown,"Verify pricing, current product naming and detailed AI/MCP/integration controls."
-fullstory,Fullstory,active,unknown,"Verify base replay and capture plan limits, StoryAI Premium pricing and detailed security scope."
-gemini,Gemini,active,unknown,"Verify local US prices in checkout-independent documentation. | Inspect managed Workspace terms, regional controls and model-provider dependencies."
-notebooklm,Gemini Notebook (formerly NotebookLM),active,Google documentation says NotebookLM is being renamed Gemini Notebook; stable product ID retained.,"Verify Cloud-specific residency, retention, enterprise API and export portability. | Verify prices for paid bundles."
-genagents,genagents,active,unknown,Current compatibility with model APIs | Restricted agent-bank access | Operational privacy and governance need local implementation
-genei,Genei,active,unknown,"Verify current maintenance, academic-plan billing and legacy model references. | The homepage separately promotes CoLoop; do not transfer CoLoop features to Genei."
-getwhy,GetWhy,active,unknown,Public integration/API details | Export formats beyond presentation outputs | AI training terms and model providers | Exact commercial entitlements and currency
-giskard,Giskard,active,unknown,Verify enterprise deployment options and exact security certifications. | Confirm updated free-library capabilities against product pricing wording.
-glaut,Glaut,active,unknown,Public pricing and commercial unit | API/MCP entitlement | Transcript-level source anchors | Consent setup and retention schedule
-glean,Glean,active,unknown,"Confirm current contractual pricing and minimum seats. | Review exact retention, residency and model-training contract terms. | Research-specific provenance and study-level synthesis need validation."
-glimpse-trends,Glimpse (trend discovery),active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-google-analytics,Google Analytics,active,unknown,"Standard versus 360 quotas, pricing, governance and raw-data exports require separate verification."
-google-cloud-automl,Google Cloud AutoML,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-google-forms,Google Forms,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-grain,Grain,active,unknown,Verify current plan prices and security controls. | Confirm download and API permissions for each plan.
-granola,Granola,active,unknown,"Verify audio retention, recording-consent controls and exact plan billing terms."
-great-question,Great Question,active,unknown,Verify exact currencies and Enterprise AI-moderation consumption fees. | Resolve older CMS transcript-context-limit claims. | Inspect gated AI Usage Policy and retention agreement.
-gummysearch,GummySearch,winding_down,"No signups or renewals after November 30, 2025. Full shutdown and data deletion scheduled December 1, 2026.","Confirm final shutdown after December 1, 2026; historical capabilities not reassessed."
-guru,Guru,active,unknown,"Inspect report scope, retention, MCP implementation, data residency and contract terms."
-heap,Heap,acquired,Heap joined Contentsquare; separate Heap trial and login remain marketed.,Parent also markets Product Analytics as formerly Heap; migration and contract mapping require review. | Illuminate automation is not automatically classified as generative AI.
-hex,Hex,active,unknown,Verify current role pricing and credit costs; query auditability and governance scope in product.
-hotjar,Hotjar,renamed,Official homepage states Hotjar is now Contentsquare; existing logins remain available.,"Current Contentsquare AI features are not assigned to legacy Hotjar. | Historical Hotjar AI, contract limits and migration specifics need archival verification."
-humanish,humanish,active,unknown,No runtime testing performed | Persona behavioral validity | Current dependency compatibility | Production governance and secure deployment
-humanloop,Humanloop,winding_down,Team joining Anthropic; official page announces platform sunset.,Obtain final shutdown date and customer migration terms.
-inca,inca,active,unknown,"Current language coding pipeline, FAQ dated2025 | Public credit rates | Model/provider changes since FAQ | SOC/ISO, residency and contract deletion schedule"
-incling,incling,active,unknown,"Inspect participant notice, AI model providers/training and client agreement. | Verify exports, APIs, SSO and certification scope."
-indeemo,Indeemo,active,unknown,"Inspect API/export, trust reports, model providers and language support by feature."
-inquisight,InquiSight,active,unknown,Pricing and usage conditions | Trust/privacy documentation | Native integration and export details | Method limits and independent validation
-insight7,Insight7,active,unknown,"Check current product focus, prices, model policies and source verification."
-inspect-ai,Inspect AI,active,unknown,Inspect deployment governance and current provider support. | Validate benchmark representativeness for the intended user experience.
-intellibase,Intellibase,unknown,unknown,"Official domain returned HTTP 503; current pricing, security, feature names and operating status remain unknown. | This record identifies intellibase.io, not Teradata IntelliBase, IntelliServices, intel-base.ai or other similarly named businesses."
-involve-me,involve.me,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-iris-ai,Iris.ai RSpace,active,unknown,"Verify current price, corporate status, data retention, model dependencies and exact export formats."
-itracks,itracks,active,unknown,Verify AI provider/training policies and citation fidelity. | Obtain full suite prices and geographic hosting options. | Inspect security reports and recruitment economics.
-jira-product-discovery,Jira Product Discovery,active,unknown,"Verify AI plan entitlements, insight source links, pricing and Data Lake prerequisites."
-jotform,Jotform,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-julius,Julius AI,active,unknown,Recheck current credits against older billing notice; establish data retention and reproducibility.
-kameleoon,Kameleoon,active,unknown,"Exact plan quotas, MCP write permissions, pricing and independent experiment-impact validation remain open."
-kapiche,Kapiche,active,unknown,"Deep-check live product documentation, pricing, integrations, governance and source coverage."
-kardsort,kardSort,active,unknown,"Detailed AI processor list, security attestations and contractual residency remain unverified."
-keenious,Keenious,active,unknown,"Verify current paid prices, governance policy scope and provider details."
-klue,Klue,active,unknown,"Deep-check live product documentation, pricing, integrations, governance and source coverage."
-knit,Knit,active,unknown,Current pricing structure | SOC 2/ISO scope | API and native integrations | Raw data export and AI-model processing terms
-kraftful,Kraftful,acquired,"Acquired by Amplitude on July 10, 2025.",Official standalone homepage returned HTTP 503. No current standalone pricing or account access was verified. | The acquisition release describes future integration plans; it does not by itself verify current Amplitude module behavior.
-label-studio,Label Studio,active,unknown,"Verify latest canonical pricing page and exact Starter seat included. | Inspect exports, ML backend integration, consent and participant-data controls. | Confirm ISO currency for dollar-denominated displayed prices."
-langfuse,Langfuse,active,Acquired by ClickHouse; announcement commits to continued self-hosting and open-source availability.,Review license scope for enterprise add-ons and selected version. | Verify model data handling and configured residency. | Confirm ISO currency for dollar-denominated displayed prices.
-langsmith,LangSmith,active,unknown,"Verify current per-trace and LSU conversion rates. | Resolve region detail differences between pricing and trust-center pages. | Collect SSO, audit-log and training clauses from contract. | Confirm ISO currency for dollar-denominated displayed prices."
+braintrust,Braintrust,active,unknown,"Check model credit rates, available regions and endpoint-specific MCP permissions. | Ask which currency the dollar symbol represents."
+browse-ai,Browse AI,active,unknown,
+canny,Canny,active,unknown,
+cbinsights,CB Insights,active,unknown,
+chatgpt,ChatGPT,active,unknown,Check consumer plan prices and exact current usage allowances. | Ask how administrators control access to MCP connectors and plugins. | Validate sensitive participant-data contracts and retention.
+chattermill,Chattermill,active,unknown,"Request commercial, security and data residency terms. Check which connectors are supported and whether responses link to their sources."
+chattydocs,ChattyDocs,active,unknown,"Check legal entity, model providers, retention and access controls."
+claude,Claude,active,unknown,Check consumer data training settings and file export details. | Check certification reports and exact residency conditions. | Claude Science is a separate desktop beta. Confirm its entitlements independently of the core Claude app.
+clickup,ClickUp,active,unknown,
+coefficient,Coefficient,active,unknown,
+coframe,Coframe,active,unknown,
+coloop,CoLoop,active,unknown,Check plan-specific integration targets and export formats. | Validate vendor accuracy comparisons on representative cases before using them to select a tool.
+condens,Condens,active,unknown,The pricing and security pages differ on automated AI redaction. Ask which controls apply to your plan. | Confirm API access and feature entitlements for your plan.
+confident-ai,Confident AI,active,unknown,Ask which simulation features are available on the plan you are considering. | Check trust-center reports and model data handling. | Ask which currency the dollar symbol represents.
+connected-papers,Connected Papers,active,unknown,"Check paid prices, algorithm details, data export and privacy terms."
+consensus,Consensus,active,unknown,"Check API/MCP docs, export formats and access controls. | Check security-policy scope against actual subscription contract. | Ask which currency the dollar symbol represents."
+contentsquare,Contentsquare,active,unknown,"Check plan-specific capture quotas, processing regions and integration permissions. | Confirm whether legacy Heap or Hotjar contract terms carry over to a unified Contentsquare plan."
+conveo,Conveo,active,unknown,Look for independent evidence that the emotion labels are valid for your participants and conditions. | Request enterprise pricing if the agency offer does not apply. | Ask how many questions the free Foundations plan includes per day.
+cookiy,Cookiy AI,active,unknown,Ask about pricing and recruitment economics. | Confirm authentication requirements and the actions the MCP connector can perform. | Ask about security certificates and privacy agreements. | Validate any emotion or tone inference against independent evidence from the intended context.
+crayon,Crayon,active,unknown,
+crazy-egg,Crazy Egg,active,unknown,Ask which actions MCP supports and which files can be exported. Confirm your plan’s price and AI quotas.
+deepeval,DeepEval,active,unknown,Check model-dependent costs and per-metric inputs. | Check telemetry and cloud synchronization defaults.
+defog,Defog,active,unknown,
+delve,Delve,active,unknown,"Check privacy/retention, AI provider, export formats and AI usage limits."
+descript,Descript,active,unknown,
+dify,Dify,active,unknown,"Check self-hosting license restrictions, deployment instructions, governance and model-provider data terms. | Ask which currency the dollar symbol represents."
+dig-one,Dig One,active,Dig One combines Upsiide and acquired OneCliq capabilities; component brands retained at launch.,Ask about current rate card and included consulting. | Ask about SOC/ISO evidence and AI training terms. | Ask about API/MCP documentation. | Ask about component licensing boundaries.
+discuss,Discuss,active,unknown,Confirm integration and export options and each user’s AI allowance. | Test synthetic persona predictions against evidence from real participants.
+dovetail,Dovetail,active,"Dovetail One is the current Dovetail platform. Its pricing page lists Bronze, Silver and Gold; older listings may show Free and Enterprise.",Validate credit consumption by feature and Silver/Gold commitments. | Check independent certification reports and current residency options. | Test evidence retrieval and Digital Twins against controlled research data.
+dscout,Dscout,active,unknown,Check AI Training/Evals feature details. | Check MCP endpoint details. | Check security scope and geographic availability.
+dualo,Dualo,active,unknown,"Check commercial availability, pricing and security. | Check citation fidelity and external source corpus."
+electric-twin,Electric Twin,active,unknown,Ask about minimum suitable sample and data freshness. | Ask about export formats and named integrations. | Ask about data residency and retention contract. | Ask about public prices.
+elicit,Elicit,active,unknown,Check monthly prices and overage calculations. | Check search coverage and extraction validity for UX/HCI literature. | Ask which currency the dollar symbol represents.
+enjoyhq,EnjoyHQ,unknown,Competitor claims standalone retirement and replacement by Insights Hub; official docs still document EnjoyHQ.,Ask the vendor whether it still sells or maintains the service and whether a retirement date has been set. | Ask whether the product includes any native AI capabilities. | Confirm service status and migration options with the vendor before moving an existing account.
+enterpret,Enterpret,active,unknown,"Ask for a quote with usage units, the scope of any ISO certification, and the contract terms for model training, residency and deletion."
+essense,Essense.io,acquired,The founder announced its acquisition by OPTIC. The announcement date is uncertain.,"Confirm whether multi-source reporting, feedback queries, automatic trends and the integrations you need are available before choosing this product."
+ethos,EthOS,active,unknown,"Check pricing amounts, security, integrations and participant app requirements."
+evidenza,Evidenza,active,unknown,"Ask about commercial rates and minimums. | Ask about security certifications, retention and model providers. | Ask about export entitlements and API. | Ask for independent validation for the specific research task you intend to run."
+eyequant,EyeQuant,active,unknown,Product and pricing pages disagree on which plans include benchmarking. Confirm eligibility before purchase. | Ask for the subscription price and applicable security terms. Published pricing wording is inconsistent.
+fastuna,Fastuna,active,unknown,Ask about governance and exports. | Ask whether Fastuna and Yasna are sold and supported separately. | Ask about numeric study rates. | Ask which native AI features are available beyond the linked interview offer.
+fibery,Fibery,active,unknown,"Check whether a finding links to its original research evidence. Confirm model controls, pricing and export formats for migration."
+figjam,FigJam,active,Figma agent became the primary FigJam AI entry point on 2026-11-19.,
+fillout,Fillout,active,unknown,
+fireflies,Fireflies.ai,active,unknown,"Check consent, AI model training, data deletion, named integrations and research evidence exports."
+flowise,Flowise,discontinued,Official announcement sets end of life at 2026-08-31; repository is archived and no longer accepts security reports.,Ask whether a hosted service remains available and how to migrate an existing account.
+flowpoint,Flowpoint,active,unknown,"The homepage describes local data handling, while the terms describe cloud processing of prompts. Ask what data leaves your environment. | Check deployment guide, security controls and supported event schema."
+forsta,Forsta Research HX,active,"Acquired by Press Ganey, effective April 26, 2022.","Check ownership, module boundaries, pricing and data-governance controls. | Compare accuracy with a test that represents your own task and evidence."
+fuel-cycle,Fuel Cycle,active,unknown,"Check pricing, current product naming and detailed AI/MCP/integration controls."
+fullstory,Fullstory,active,unknown,"Check base replay and capture plan limits, StoryAI Premium pricing and detailed security scope."
+gemini,Gemini,active,unknown,"Confirm US pricing and billing terms before purchase. | Check managed Workspace terms, regional controls and model-provider dependencies."
+notebooklm,Gemini Notebook (formerly NotebookLM),active,Google says NotebookLM is being renamed Gemini Notebook.,"Confirm residency, retention, enterprise API access and export portability for the cloud edition. | Check prices for paid bundles."
+genagents,genagents,active,unknown,Ask about current compatibility with model APIs. | Ask who can access the agent library and under which contract. | Plan to implement privacy and governance controls in your deployment.
+genei,Genei,active,unknown,"Check maintenance, academic-plan billing and legacy model references. | Genei and CoLoop are separate products. Confirm features for the one you intend to use."
+getwhy,GetWhy,active,unknown,Ask about public integration/API details. | Ask about export formats beyond presentation outputs. | Ask about AI training terms and model providers. | Ask about exact commercial entitlements and currency.
+giskard,Giskard,active,unknown,Check enterprise deployment options and exact security certifications. | Confirm which library features the free plan includes. Product and pricing pages differ.
+glaut,Glaut,active,unknown,Ask about public pricing and commercial unit. | Ask about API/MCP entitlement. | Check whether a finding links to the relevant passage in the original transcript. | Ask about consent setup and retention schedule.
+glean,Glean,active,unknown,"Check contractual pricing and minimum seats. | Check retention, residency and model-training contract terms. | Test whether synthesis links findings to their underlying studies and original evidence."
+glimpse-trends,Glimpse (trend discovery),active,unknown,
+google-analytics,Google Analytics,active,unknown,"Compare quotas, pricing, governance controls and raw-data exports separately for Standard and 360."
+google-cloud-automl,Google Cloud AutoML,active,unknown,
+google-forms,Google Forms,active,unknown,
+grain,Grain,active,unknown,Check plan prices and security controls. | Check download and API permissions for each plan.
+granola,Granola,active,unknown,"Check audio retention, recording-consent controls and exact plan billing terms."
+great-question,Great Question,active,unknown,Check currencies and Enterprise AI-moderation consumption fees. | Check the current transcript context limit for the CMS integration. | Request the AI use policy and contractual retention schedule.
+gummysearch,GummySearch,winding_down,"No signups or renewals after November 30, 2025. Full shutdown and data deletion scheduled December 1, 2026.","The vendor scheduled closure for December 1, 2026. Confirm export or account access directly if you still rely on this service."
+guru,Guru,active,unknown,"Check report scope, retention, MCP implementation, data residency and contract terms."
+heap,Heap,acquired,Heap joined Contentsquare; separate Heap trial and login remain marketed.,"Contentsquare also markets Product Analytics as formerly Heap. Ask which product and terms apply to your Heap account. | Illuminate offers automated analysis. Check which tasks, if any, use generative models."
+hex,Hex,active,unknown,"Confirm pricing by role, credit costs and governance controls. Test whether activity can be audited."
+hotjar,Hotjar,renamed,Official homepage states Hotjar is now Contentsquare; existing logins remain available.,"Ask separately which AI features your legacy Hotjar account and a current Contentsquare plan include. | If you use a legacy Hotjar account, confirm its AI features, contract limits and migration options."
+humanish,humanish,active,unknown,Compare persona behaviour with evidence from the audience you intend to represent. | Ask about current dependency compatibility. | Check what your team must configure to deploy and govern the system securely.
+humanloop,Humanloop,winding_down,Team joining Anthropic; official page announces platform sunset.,Check final shutdown date and customer migration terms.
+inca,inca,active,unknown,"Confirm which languages the current coding system supports. The FAQ is dated 2025. | Ask about public credit rates. | Ask which model providers are currently in use and whether they differ from the FAQ. | Request the SOC report, ISO certification scope, hosting regions and contractual deletion schedule."
+incling,incling,active,unknown,"Check the notice participants receive, which providers process their data and what the client agreement permits for training. | Check exports, APIs, SSO and certification scope."
+indeemo,Indeemo,active,unknown,"Check API/export, trust reports, model providers and language support by feature."
+inquisight,InquiSight,active,unknown,Ask about pricing and usage conditions. | Ask about trust/privacy documentation. | Ask about native integration and export details. | Ask where the method breaks down and what independent evidence supports it.
+insight7,Insight7,active,unknown,"Confirm what the service offers, what it costs, how models handle data and whether findings cite their sources."
+inspect-ai,Inspect AI,active,unknown,Check deployment governance and current provider support. | Validate benchmark representativeness for the intended user experience.
+intellibase,Intellibase,unknown,unknown,"Confirm that the service is operating and ask for current features, pricing and security terms before relying on it. | This profile covers the product from intellibase.io. Several unrelated companies have similar names."
+involve-me,involve.me,active,unknown,
+iris-ai,Iris.ai RSpace,active,unknown,"Check price, corporate status, data retention, model dependencies and exact export formats."
+itracks,itracks,active,unknown,Check AI provider/training policies and citation fidelity. | Check full suite prices and geographic hosting options. | Check security reports and recruitment economics.
+jira-product-discovery,Jira Product Discovery,active,unknown,"Check AI plan entitlements, insight source links, pricing and Data Lake prerequisites."
+jotform,Jotform,active,unknown,
+julius,Julius AI,active,unknown,Ask which credit schedule and retention terms apply. Check whether you can reproduce an analysis from saved inputs.
+kameleoon,Kameleoon,active,unknown,"Confirm pricing, quotas and MCP write permissions. Validate experiment-impact claims against your own criteria."
+kapiche,Kapiche,active,unknown,
+kardsort,kardSort,active,unknown,"Request the AI subprocessor list, security attestations and contract terms for data residency."
+keenious,Keenious,active,unknown,"Check paid prices, governance policy scope and provider details."
+klue,Klue,active,unknown,
+knit,Knit,active,unknown,Ask about current pricing structure. | Ask about SOC 2/ISO scope. | Ask about API and native integrations. | Ask about raw data export and AI-model processing terms.
+kraftful,Kraftful,acquired,"Acquired by Amplitude on July 10, 2025.","Check whether standalone sign-up, account access and pricing are still available. | Confirm which acquired features are available in the current Amplitude module."
+label-studio,Label Studio,active,unknown,"Confirm current pricing and how many seats Starter includes. | Check exports, ML backend integration, consent and participant-data controls. | Ask which currency the dollar symbol represents."
+langfuse,Langfuse,active,Acquired by ClickHouse; announcement commits to continued self-hosting and open-source availability.,Check license scope for enterprise add-ons and selected version. | Check model data handling and configured residency. | Ask which currency the dollar symbol represents.
+langsmith,LangSmith,active,unknown,"Check per-trace and LSU conversion rates. | The pricing and trust-center pages differ on hosting regions. Confirm which region your contract supports. | Ask for contractual terms covering SSO, audit logs and model training. | Ask which currency the dollar symbol represents."
 lateral,Lateral,discontinued,Official site says Lateral sunset on 2025-06-26 and directs attention to coordination.network.,
-lexalytics,Lexalytics,active,Retrieved website footer identifies Lexalytics as an InMoment company.,"Verify current ultimate ownership beyond the website-reported InMoment relationship. | Check current language packs, API quotas, licensing and security terms."
-lifedata,LifeData,active,LifeData+ is documented as the 2026 platform release; original product launch year remains unverified.,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-listen-labs,Listen Labs,acquired,Salesforce says its acquisition of Listen Labs completed on 2026-11-02. The founder says the product team continues within Salesforce AI Labs.,Public numeric usage rates and credit expiry contract | Full model/subprocessor routing | Region selection and contractual retention | Independent moderation and emotion-detection validation
-litmaps,Litmaps,active,unknown,"Resolve free map quota and current non-education prices. | Verify AI mechanism, corpus scope, export and security policies. | Confirm ISO currency for dollar-denominated displayed prices."
-livesession,LiveSession,active,unknown,"Current AI launch, pricing, hosting regions and retention remain unverified."
-lookback,Lookback,active,unknown,Resolve OpenAI screenshot-versus-text-only documentation conflict. | Verify current additional AI subprocessors and contract terms. | Confirm dollar currency.
-loom,Loom AI,active,Loom is offered through Atlassian; feature access can differ by signup route.,Confirm current prices and billing interval directly. | AI page contains conflicting language statements for AI Workflows; verify supported output languages.
-loop11,Loop11,active,unknown,"Verify supported agent versions, technical execution limits and recruitment charges."
-looppanel,Looppanel,active,unknown,Verify current independent SOC 2 report and region choices. | Confirm regular billing toggle rates and promotional terms. | Test transcription/translation quality for intended languages.
-lyssna,Lyssna,active,unknown,Confirm Growth annual versus monthly contract price. | Verify current panel geographic coverage and full export schema.
-magai,Magai,active,unknown,"Resolve model entitlement wording and usage multipliers. | Verify retention, SSO and legal entity."
-marvin,Marvin,active,unknown,"Resolve mixed-method study rollout: pricing says coming soon while MCP write documentation lists creation. | Verify model providers, residency and training policies in current contracts."
-maxqda,MAXQDA,active,unknown,Verify minimum hardware and supported local model servers. | Validate exports and integration-specific mechanics.
-maze,Maze,active,unknown,"Verify native integration details beyond Exchange. | Confirm AI Moderator languages, eligibility and per-session costs. | Resolve conflicting legacy AI disclosure text."
-mem,Mem,winding_down,Read-only from 2026-12-18; service closes 2027-01-15.,Confirm export completion and portability requirements for any existing workspace.
-microsoft-365-copilot,Microsoft 365 Copilot,active,unknown,"Verify current enterprise plans, tenant eligibility, data boundaries and actual source citations. | Confirm ISO currency for dollar-denominated displayed prices."
-miro,Miro,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-mixpanel,Mixpanel,active,unknown,"Deep verification of AI reasoning, source traceability, hosting and integration entitlements."
-monkeylearn,MonkeyLearn,acquired,Acquired by Medallia in February 2022.,"The archived company page verifies historical functions, not current subscription availability. | Homepage web retrieval redirected to Medallia. Current Medallia functionality was not attributed to MonkeyLearn."
-mouseflow,Mouseflow,active,unknown,"Inspect core capture modules, exact plan quotas, model providers and retention terms."
-n8n,n8n,active,unknown,"Verify individual native integrations, exact self-hosted edition controls and model-related charges."
-narrative-bi,Narrative BI,acquired,Cube announced the Narrative BI team joining on 2025-09-09; no standalone migration or shutdown terms were established.,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-neurons-ai,Neurons AI,active,unknown,"Reference label Neurons Predict maps to current Neurons AI documentation; exact rename date unverified. | Verify model validation by audience, subscription quotas and security terms."
-notably,Notably,unknown,unknown,"The official homepage returned HTTP 503 and web retrieval timed out. These retrieval failures do not establish closure. | No current first-party pricing, service status, governance or named-module documentation was retrieved. | Independent directories disagree about availability; no official shutdown announcement was located."
-notion-ai,Notion AI,active,unknown,Verify selected monthly/annual seat rate and additional-credit price. | Check current Research Mode availability; stale indexed pricing text was not repeated as current fact. | Inspect meeting-consent and connector permission documentation.
-nvivo,NVivo,active,unknown,"Verify current currency, regional pricing and additional-credit costs. | Reconcile legacy NVivo 15 AI Assistant documentation with AI Cloud. | Verify cloud export and migration formats."
-odaptos,Odaptos,active,unknown,"Main website returned an empty visible page; landing page direct fetch failed, so landing claims rely on indexed extracts. | Verify facial-expression processing method, participant consent, model validity, data retention and current pricing. | External directories list conflicting prices; no enterprise amounts adopted."
-omniconvert-commander,Omniconvert Commander,active,"Reveal became Nexus in 2026; Nexus became Omniconvert Commander in October 2026, preserving product, data and features.",Confirm legacy Reveal NLP API-key workflow under current Commander packaging. | Older Nexus pages imply autonomy; current Commander page explicitly places autonomous launch on roadmap.
-omniconvert-explore,Omniconvert Explore,active,unknown,"Verify deployment-specific SDK support, current plan quotas, statistical settings and provider billing."
-onyx,Onyx,active,"Onyx announced joining Zoom on 2026-10-21 and says the standalone product, team and subscriptions continue.","Inspect certificate scope, exact permission-sync behavior, retention and Enterprise license terms. | Confirm ISO currency for dollar-denominated displayed prices."
+lexalytics,Lexalytics,active,Lexalytics identifies itself as an InMoment company.,"Check ultimate ownership beyond the website-reported InMoment relationship. | Check current language packs, API quotas, licensing and security terms."
+lifedata,LifeData,active,LifeData+ is the platform edition released in 2026.,
+listen-labs,Listen Labs,acquired,Salesforce says its acquisition of Listen Labs completed on 2026-11-02. The founder says the product team continues within Salesforce AI Labs.,Ask about usage rates and when credits expire. | Ask which model providers and subprocessors receive each type of data. | Ask about region selection and contractual retention. | Ask for independent validation of moderation behaviour and emotion labels for your study context.
+litmaps,Litmaps,active,unknown,"Confirm the map allowance on the free plan and prices outside education. | Check AI mechanism, corpus scope, export and security policies. | Ask which currency the dollar symbol represents."
+livesession,LiveSession,active,unknown,"Ask which AI functions are available, what they cost and where and how long data is stored."
+lookback,Lookback,active,unknown,Documentation differs on whether OpenAI receives screenshots or text only. Confirm what data goes to the model provider. | Check additional AI subprocessors and contract terms. | Ask which currency the amounts use.
+loom,Loom AI,active,Loom is offered through Atlassian; feature access can differ by signup route.,Check prices and billing interval directly. | Check AI Workflows output languages with the vendor. Its product page lists conflicting scopes.
+loop11,Loop11,active,unknown,"Check supported agent versions, technical execution limits and recruitment charges."
+looppanel,Looppanel,active,unknown,Check independent SOC 2 report and region choices. | Check regular billing toggle rates and promotional terms. | Test transcription/translation quality for intended languages.
+lyssna,Lyssna,active,unknown,Check Growth annual versus monthly contract price. | Check panel geographic coverage and full export schema.
+magai,Magai,active,unknown,"Confirm which models your plan includes and how each one consumes credits. | Check retention, SSO and legal entity."
+marvin,Marvin,active,unknown,"The pricing and MCP documentation differ on whether you can create mixed-method studies. Confirm availability in your workspace. | Check model providers, residency and training policies in current contracts."
+maxqda,MAXQDA,active,unknown,Check minimum hardware and supported local model servers. | Validate exports and integration-specific mechanics.
+maze,Maze,active,unknown,"Check native integration details beyond Exchange. | Check AI Moderator languages, eligibility and per-session costs. | Check which AI disclosure and data terms apply to your account. Older documentation differs."
+mem,Mem,winding_down,Read-only from 2026-12-18; service closes 2027-01-15.,Check export completion and portability requirements for any existing workspace.
+microsoft-365-copilot,Microsoft 365 Copilot,active,unknown,"Check enterprise plans, tenant eligibility, data boundaries and actual source citations. | Ask which currency the dollar symbol represents."
+miro,Miro,active,unknown,
+mixpanel,Mixpanel,active,unknown,
+monkeylearn,MonkeyLearn,acquired,Acquired by Medallia in February 2022.,The company archive describes historical features. Confirm whether subscriptions are still available. | The MonkeyLearn website redirects to Medallia. Check product features and migration terms separately.
+mouseflow,Mouseflow,active,unknown,"Check core capture modules, exact plan quotas, model providers and retention terms."
+n8n,n8n,active,unknown,"Check native integrations, exact self-hosted edition controls and model-related charges."
+narrative-bi,Narrative BI,acquired,Cube announced the Narrative BI team joining on 2025-09-09; no standalone migration or shutdown terms were established.,
+neurons-ai,Neurons AI,active,unknown,"Check model validation by audience, subscription quotas and security terms."
+notably,Notably,unknown,unknown,Independent directories disagree on availability. Confirm you can open an account before selecting this product.
+notion-ai,Notion AI,active,unknown,Check monthly/annual seat rate and additional-credit price. | Confirm which plans currently include Research Mode. | Check meeting-consent and connector permission documentation.
+nvivo,NVivo,active,unknown,"Check currency, regional pricing and additional-credit costs. | Confirm AI Assistant features and entitlements for NVivo 15 and AI Cloud separately. | Check cloud export and migration formats."
+odaptos,Odaptos,active,unknown,"The product description relies on search extracts. Confirm availability and features directly. | Check facial-expression processing method, participant consent, model validity, data retention and current pricing. | External directories list different prices. Request a current enterprise quote."
+omniconvert-commander,Omniconvert Commander,active,"Reveal became Nexus in 2026; Nexus became Omniconvert Commander in October 2026, preserving product, data and features.",Ask whether Commander still supports the Reveal NLP API-key workflow. | Commander lists autonomous launch as planned. Confirm which actions you can run today.
+omniconvert-explore,Omniconvert Explore,active,unknown,"Check deployment-specific SDK support, current plan quotas, statistical settings and provider billing."
+onyx,Onyx,active,"Onyx announced joining Zoom on 2026-10-21 and says the standalone product, team and subscriptions continue.","Check certificate scope, exact permission-sync behavior, retention and Enterprise license terms. | Ask which currency the dollar symbol represents."
 openai-evals-platform,OpenAI Evals hosted platform,winding_down,Read-only from 2026-10-31; scheduled shutdown 2026-11-30. Official deprecations recommends migration to Promptfoo.,
-openai-evals,OpenAI Evals open-source framework,active,unknown,Verify maintenance trajectory and provider compatibility separately from hosted service retirement.
-opinly,Opinly,active,unknown,"Verify current prices, data providers, market coverage and governance. | Image label Op inly interpreted as Opinly; no separate product inferred."
-optimal-workshop,Optimal,active,unknown,Read exact MCP and AI Interviewer scopes. | Verify currency and current study/recruitment bundles.
-otter,Otter.ai,active,unknown,"Verify language accuracy, current annual prices, training policy and exports for research reuse."
-outset,Outset,active,unknown,Plan-level entitlements and minimum commitments | Specific retention periods and residency contract scope | Independent validation of Digital Twins | Model provider and BYOK terms
-overheard,Overheard,active,unknown,Official site inaccessible in retrieval | Pricing and governance | Current exports/integrations | Panel terms and study constraints
-panoplai,Panoplai,active,Glimpse rebranded as Panoplai on 2025-03-04; distinct from meetglimpse.com.,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-paperform,Paperform,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-papertalk,PaperTalk.io,unknown,Cofounder portfolio lists April 2023 through January 2024.,"Official homepage returned HTTP 503. A dated founder tenure is not proof of a shutdown date. | Do not conflate this identity with papertalk.org, papertalk.ai or paper-talk.com. | Current pricing, model providers, security and service access remain unverified."
-parse,Parse.dev,unknown,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-pendo,Pendo,active,unknown,"Deep-check Listen, Agent Analytics, exact MCP permissions and plan-specific privacy."
-perplexity,Perplexity,active,"Spaces are now Projects, with persistent files and context.","Verify current individual plan prices, exact connector permissions and source labels. | Inspect organization file-retirement migration terms and detailed privacy contracts. | Confirm ISO currency for dollar-denominated displayed prices. | Project Brain documentation includes Pro, while general Brain documentation describes a Max and Enterprise Max Research Preview. The capture preserves these distinct scopes; verify account-level entitlement before selection."
-personadeck,Personadeck,unknown,unknown,"Official homepage returned HTTP 404; no official closure announcement was located. | Dataset provenance, model dependencies, evaluation methodology, current pricing and participant-simulation features remain unknown."
-perspective-ai,Perspective AI,active,unknown,Current certification scope | Retention and data residency | Exact ISO currency | MCP export formats and vendor training terms
-posthog,PostHog,active,unknown,"Confirm residency, AI retention, event schemas and cloud/self-host feature parity by module."
-poth-labs,Poth Labs,active,unknown,Connector-level implementation and entitlements | Pricing | Governance and retention | MCP/API status | Recruitment and incentive workflow
-productboard,Productboard,active,Spark succeeds Pulse and Productboard AI; legacy offerings unavailable for new purchase.,Audit evidence granularity across imported sources; MCP permissions; exact rollout by workspace.
-prolific,Prolific,active,unknown,Verify participant-country availability for specific samples. | Inspect current SOC 2 status and data-processing agreements.
-promptfoo,Promptfoo,active,unknown,"Inspect exact license, security report scope and remote red-team service data handling."
-qoqo,QoQo,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-quals-ai,Quals.ai,active,unknown,Video interview availability conflict | Public prices and contract structure | SOC 2 and ISO certification scope | Named CRM connectors
-qualtrics,Qualtrics,active,unknown,Verify exact AI entitlements by contract; synthetic population expansion; residency and model subprocessor terms.
-quantilope,quantilope,active,unknown,"Currency and contract minimums | Recruitment/incentive rates | Current certificate and AI subprocessor/training terms | AI-generated facial-emotion validity, not endorsed here"
-questionpro,QuestionPro,active,unknown,"Verify AI entitlements, qualitative collection mechanics, integration methods and governance."
-quirkos,Quirkos,active,unknown,"Confirm current licenses, transcription prices and self-hosted/offline feature differences."
-artificial-societies,Radiant by Artificial Societies,active,unknown,API and MCP availability | Export file formats | Independent validity for specific audiences | Contractual residency and retention schedules
-ragas,Ragas,active,unknown,"Inspect commercial platform distinction, governance and hosted pricing. | Calibrate metrics against domain-expert judgments and observed user outcomes."
-read-ai,Read AI,active,unknown,"Verify training policy, exact consent behavior and regional deployment terms."
-recollective,Recollective,active,unknown,Verify exact data retention and AI provider subprocessors. | Test source citations and cross-study query limits.
-remesh,Remesh,active,unknown,Current contractual recruitment terms | Native external integrations | Residency and retention | MCP availability
-researchrabbit,ResearchRabbit,active,unknown,"Verify algorithms, corpus boundaries, export formats and privacy policies. | Determine whether recommendations qualify as AI in current technical documentation."
-respondent,Respondent,active,unknown,"Verify incentives, currency, full integration mechanics and AI model-provider identities. | Obtain current exact AI-interview rates and screener controls."
-roast-my-web,Roast My Web,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-rows,Rows,acquired,Official site says Rows joined Superhuman and directs users to Superhuman Docs.,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-sana-agents,Sana Agents,acquired,Workday completed acquisition of Sana on 2025-11-04; Sana Learn is a separate learning offering.,"Confirm standalone Sana Agents availability, legacy customer migration, current connectors and governance."
-academicid,SapienAI (AcademicID),active,unknown,"Inspect repository license before labeling licensing as open source. | Confirm historical Minerva naming relationship. | Do not present upcoming agents, graphs or browser computation as released features."
-scholarcy,Scholarcy,active,unknown,"Retrieve dynamic paid prices, reconcile free quota and inspect actual security policy."
-scispace,SciSpace,active,unknown,"Verify current fair-use thresholds, team billing conflict and credit purchase costs. | Check full-text licensing, data retention, model providers and export methods. | Confirm ISO currency for dollar-denominated displayed prices."
-scite,Scite,active,Scite states it is part of Research Solutions.,"Verify monthly billing rates, trial billing terms and MCP overage prices. | Inspect citation classification evaluation and full-text coverage. | Confirm ISO currency for dollar-denominated displayed prices."
-sensible,Sensible,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-sheetai,SheetAI,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-shrota-ai,Shrota AI,active,unknown,Pricing and usage conditions | Trust/privacy documentation | Native integration and export details | Method limits and independent validation
-simile,Simile,active,unknown,"Public pricing and commercial minimums | Exports, API, MCP and named integrations | Enterprise certifications and training terms for customer data | Independent current-product performance"
-smartlook,Smartlook,winding_down,Cisco subsidiary; selected functionality continues in Splunk Digital Experience Analytics.,AI functions of the Splunk successor are not attributed to Smartlook. | Legacy contract limits require customer-specific review.
-speak-ai,Speak AI,active,unknown,"Verify current prices, retention, model-training terms and enterprise controls. | Inspect separate Voice Agents documentation before assessing adaptive moderation."
-sprig,Sprig,active,unknown,"Detailed current MCP operation scope | Retention, AI provider and training terms | Named native integration entitlements | Legacy replay/heatmap availability after current survey repositioning"
-statista,Statista,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-strella,Strella,active,unknown,Numeric subscription rates | SOC 2 report type and scope | Retention and residency details | Native panel integration mechanics and API entitlements
-surveylegend,SurveyLegend,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-surveymonkey,SurveyMonkey,active,unknown,"Retrieve detailed audit scope, source traceability behavior and regional AI availability."
-survicate,Survicate,active,Research Hub replaces and expands Insights Hub.,"Verify live pricing calculator, source-level citations, AI Agent versus Research Assistant and governance."
-synthetic-humans,Synthetic Humans,active,unknown,Commercial availability and pricing | Grounding and independent validation | Integration and export documentation | Governance and privacy policies
-synthetic-users,Synthetic Users,active,unknown,Exact ISO currency and tier token allowances | Independently validated behavioral fidelity by domain | Original-human evidence traceability | API entitlements and retention contract
-syntheticusers-io,Synthetic Users (.io developer tool),active,unknown,Legal identity and possible affiliation with similarly named brands | Pricing and enterprise controls | API authentication and export limits | Human validation of persona behavior
-tableau,Tableau,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-tavily,Tavily,acquired,Acquired by Nebius; contracting entity and customer access continue.,Verify Research endpoint credit consumption and regional deployment conditions. | Check license of SDK separately from hosted API commercial terms.
-tellet,Tellet,active,unknown,"Current ISO 27001 completion status, homepage still says coming soon | Numeric rates and plan quotas | Native PowerPoint export beyond earlier coming-soon announcement"
-testbirds,Testbirds,active,UNGUESS acquired Testbirds in June 2026; integration of TRYBER and Nest was described as a future objective.,"Founding year conflicts: homepage says 2012, acquisition announcement says 2011. | Verify service-specific recruitment availability, support scope and current credit-expiry terms."
-tetra-insights,Tetra Insights,active,unknown,"Verify pricing, security, source formats and participant-recruitment terms."
-thematic,Thematic,active,unknown,"Verify API export schema, model subprocessors, exact MCP access, Smart Surveys beta scope."
-tldr-this,TLDR This,active,unknown,Current paid-plan billing toggle and currency are not established; amounts deliberately omitted. | Resolve current versus v1 feature availability and legal ownership.
-tomat,Tomat,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-trymata,Trymata,active,unknown,"Verify tier differences, currency, privacy and source-traceability behavior."
-typeform,Typeform,active,unknown,"Verify dynamic annual price display, plan gating, source quotes and security terms."
-unbounce,Unbounce,active,unknown,"Scope excludes design-production features. Verify current pricing, MCP permissions and test stopping rules."
-undermind,Undermind,active,unknown,"Verify plan eligibility, monthly billing rates and full-text access restrictions. | Inspect model providers, certifications and export formats. | Confirm ISO currency for dollar-denominated displayed prices."
-upsiide,Upsiide,unknown,Brand retained within Dig One at February2026 launch; standalone commercial availability unverified.,Standalone sales/support status | Component-specific pricing and entitlements
-useberry,Useberry,active,unknown,Reference image misspelling Userberry resolves to Useberry. | Legal wording about possible MCP/API availability does not establish a currently available native endpoint. | Verify plan-specific AI limits and the effects of scheduled prototype-integration retirement.
-user-evaluation,User Evaluation,active,unknown,"Independently assess claimed panel quality and agent fidelity. | Verify detailed retention, model providers and price currency."
-user-interviews,User Interviews,active,Acquired by UserTesting in January 2026; remains directly purchasable.,"Clarify displayed audience-specific recruitment prices. | Verify AI analysis tier eligibility, source limits and model-retention terms. | Confirm Project creation agent launch status; indexed and directly opened product text differ."
-userbrain,Userbrain,active,Older Ask Userbrain article lists Pro/Enterprise; current pricing lists new Starter/Plus/Flex tiers.,"Verify security, data training and MCP permission scopes. | Confirm currency."
-userdoc,Userdoc,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-userlytics,Userlytics,active,unknown,Validate AI analysis traceability and training policy. | Resolve seat/plan inconsistencies across older and current pricing pages.
-userninjas,UserNinjas,active,unknown,Public page content requires JS; indexed pricing needs purchase-time confirmation | Exact integration scopes | Certification and residency evidence | Model providers and training policy
-userology,Userology,active,unknown,"Access fee and recruitment economics | File exports/API/integrations | Training, residency and deletion | Limits on session duration and technical access"
-userpeek,UserPeek,unknown,unknown,"Official root and www websites returned 502/503 or inaccessible responses. This does not establish discontinuation. | Current transcription, recruitment, recording, pricing and security claims need primary-source confirmation."
-usertest-pro,UserTest Pro,active,unknown,Pricing and usage conditions | Trust/privacy documentation | Native integration and export details | Method limits and independent validation
-usertesting,UserTesting,active,unknown,"Inspect trust reports rather than relying on plan-page compliance badges. | Confirm precise usage units, incentive charges and plan-specific limits. | Verify current AI moderation availability separately."
-userzoom,UserZoom,acquired,Merged under UserTesting name; website migration did not remove application access.,Verify current product sale/maintenance status and native AI separately from UserTesting.
-uxia,Uxia,active,unknown,ISO certification evidence | Custom-plan fair-use and recruitment costs | Source traceability from summary to specific original human evidence | Retention and deletion schedules
-uxsniff,UXsniff,active,unknown,Review current plan entitlements and usage economics | Verify governance controls and contractual details | Complete deeper help-center feature inventory
-uxtweak,UXtweak,active,unknown,"Homepage robot-check blocked text retrieval. | Verify native AI, pricing, methods and security."
-versive,Versive,active,unknown,ISO currency | Monthly billing amount | Exact realtime-voice credit wording | Independent synthetic-test validity and calibration | Retention and residency
-viable,Viable (Ask Viable),unknown,unknown,"The current askviable.com search result showed unrelated casino content. Do not treat that domain as a current product signup route. | No official shutdown date, successor or acquisition was verified. Historical integrations and model references were not promoted to current capabilities."
-visualeyes,VisualEyes,discontinued,Neurons announced acquisition of VisualEyes and Loceye on 2022-06-09.,Legacy compatibility and historic plan details are not current purchasing options.
-voicepanel,Voicepanel,active,unknown,ISO currency confirmation | Published price scope for non-US regions | SOC/HIPAA contract eligibility | Independent assessment of autograder calibration
-wave,WAVE,active,unknown,"No AI-powered feature was verified; included as an adjacent evaluation comparator. | Confirm license pricing, data handling and current API limits before deployment."
-webhound,Webhound,discontinued,unknown,"Verify privacy, data retention, API availability, export formats and high-stakes source handling. | Confirm ISO currency for dollar-denominated displayed prices."
-ween-ai,Ween.ai,unknown,unknown,"Official homepage returned HTTP 503. Automatic pattern detection was described as a future release in the 2023 founder post. | A French government company-registry URL returned no readable content. No legal dissolution or product shutdown date was established. | This record concerns qualitative research software, not the unrelated smart-building business using a similar name."
-weave,Weights & Biases Weave,active,unknown,"Confirm current ownership via formal announcement. | Check edition-specific hosting, security and ingestion allowance. | Confirm ISO currency for dollar-denominated displayed prices."
-vwo,Wingify (formerly VWO),renamed,"VWO and AB Tasty announced combination subject to closing conditions; current product pages use Wingify, while existing contracts continue.",Exact completed legal merger date and legacy contract-to-Wingify entitlement mapping remain unverified. | Indexed Wandz naming is superseded by Wingz on live pricing.
-yasna,Yasna,active,unknown,Legal corporate identity and current relation to Fastuna | Pricing modality and panel costs | SOC/ISO certification | Current API and MCP documentation
-yazi,Yazi,active,unknown,"ISO currency and project versus monthly term | MCP protocol details, assistant connector documented but protocol not independently identified | Sample coverage by country and dialect | Certification completion"
-unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,unknown,Language and international participant coverage | Security and data-retention terms | API/MCP and external integrations | Contract eligibility and optional study-design assistance
+openai-evals,OpenAI Evals open-source framework,active,unknown,Check ongoing maintenance and provider compatibility for the self-hosted edition after the hosted service closes.
+opinly,Opinly,active,unknown,"Check prices, data providers, market coverage and governance."
+optimal-workshop,Optimal,active,unknown,Check MCP and AI Interviewer scopes. | Check currency and current study/recruitment bundles.
+otter,Otter.ai,active,unknown,"Check language accuracy, current annual prices, training policy and exports for research reuse."
+outset,Outset,active,unknown,Ask about plan-level entitlements and minimum commitments. | Ask about specific retention periods and residency contract scope. | Ask for independent evidence that Digital Twin outputs predict behaviour in the intended audience. | Ask about model provider and BYOK terms.
+overheard,Overheard,active,unknown,Ask about pricing and governance. | Ask about current exports/integrations. | Ask about panel terms and study constraints.
+panoplai,Panoplai,active,Glimpse rebranded as Panoplai on 2025-03-04; distinct from meetglimpse.com.,
+paperform,Paperform,active,unknown,
+papertalk,PaperTalk.io,unknown,Cofounder portfolio lists April 2023 through January 2024.,"Current operating status is unknown. Confirm availability before relying on this service. | This product is distinct from papertalk.org, papertalk.ai and paper-talk.com. | Confirm service access, pricing, model providers and security terms before adopting."
+parse,Parse.dev,unknown,unknown,
+pendo,Pendo,active,unknown,"Compare Listen and Agent Analytics permissions, MCP operations and privacy terms across plans."
+perplexity,Perplexity,active,"Spaces are now Projects, with persistent files and context.","Check individual plan prices, exact connector permissions and source labels. | Check how organization files are exported or migrated when retired. Request the applicable privacy terms. | Ask which currency the dollar symbol represents. | Project Brain documentation includes Pro. The separate Brain Research Preview names Max and Enterprise Max. Confirm which experience your account includes."
+personadeck,Personadeck,unknown,unknown,"Current availability is unknown. Confirm account access before relying on this service. | Ask which data and models power the service, how it was evaluated, what simulation features it offers and how usage is priced."
+perspective-ai,Perspective AI,active,unknown,Ask about current certification scope. | Ask about retention and data residency. | Ask which currency the price uses. | Ask about MCP export formats and vendor training terms.
+posthog,PostHog,active,unknown,"Check residency, AI retention, event schemas and cloud/self-host feature parity by module."
+poth-labs,Poth Labs,active,unknown,Confirm each connector’s data access and eligible plans. | Ask about pricing. | Ask about governance and retention. | Ask which MCP and API operations are available. | Ask about recruitment and incentive workflow.
+productboard,Productboard,active,Spark succeeds Pulse and Productboard AI; legacy offerings unavailable for new purchase.,Check whether findings link to passages in imported evidence. Confirm MCP permissions and feature access for your workspace.
+prolific,Prolific,active,unknown,Check participant-country availability for specific samples. | Check SOC 2 status and data-processing agreements.
+promptfoo,Promptfoo,active,unknown,"Check license, security report scope and remote red-team service data handling."
+qoqo,QoQo,active,unknown,
+quals-ai,Quals.ai,active,unknown,Product documentation differs on video interview availability. Confirm whether your plan can record video. | Ask about public prices and contract structure. | Ask about SOC 2 and ISO certification scope. | Ask about named CRM connectors.
+qualtrics,Qualtrics,active,unknown,"Confirm AI access, supported synthetic populations, hosting regions and model subprocessors in your contract."
+quantilope,quantilope,active,unknown,Ask about currency and contract minimums. | Ask about recruitment/incentive rates. | Ask about current certificate and AI subprocessor/training terms. | Ask for independent validation of facial-emotion inference in your study context.
+questionpro,QuestionPro,active,unknown,"Check AI entitlements, qualitative collection mechanics, integration methods and governance."
+quirkos,Quirkos,active,unknown,"Check licenses, transcription prices and self-hosted/offline feature differences."
+artificial-societies,Radiant by Artificial Societies,active,unknown,Ask about API and MCP availability. | Ask about export file formats. | Request independent validation for the audience you intend to study. | Ask about contractual residency and retention schedules.
+ragas,Ragas,active,unknown,"Check commercial platform distinction, governance and hosted pricing. | Calibrate automated metrics against domain experts’ judgments and observed user outcomes."
+read-ai,Read AI,active,unknown,"Check training policy, exact consent behavior and regional deployment terms."
+recollective,Recollective,active,unknown,Check data retention and AI provider subprocessors. | Test source citations and cross-study query limits.
+remesh,Remesh,active,unknown,Ask about current contractual recruitment terms. | Ask about native external integrations. | Ask about residency and retention. | Ask about MCP availability.
+researchrabbit,ResearchRabbit,active,unknown,"Check algorithms, corpus boundaries, export formats and privacy policies. | Ask how the product generates recommendations if model use matters to your procurement."
+respondent,Respondent,active,unknown,"Check incentives, currency, full integration mechanics and AI model-provider identities. | Check exact AI-interview rates and screener controls."
+roast-my-web,Roast My Web,active,unknown,
+rows,Rows,acquired,Official site says Rows joined Superhuman and directs users to Superhuman Docs.,
+sana-agents,Sana Agents,acquired,Workday completed acquisition of Sana on 2025-11-04; Sana Learn is a separate learning offering.,"Check standalone Sana Agents availability, legacy customer migration, current connectors and governance."
+academicid,SapienAI (AcademicID),active,unknown,"Read the repository licence and confirm that it permits your intended use. | Confirm whether any Minerva documentation applies to the current product. | Confirm whether agents, graphs and browser computation are included in your plan."
+scholarcy,Scholarcy,active,unknown,"Ask for paid pricing, the free plan allowance and the applicable security policy."
+scispace,SciSpace,active,unknown,"Ask about fair-use thresholds and credit costs. Confirm team billing terms where the published plans differ. | Check full-text licensing, data retention, model providers and export methods. | Ask which currency the dollar symbol represents."
+scite,Scite,active,Scite states it is part of Research Solutions.,"Check monthly billing rates, trial billing terms and MCP overage prices. | Check citation classification evaluation and full-text coverage. | Ask which currency the dollar symbol represents."
+sensible,Sensible,active,unknown,
+sheetai,SheetAI,active,unknown,
+shrota-ai,Shrota AI,active,unknown,Ask about pricing and usage conditions. | Ask about trust/privacy documentation. | Ask about native integration and export details. | Ask where the method breaks down and what independent evidence supports it.
+simile,Simile,active,unknown,"Ask about public pricing and commercial minimums. | Ask about exports, API, MCP and named integrations. | Ask about enterprise certifications and training terms for customer data. | Ask for independent evaluation of the current product."
+smartlook,Smartlook,winding_down,Cisco subsidiary; selected functionality continues in Splunk Digital Experience Analytics.,Check AI features separately for legacy Smartlook and Splunk Digital Experience Analytics. | Confirm the limits in your existing Smartlook contract.
+speak-ai,Speak AI,active,unknown,"Check prices, retention, model-training terms and enterprise controls. | Confirm adaptive moderation in Voice Agents separately from meeting and transcription features."
+sprig,Sprig,active,unknown,"Ask about detailed current MCP operation scope. | Ask about retention, AI provider and training terms. | Ask about named native integration entitlements. | Confirm whether replay and heatmaps are still available alongside the current survey offering."
+statista,Statista,active,unknown,
+strella,Strella,active,unknown,Ask about numeric subscription rates. | Request the SOC 2 report and confirm its type and scope. | Ask about retention and residency details. | Confirm how the panel integration works and what the API permits on your plan.
+surveylegend,SurveyLegend,active,unknown,
+surveymonkey,SurveyMonkey,active,unknown,"Check audit scope, source traceability behavior and regional AI availability."
+survicate,Survicate,active,Research Hub replaces and expands Insights Hub.,"Check the calculator for your needs, test whether citations link to original evidence, and confirm which plans include AI Agent and Research Assistant and with what governance controls."
+synthetic-humans,Synthetic Humans,active,unknown,Ask about commercial availability and pricing. | Ask what grounds the outputs and what independent evaluation supports them. | Ask about integration and export documentation. | Ask about governance and privacy policies.
+synthetic-users,Synthetic Users,active,unknown,Confirm the currency and how many tokens each tier includes. | Request independent evidence that predictions match observed behaviour in your domain. | Check whether a generated result links to the original participant evidence. | Ask about API entitlements and retention contract.
+syntheticusers-io,Synthetic Users (.io developer tool),active,unknown,Ask about legal identity and possible affiliation with similarly named brands. | Ask about pricing and enterprise controls. | Ask about API authentication and export limits. | Ask how predicted persona behaviour was compared with observations from real people.
+tableau,Tableau,active,unknown,
+tavily,Tavily,acquired,Acquired by Nebius; contracting entity and customer access continue.,Check Research endpoint credit consumption and regional deployment conditions. | Check license of SDK separately from hosted API commercial terms.
+tellet,Tellet,active,unknown,Ask whether an ISO 27001 certificate is available and request its scope. | Ask about numeric rates and plan quotas. | Confirm whether native PowerPoint export is available on your plan.
+testbirds,Testbirds,active,UNGUESS acquired Testbirds in June 2026. Confirm TRYBER and Nest availability separately.,"Check service-specific recruitment availability, support scope and current credit-expiry terms."
+tetra-insights,Tetra Insights,active,unknown,"Check pricing, security, source formats and participant-recruitment terms."
+thematic,Thematic,active,unknown,"Check API export schema, model subprocessors, exact MCP access, Smart Surveys beta scope."
+tldr-this,TLDR This,active,unknown,"Confirm the currency and billing interval for your paid plan. | Confirm which features belong to the current version, and which entity provides it."
+tomat,Tomat,active,unknown,
+trymata,Trymata,active,unknown,"Check tier differences, currency, privacy and source-traceability behavior."
+typeform,Typeform,active,unknown,"Check dynamic annual price display, plan gating, source quotes and security terms."
+unbounce,Unbounce,active,unknown,"Check pricing, MCP permissions and test stopping rules for research use."
+undermind,Undermind,active,unknown,"Check plan eligibility, monthly billing rates and full-text access restrictions. | Check model providers, certifications and export formats. | Ask which currency the dollar symbol represents."
+upsiide,Upsiide,unknown,The Dig One launch retained the Upsiide brand in February 2026. Confirm whether you can buy Upsiide separately.,Ask about standalone sales/support status. | Ask about component-specific pricing and entitlements.
+useberry,Useberry,active,unknown,Ask whether a native MCP or API endpoint is available on your plan. The terms alone do not establish access. | Confirm AI limits by plan and whether retirement of the prototype integration affects your tests.
+user-evaluation,User Evaluation,active,unknown,"Test the panel’s coverage and compare agent responses with evidence from real participants. | Check retention, model providers and price currency."
+user-interviews,User Interviews,active,Acquired by UserTesting in January 2026; remains directly purchasable.,"Ask for the recruitment price for your intended audience. | Check AI analysis tier eligibility, source limits and model-retention terms. | The product page and indexed extract differ on the project creation agent. Confirm access in your workspace."
+userbrain,Userbrain,active,Older Ask Userbrain article lists Pro/Enterprise; current pricing lists new Starter/Plus/Flex tiers.,"Check security, data training and MCP permission scopes. | Ask which currency the amounts use."
+userdoc,Userdoc,active,unknown,
+userlytics,Userlytics,active,unknown,Validate AI analysis traceability and training policy. | Confirm seat limits and plan terms before purchase. Older pricing pages differ.
+userninjas,UserNinjas,active,unknown,Confirm current prices before purchase. The available prices come from searchable page extracts. | Check the permissions and data access for each integration. | Ask about certification and residency evidence. | Ask about model providers and training policy.
+userology,Userology,active,unknown,"Ask about access fee and recruitment economics. | Ask about file exports/API/integrations. | Ask about training, residency and deletion. | Ask about limits on session duration and technical access."
+userpeek,UserPeek,unknown,unknown,"Confirm transcription, recruitment and recording features with the vendor, along with pricing and security terms."
+usertest-pro,UserTest Pro,active,unknown,Ask about pricing and usage conditions. | Ask about trust/privacy documentation. | Ask about native integration and export details. | Ask where the method breaks down and what independent evidence supports it.
+usertesting,UserTesting,active,unknown,"Request the trust reports and check which services and controls they cover. | Check precise usage units, incentive charges and plan-specific limits. | Check AI moderation availability separately."
+userzoom,UserZoom,acquired,Merged under UserTesting name; website migration did not remove application access.,"Ask whether the product is still sold or maintained, and confirm native AI features separately from UserTesting."
+uxia,Uxia,active,unknown,Ask about ISO certification evidence. | Ask about custom-plan fair-use and recruitment costs. | Check whether summaries link to the original participant responses. | Ask about retention and deletion schedules.
+uxsniff,UXsniff,active,unknown,
+uxtweak,UXtweak,active,unknown,"Check native AI, pricing, methods and security."
+versive,Versive,active,unknown,Ask which currency the price uses. | Ask about monthly billing amount. | Confirm how real-time voice use consumes credits. | Request independent evidence that synthetic test results match observed outcomes in comparable studies. | Ask about retention and residency.
+viable,Viable (Ask Viable),unknown,unknown,The former askviable.com domain no longer provides a product sign-up route. | The service’s availability and any official successor are unknown. Confirm current integrations and model support directly.
+visualeyes,VisualEyes,discontinued,Neurons announced acquisition of VisualEyes and Loceye on 2022-06-09.,Compatibility and plans shown here apply to the historical service.
+voicepanel,Voicepanel,active,unknown,Ask which currency the price uses. | Ask about published price scope for non-US regions. | Ask about SOC/HIPAA contract eligibility. | Test autograder scores against results from expert reviewers.
+wave,WAVE,active,unknown,"Check license pricing, data handling and current API limits before deployment."
+webhound,Webhound,discontinued,unknown,"Check privacy, data retention, API availability, export formats and high-stakes source handling. | Ask which currency the dollar symbol represents."
+ween-ai,Ween.ai,unknown,unknown,Automatic pattern detection was announced in 2023. Its availability is unknown. | This profile covers the qualitative research software. A smart-building business uses a similar name.
+weave,Weights & Biases Weave,active,unknown,"Check ownership via formal announcement. | Check edition-specific hosting, security and ingestion allowance. | Ask which currency the dollar symbol represents."
+vwo,Wingify (formerly VWO),renamed,"VWO and AB Tasty announced combination subject to closing conditions; current product pages use Wingify, while existing contracts continue.","If you have a legacy contract, confirm which Wingify features and terms apply. | Identify the current product as Wingz when checking the vendor’s pricing."
+yasna,Yasna,active,unknown,Ask about legal corporate identity and current relation to Fastuna. | Ask how the service and participant panel are priced. | Ask about SOC/ISO certification. | Ask about current API and MCP documentation.
+yazi,Yazi,active,unknown,Confirm the currency and whether payment is per project or per month. | Check which protocol the assistant connector uses and whether it supports your MCP client. | Ask about sample coverage by country and dialect. | Request the certificate and confirm which products or services it covers.
+unii-research-ai,ユニーリサーチ AIインタビュー (Unii Research AI Interview),active,unknown,Ask about language and international participant coverage. | Ask about security and data-retention terms. | Ask about API/MCP and external integrations. | Ask about contract eligibility and optional study-design assistance.

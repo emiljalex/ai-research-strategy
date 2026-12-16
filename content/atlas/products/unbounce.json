@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Scope excludes design-production features. Verify current pricing, MCP permissions and test stopping rules."
+  "adoption_guidance": [
+    "Check pricing, MCP permissions and test stopping rules for research use."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://unbounce.com/",
@@ -43,8 +43,8 @@
       "coverage": "partial",
       "delivery": "api",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: MCP server. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: MCP server.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

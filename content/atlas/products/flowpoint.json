@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Reconcile broad homepage no-data-leaves language with cloud-provider prompt processing in terms.",
-    "Verify deployment guide, security controls and supported event schema."
+  "adoption_guidance": [
+    "The homepage describes local data handling, while the terms describe cloud processing of prompts. Ask what data leaves your environment.",
+    "Check deployment guide, security controls and supported event schema."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://flowpoint.ai/",
@@ -45,8 +45,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: export to PDF. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: export to PDF.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

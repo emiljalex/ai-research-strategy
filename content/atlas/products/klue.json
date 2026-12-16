@@ -6,9 +6,6 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Deep-check live product documentation, pricing, integrations, governance and source coverage."
-  ],
   "last_verified_date": "2026-11-25",
   "website": "https://klue.com/",
   "identity_sources": [

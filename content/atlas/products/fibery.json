@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Audit research-specific evidence lineage, model settings, pricing and migration/export formats."
+  "adoption_guidance": [
+    "Check whether a finding links to its original research evidence. Confirm model controls, pricing and export formats for migration."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://fibery.com/",

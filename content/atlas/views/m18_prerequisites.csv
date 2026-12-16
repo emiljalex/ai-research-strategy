@@ -9,7 +9,7 @@ alphasense,AlphaSense,active,unknown,unknown,unknown,unknown,unknown,unknown,unk
 amplitude,Amplitude,active,unknown,unknown,MCP Analytics needs SDK instrumentation and early-access approval.,unknown,unknown,unknown,unknown,unknown
 answerthis,AnswerThis,active,unknown,unknown,unknown,unknown,unknown,Review generated text and verify claims against original sources.,unknown,unknown
 anypicker,AnyPicker,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
-applitools,Applitools,active,unknown,unknown,Configure browser/device environments and establish reviewed baseline images.,unknown,unknown,unknown,unknown,unknown
+applitools,Applitools,active,unknown,unknown,"Configure browser and device environments, then validate the baseline images.",unknown,unknown,unknown,unknown,unknown
 argilla,Argilla,active,unknown,unknown,Deploy the UI using Docker or Hugging Face Spaces.,unknown,unknown,Define annotation questions and human reviewer criteria.,unknown,unknown
 arize-phoenix,Arize Phoenix,active,unknown,unknown,Install and operate local/container infrastructure and instrument the AI application.,unknown,unknown,unknown,unknown,unknown
 ask-rally,Ask Rally,active,Use calibrated audience or supply customer transcripts/surveys for custom personas.,unknown,unknown,unknown,unknown,unknown,unknown,unknown

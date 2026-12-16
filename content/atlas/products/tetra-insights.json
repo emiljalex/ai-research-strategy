@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Verify pricing, security, source formats and participant-recruitment terms."
+  "adoption_guidance": [
+    "Check pricing, security, source formats and participant-recruitment terms."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://tetrainsights.com/",

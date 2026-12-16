@@ -23,6 +23,6 @@ Give both moderators the same recruitment criteria and opening guide. Reserve so
 
 ## Where the work goes next
 
-Parallel analysis passes can produce rival interpretations of the same conversation. Someone still has to compare those readings against the source and decide which disagreement matters for the product. The paired paths below show where that review enters the work.
+Parallel analysis can surface different readings of the same conversation. Before carrying a finding into the decision, compare each interpretation with the original passage and identify which disagreement would change the product response. The diagram shows where that review fits in the workflow.
 
 [Browse tools with documented AI moderation](/tools/?task=ai_moderation)

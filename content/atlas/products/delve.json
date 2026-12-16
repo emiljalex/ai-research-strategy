@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Inspect privacy/retention, AI provider, export formats and AI usage limits."
+  "adoption_guidance": [
+    "Check privacy/retention, AI provider, export formats and AI usage limits."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://delvetool.com/",

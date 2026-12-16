@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify enterprise deployment options and exact security certifications.",
-    "Confirm updated free-library capabilities against product pricing wording."
+  "adoption_guidance": [
+    "Check enterprise deployment options and exact security certifications.",
+    "Confirm which library features the free plan includes. Product and pricing pages differ."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.giskard.ai",

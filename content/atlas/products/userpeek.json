@@ -1,14 +1,13 @@
 {
   "tool_id": "userpeek",
   "name": "UserPeek",
-  "description": "Remote usability-testing product identified in secondary listings; current primary-source verification pending.",
+  "description": "Secondary listings describe a remote usability-testing product. Current availability is unknown.",
   "scope": "core",
   "ai_class": "unknown",
   "product_status": "unknown",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Official root and www websites returned 502/503 or inaccessible responses. This does not establish discontinuation.",
-    "Current transcription, recruitment, recording, pricing and security claims need primary-source confirmation."
+  "adoption_guidance": [
+    "Confirm transcription, recruitment and recording features with the vendor, along with pricing and security terms."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://userpeek.com/",

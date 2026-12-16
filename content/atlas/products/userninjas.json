@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Public page content requires JS; indexed pricing needs purchase-time confirmation",
-    "Exact integration scopes",
-    "Certification and residency evidence",
-    "Model providers and training policy"
+  "adoption_guidance": [
+    "Confirm current prices before purchase. The available prices come from searchable page extracts.",
+    "Check the permissions and data access for each integration.",
+    "Ask about certification and residency evidence.",
+    "Ask about model providers and training policy."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.userninjas.com",

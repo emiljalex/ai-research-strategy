@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "ISO certification evidence",
-    "Custom-plan fair-use and recruitment costs",
-    "Source traceability from summary to specific original human evidence",
-    "Retention and deletion schedules"
+  "adoption_guidance": [
+    "Ask about ISO certification evidence.",
+    "Ask about custom-plan fair-use and recruitment costs.",
+    "Check whether summaries link to the original participant responses.",
+    "Ask about retention and deletion schedules."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.uxia.app",
@@ -150,7 +150,7 @@
     {
       "delivery": "native",
       "direction": "bidirectional",
-      "scope_notes": "Task and issue sync claimed; detailed scopes not reviewed.",
+      "scope_notes": "The vendor reports task and issue sync. Confirm access scopes and sync direction.",
       "claim_status": "vendor_reported",
       "sources": [
         "ainative-uxia-integrations"

@@ -6,11 +6,11 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Currency and contract minimums",
-    "Recruitment/incentive rates",
-    "Current certificate and AI subprocessor/training terms",
-    "AI-generated facial-emotion validity, not endorsed here"
+  "adoption_guidance": [
+    "Ask about currency and contract minimums.",
+    "Ask about recruitment/incentive rates.",
+    "Ask about current certificate and AI subprocessor/training terms.",
+    "Ask for independent validation of facial-emotion inference in your study context."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.quantilope.com",

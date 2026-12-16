@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Pricing and recruitment economics",
-    "Exact authentication and MCP scope",
-    "Security certificates and privacy agreements",
-    "Emotion/tone inference validity"
+  "adoption_guidance": [
+    "Ask about pricing and recruitment economics.",
+    "Confirm authentication requirements and the actions the MCP connector can perform.",
+    "Ask about security certificates and privacy agreements.",
+    "Validate any emotion or tone inference against independent evidence from the intended context."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://cookiy.ai",
