@@ -7,8 +7,8 @@
   "product_status": "acquired",
   "research_level": "profiled",
   "ownership_notes": "Acquired by Nebius; contracting entity and customer access continue.",
-  "verification_gaps": [
-    "Verify Research endpoint credit consumption and regional deployment conditions.",
+  "adoption_guidance": [
+    "Check Research endpoint credit consumption and regional deployment conditions.",
     "Check license of SDK separately from hosted API commercial terms."
   ],
   "last_verified_date": "2026-11-25",
@@ -46,8 +46,8 @@
       "coverage": "partial",
       "delivery": "api",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: output_schema. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: output_schema.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -59,8 +59,8 @@
       "coverage": "partial",
       "delivery": "api",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Extract, Crawl, Map. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Extract, Crawl, Map.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

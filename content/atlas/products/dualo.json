@@ -6,9 +6,9 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Verify current commercial availability, pricing and security.",
-    "Investigate citation fidelity and external source corpus."
+  "adoption_guidance": [
+    "Check commercial availability, pricing and security.",
+    "Check citation fidelity and external source corpus."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.dualo.io/",

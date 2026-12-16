@@ -7,8 +7,8 @@
   "product_status": "winding_down",
   "research_level": "profiled",
   "ownership_notes": "Read-only from 2026-12-18; service closes 2027-01-15.",
-  "verification_gaps": [
-    "Confirm export completion and portability requirements for any existing workspace."
+  "adoption_guidance": [
+    "Check export completion and portability requirements for any existing workspace."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://get.mem.ai/",

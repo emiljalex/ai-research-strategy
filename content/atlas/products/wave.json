@@ -6,9 +6,8 @@
   "ai_class": "unknown",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "No AI-powered feature was verified; included as an adjacent evaluation comparator.",
-    "Confirm license pricing, data handling and current API limits before deployment."
+  "adoption_guidance": [
+    "Check license pricing, data handling and current API limits before deployment."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://wave.webaim.org/",

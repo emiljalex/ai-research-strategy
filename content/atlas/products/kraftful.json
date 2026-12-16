@@ -7,9 +7,9 @@
   "product_status": "acquired",
   "research_level": "discovered",
   "ownership_notes": "Acquired by Amplitude on July 10, 2025.",
-  "verification_gaps": [
-    "Official standalone homepage returned HTTP 503. No current standalone pricing or account access was verified.",
-    "The acquisition release describes future integration plans; it does not by itself verify current Amplitude module behavior."
+  "adoption_guidance": [
+    "Check whether standalone sign-up, account access and pricing are still available.",
+    "Confirm which acquired features are available in the current Amplitude module."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.kraftful.com/",

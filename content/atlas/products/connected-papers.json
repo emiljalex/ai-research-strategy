@@ -6,8 +6,8 @@
   "ai_class": "unknown",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Retrieve current paid prices, algorithm details, data export and privacy terms."
+  "adoption_guidance": [
+    "Check paid prices, algorithm details, data export and privacy terms."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.connectedpapers.com",

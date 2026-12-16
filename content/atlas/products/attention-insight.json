@@ -6,9 +6,9 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "FAQ contains stale recommendations and benchmarking statements; feature page takes precedence provisionally.",
-    "Verify current demographic limits, credit policies, MCP availability and security."
+  "adoption_guidance": [
+    "Confirm benchmarking support and recommendation scope with the vendor. The FAQ and feature page differ.",
+    "Check demographic limits, credit policies, MCP availability and security."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://attentioninsight.com/",
@@ -44,8 +44,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Instant Reports. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Instant Reports.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

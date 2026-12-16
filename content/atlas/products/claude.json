@@ -6,10 +6,10 @@
   "ai_class": "general_purpose",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Verify consumer data training settings and file export details.",
-    "Obtain certification reports and exact residency conditions.",
-    "Claude Science is a separate beta desktop experience captured here under the Claude family; consider a separate product record if deeper coverage warrants it."
+  "adoption_guidance": [
+    "Check consumer data training settings and file export details.",
+    "Check certification reports and exact residency conditions.",
+    "Claude Science is a separate desktop beta. Confirm its entitlements independently of the core Claude app."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://claude.com",
@@ -35,8 +35,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Project knowledge. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Project knowledge.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -87,8 +87,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Data. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Data.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -113,8 +113,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Projects. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Projects.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -126,8 +126,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Collaboration and sharing, Docs. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Collaboration and sharing, Docs.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

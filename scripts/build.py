@@ -14,6 +14,7 @@ from xml.etree import ElementTree as ET
 import atlas
 import editorial
 from content import SECTIONS, articles
+from public_copy import audit_public_copy
 from rollout import ROUTE, rehearsal
 from pages import SITE, about, article_page, collection, footer, header, home, lab
 
@@ -171,7 +172,9 @@ def render(folder, root, review_dir=None, production=False):
     audit(folder)
     if review_dir is None and (root / "site" / "rc03" / "scripts.json").is_file():
         from rc03_site import publish
-        return len(pages) + publish(folder, root, production)
+        count = publish(folder, root, production)
+        audit_public_copy(folder)
+        return len(pages) + count
     return len(pages)
 
 

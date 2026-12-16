@@ -6,8 +6,8 @@
   "ai_class": "unknown",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Current AI launch, pricing, hosting regions and retention remain unverified."
+  "adoption_guidance": [
+    "Ask which AI functions are available, what they cost and where and how long data is stored."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://livesession.io/",
@@ -30,8 +30,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Metrics, Funnels, Custom Events, Segments. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Metrics, Funnels, Custom Events, Segments.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -56,8 +56,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Content Anonymization. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Content Anonymization.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -69,8 +69,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Dashboards. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Dashboards.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -242,7 +242,7 @@
   "integrations": [],
   "limits": [
     {
-      "description": "AI insights are marked coming soon; current availability is unverified.",
+      "description": "Check with the vendor for access to AI insights.",
       "claim_status": "vendor_reported",
       "sources": [
         "r2-behavior-livesession-features"

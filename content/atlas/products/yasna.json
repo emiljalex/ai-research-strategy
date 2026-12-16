@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Legal corporate identity and current relation to Fastuna",
-    "Pricing modality and panel costs",
-    "SOC/ISO certification",
-    "Current API and MCP documentation"
+  "adoption_guidance": [
+    "Ask about legal corporate identity and current relation to Fastuna.",
+    "Ask how the service and participant panel are priced.",
+    "Ask about SOC/ISO certification.",
+    "Ask about current API and MCP documentation."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://yasna.ai",

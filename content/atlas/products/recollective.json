@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Verify exact data retention and AI provider subprocessors.",
+  "adoption_guidance": [
+    "Check data retention and AI provider subprocessors.",
     "Test source citations and cross-study query limits."
   ],
   "last_verified_date": "2026-11-25",

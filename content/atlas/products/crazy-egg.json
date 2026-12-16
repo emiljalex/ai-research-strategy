@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify MCP capabilities separately from file export; current package prices and AI limits require review."
+  "adoption_guidance": [
+    "Ask which actions MCP supports and which files can be exported. Confirm your plan’s price and AI quotas."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.crazyegg.com/",
@@ -70,8 +70,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": false,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Surveys. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Surveys.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -83,8 +83,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: AI Analysis. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: AI Analysis.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

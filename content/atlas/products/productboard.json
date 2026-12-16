@@ -7,8 +7,8 @@
   "product_status": "active",
   "research_level": "in_depth",
   "ownership_notes": "Spark succeeds Pulse and Productboard AI; legacy offerings unavailable for new purchase.",
-  "verification_gaps": [
-    "Audit evidence granularity across imported sources; MCP permissions; exact rollout by workspace."
+  "adoption_guidance": [
+    "Check whether findings link to passages in imported evidence. Confirm MCP permissions and feature access for your workspace."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.productboard.com/",
@@ -72,8 +72,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Productboard Spark, Post-launch evaluation. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Productboard Spark, Post-launch evaluation.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -124,8 +124,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Release notes. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Release notes.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -137,8 +137,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Product specification. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Product specification.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -189,8 +189,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Feedback analysis. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Feedback analysis.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -374,12 +374,12 @@
   ],
   "limits": [
     {
-      "description": "Claims of statistically accurate analysis are vendor assertions without independent validation in this catalog.",
+      "description": "Statistical accuracy is a vendor claim. Validate it against known results before relying on the analysis.",
       "claim_status": "editorial_assessment",
       "sources": []
     },
     {
-      "description": "Spark does not yet replace legacy insight auto-linking.",
+      "description": "Insight auto-linking remains a legacy feature outside Spark.",
       "claim_status": "vendor_reported",
       "sources": [
         "root-productboard-legacy"

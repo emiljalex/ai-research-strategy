@@ -7,8 +7,8 @@
   "product_status": "winding_down",
   "research_level": "discovered",
   "ownership_notes": "Team joining Anthropic; official page announces platform sunset.",
-  "verification_gaps": [
-    "Obtain final shutdown date and customer migration terms."
+  "adoption_guidance": [
+    "Check final shutdown date and customer migration terms."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://humanloop.com",

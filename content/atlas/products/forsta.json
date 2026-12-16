@@ -7,9 +7,9 @@
   "product_status": "active",
   "research_level": "profiled",
   "ownership_notes": "Acquired by Press Ganey, effective April 26, 2022.",
-  "verification_gaps": [
-    "Verify ownership, module boundaries, pricing and data-governance controls.",
-    "Do not treat vendor-reported accuracy benchmark as independent comparison."
+  "adoption_guidance": [
+    "Check ownership, module boundaries, pricing and data-governance controls.",
+    "Compare accuracy with a test that represents your own task and evidence."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.forsta.com/platform/market-research/",

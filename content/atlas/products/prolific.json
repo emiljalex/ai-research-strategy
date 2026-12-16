@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Verify participant-country availability for specific samples.",
-    "Inspect current SOC 2 status and data-processing agreements."
+  "adoption_guidance": [
+    "Check participant-country availability for specific samples.",
+    "Check SOC 2 status and data-processing agreements."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.prolific.com/",

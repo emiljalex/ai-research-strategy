@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Public pricing and commercial unit",
-    "API/MCP entitlement",
-    "Transcript-level source anchors",
-    "Consent setup and retention schedule"
+  "adoption_guidance": [
+    "Ask about public pricing and commercial unit.",
+    "Ask about API/MCP entitlement.",
+    "Check whether a finding links to the relevant passage in the original transcript.",
+    "Ask about consent setup and retention schedule."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.glaut.com",

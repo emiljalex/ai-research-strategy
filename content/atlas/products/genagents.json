@@ -7,10 +7,10 @@
   "product_status": "active",
   "research_level": "profiled",
   "license": "MIT",
-  "verification_gaps": [
-    "Current compatibility with model APIs",
-    "Restricted agent-bank access",
-    "Operational privacy and governance need local implementation"
+  "adoption_guidance": [
+    "Ask about current compatibility with model APIs.",
+    "Ask who can access the agent library and under which contract.",
+    "Plan to implement privacy and governance controls in your deployment."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://github.com/StanfordHCI/genagents",
@@ -75,7 +75,7 @@
   "integrations": [],
   "limits": [
     {
-      "description": "No runtime tests or production security assessment performed.",
+      "description": "Evaluate runtime reliability and security before deploying with live data.",
       "claim_status": "editorial_assessment",
       "sources": [
         "ainative-genagents-repository"

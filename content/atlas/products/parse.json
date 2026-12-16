@@ -6,11 +6,6 @@
   "ai_class": "unknown",
   "product_status": "unknown",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Review current plan entitlements and usage economics",
-    "Verify governance controls and contractual details",
-    "Complete deeper help-center feature inventory"
-  ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.parse.dev/",
   "identity_sources": [

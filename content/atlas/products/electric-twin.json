@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Minimum suitable sample and data freshness",
-    "Export formats and named integrations",
-    "Data residency and retention contract",
-    "Public prices"
+  "adoption_guidance": [
+    "Ask about minimum suitable sample and data freshness.",
+    "Ask about export formats and named integrations.",
+    "Ask about data residency and retention contract.",
+    "Ask about public prices."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.electrictwin.com",

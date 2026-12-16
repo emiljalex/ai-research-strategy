@@ -7,9 +7,9 @@
   "product_status": "active",
   "research_level": "profiled",
   "ownership_notes": "Older Ask Userbrain article lists Pro/Enterprise; current pricing lists new Starter/Plus/Flex tiers.",
-  "verification_gaps": [
-    "Verify security, data training and MCP permission scopes.",
-    "Confirm currency."
+  "adoption_guidance": [
+    "Check security, data training and MCP permission scopes.",
+    "Ask which currency the amounts use."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.userbrain.com/",

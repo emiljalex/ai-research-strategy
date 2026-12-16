@@ -9,7 +9,7 @@ The employment section of the UK Carer’s Allowance application asked for exact
 
 ## Fewer steps, the same time
 
-After the change, the team saw a small drop in steps and no change in average completion time. Applicants still had to recall dates and find records. The team subsequently reconsidered which dates to require, how to ask for payslips, and when to contact employers. These are the outcomes the team reported. [Read case 3 in the Government Digital Service account](https://userresearch.blog.gov.uk/2014/09/17/6-case-studies-using-research-and-data-to-improve-a-live-service/)
+After the change, the team saw a small drop in steps and no change in average completion time. Applicants still had to recall dates and find records. The team subsequently reconsidered which dates to require, how to ask for payslips, and when to contact employers. [Read case 3 in the Government Digital Service account](https://userresearch.blog.gov.uk/2014/09/17/6-case-studies-using-research-and-data-to-improve-a-live-service/)
 
 ## What the original brief left out
 

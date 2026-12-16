@@ -6,10 +6,10 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify plan eligibility, monthly billing rates and full-text access restrictions.",
-    "Inspect model providers, certifications and export formats.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Check plan eligibility, monthly billing rates and full-text access restrictions.",
+    "Check model providers, certifications and export formats.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.undermind.ai",

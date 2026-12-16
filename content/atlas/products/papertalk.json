@@ -7,10 +7,10 @@
   "product_status": "unknown",
   "research_level": "discovered",
   "ownership_notes": "Cofounder portfolio lists April 2023 through January 2024.",
-  "verification_gaps": [
-    "Official homepage returned HTTP 503. A dated founder tenure is not proof of a shutdown date.",
-    "Do not conflate this identity with papertalk.org, papertalk.ai or paper-talk.com.",
-    "Current pricing, model providers, security and service access remain unverified."
+  "adoption_guidance": [
+    "Current operating status is unknown. Confirm availability before relying on this service.",
+    "This product is distinct from papertalk.org, papertalk.ai and paper-talk.com.",
+    "Confirm service access, pricing, model providers and security terms before adopting."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://papertalk.io/",

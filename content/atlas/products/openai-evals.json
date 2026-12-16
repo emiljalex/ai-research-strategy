@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify maintenance trajectory and provider compatibility separately from hosted service retirement."
+  "adoption_guidance": [
+    "Check ongoing maintenance and provider compatibility for the self-hosted edition after the hosted service closes."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://github.com/openai/evals",

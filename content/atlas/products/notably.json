@@ -6,10 +6,8 @@
   "ai_class": "ai_native",
   "product_status": "unknown",
   "research_level": "discovered",
-  "verification_gaps": [
-    "The official homepage returned HTTP 503 and web retrieval timed out. These retrieval failures do not establish closure.",
-    "No current first-party pricing, service status, governance or named-module documentation was retrieved.",
-    "Independent directories disagree about availability; no official shutdown announcement was located."
+  "adoption_guidance": [
+    "Independent directories disagree on availability. Confirm you can open an account before selecting this product."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.notably.ai/",

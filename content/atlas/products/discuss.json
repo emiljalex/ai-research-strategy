@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify integrations, data export and individual AI usage limits.",
-    "Separate synthetic persona claims from validation on real participants."
+  "adoption_guidance": [
+    "Confirm integration and export options and each user’s AI allowance.",
+    "Test synthetic persona predictions against evidence from real participants."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.discuss.io/",

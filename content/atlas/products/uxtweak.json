@@ -6,9 +6,8 @@
   "ai_class": "unknown",
   "product_status": "active",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Homepage robot-check blocked text retrieval.",
-    "Verify native AI, pricing, methods and security."
+  "adoption_guidance": [
+    "Check native AI, pricing, methods and security."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.uxtweak.com/",

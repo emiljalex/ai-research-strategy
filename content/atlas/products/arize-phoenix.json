@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Review exact license restrictions and self-hosted access-control setup.",
-    "Inspect model-provider data flow and trace deletion defaults."
+  "adoption_guidance": [
+    "Check license restrictions and self-hosted access-control setup.",
+    "Check model-provider data flow and trace deletion defaults."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://arize.com/phoenix",

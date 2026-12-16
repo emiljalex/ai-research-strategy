@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "Current certification scope",
-    "Retention and data residency",
-    "Exact ISO currency",
-    "MCP export formats and vendor training terms"
+  "adoption_guidance": [
+    "Ask about current certification scope.",
+    "Ask about retention and data residency.",
+    "Ask which currency the price uses.",
+    "Ask about MCP export formats and vendor training terms."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://getperspective.ai",

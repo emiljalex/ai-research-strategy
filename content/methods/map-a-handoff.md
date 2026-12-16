@@ -28,4 +28,4 @@ Name someone who can change that interpretation and state what they must preserv
 
 Finish this sentence. “If this interpretation changes, we must revisit ___ before ___.” For the pickup notice, recompute the summary and revisit the proposed copy change before the editor acts.
 
-**Try the worksheet.** [Change one label in the Lab](/lab/#workbench), then read the revision history. Could a colleague reconstruct what you changed, what stayed fixed, and why the next decision changed?
+[Change one label in the Lab](/lab/#workbench), then use the revision history to reconstruct what you changed, what stayed fixed and why the recommendation changed.

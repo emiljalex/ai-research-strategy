@@ -6,10 +6,10 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify latest canonical pricing page and exact Starter seat included.",
-    "Inspect exports, ML backend integration, consent and participant-data controls.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Confirm current pricing and how many seats Starter includes.",
+    "Check exports, ML backend integration, consent and participant-data controls.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://labelstud.io",

@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "API and MCP availability",
-    "Export file formats",
-    "Independent validity for specific audiences",
-    "Contractual residency and retention schedules"
+  "adoption_guidance": [
+    "Ask about API and MCP availability.",
+    "Ask about export file formats.",
+    "Request independent validation for the audience you intend to study.",
+    "Ask about contractual residency and retention schedules."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://societies.ai/radiant",

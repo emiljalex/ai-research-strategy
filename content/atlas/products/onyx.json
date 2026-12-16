@@ -7,9 +7,9 @@
   "product_status": "active",
   "research_level": "in_depth",
   "ownership_notes": "Onyx announced joining Zoom on 2026-10-21 and says the standalone product, team and subscriptions continue.",
-  "verification_gaps": [
-    "Inspect certificate scope, exact permission-sync behavior, retention and Enterprise license terms.",
-    "Confirm ISO currency for dollar-denominated displayed prices."
+  "adoption_guidance": [
+    "Check certificate scope, exact permission-sync behavior, retention and Enterprise license terms.",
+    "Ask which currency the dollar symbol represents."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://onyx.app",
@@ -240,7 +240,7 @@
       ]
     },
     {
-      "description": "The acquisition announcement labels the Zoom connector as in development; do not infer an available native Zoom connector.",
+      "description": "The acquisition announcement describes a planned Zoom connector. Confirm current availability.",
       "claim_status": "vendor_reported",
       "sources": [
         "knowledge-onyx-zoom"

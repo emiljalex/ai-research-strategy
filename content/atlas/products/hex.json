@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify current role pricing and credit costs; query auditability and governance scope in product."
+  "adoption_guidance": [
+    "Confirm pricing by role, credit costs and governance controls. Test whether activity can be audited."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://hex.tech/",

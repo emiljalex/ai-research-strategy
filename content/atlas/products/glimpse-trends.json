@@ -6,11 +6,6 @@
   "ai_class": "unknown",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Review current plan entitlements and usage economics",
-    "Verify governance controls and contractual details",
-    "Complete deeper help-center feature inventory"
-  ],
   "last_verified_date": "2026-11-25",
   "website": "https://meetglimpse.com/",
   "identity_sources": [
@@ -45,8 +40,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Search Volume, Trajectory + Forecasting. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Search Volume, Trajectory + Forecasting.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

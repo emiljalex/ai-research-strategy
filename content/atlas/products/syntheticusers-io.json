@@ -1,16 +1,16 @@
 {
   "tool_id": "syntheticusers-io",
   "name": "Synthetic Users (.io developer tool)",
-  "description": "Developer-oriented hosted service where synthetic personas navigate a staging website and produce usability evidence.",
+  "description": "Hosted service that runs synthetic personas on website test environments and returns simulated usability observations.",
   "scope": "adjacent",
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Legal identity and possible affiliation with similarly named brands",
-    "Pricing and enterprise controls",
-    "API authentication and export limits",
-    "Human validation of persona behavior"
+  "adoption_guidance": [
+    "Ask about legal identity and possible affiliation with similarly named brands.",
+    "Ask about pricing and enterprise controls.",
+    "Ask about API authentication and export limits.",
+    "Ask how predicted persona behaviour was compared with observations from real people."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://docs.syntheticusers.io",

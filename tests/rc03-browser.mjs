@@ -212,6 +212,23 @@ async function screenshot(name) {
   await writeFile(join(values.screenshots, name + '.png'), Buffer.from(data, 'base64'));
 }
 
+async function verifyDownload(selector, filename, check) {
+  const folder = join(scratch, 'downloads');
+  await mkdir(folder, { recursive: true });
+  await browser.command('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath: folder }, false);
+  await click(selector);
+  for (let attempt = 0; attempt < 50; attempt++) {
+    try {
+      assert(check(await readFile(join(folder, filename))), filename);
+      return;
+    } catch (error) {
+      if (error.code !== 'ENOENT') throw error;
+    }
+    await pause(60);
+  }
+  assert.fail(`Download did not complete: ${filename}`);
+}
+
 async function navigation() {
   await go('/', 'How research is changing');
   const home = await browser.evaluate(() => ({
@@ -241,7 +258,9 @@ async function navigation() {
 
   await go('/#perspectives', 'Perspectives');
   const articles = await browser.evaluate(() => [...document.querySelectorAll('.essay-index a[href^="#article/"]')].map(a => a.hash));
-  assert(articles.length >= 6);
+  assert.equal(articles.length, 11);
+  assert(await browser.evaluate(() => [...document.querySelectorAll('.essay-index .meta')]
+    .every(meta => !/\b(?:draft|original|final|approved|published)\b/i.test(meta.textContent))));
   assert.equal(new Set(articles).size, articles.length, 'Perspective cards share a single article');
   const titles = [];
   for (const hash of articles) {
@@ -250,6 +269,8 @@ async function navigation() {
       const h = document.querySelector('#app article h1');
       return h?.textContent.trim();
     }, null, hash));
+    assert(await browser.evaluate(() => !document.querySelector('.article-status') &&
+      !!document.querySelector('#app article .prose p')?.textContent.trim()), hash);
   }
   assert.equal(new Set(titles).size, articles.length);
   const last = articles.at(-1);
@@ -262,31 +283,47 @@ async function navigation() {
   assert.match(await browser.evaluate(() => document.querySelector('#dr-h')?.textContent), /workflow/i);
   await click('#drawer [data-panel^="wf:"]');
   assert(await browser.evaluate(() => document.querySelectorAll('#drawer .dr-steps li').length > 1));
+  assert.equal(await browser.evaluate(() => {
+    const parser = new DOMParser();
+    return WORKFLOWS.filter(w => {
+      const panel = parser.parseFromString(PANELS.wf(w.id), 'text/html');
+      return panel.querySelector('#dr-h')?.textContent.trim() === w.t &&
+        panel.querySelectorAll('.dr-steps li').length === w.s.length &&
+        [...panel.querySelectorAll('.dr-steps li .wf-hu')].every(check => check.textContent.trim());
+    }).length;
+  }), 7);
   console.log(`Navigation, history, refresh, workflows and ${articles.length} separate perspectives passed.`);
 }
 
 async function skills() {
-  await go('/skills/', 'research skillset');
+  await go('/skills/', 'Research Skills Library');
   const report = await browser.evaluate(expected => {
     const parser = new DOMParser();
     const actual = new Map(ATLAS_SKILLS.map(row => [row[0], row]));
     const failures = [];
     for (const record of expected) {
       const row = actual.get(record.id);
-      if (!row || row[1] !== record.name || row[3] !== record.maturity) failures.push(`${record.id} identity or maturity`);
+      const availableAs = record.download ? 'Downloadable prototype' : 'Specification';
+      if (!row || row[1] !== record.name || row[3] !== availableAs) failures.push(`${record.id} identity or availability`);
       const panel = parser.parseFromString(PANELS.skill(record.id), 'text/html');
       const links = Array.from(panel.querySelectorAll('a[href]'), element => element.getAttribute('href'));
-      if (!links.includes(record.source_url) || !links.includes(record.specification_url)) failures.push(`${record.id} source or specification`);
+      const specification = `/assets/rc03/skills/${record.id}.md`;
+      const specLink = [...panel.querySelectorAll('a[download]')].find(link => link.getAttribute('href') === specification);
+      if (!specLink) {
+        failures.push(`${record.id} specification download`);
+      }
       if (record.download) {
-        if (!links.includes(record.download.url) || !links.includes(record.example_url)) failures.push(`${record.id} download or example`);
+        if (![record.download.url, record.example_url, record.source_url].every(link => links.includes(link))) {
+          failures.push(`${record.id} download, example or source`);
+        }
         if (links.some(link => link.startsWith('data:application/zip'))) failures.push(`${record.id} stale embedded skill archive`);
       } else if (links.some(link => link.includes('/releases/download/'))) failures.push(`${record.id} supplied an implementation`);
     }
     return { count: actual.size, packaged: N_BUILT, filters: document.querySelectorAll('.sa-list .skc').length,
       bulk: [...document.querySelectorAll('a,button')].some(a => /download (?:all|full|the complete) (?:skills|library)/i.test(a.textContent.trim())),
       failures };
-  }, manifest.skills.map(({ id, name, maturity, source_url, specification_url, download, example_url }) =>
-    ({ id, name, maturity, source_url, specification_url, download, example_url })));
+  }, manifest.skills.map(({ id, name, source_url, download, example_url }) =>
+    ({ id, name, source_url, download, example_url })));
   assert.deepEqual(report, { count: 76, packaged: 36, filters: 76, bulk: false, failures: [] });
   await click('[data-avail="1"]');
   assert.equal(await browser.evaluate(() => document.querySelectorAll('.sa-list .skc').length), 36);
@@ -306,13 +343,15 @@ async function skills() {
   await fill('#search input', 'Dovetail');
   const result = await browser.evaluate(() => document.querySelector('#search [data-panel="tool:dovetail"]')?.textContent);
   assert.match(result ?? '', /Dovetail/);
+  await fill('#search input', 'zzyyxx-no-match');
+  assert.match(await browser.evaluate(() => document.querySelector('#search .sr-none')?.textContent), /Nothing matches/);
   await key('Escape', 'Escape', 27);
   assert(await browser.evaluate(() => document.querySelector('#search').hidden), 'Escape did not close search');
   console.log('All 76 skill specifications, 36 individual assets, 40 specification-only entries, filters, related skills and global search passed.');
 }
 
 async function tools() {
-  await go('/tools/', 'research toolkit');
+  await go('/tools/', 'research tools atlas');
   const inventory = await browser.evaluate(() => {
     const parser = new DOMParser();
     const checked = TT.P.map(tool => {
@@ -354,6 +393,30 @@ async function tools() {
   console.log('All 245 tool panels, ChatGPT artwork, dscout, interactive comparison and distinct evidence states passed.');
 }
 
+async function searchIndex() {
+  const report = await browser.evaluate(() => {
+    const index = buildIndex();
+    const parser = new DOMParser();
+    const failures = [];
+    for (const entry of index) {
+      if (!entry.label?.trim() || !entry.sub?.trim()) failures.push(`Empty result: ${entry.type}`);
+      if (entry.panel) {
+        const [kind, id] = entry.panel.split(':');
+        const panel = parser.parseFromString(PANELS[kind](id), 'text/html');
+        if (!panel.querySelector('#dr-h')?.textContent.trim()) failures.push(entry.panel);
+      } else {
+        const route = entry.go?.slice(1).split('/')[0];
+        if (!Object.hasOwn(VIEWS, route)) failures.push(entry.go);
+      }
+    }
+    return { count: index.length, failures, tasks: index.filter(entry => entry.type === 'Tool task').length, claims: TT.nA };
+  });
+  assert.deepEqual(report.failures, []);
+  assert.equal(report.tasks, 91);
+  assert.equal(report.claims, 1423);
+  console.log(`${report.count} search entries and panel targets passed, including 91 Atlas tasks and 1,423 recorded capability assessments.`);
+}
+
 async function researchData() {
   await go('/rdm/', 'Research data management');
   assert.equal(await browser.evaluate(() => RDM_DOMS.length), 5);
@@ -384,7 +447,60 @@ async function researchData() {
   assert.notEqual(observed.initial, observed.changed, 'RDM priority calculation did not react');
   assert.notEqual(observed.tally, observed.excluded, 'RDM reviewed-evidence tally did not react');
   assert(observed.workbook && observed.zip && observed.explanation, JSON.stringify(observed));
-  console.log('RDM domains, adjustable ratings and tallies, decision dependencies and worked-example Excel download passed.');
+
+  for (const path of ['/#rdm/kit', '/rdm/kit/']) {
+    await go(path, 'starter kit');
+    const downloads = await browser.evaluate(async () => {
+      const links = [...document.querySelectorAll('.rdm-dls a[download]')];
+      const workbook = links.find(link => link.download.endsWith('.xlsx'));
+      const framework = links.find(link => link.download.endsWith('.md'));
+      const response = await fetch(workbook.href);
+      const zip = new Uint8Array(await response.arrayBuffer());
+      return {
+        asset: new URL(workbook.href).pathname,
+        workbook: response.ok && zip[0] === 80 && zip[1] === 75,
+        framework: decodeURIComponent(framework.href.split(/,(.*)/s)[1]).includes('# Research data management'),
+        templates: document.querySelectorAll('[data-panel^="rdmds:"]').length,
+        emptyCards: [...document.querySelectorAll('.rdm-dl1')].filter(card => !card.textContent.trim()).length,
+      };
+    });
+    assert.deepEqual(downloads, { asset: '/assets/rc03/research-data-starter-kit.xlsx', workbook: true,
+      framework: true, templates: 9, emptyCards: 0 }, path);
+  }
+  await verifyDownload('.rdm-dls a[download$=".xlsx"]', 'Research_Data_Management_Workbook.xlsx',
+    bytes => bytes.subarray(0, 2).toString() === 'PK');
+  await verifyDownload('.rdm-dls a[download$=".md"]', 'Research_Data_Management_Framework.md',
+    bytes => bytes.toString().startsWith('# Research data management'));
+  await click('[data-panel="rdmds:context"]');
+  await verifyDownload('#drawer a[download="context.csv"]', 'context.csv',
+    bytes => bytes.toString().includes('Context ID'));
+
+  await go('/rdm/methods/', 'Methods and skills');
+  const panels = await browser.evaluate(() => {
+    const parser = new DOMParser();
+    const parse = (kind, record) => parser.parseFromString(PANELS[kind](record), 'text/html');
+    const validDownload = (kind, id, suffix, type) => {
+      const panel = parse(kind, id);
+      const link = panel.querySelector('a[download]');
+      const href = link?.getAttribute('href') ?? '';
+      const prefix = `data:text/${type};charset=utf-8,`;
+      return link?.download.endsWith(suffix) && href.startsWith(prefix) &&
+        decodeURIComponent(href.slice(prefix.length)).trim().length > 10;
+    };
+    return {
+      methods: RDM_METHODS.filter((method, index) => parse('rdmm', index).querySelector('#dr-h')?.textContent === method.n).length,
+      instructions: RDM_KIT.skills.filter(skill => validDownload('rdmsk', skill.id, '.md', 'markdown')).length,
+      templates: RDM_DS.filter(dataset => validDownload('rdmds', dataset.t, '.csv', 'csv')).length,
+    };
+  });
+  assert.deepEqual(panels, { methods: 8, instructions: 5, templates: 9 });
+  await click('.s-search');
+  await fill('#search input', 'research data starter kit');
+  const kitLink = '#search [href="#rdm/kit"]';
+  assert(await browser.evaluate(selector => document.querySelector(selector)?.textContent.includes('Workbook'), kitLink));
+  await click(kitLink);
+  await waitFor(() => location.hash === '#rdm/kit' && !!document.querySelector('.rdm-dls'), null, 'starter kit search result');
+  console.log('RDM worked example, both starter kit routes, eight methods, five instructions, nine templates and search passed.');
 }
 
 try {
@@ -393,12 +509,15 @@ try {
   await navigation();
   await skills();
   await tools();
+  await searchIndex();
   await researchData();
   const screens = [
     ['home', '/', 'How research is changing'],
     ['craft', '/craft/', 'Craft'], ['systems', '/systems/', 'Systems'], ['influence', '/influence/', 'Influence'],
-    ['skills', '/skills/', 'research skillset'], ['tools', '/tools/', 'research toolkit'],
+    ['skills', '/skills/', 'Research Skills Library'], ['tools', '/tools/', 'research tools atlas'],
     ['examples', '/rdm/example/', 'From records to decisions'], ['perspectives', '/perspectives/', 'Perspectives'],
+    ['rdm', '/rdm/', 'Research data management'], ['methods', '/rdm/methods/', 'Methods and skills'],
+    ['kit', '/rdm/kit/', 'Starter kit'], ['system-path', '/rdm/build/', 'From workbook to research system'],
   ];
   for (const width of [390, 768, 1280, 1440]) {
     await setViewport(width);
@@ -420,7 +539,7 @@ try {
       assert(layout.document <= width + 1, `${name}: document width ${layout.document}px exceeds ${width}px (${JSON.stringify(layout.overflow)})`);
       assert.equal(layout.landmarks, 1, `${name}: main landmark`);
       assert(layout.reducedMotion, `${name}: reduced-motion preference`);
-      if ([390, 1440].includes(width) && ['home', 'skills', 'tools', 'examples'].includes(name)) {
+      if ([390, 1440].includes(width) && ['home', 'skills', 'tools', 'examples', 'kit'].includes(name)) {
         await screenshot(`${name}-${width}`);
       }
     }
@@ -431,8 +550,21 @@ try {
       await touch('.s-search');
       assert(await browser.evaluate(() => document.activeElement.matches('#search input')), 'Touch did not open and focus search');
       await key('Escape', 'Escape', 27);
+      const drawers = [
+        ['/skills/', 'Research Skills Library', '.sa-list .skc'],
+        ['/rdm/kit/', 'Starter kit', '[data-panel="rdmds:context"]'],
+        ['/', 'How research is changing', '[data-panel="wflist"]'],
+      ];
+      for (const [route, heading, target] of drawers) {
+        await go(route, heading);
+        await touch(target);
+        assert(await waitFor(() => {
+          const drawer = document.querySelector('#drawer.open .drawer');
+          return !!drawer?.querySelector('#dr-h')?.textContent.trim() && drawer.scrollWidth <= innerWidth + 1;
+        }, null, `mobile drawer on ${route}`));
+      }
     }
-    console.log(`Responsive layouts passed on eight routes at ${width}px.`);
+    console.log(`Responsive layouts passed on ${screens.length} routes at ${width}px.`);
   }
   const failures = browser.events.flatMap(({ method, params }) => {
     if (method === 'Runtime.exceptionThrown') return [params.exceptionDetails.exception?.description ?? params.exceptionDetails.text];

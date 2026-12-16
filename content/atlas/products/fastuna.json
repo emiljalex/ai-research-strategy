@@ -6,11 +6,11 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Governance and exports",
-    "Exact current corporate/product relationship to Yasna",
-    "Numeric study rates",
-    "AI-native features of Fastuna beyond linked interview offer"
+  "adoption_guidance": [
+    "Ask about governance and exports.",
+    "Ask whether Fastuna and Yasna are sold and supported separately.",
+    "Ask about numeric study rates.",
+    "Ask which native AI features are available beyond the linked interview offer."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://fastuna.com",

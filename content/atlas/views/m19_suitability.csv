@@ -1,4 +1,4 @@
-tool_id,name,product_status,scope,research_level,intended_users,best_fit_teams,organization_sizes,editorial_use_case_assessments
+tool_id,name,product_status,scope,research_level,intended_users,best_fit_teams,organization_sizes,use_case_fit
 aaru,Aaru,active,core,profiled,unknown,unknown,unknown,conditional: Modeled scenarios can generate hypotheses; predictive fitness for the target market requires validation.
 affectiva,Affectiva,active,adjacent,profiled,unknown,unknown,unknown,unknown
 aha-discovery,Aha! Discovery,active,core,profiled,unknown,unknown,unknown,conditional: Conditional fit for research and product teams managing their own participants and maintaining evidence links into planning.

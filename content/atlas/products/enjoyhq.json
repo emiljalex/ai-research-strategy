@@ -7,10 +7,10 @@
   "product_status": "unknown",
   "research_level": "profiled",
   "ownership_notes": "Competitor claims standalone retirement and replacement by Insights Hub; official docs still document EnjoyHQ.",
-  "verification_gaps": [
-    "Obtain official confirmation of new-sales, maintenance and sunset status.",
-    "Verify any current native AI capability; no inferred AI coverage assigned.",
-    "Do not migrate users based solely on competitor retirement claims."
+  "adoption_guidance": [
+    "Ask the vendor whether it still sells or maintains the service and whether a retirement date has been set.",
+    "Ask whether the product includes any native AI capabilities.",
+    "Confirm service status and migration options with the vendor before moving an existing account."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.usertesting.com/login",

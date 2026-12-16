@@ -6,11 +6,10 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Official site inaccessible in retrieval",
-    "Pricing and governance",
-    "Current exports/integrations",
-    "Panel terms and study constraints"
+  "adoption_guidance": [
+    "Ask about pricing and governance.",
+    "Ask about current exports/integrations.",
+    "Ask about panel terms and study constraints."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://withoverheard.com",

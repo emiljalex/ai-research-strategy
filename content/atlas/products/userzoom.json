@@ -7,8 +7,8 @@
   "product_status": "acquired",
   "research_level": "discovered",
   "ownership_notes": "Merged under UserTesting name; website migration did not remove application access.",
-  "verification_gaps": [
-    "Verify current product sale/maintenance status and native AI separately from UserTesting."
+  "adoption_guidance": [
+    "Ask whether the product is still sold or maintained, and confirm native AI features separately from UserTesting."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.usertesting.com/",

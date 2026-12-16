@@ -6,12 +6,12 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "in_depth",
-  "verification_gaps": [
-    "ISO currency",
-    "Monthly billing amount",
-    "Exact realtime-voice credit wording",
-    "Independent synthetic-test validity and calibration",
-    "Retention and residency"
+  "adoption_guidance": [
+    "Ask which currency the price uses.",
+    "Ask about monthly billing amount.",
+    "Confirm how real-time voice use consumes credits.",
+    "Request independent evidence that synthetic test results match observed outcomes in comparable studies.",
+    "Ask about retention and residency."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.versive.co",

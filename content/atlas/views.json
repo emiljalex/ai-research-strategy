@@ -1,7 +1,7 @@
 {
   "m01_lifecycle": {
     "title": "Research activity coverage",
-    "note": "Counts per domain: F full, P partial, X explicitly unsupported, ? unknown. Domains are not a linear process.",
+    "note": "Coverage by activity. F = full, P = partial, X = explicitly unsupported, and ? = unknown. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -40,7 +40,7 @@
   },
   "m02_capabilities": {
     "title": "Detailed functional capabilities",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -239,7 +239,7 @@
   },
   "m03_qualitative": {
     "title": "Qualitative research",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -274,7 +274,7 @@
   },
   "m04_quantitative": {
     "title": "Quantitative research",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -303,7 +303,7 @@
   },
   "m05_synthesis": {
     "title": "Analysis and synthesis",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -334,7 +334,7 @@
   },
   "m06_ai_moderation": {
     "title": "AI-moderated research",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -367,7 +367,7 @@
   },
   "m07_participants": {
     "title": "Participant recruitment and management",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -396,7 +396,7 @@
   },
   "m08_repositories": {
     "title": "Repositories and institutional memory",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -427,7 +427,7 @@
   },
   "m09_operations": {
     "title": "Research operations and automation",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -460,7 +460,7 @@
   },
   "m10_strategy": {
     "title": "Product discovery and strategy",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -493,7 +493,7 @@
   },
   "m11_ai_evaluation": {
     "title": "AI products and human-AI evaluation",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -522,7 +522,7 @@
   },
   "m12_human_involvement": {
     "title": "Human involvement and automation",
-    "note": "Automation is task-specific editorial coding. Counts measure this dataset, not the full product. Filter product status before treating historical coverage as a current option.",
+    "note": "Compare what the tool automates with the work a researcher still does. Task counts cover the evidence in these profiles. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -533,7 +533,7 @@
       "conventional_task_count"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Documented automation levels",
@@ -545,7 +545,7 @@
   },
   "m13_formats": {
     "title": "Input and output compatibility",
-    "note": "Formats reflect explicit captured evidence, not every format a vendor may support. Filter product status before treating historical coverage as a current option.",
+    "note": "These are the formats named in the sources. Confirm the file types, limits and export settings your workflow requires. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -555,7 +555,7 @@
       "data_portability"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Documented inputs",
@@ -566,7 +566,7 @@
   },
   "m14_traceability": {
     "title": "Evidence traceability and research rigor",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -595,7 +595,7 @@
   },
   "m15_pricing": {
     "title": "Pricing and consumption models",
-    "note": "Each row retains billing period and unit. Missing prices are unknown or quote based; no currency conversion or total-cost ranking. Filter product status before treating historical coverage as a current option.",
+    "note": "Compare prices with their billing period and unit. Where pricing is unavailable, request a quote and confirm the currency and usage limits. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "pricing_plan_id",
       "tool_id",
@@ -618,8 +618,8 @@
       "verification_date"
     ],
     "labels": [
-      "Pricing plan id",
-      "Tool id",
+      "Pricing plan ID",
+      "Tool ID",
       "Product status",
       "Plan name",
       "Price amount",
@@ -636,13 +636,13 @@
       "Cost drivers",
       "Pricing notes",
       "Claim status",
-      "Verification date"
+      "As of"
     ],
     "type": "text"
   },
   "m16_integrations": {
     "title": "Integrations and interoperability",
-    "note": "Native connectors, files, third-party automation, APIs and MCP remain separate. Read scope notes before assuming read/write support. Filter product status before treating historical coverage as a current option.",
+    "note": "The table distinguishes native connectors, file transfer, third-party automation, APIs and MCP. Confirm read and write access before connecting research data. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -657,7 +657,7 @@
       "mcp"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Native",
@@ -673,7 +673,7 @@
   },
   "m17_governance": {
     "title": "Enterprise security and governance",
-    "note": "Vendor-reported claims are not independent audit review. Controls, eligibility and contractual terms differ. Filter product status before treating historical coverage as a current option.",
+    "note": "These controls are vendor-reported. Confirm which services, plans and contracts each control covers. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -698,7 +698,7 @@
       "other"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Soc2",
@@ -724,7 +724,7 @@
   },
   "m18_prerequisites": {
     "title": "Setup and practical prerequisites",
-    "note": "Specific documented requirements and labeled editorial conditions. Unknown is not no setup needed. Filter product status before treating historical coverage as a current option.",
+    "note": "Compare setup requirements for data, participants, integrations and access. Confirm requirements shown as unknown with the vendor. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -739,7 +739,7 @@
       "organization"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Data",
@@ -755,7 +755,7 @@
   },
   "m19_suitability": {
     "title": "Organizational suitability",
-    "note": "Suitability assessments are hypotheses for procurement evaluation; no hands-on performance claims. Filter product status before treating historical coverage as a current option.",
+    "note": "These fit assessments suggest where to start a procurement evaluation. Compare them with your team’s needs and test representative cases. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -765,24 +765,24 @@
       "intended_users",
       "best_fit_teams",
       "organization_sizes",
-      "editorial_use_case_assessments"
+      "use_case_fit"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Scope",
-      "Research level",
+      "Evidence depth",
       "Intended users",
       "Best fit teams",
       "Organization sizes",
-      "Editorial use case assessments"
+      "Use case fit"
     ],
     "type": "text"
   },
   "m20_relationships": {
     "title": "Overlap, complements and potential substitution",
-    "note": "Shared tasks do not establish replacement equivalence. Complement pairs do not imply a verified native integration. Filter product status before treating historical coverage as a current option.",
+    "note": "Tools may cover similar tasks or work at different stages. Test whether a potential substitute meets your requirements or a complementary tool accepts your data. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_relationship_id",
       "tool_id",
@@ -795,21 +795,21 @@
       "verification_date"
     ],
     "labels": [
-      "Tool relationship id",
-      "Tool id",
+      "Relationship ID",
+      "Tool ID",
       "Product status",
-      "Related tool id",
+      "Related tool ID",
       "Relationship type",
       "Capability scope",
-      "Rationale",
+      "Why these tools are related",
       "Assessment basis",
-      "Verification date"
+      "As of"
     ],
     "type": "text"
   },
   "m21_verification": {
-    "title": "Verification coverage",
-    "note": "In depth requires 4+ distinct official pages, 2+ directly opened, 3+ scoped capabilities and all six dimensions. It still does not mean every field is complete. Filter product status before treating historical coverage as a current option.",
+    "title": "Evidence by product",
+    "note": "In-depth profiles draw on at least four distinct official pages, including two full pages, and cover at least three scoped capabilities. The six evidence areas are shown for each product. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -826,13 +826,13 @@
       "governance"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
-      "Research level",
-      "Source records",
-      "Official source urls",
-      "Opened official urls",
+      "Documentation depth",
+      "Sources",
+      "Official source URLs",
+      "Full official pages",
       "Capabilities",
       "Pricing",
       "Integrations",
@@ -844,7 +844,7 @@
   },
   "m22_deployment": {
     "title": "Deployment and model dependencies",
-    "note": "Self-hosting, open source, model choice and BYOK are separate properties. Unknown values need product-specific verification. Filter product status before treating historical coverage as a current option.",
+    "note": "Compare hosting, licences, model dependencies and customization separately. Confirm the terms for your chosen deployment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -855,7 +855,7 @@
       "customization"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Deployment",
@@ -867,7 +867,7 @@
   },
   "m23_synthetic": {
     "title": "Synthetic research and simulation",
-    "note": "Generated from tool_capabilities. Unknown includes unresearched pairs. Full applies to the scoped task, not every possible feature.",
+    "note": "Full coverage applies to the task as defined. Unknown means the evidence is inconclusive or the task has no documented assessment. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -895,27 +895,27 @@
     "type": "capabilities"
   },
   "m24_status": {
-    "title": "Product status and verification queue",
-    "note": "Status is as of 2026-11-25. Historical and winding-down products remain visible but are not current adoption recommendations. Filter product status before treating historical coverage as a current option.",
+    "title": "Product status and adoption guidance",
+    "note": "Product status as of November 25, 2026. Consult individual profiles for later updates and confirm current availability before purchasing.",
     "columns": [
       "tool_id",
       "name",
       "product_status",
       "ownership_notes",
-      "verification_gaps"
+      "adoption_guidance"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Ownership notes",
-      "Verification gaps"
+      "Before adopting"
     ],
     "type": "text"
   },
   "m25_feature_depth": {
-    "title": "Named features and inventory depth",
-    "note": "Counts describe captured evidence. No product is marked as having an exhaustive feature inventory. Filter product status before treating historical coverage as a current option.",
+    "title": "Named features by availability",
+    "note": "Counts reflect features named in the sources. Check the feature availability table for plan or version details. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -929,11 +929,10 @@
       "legacy",
       "discontinued",
       "unknown",
-      "subfeatures",
-      "feature_inventory_status"
+      "subfeatures"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Feature records",
@@ -945,41 +944,36 @@
       "Legacy",
       "Discontinued",
       "Unknown",
-      "Subfeatures",
-      "Feature inventory status"
+      "Subfeatures"
     ],
     "type": "text"
   },
   "m26_reference_audit": {
     "title": "Published reference categories",
-    "note": "Mapping from the published Eleken article. A reference category is a discovery lead and requires separate feature evidence.",
+    "note": "Categories follow Eleken’s article on AI tools for UX research. Check each product profile for evidence of specific capabilities.",
     "columns": [
       "reference_id",
       "reference_section",
       "reference_label",
       "tool_id",
       "product_status",
-      "baseline_coverage",
-      "resolution_status",
       "rationale",
       "category_caution"
     ],
     "labels": [
-      "Reference id",
+      "Reference ID",
       "Reference section",
       "Reference label",
-      "Tool id",
+      "Tool ID",
       "Product status",
-      "Baseline coverage",
-      "Resolution status",
-      "Rationale",
+      "Product context",
       "Category caution"
     ],
     "type": "text"
   },
   "m27_brand_assets": {
-    "title": "Brand asset coverage",
-    "note": "Only reviewed downloaded assets are packaged. Product, family, parent, successor and historical marks remain distinct. Favicons are labeled separately. Filter product status before treating historical coverage as a current option.",
+    "title": "Product and brand artwork",
+    "note": "Counts describe the artwork used in the atlas. Marks may belong to the product, its brand family, parent company or successor.",
     "columns": [
       "tool_id",
       "name",
@@ -993,7 +987,7 @@
       "rights_status"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Wordmarks",
@@ -1001,14 +995,14 @@
       "Icons",
       "Favicons",
       "Preferred branding scope",
-      "Asset status",
+      "Artwork availability",
       "Rights status"
     ],
     "type": "text"
   },
   "m28_feature_availability": {
     "title": "Current, announced and historical features",
-    "note": "The feature record describes a scoped assertion. Beta, roadmap, legacy and unknown states remain separate from current functionality. Filter product status before treating historical coverage as a current option.",
+    "note": "Current features, announced features, previews, betas and historical functionality are listed separately. Check plan and version conditions. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -1021,12 +1015,12 @@
       "limitations"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
-      "Feature id",
+      "Feature ID",
       "Feature name",
-      "Parent feature id",
+      "Parent feature ID",
       "Availability",
       "Plan scope",
       "Limitations"
@@ -1035,7 +1029,7 @@
   },
   "m29_evaluation_methods": {
     "title": "Observed behavior, predictions and audits",
-    "note": "Predictions, automated audits, visual testing and observed participant behavior support different inferences. Filter product status before treating historical coverage as a current option.",
+    "note": "Predictions, automated audits and observed participant behaviour answer different questions. Choose the method that matches the inference you need. Check product status before using historical entries to make a purchasing decision.",
     "columns": [
       "tool_id",
       "name",
@@ -1050,7 +1044,7 @@
       "usability_testing"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
       "Observed heatmaps",
@@ -1065,27 +1059,21 @@
     "type": "capabilities"
   },
   "m30_documentation": {
-    "title": "Documentation inventory and research queue",
-    "note": "Unvisited documentation links and candidate labels are continuation work, not verified source or feature counts. Filter product status before treating historical coverage as a current option.",
+    "title": "Documentation and source types",
+    "note": "Source counts distinguish full pages from search extracts. Open a product profile for links and claim-level evidence.",
     "columns": [
       "tool_id",
       "name",
       "product_status",
       "opened_pages",
-      "indexed_extracts",
-      "unreviewed_links",
-      "failed_pages",
-      "candidate_labels"
+      "indexed_extracts"
     ],
     "labels": [
-      "Tool id",
+      "Tool ID",
       "Name",
       "Product status",
-      "Opened pages",
-      "Indexed extracts",
-      "Unreviewed links",
-      "Failed pages",
-      "Candidate labels"
+      "Full pages",
+      "Search extracts"
     ],
     "type": "text"
   }

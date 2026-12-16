@@ -18,4 +18,4 @@ A citation can take the team back to the original words. The harder question is 
 
 Pick one recommendation from a research readout. Identify the smallest change in interpretation that could make the team reconsider it. Who has the evidence to notice that change? Who can make it? Which decisions depend on it?
 
-[Run the library example in the Lab](/lab/#workbench). Its three invented accounts make the mechanism small enough to inspect. The broader question remains open. Which decisions deserve this level of visibility when there are hundreds of accounts, several languages, and people who disagree in good faith?
+[Run the library example in the Lab](/lab/#workbench). Use the three fictional accounts to trace what changes after a correction. In a larger study, give the same scrutiny to interpretations whose revision could change a recommendation, especially when accounts span languages or support competing explanations.

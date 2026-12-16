@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Numeric pricing and usage basis",
-    "Source grounding and dataset provenance per project",
-    "Exports and integrations",
-    "Certification report availability"
+  "adoption_guidance": [
+    "Ask what the service costs and how usage is billed.",
+    "Ask how each project’s results link to source data and where those data came from.",
+    "Ask about exports and integrations.",
+    "Ask about certification report availability."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://aaru.com",

@@ -56,6 +56,30 @@ class CatalogueTests(unittest.TestCase):
                 if key == 'm26_reference_audit':
                     self.assertEqual({r['reference_id'] for r in reader}, {'article-eleken-ai-ux-research'})
 
+    def test_public_tools_agree_on_scope_ai_use_and_adoption_guidance(self):
+        source = (ROOT / 'site' / 'rc03' / 'data' / 'tools.js').read_text(encoding='utf-8')
+        interactive = json.loads(source.removeprefix('const TD = ').rstrip().removesuffix(';'))
+        by_id = {tool['tool_id']: tool for tool in self.products}
+        with (ROOT / 'content' / 'atlas' / 'views' / 'm24_status.csv').open(newline='') as stream:
+            guidance = {row['tool_id']: row['adoption_guidance'] for row in csv.DictReader(stream)}
+        self.assertEqual(set(guidance), set(by_id))
+        self.assertEqual({record[0] for record in interactive['p']}, set(by_id))
+        self.assertEqual({task[0] for task in interactive['tasks']},
+                         {key for key, node in self.taxonomy['capabilities'].items() if node['node_type'] == 'task'})
+        coverage = ('full', 'partial', 'unsupported', 'unknown')
+        for index, record in enumerate(interactive['p']):
+            tool = by_id[record[0]]
+            with self.subTest(tool=record[0]):
+                self.assertNotIn('verification_gaps', tool)
+                self.assertEqual(interactive['advice'][index], tool.get('adoption_guidance', []))
+                self.assertEqual(guidance[record[0]], ' | '.join(interactive['advice'][index]))
+                self.assertEqual(
+                    {interactive['tasks'][row[0]][0]: (coverage[row[1]], row[4], interactive['words'][row[5]])
+                     for row in interactive['a'][index]},
+                    {row['capability_id']: (row['coverage'], row.get('ai_powered'), row['claim_status'])
+                     for row in tool['capabilities']},
+                )
+
 
 if __name__ == '__main__':
     unittest.main()

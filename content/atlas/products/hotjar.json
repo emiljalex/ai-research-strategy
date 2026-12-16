@@ -7,9 +7,9 @@
   "product_status": "renamed",
   "research_level": "profiled",
   "ownership_notes": "Official homepage states Hotjar is now Contentsquare; existing logins remain available.",
-  "verification_gaps": [
-    "Current Contentsquare AI features are not assigned to legacy Hotjar.",
-    "Historical Hotjar AI, contract limits and migration specifics need archival verification."
+  "adoption_guidance": [
+    "Ask separately which AI features your legacy Hotjar account and a current Contentsquare plan include.",
+    "If you use a legacy Hotjar account, confirm its AI features, contract limits and migration options."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.hotjar.com/",

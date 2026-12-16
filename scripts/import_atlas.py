@@ -6,9 +6,10 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
-import shutil
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
+
+from public_copy import findings
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / 'content' / 'atlas'
@@ -66,16 +67,43 @@ def safe_original(path, digest):
     return data
 
 
+def comparison_records(source, definitions, catalog):
+    # Only the public comparison schema determines which columns leave the catalogue.
+    rows_by_view = {}
+    for key, definition in definitions.items():
+        with (source / 'views' / (key + '.csv')).open(newline='', encoding='utf-8') as stream:
+            records = []
+            for row in csv.DictReader(stream):
+                if key == 'm26_reference_audit' and row['reference_id'] != 'article-eleken-ai-ux-research':
+                    continue
+                if key == 'm24_status':
+                    row['adoption_guidance'] = ' | '.join(catalog[row['tool_id']].get('adoption_guidance', []))
+                if key == 'm19_suitability' and 'use_case_fit' not in row:
+                    row['use_case_fit'] = row['editorial_use_case_assessments']
+                if key == 'm27_brand_assets':
+                    row['asset_status'] = ('Artwork available' if row['preferred_branding_scope']
+                                           else 'No artwork available')
+                records.append({column: row[column] for column in definition['columns']})
+        rows_by_view[key] = records
+    return rows_by_view
+
+
 def import_catalogue(source):
     def rows(name):
         return json.loads((source / 'json' / f'{name}.json').read_text())
     def indexed(name, key=''):
         return {r[key or name[:-1] + '_id']: r for r in rows(name)}
 
-    catalog = {r['tool_id']: select(r, 'tool_id name description scope ai_class product_status research_level license ownership_notes verification_gaps last_verified_date')
-               for r in rows('tools')}
-    for r in rows('tools'):
-        catalog[r['tool_id']]['website'] = public_url(r['website'])
+    catalog = {}
+    for row in rows('tools'):
+        tid = row['tool_id']
+        tool = select(row, 'tool_id name description scope ai_class product_status research_level license ownership_notes last_verified_date')
+        tool['website'] = public_url(row['website'])
+        public_profile = PUBLIC / 'products' / (tid + '.json')
+        guidance = json.loads(public_profile.read_text(encoding='utf-8')).get('adoption_guidance') if public_profile.is_file() else None
+        if guidance:
+            tool['adoption_guidance'] = guidance
+        catalog[tid] = tool
     categories = indexed('categories', 'category_id')
     caps = indexed('capabilities', 'capability_id')
     sources = {}
@@ -115,6 +143,7 @@ def import_catalogue(source):
             if table == 'tool_integrations':
                 entry['name'] = integrations[r['integration_id']]['name']
             catalog[r['tool_id']][key].append(entry)
+    artwork = {}
     for r in rows('assets'):
         variant = DISPLAY_VARIANTS.get(r['tool_id'])
         selected = r['asset_id'] == variant if variant else r['is_preferred']
@@ -125,38 +154,38 @@ def import_catalogue(source):
         original = source / r['relative_path']
         data = safe_original(original, r['sha256'])
         name = tid + original.suffix.lower()
-        (ROOT / 'assets' / 'brands').mkdir(parents=True, exist_ok=True)
-        (ROOT / 'assets' / 'brands' / name).write_bytes(data)
+        artwork[name] = data
         mark = select(r, 'asset_id asset_type branding_scope identity_notes provenance rights_status rights_url retrieved_date sha256 width height')
         mark.update(file=name, source_page_url=public_url(r['source_page_url']), source_url=public_url(r['source_url']))
         if tid in DARK_BACKGROUNDS:
             mark['dark_background'] = True
         catalog[tid]['mark'] = mark
 
+    taxonomy = {
+        'categories': {k: v['name'] for k, v in categories.items()},
+        'capabilities': {k: select(v, 'name parent_capability_id node_type sort_order description') for k, v in caps.items()},
+    }
+    definitions = json.loads((PUBLIC / 'views.json').read_text(encoding='utf-8'))
+    rows_by_view = comparison_records(source, definitions, catalog)
+    for group in (catalog, taxonomy, sources, rows_by_view):
+        matches = findings(json.dumps(group, ensure_ascii=False))
+        if matches:
+            raise ValueError('Revise public-facing catalogue copy before importing: ' + ', '.join(sorted(matches)))
+
     for tool in catalog.values():
         write_json(PUBLIC / 'products' / (tool['tool_id'] + '.json'), tool)
     write_json(PUBLIC / 'sources.json', sources)
-    write_json(PUBLIC / 'taxonomy.json', {
-        'categories': {k: v['name'] for k, v in categories.items()},
-        'capabilities': {k: select(v, 'name parent_capability_id node_type sort_order description') for k, v in caps.items()},
-    })
-    definitions = json.loads((source / 'views/matrix_definitions.json').read_text())
+    write_json(PUBLIC / 'taxonomy.json', taxonomy)
+    brands = ROOT / 'assets' / 'brands'
+    brands.mkdir(parents=True, exist_ok=True)
+    for name, data in artwork.items():
+        (brands / name).write_bytes(data)
     for key, definition in definitions.items():
-        table = source / 'views' / (key + '.csv')
-        dest = PUBLIC / 'views' / table.name
-        dest.parent.mkdir(exist_ok=True)
-        if key == 'm26_reference_audit':
-            # Public article only. Image references supplied privately stay in the research archive.
-            with table.open(newline='') as src, dest.open('w', newline='') as out:
-                reader = csv.DictReader(src)
-                writer = csv.DictWriter(out, fieldnames=reader.fieldnames)
-                writer.writeheader()
-                writer.writerows(row for row in reader if row['reference_id'] == 'article-eleken-ai-ux-research')
-            definition['title'] = 'Published reference categories'
-            definition['note'] = 'Mapping from the published Eleken article. A reference category is a discovery lead and requires separate feature evidence.'
-        else:
-            shutil.copyfile(table, dest)
-    write_json(PUBLIC / 'views.json', definitions)
+        dest = PUBLIC / 'views' / (key + '.csv')
+        with dest.open('w', newline='', encoding='utf-8') as out:
+            writer = csv.DictWriter(out, fieldnames=definition['columns'])
+            writer.writeheader()
+            writer.writerows(rows_by_view[key])
     print(f'{len(catalog)} public product profiles, {len(sources)} public source records, {len(definitions)} comparative views.')
 
 

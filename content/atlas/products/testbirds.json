@@ -6,10 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "ownership_notes": "UNGUESS acquired Testbirds in June 2026; integration of TRYBER and Nest was described as a future objective.",
-  "verification_gaps": [
-    "Founding year conflicts: homepage says 2012, acquisition announcement says 2011.",
-    "Verify service-specific recruitment availability, support scope and current credit-expiry terms."
+  "ownership_notes": "UNGUESS acquired Testbirds in June 2026. Confirm TRYBER and Nest availability separately.",
+  "adoption_guidance": [
+    "Check service-specific recruitment availability, support scope and current credit-expiry terms."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.testbirds.com/en/",
@@ -59,8 +58,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: AI-generated summaries. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: AI-generated summaries.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [
@@ -71,8 +70,8 @@
       "capability_id": "transcription",
       "coverage": "partial",
       "delivery": "native",
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Transcripts. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Transcripts.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

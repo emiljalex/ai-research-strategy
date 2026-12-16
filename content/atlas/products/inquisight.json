@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Pricing and usage conditions",
-    "Trust/privacy documentation",
-    "Native integration and export details",
-    "Method limits and independent validation"
+  "adoption_guidance": [
+    "Ask about pricing and usage conditions.",
+    "Ask about trust/privacy documentation.",
+    "Ask about native integration and export details.",
+    "Ask where the method breaks down and what independent evidence supports it."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://inquisight.tech",

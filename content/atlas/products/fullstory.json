@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify base replay and capture plan limits, StoryAI Premium pricing and detailed security scope."
+  "adoption_guidance": [
+    "Check base replay and capture plan limits, StoryAI Premium pricing and detailed security scope."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.fullstory.com/",
@@ -44,8 +44,8 @@
       "coverage": "partial",
       "delivery": "native",
       "ai_powered": true,
-      "human_involvement": "Editorial effective-use requirement: scope the task, supply appropriate evidence and review outputs. Exact execution autonomy is not inferred from the AI flag.",
-      "scope_notes": "Narrow feature inventory evidence: Opportunities. Broader task coverage remains unverified.",
+      "human_involvement": "Define the task, supply appropriate evidence and review the output.",
+      "scope_notes": "Documented features within this scope: Opportunities.",
       "claim_status": "vendor_reported",
       "verification_date": "2026-11-25",
       "sources": [

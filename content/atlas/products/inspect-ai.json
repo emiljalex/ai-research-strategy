@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Inspect deployment governance and current provider support.",
+  "adoption_guidance": [
+    "Check deployment governance and current provider support.",
     "Validate benchmark representativeness for the intended user experience."
   ],
   "last_verified_date": "2026-11-25",

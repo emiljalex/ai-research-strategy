@@ -7,7 +7,6 @@
   "product_status": "winding_down",
   "research_level": "discovered",
   "ownership_notes": "Read-only from 2026-10-31; scheduled shutdown 2026-11-30. Official deprecations recommends migration to Promptfoo.",
-  "verification_gaps": [],
   "last_verified_date": "2026-11-25",
   "website": "https://developers.openai.com/api/docs/guides/evals",
   "identity_sources": [

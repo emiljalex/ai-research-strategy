@@ -7,9 +7,9 @@
   "product_status": "active",
   "research_level": "profiled",
   "ownership_notes": "Acquired by Lumivero in September 2024.",
-  "verification_gaps": [
-    "Verify current base license costs and AI credit bundle prices.",
-    "Inspect import/export and team collaboration models."
+  "adoption_guidance": [
+    "Check base license costs and AI credit bundle prices.",
+    "Check import/export and team collaboration models."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://atlasti.com/",

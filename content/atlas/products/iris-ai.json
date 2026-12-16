@@ -6,8 +6,8 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify current price, corporate status, data retention, model dependencies and exact export formats."
+  "adoption_guidance": [
+    "Check price, corporate status, data retention, model dependencies and exact export formats."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://iris.ai",

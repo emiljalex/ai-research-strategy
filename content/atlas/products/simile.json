@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Public pricing and commercial minimums",
-    "Exports, API, MCP and named integrations",
-    "Enterprise certifications and training terms for customer data",
-    "Independent current-product performance"
+  "adoption_guidance": [
+    "Ask about public pricing and commercial minimums.",
+    "Ask about exports, API, MCP and named integrations.",
+    "Ask about enterprise certifications and training terms for customer data.",
+    "Ask for independent evaluation of the current product."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.simile.com",

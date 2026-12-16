@@ -6,9 +6,9 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Product page and pricing differ on benchmarking plan scope; verify with vendor.",
-    "No numeric subscription amount adopted from conflicting title; security terms remain unverified."
+  "adoption_guidance": [
+    "Product and pricing pages disagree on which plans include benchmarking. Confirm eligibility before purchase.",
+    "Ask for the subscription price and applicable security terms. Published pricing wording is inconsistent."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.eyequant.com/",

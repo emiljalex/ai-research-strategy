@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify Plus calculator and AI consumption limits; audit data handling and Agent Analytics evaluators."
+  "adoption_guidance": [
+    "Estimate cost with the Plus calculator, confirm AI limits and data handling, and test the Agent Analytics evaluators on representative cases."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://amplitude.com/",

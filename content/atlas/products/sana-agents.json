@@ -7,8 +7,8 @@
   "product_status": "acquired",
   "research_level": "profiled",
   "ownership_notes": "Workday completed acquisition of Sana on 2025-11-04; Sana Learn is a separate learning offering.",
-  "verification_gaps": [
-    "Confirm standalone Sana Agents availability, legacy customer migration, current connectors and governance."
+  "adoption_guidance": [
+    "Check standalone Sana Agents availability, legacy customer migration, current connectors and governance."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.sana.ai",

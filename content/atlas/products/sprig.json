@@ -6,11 +6,11 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Detailed current MCP operation scope",
-    "Retention, AI provider and training terms",
-    "Named native integration entitlements",
-    "Legacy replay/heatmap availability after current survey repositioning"
+  "adoption_guidance": [
+    "Ask about detailed current MCP operation scope.",
+    "Ask about retention, AI provider and training terms.",
+    "Ask about named native integration entitlements.",
+    "Confirm whether replay and heatmaps are still available alongside the current survey offering."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.sprig.com",
@@ -130,7 +130,7 @@
   ],
   "limits": [
     {
-      "description": "Detailed MCP operations and analysis assumptions were not established from the homepage.",
+      "description": "Ask which MCP operations are supported and what assumptions the analysis uses.",
       "claim_status": "unknown",
       "sources": [
         "ainative-sprig-home"

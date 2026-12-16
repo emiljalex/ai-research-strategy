@@ -7,8 +7,8 @@
   "product_status": "discontinued",
   "research_level": "discovered",
   "ownership_notes": "Official announcement sets end of life at 2026-08-31; repository is archived and no longer accepts security reports.",
-  "verification_gaps": [
-    "Verify any surviving cloud service and migration terms independently before considering use."
+  "adoption_guidance": [
+    "Ask whether a hosted service remains available and how to migrate an existing account."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://flowiseai.com",

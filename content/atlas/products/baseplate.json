@@ -6,11 +6,6 @@
   "ai_class": "ai_native",
   "product_status": "unknown",
   "research_level": "discovered",
-  "verification_gaps": [
-    "Review current plan entitlements and usage economics",
-    "Verify governance controls and contractual details",
-    "Complete deeper help-center feature inventory"
-  ],
   "last_verified_date": "2026-11-25",
   "website": "https://baseplate.ai/",
   "identity_sources": [
@@ -87,7 +82,7 @@
   "integrations": [],
   "limits": [
     {
-      "description": "Current homepage retrieval failed. Other similarly named Baseplate products were not treated as successors.",
+      "description": "Current Baseplate service availability is unknown. Confirm any successor directly before migrating.",
       "claim_status": "editorial_assessment",
       "sources": []
     }

@@ -6,9 +6,9 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
+  "adoption_guidance": [
     "Validate AI analysis traceability and training policy.",
-    "Resolve seat/plan inconsistencies across older and current pricing pages."
+    "Confirm seat limits and plan terms before purchase. Older pricing pages differ."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.userlytics.com/",

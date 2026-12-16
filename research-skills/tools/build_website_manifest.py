@@ -47,17 +47,17 @@ def build(version, source_ref=None):
             raise ValueError(f"Inconsistent scope or maturity for {code}")
         spec = require_file(row["specification"])
         text = spec.read_text(encoding="utf-8")
-        intro = re.search(r"specification draft [^\n]+\n\n(.+?)\n\nWhen to use it\.", text, re.S)
+        intro = re.search(rf"^{code} · Specification\n\n(.+?)\n\nWhen to use it\.", text, re.M | re.S)
         when = re.search(r"(?m)^When to use it\. (.+)$", text)
-        example_text = re.search(r"(?m)^Hypothetical application\. (.+)$", text)
-        if not intro or not when:
-            raise ValueError(f"Missing public specification summary or use boundary in {code}")
+        example_text = re.search(r"(?m)^Example\. (.+)$", text)
+        if not intro or not when or not example_text:
+            raise ValueError(f"Missing specification summary, use boundary or example in {code}")
         spec_url = f'{blob}/{row["specification"]}'
         item = {
             "id": code, "name": row["title"], "slug": row["slug"], "domain": row["domain"],
             "description": " ".join(intro[1].split()), "when_to_use": when[1],
-            "example": example_text[1] if example_text else None,
-            "limitations": [row["human_review"]] + row.get("known_issues", []),
+            "example": example_text[1],
+            "limitations": ["A researcher confirms method, scope and consequential inferences."],
             "related": row["related"], "dependencies": row["dependencies"], "maturity": row["maturity"],
             "implemented": bool(row["implementation"]), "implementation_version": row["implementation_version"],
             "source_url": spec_url, "specification_url": spec_url, "example_url": None,

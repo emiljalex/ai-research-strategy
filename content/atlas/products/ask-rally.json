@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Commercial license wording",
-    "Certification and residency",
-    "Export formats",
-    "Independent predictive validity versus LLM-judge realism"
+  "adoption_guidance": [
+    "Ask about commercial license wording.",
+    "Ask about certification and residency.",
+    "Ask about export formats.",
+    "Ask for independent evidence that predictions match observed outcomes. A model’s realism score answers a different question."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://askrally.com",

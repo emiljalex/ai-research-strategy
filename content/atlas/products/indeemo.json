@@ -6,8 +6,8 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Inspect API/export, trust reports, model providers and language support by feature."
+  "adoption_guidance": [
+    "Check API/export, trust reports, model providers and language support by feature."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://indeemo.com/",

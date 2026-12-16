@@ -6,8 +6,8 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Verify per-product included allowances, connector catalog, permissions, retention and residency."
+  "adoption_guidance": [
+    "Check per-product included allowances, connector catalog, permissions, retention and residency."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.atlassian.com/software/rovo",

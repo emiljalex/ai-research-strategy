@@ -141,7 +141,7 @@ chatgpt,ChatGPT,active,chatgpt--add-project-sources,Add to project sources,chatg
 chatgpt,ChatGPT,active,chatgpt--deep-research,Deep research,,current,,
 chatgpt,ChatGPT,active,chatgpt--manage-sites,Manage sites,chatgpt--deep-research,current,,
 chatgpt,ChatGPT,active,chatgpt--meeting-action-items,Suggested action items,chatgpt--meetings-plugin,beta,,
-chatgpt,ChatGPT,active,chatgpt--meetings-plugin,Meetings,,beta,Pro and Business; limited Enterprise alpha,Other operating systems are announced as coming soon.
+chatgpt,ChatGPT,active,chatgpt--meetings-plugin,Meetings,,beta,Pro and Business; limited Enterprise alpha,Confirm whether your operating system is supported.
 chatgpt,ChatGPT,active,chatgpt--project-instructions,Project instructions,chatgpt--projects,current,,
 chatgpt,ChatGPT,active,chatgpt--project-memory,Project memory,chatgpt--projects,current,,
 chatgpt,ChatGPT,active,chatgpt--project-only-memory,Project-only memory,chatgpt--projects,current,,
@@ -766,7 +766,7 @@ maze,Maze,active,maze--mobile-testing,Mobile Testing,,current,,
 maze,Maze,active,maze--moderated-interviews,Moderated Interviews,,current,,
 maze,Maze,active,maze--panel,Panel,,current,,
 maze,Maze,active,maze--prototype-testing,Prototype Testing,,current,,
-maze,Maze,active,maze--study-type-recommendations,Study type recommendations,maze--ai-study-builder,roadmap,,Announced as coming soon.
+maze,Maze,active,maze--study-type-recommendations,Study type recommendations,maze--ai-study-builder,roadmap,,The vendor announced this feature. Confirm current availability.
 maze,Maze,active,maze--surveys,Surveys,,current,,
 maze,Maze,active,maze--tree-testing,Tree testing,,current,,
 maze,Maze,active,maze--upload-your-brief,Upload your brief,maze--ai-study-builder,current,,
@@ -947,7 +947,7 @@ perplexity,Perplexity,active,perplexity--artifacts,Artifacts,,current,Paid Compu
 perplexity,Perplexity,active,perplexity--automations,Automations,,current,,Minimum recurring interval is fifteen minutes.
 perplexity,Perplexity,active,perplexity--brain,Brain,,preview,Max and Enterprise Max,Research Preview rollout; incognito sessions excluded.
 perplexity,Perplexity,active,perplexity--brain-skill-improvement,Skill improvement,perplexity--brain,preview,Max subscribers in the United States,Updates only skills created by Brain; enabled by default.
-perplexity,Perplexity,active,perplexity--computer-deep-research,Deep Research,,current,Pro and Max on web,New experience is not yet in desktop or mobile apps.
+perplexity,Perplexity,active,perplexity--computer-deep-research,Deep Research,,current,Pro and Max on web,Access is limited to the web version.
 perplexity,Perplexity,active,perplexity--conditional-triggers,Conditional Triggers,perplexity--automations,current,,
 perplexity,Perplexity,active,perplexity--credential-vault,Credential vault,perplexity--projects,current,,
 perplexity,Perplexity,active,perplexity--model-council,Model Council,,current,Pro and Max on web,Uses Computer credits.
@@ -1178,7 +1178,7 @@ tellet,Tellet,active,tellet--ai-search,AI Search,,current,,
 tellet,Tellet,active,tellet--csv-export,CSV Export,,current,,
 tellet,Tellet,active,tellet--design,Design.,,current,,
 tellet,Tellet,active,tellet--embed,Tellet Embed,,preview,,
-tellet,Tellet,active,tellet--embed-categorisation,Categorisation,tellet--embed,roadmap,,Embed page explicitly labels categorisation as coming soon.
+tellet,Tellet,active,tellet--embed-categorisation,Categorisation,tellet--embed,roadmap,,Confirm whether embedded categorisation is available.
 tellet,Tellet,active,tellet--embed-complete-conversation-data,Complete Conversation Data,tellet--embed,current,,
 tellet,Tellet,active,tellet--interview,Interview.,,current,,
 tellet,Tellet,active,tellet--key-quotes,Key Quotes,,current,,

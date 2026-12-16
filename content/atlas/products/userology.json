@@ -6,11 +6,11 @@
   "ai_class": "ai_native",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Access fee and recruitment economics",
-    "File exports/API/integrations",
-    "Training, residency and deletion",
-    "Limits on session duration and technical access"
+  "adoption_guidance": [
+    "Ask about access fee and recruitment economics.",
+    "Ask about file exports/API/integrations.",
+    "Ask about training, residency and deletion.",
+    "Ask about limits on session duration and technical access."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.userology.co",

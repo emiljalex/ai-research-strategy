@@ -6,11 +6,11 @@
   "ai_class": "ai_augmented",
   "product_status": "active",
   "research_level": "profiled",
-  "verification_gaps": [
-    "Current language coding pipeline, FAQ dated2025",
-    "Public credit rates",
-    "Model/provider changes since FAQ",
-    "SOC/ISO, residency and contract deletion schedule"
+  "adoption_guidance": [
+    "Confirm which languages the current coding system supports. The FAQ is dated 2025.",
+    "Ask about public credit rates.",
+    "Ask which model providers are currently in use and whether they differ from the FAQ.",
+    "Request the SOC report, ISO certification scope, hosting regions and contractual deletion schedule."
   ],
   "last_verified_date": "2026-11-25",
   "website": "https://www.nexxt.in/inca-conversational-research-platform",
