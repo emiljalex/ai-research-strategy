@@ -1,4 +1,2 @@
-/* Keep the comparison selection across pages, without covering unrelated content. */
-const home0=VIEWS.home;VIEWS.home=()=>home0().replace(/<a href="#" role="button" class="" data-panel="shift:1\.2">/, '<a href="#rdm">');
 const systems0=VIEWS.systems;VIEWS.systems=()=>systems0().replace(/<a href="#" role="button" class="" data-panel="shift:1\.2">/, '<a href="#rdm">');
 const rdmV2=VIEWS.rdm;VIEWS.rdm=arg=>{const html=rdmV2(arg);return arg==='kit'?html.replace('<section class="sec" aria-labelledby="rdm-dsh">',`<div class="sh-tools rdm-band-l"><span><p class="kick">Worked example · synthetic</p><b>See how the tables work together</b><em>Inspect the populated example, adjust the ratings and trace the evidence. Download the corresponding populated workbook.</em></span><a href="#rdm/example" class="tlink">Explore the example ${arrow}</a></div><section class="sec" aria-labelledby="rdm-dsh">`):html;};

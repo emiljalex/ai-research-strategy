@@ -2,25 +2,59 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>AI Research Strategy</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='1' y='9' width='10' height='22' rx='3' fill='%23FFC20E'/%3E%3Crect x='13' y='9' width='10' height='22' rx='3' fill='%231F5BE0'/%3E%3Crect x='25' y='9' width='14' height='22' rx='3' fill='%23EE3B2A'/%3E%3C/svg%3E">
 <!-- RC03_CSS -->
 </head>
 <body>
-<main id="app"><noscript><div class="nojs"><h1>AI Research Strategy</h1><p>Enable JavaScript to browse the interactive guide.</p></div></noscript></main>
+<a class="skip site-skip" href="#app" data-skip>Skip to content</a>
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="/" aria-label="AI Research Strategy, home">
+      <span class="logo" aria-hidden="true"><i class="ly">AI</i><i class="lb">RE</i><i class="lr">STRA</i></span>
+      <span class="brand-t">AI Research<br>Strategy</span>
+    </a>
+    <nav class="nav-levels" aria-label="What is changing">
+      <a href="/speed/" data-lv="speed"><span class="nav-stack" aria-hidden="true"></span>Speed</a>
+      <a href="/scale/" data-lv="scale"><span class="nav-stack" aria-hidden="true"></span>Scale</a>
+      <a href="/reach/" data-lv="reach"><span class="nav-stack" aria-hidden="true"></span>Reach</a>
+      <a href="/ready/" data-lv="ready"><span class="nav-stack" aria-hidden="true"></span>Data ready</a>
+    </nav>
+    <nav class="nav-lib" aria-label="Library">
+      <a href="/skills/">Skills</a>
+      <a href="/tools/">Tools</a>
+      <a href="/perspectives/">Perspectives</a>
+    </nav>
+    <button class="s-search" type="button" data-search aria-label="Search the guide" aria-keyshortcuts="/" aria-haspopup="dialog" title="Search the guide (/)"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l5 5"/></svg><kbd>/</kbd></button>
+    <button class="nav-index" type="button" data-index aria-haspopup="dialog"><span class="ni-ic" aria-hidden="true"><i></i><i></i><i></i></span><span class="ni-t">All questions</span></button>
+    <button class="nav-menu" type="button" data-menu aria-haspopup="dialog" aria-label="Open menu"><i></i><i></i></button>
+  </div>
+  <div class="nav-ctx"></div>
+  <div class="nav-progress" aria-hidden="true"><i></i></div>
+</header>
+<main id="app" tabindex="-1"><!-- CONTENT --></main>
+<footer class="foot" id="foot"></footer>
+
 <div class="layer" id="drawer" hidden>
   <div class="scrim" data-close></div>
-  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="dr-h" tabindex="-1">
-    <div class="dr-top"><a href="#" role="button" class="dr-back" hidden>← Back</a><a href="#" role="button" class="dr-x" data-close aria-label="Close panel">×</a></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-label="Details" tabindex="-1">
+    <div class="dr-top"><button type="button" class="dr-back" hidden>Back</button><button type="button" class="dr-x" data-close aria-label="Close">×</button></div>
     <div class="dr-b"></div>
   </aside>
+</div>
+<div class="layer" id="index" hidden>
+  <div class="scrim" data-close></div>
+  <div class="ix" role="dialog" aria-modal="true" aria-label="All questions" tabindex="-1">
+    <button type="button" class="ix-x" data-close aria-label="Close">×</button>
+    <div class="ix-b"></div>
+  </div>
 </div>
 <div class="layer" id="search" hidden>
   <div class="scrim" data-close></div>
   <div class="sr" role="dialog" aria-modal="true" aria-label="Search the guide">
-    <div class="sr-in"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input type="search" placeholder="Search lenses, workflows, skills, tools, reading" aria-label="Search the guide" autocomplete="off"><kbd>Esc</kbd></div>
+    <div class="sr-in"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input type="search" placeholder="Search questions, skills, workflows, tools, reading" aria-label="Search the guide" autocomplete="off"><kbd>Esc</kbd></div>
     <div class="sr-res"></div>
   </div>
 </div>

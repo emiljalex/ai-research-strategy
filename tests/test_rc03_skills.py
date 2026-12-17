@@ -40,7 +40,7 @@ class SkillsPublicationTests(unittest.TestCase):
             key = skill["id"]
             with self.subTest(skill=key):
                 self.assertEqual(by_id[key][1], skill["name"])
-                availability = "Downloadable prototype" if skill["implemented"] else "Specification"
+                availability = "Downloadable skill" if skill["implemented"] else "Specification"
                 self.assertEqual(by_id[key][3], availability)
                 self.assertEqual(by_id[key][8], skill["related"])
                 self.assertEqual(library["details"][key]["specification"], f"/assets/rc03/skills/{key}.md")
@@ -55,8 +55,8 @@ class SkillsPublicationTests(unittest.TestCase):
         self.assertNotIn("data:application/zip;base64", self.result)
         self.assertNotIn("github.com/emiljalex/ai-research-skills", self.result)
         self.assertNotIn("Download the complete library", self.result)
-        self.assertIn("href=\"${p.download.url}\"", self.result)
-        self.assertIn("href=\"${p.example}\"", self.result)
+        self.assertIn("href=\"${esc(s.dl)}\"", self.result)
+        self.assertIn("xa(p.example,", self.result)
         self.assertIn("Execution unverified", self.result)
         self.assertNotIn("Runtime validation is pending", self.result)
         self.assertNotIn("In development", self.result)

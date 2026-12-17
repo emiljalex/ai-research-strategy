@@ -129,7 +129,7 @@ const costLine = pi => {
 };
 const needs = pi => [...TD.need[pi], ...TD.r[pi].filter(x => !TD.need[pi].some(([, v]) => v.includes(x[0].slice(0, 30)))).map(x => ['', x[0]])];
 const depends = pi => { const [m, d, li] = TD.dep[pi]; const I = TD.i[pi]; return [...(m ? [['AI models', m]] : []), ...(d ? [['Deployment', d]] : []), ...(li ? [['Licence', li]] : []), ...(I.length ? [['Connects to', `${I.slice(0, 5).map(x => x[0]).join(', ')}${I.length > 5 ? ` and ${I.length - 5} more` : ''}`]] : [])]; };
-const watch = pi => TD.l[pi].map(x => ['', x[0]]);
+const limitations = pi => TD.l[pi].map(x => ['', x[0]]);
 const goodFor = pi => { const A = TD.a[pi]; return [A.filter(a => a[1] === 0).map(a => TT.tasks[a[0]].n), A.filter(a => a[1] === 1).map(a => TT.tasks[a[0]].n)]; };
 const fact = (k, rows, none) => {
   if (!rows.length) return `<div class="bf"><dt>${k}</dt><dd class="none">${none}</dd></div>`;
@@ -141,25 +141,41 @@ const beforeChoose = pi => { const c = costLine(pi); return `<dl class="bfs">
   <div class="bf"><dt>Cost</dt><dd><b>${c[0]}.</b> <span class="mut">${c[1]}</span></dd></div>
   ${fact('What it needs', needs(pi), 'Not documented. Ask the vendor about setup, data and access.')}
   ${fact('What it depends on', depends(pi), 'Not documented. Ask which AI models and services it relies on.')}
-  ${fact('Watch for', watch(pi), 'Ask the vendor about limitations for your use case.')}
+  ${fact('Watch for', limitations(pi), 'Ask the vendor about limitations for your use case.')}
 </dl>`; };
 
 /* ---------- comparison selection: up to four, kept across pages ---------- */
-const CMP = { ids: [] };
+// Only public product IDs survive navigation, scoped to this tab. The tray
+// and share links still work in browsers that disable session storage.
+const compareKey = 'guide-comparison';
+const comparisonIds = text => [...new Set(text.split(',').filter(id => Object.hasOwn(TT.pById, id)))].slice(0, 4);
+function savedComparison(fallback = []) {
+  try { return comparisonIds(sessionStorage.getItem(compareKey) || ''); }
+  catch { return fallback; }
+}
+const CMP = { ids: savedComparison(), showHere: false };
 const cmpHas = id => CMP.ids.includes(id);
 const cmpLabel = id => cmpHas(id) ? 'In comparison' : CMP.ids.length >= 4 ? 'Comparison full' : 'Add to comparison';
 function cmpToggle(id) {
   if (cmpHas(id)) CMP.ids = CMP.ids.filter(x => x !== id);
   else if (CMP.ids.length < 4) CMP.ids.push(id);
+  CMP.showHere = true;
   renderTray();
-  document.querySelectorAll('[data-cmp]').forEach(b => { b.setAttribute('aria-pressed', cmpHas(b.dataset.cmp)); b.textContent = cmpLabel(b.dataset.cmp); });
 }
 function renderTray() {
+  try {
+    if (CMP.ids.length) sessionStorage.setItem(compareKey, CMP.ids.join(','));
+    else sessionStorage.removeItem(compareKey);
+  } catch { /* The in-memory tray remains usable. */ }
+  document.querySelectorAll('[data-cmp]').forEach(b => {
+    b.setAttribute('aria-pressed', cmpHas(b.dataset.cmp));
+    b.textContent = cmpLabel(b.dataset.cmp);
+  });
   let t = document.getElementById('tray');
   if (!t) { t = document.createElement('div'); t.id = 'tray'; t.className = 'tray'; t.setAttribute('aria-label', 'Comparison'); t.setAttribute('role', 'region'); document.body.appendChild(t); }
-  t.hidden = !CMP.ids.length || !location.hash.startsWith('#tools');
+  t.hidden = !CMP.ids.length || activeView === 'compare' || (activeView !== 'tools' && !CMP.showHere);
   t.innerHTML = `<p class="kick">Compare ${CMP.ids.length} of 4</p><div class="tr-l">${CMP.ids.map(id => { const p = TT.pById[id]; return `<span class="tr-c">${esc(p.n)}<button type="button" data-uncmp="${id}" aria-label="Remove ${esc(p.n)}">×</button></span>`; }).join('')}</div>
-    <a class="btn btn-g" href="#compare/${CMP.ids.join(',')}">Compare</a><button type="button" class="tr-x" data-uncmp="*">Clear</button>`;
+    <a class="btn btn-g" href="/tools/#compare/${CMP.ids.join(',')}">Compare</a><button type="button" class="tr-x" data-uncmp="*">Clear</button>`;
 }
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-cmp],[data-uncmp],[data-preset],[data-addcmp]');
@@ -250,12 +266,13 @@ function drawWall(root) {
   root.querySelector('[data-wnote]').innerHTML = AXES[TW.axis].note();
   root.querySelector('[data-wfs]').innerHTML = focusStrip();
   root.querySelector('[data-wall]').innerHTML = wallRows();
+  normalizeLinks(root.querySelector('[data-wall]'));
   root.querySelector('[data-wall]').classList.toggle('focusing', !!TW.focus);
   root.querySelectorAll('[data-axis]').forEach(b => b.setAttribute('aria-pressed', b.dataset.axis === TW.axis));
 }
 function viewToolsHome() {
   return `<div class="site">
-  ${siteHead('tools')}
+
   <section class="pg-h tl-h">
     <div>
       <p class="kick">Library · Tools atlas · ${lensTag(LENSES[1])}</p>
@@ -275,7 +292,7 @@ function viewToolsHome() {
     <a href="#" role="button" data-search class="tl-xa">${ICON_SEARCH}<span><b>Looking for something else?</b> Search tools, tasks and skills</span><kbd>/</kbd></a>
     <a class="tl-xa" href="#compare/"><span class="arr-b">${arrow}</span><span><b>Comparing a shortlist?</b> Put up to four side by side</span></a>
   </section>
-  ${siteFoot()}
+
 </div>`;
 }
 function wireToolsHome(root) {
@@ -288,7 +305,7 @@ function wireToolsHome(root) {
     sug.innerHTML = hits.map(p => `<button type="button" data-wfocus="${p.id}">${markSm(p)}<b>${esc(p.n)}</b><em>${groupOf(p).n}</em></button>`).join('') || (v ? '<p class="sr-none">No tool by that name.</p>' : '');
   });
   q.addEventListener('keydown', e => { if (e.key === 'Enter') { const b = sug.querySelector('[data-wfocus]'); if (b) b.click(); } });
-  root.firstElementChild.addEventListener('click', e => {
+  root.querySelector('.site').addEventListener('click', e => {
     const b = e.target.closest('[data-axis],[data-wopen],[data-wfocus]'); if (!b) return;
     if (b.dataset.axis) TW.axis = b.dataset.axis;
     else if (b.dataset.wopen) { const k = TW.axis + b.dataset.wopen; TW.open.has(k) ? TW.open.delete(k) : TW.open.add(k); }
@@ -337,7 +354,7 @@ function viewGroup(g) {
   const lead = g.tools.filter(p => p.st === 'active').slice(0, 4).map(p => p.id);
   const priced = g.tools.filter(p => TD.pr[p.i].some(r => r[1])).length;
   return `<div class="site">
-  ${siteHead('tools')}
+
   <section class="gp-h">
     <p class="kick"><a href="#tools">Tools atlas</a> · ${lensTag(LENSES[g.l])}</p>
     <h1>${g.n}.</h1>
@@ -359,7 +376,7 @@ function viewGroup(g) {
     </div>
   </section>
   <nav class="gp-nav" aria-label="Other groups"><a href="#tools/${prev.k}"><span class="kick">Previous</span>${prev.n}</a><a href="#tools" class="gp-all">All groups</a><a href="#tools/${next.k}"><span class="kick">Next</span>${next.n}</a></nav>
-  ${siteFoot()}
+
 </div>`;
 }
 function viewTools(arg) { const g = arg && gById(arg); return g ? viewGroup(g) : viewToolsHome(); }
@@ -374,7 +391,7 @@ const PRESETS = [
 ];
 const cell = (pi, ti) => { const a = covOf(pi, ti); return a ? pa(`claim:${TT.P[pi].id}~${TT.tasks[ti].id}`, `${cv(a[1])}<span>${COV_N[a[1]]}</span>`, 'cc') : `<span class="cc none">${cv(4)}<span>Not assessed</span></span>`; };
 function viewCompare(arg) {
-  if (arg !== undefined) CMP.ids = arg.split(',').filter(id => TT.pById[id]).filter((x, i, a) => a.indexOf(x) === i).slice(0, 4);
+  if (arg !== undefined) CMP.ids = comparisonIds(arg);
   const ps = CMP.ids.map(id => TT.pById[id]), pis = ps.map(p => p.i), cols = ps.length;
   const rel = [], seen = new Set();
   pis.forEach(a => TD.rel[a].forEach(([b, type, , why]) => { const k = [Math.min(a, b), Math.max(a, b)].join(); if (pis.includes(b) && !seen.has(k)) { seen.add(k); rel.push([a, b, type, why]); } }));
@@ -383,7 +400,7 @@ function viewCompare(arg) {
   const rowsT = TT.tasks.filter(t => pis.some(pi => covOf(pi, t.i)));
   const head = `<div class="ct-row ct-head"><div class="ct-k"></div>${ps.map(p => `<div class="ct-p">${pa(`tool:${p.id}`, `<span class="ct-mk">${mark(p)}</span><b>${esc(p.n)}</b><em>${groupOf(p).n}</em>`)}${stTag(p)}<button type="button" class="ct-x" data-uncmp="${p.id}" aria-label="Remove ${esc(p.n)}">×</button></div>`).join('')}</div>`;
   return `<div class="site">
-  ${siteHead('tools')}
+
   <section class="pg-h cp-h">
     <p class="kick"><a href="#tools">Tools atlas</a> · Compare</p>
     <h1>Compare tools.</h1>
@@ -399,7 +416,7 @@ function viewCompare(arg) {
       ${row('Cost', pi => `<p><b>${costLine(pi)[0]}</b></p>`)}
       ${row('What it needs', pi => short(needs(pi), 'Not documented'))}
       ${row('What it depends on', pi => short(depends(pi), 'Not documented'))}
-      ${row('Watch for', pi => short(watch(pi), 'Limitations unknown'))}
+      ${row('Watch for', pi => short(limitations(pi), 'Limitations unknown'))}
       ${row('Security and data: documented for', pi => TD.gov[pi].length ? `<p>${TD.gov[pi].map(([k]) => k).join(' · ')}</p>` : '<p class="ct-none">Not documented</p>')}
     </div>
     ${rel.length ? `<div class="cp-rel"><p class="kick">How these relate</p><ul>${rel.map(([a, b, type, why]) => `<li><b>${esc(TT.P[a].n)} and ${esc(TT.P[b].n)}: potential ${type.replace(/_/g, ' ')}</b><span>${esc(why)}</span></li>`).join('')}</ul></div>` : ''}
@@ -409,7 +426,7 @@ function viewCompare(arg) {
     </div>
     <p class="dr-note">Vendor documentation as of ${SNAP}. Check current prices, plans and availability before choosing a tool.</p>` : ''}
   </section>
-  ${siteFoot()}
+
 </div>`;
 }
 function wireCompare(root) {
@@ -424,7 +441,7 @@ function wireCompare(root) {
     q.addEventListener('keydown', e => { if (e.key === 'Enter') { const b = sug.querySelector('[data-addcmp]'); if (b) b.click(); } });
   }
   const t = root.querySelector('[data-ctasks]');
-  if (t) t.addEventListener('click', () => { CMP_STATE.tasks = !CMP_STATE.tasks; const y = scrollY; show(`compare/${CMP.ids.join(',')}`); scrollTo({ top: y, behavior: 'instant' }); });
+  if (t) t.addEventListener('click', () => { CMP_STATE.tasks = !CMP_STATE.tasks; const y = scrollY; renderRoute(); scrollTo({ top: y, behavior: 'instant' }); });
 }
 
 /* ================= 3 and 4. panels ================= */
@@ -439,7 +456,7 @@ Object.assign(PANELS, {
       <h2 id="dr-h">${esc(p.n)}</h2>
       <p class="dr-lede">${esc(p.d)}</p>
       ${p.st !== 'active' ? `<div class="dr-ex dev"><p class="kick">${p.up ? esc(p.up[0]) : lab(p.st)}</p><p>${esc(p.up ? p.up[2] : p.own || `Product status as of ${p.ver || SNAP}.`)}</p></div>` : ''}
-      <div class="dr-acts"><button type="button" class="btn btn-g" data-cmp="${id}" aria-pressed="${cmpHas(id)}">${cmpLabel(id)}</button>${p.web ? `<a class="tlink sm" href="${esc(p.web)}" target="_blank" rel="noopener noreferrer">Website ↗</a>` : ''}</div>
+      <div class="dr-acts"><a href="/tools/${id}/" class="tlink">Product profile ${arrow}</a><a href="${compareUrl(id)}" class="tlink">Compare two tools ${arrow}</a><button type="button" class="btn btn-g" data-cmp="${id}" aria-pressed="${cmpHas(id)}">${cmpLabel(id)}</button>${p.web ? `<a class="tlink sm" href="${esc(p.web)}" target="_blank" rel="noopener noreferrer">Website ↗</a>` : ''}</div>
       <h3 class="dr-h3">Good for</h3>
       ${f.length ? `<ul class="gf">${f.slice(0, 6).map(n => `<li>${n}</li>`).join('')}</ul>${f.length > 6 ? `<p class="dr-note">and ${f.length - 6} more in the evidence.</p>` : ''}` : part.length ? `<p class="gf-p">In part: ${part.slice(0, 4).join(', ')}.</p>` : '<p class="dr-note">No documented task coverage.</p>'}
       <h3 class="dr-h3">Before you choose</h3>
@@ -529,7 +546,6 @@ Object.assign(WIRE, { compare: wireCompare, tools: root => {
   if (root.querySelector('[data-wall]')) wireToolsHome(root);
   if (!location.hash && document.body.dataset.route === 'tools') {
     const task = new URLSearchParams(location.search).get('task');
-    if (Object.hasOwn(TT.tById, task)) openPanel(`task:${task}`, root);
+    if (Object.hasOwn(TT.tById, task)) openPanel(`task:${task}`, root, false);
   }
 } });
-addEventListener('hashchange', renderTray);

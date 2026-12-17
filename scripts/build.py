@@ -41,7 +41,7 @@ def make_pages(root, review_dir=None):
         Page("/", SITE, "How AI changes research methods, intelligent products, and the decisions organizations make.", home(entries, bool(review_dir), atlas.samples(products))),
         Page("/lab/", "The Intervention Lab", "Change one label in a synthetic research workflow and trace its effect on a recommendation.", lab()),
         Page(ROUTE, "The rollout rehearsal", "Inspect how evidence coverage, scope and human authority change a pilot decision.", rehearsal()),
-        Page("/about/", "About", "About this independent field guide for UX and product researchers.", about()),
+        Page("/about/", "About", "An independent field guide to research in the age of AI and its implications for product direction, investment and strategy.", about()),
     ]
     pages.extend([
         Page("/sources/", "Sources and scope", "How to read the evidence and the catalogue.", editorial.source_notes()),
@@ -120,7 +120,7 @@ def audit(folder):
     for path in folder.rglob("*.html"):
         index = PageIndex()
         index.feed(path.read_text(encoding="utf-8"))
-        if index.h1 != 1 or "main" not in index.ids:
+        if index.h1 != 1 or not {"main", "app"}.intersection(index.ids):
             raise ValueError(f"{path.name} needs one h1 and a main landmark")
         indexes[path.resolve()] = index
     for source, index in indexes.items():
@@ -173,6 +173,7 @@ def render(folder, root, review_dir=None, production=False):
     if review_dir is None and (root / "site" / "rc03" / "scripts.json").is_file():
         from rc03_site import publish
         count = publish(folder, root, production)
+        audit(folder)
         audit_public_copy(folder)
         return len(pages) + count
     return len(pages)

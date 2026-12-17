@@ -273,14 +273,3 @@ function arsFigure(key, cls = '', crop = '', ground = '', desc = '') {
   const body = [a.svg(g ? aPal(g) : null)].flat(Infinity).join('');
   return `<figure class="fig art-c ars-fig ${cls}" style="--g:${g ? ARS_G[g] : 'transparent'}" role="img" aria-label="${esc(a.desc)}"><svg viewBox="${crop || `0 0 ${a.vb[0]} ${a.vb[1]}`}" aria-hidden="true" focusable="false">${body}</svg></figure>`;
 }
-function atlasFigure(id, dom, cls = '') {
-  const a = DIR_C.art[id];
-  const body = [a.svg(cPal(dom))].flat(Infinity).join('');
-  return `<figure class="fig art-c ars-fig ${cls}" style="--g:${GROUNDS[dom]}" role="img" aria-label="${esc(a.desc)}"><svg viewBox="0 0 320 240" aria-hidden="true" focusable="false">${body}</svg></figure>`;
-}
-/* the mark: a joined triptych. AI · RE · STRA in three rounded boxes: yellow
-   with ink text, blue and red with white text, the order the lenses read in. The name
-   sits to the right in the header and below it in the footer. */
-function arsLogo(stack = false) {
-  return `<span class="lg${stack ? ' lg-st' : ''}"><span class="lg-b" aria-hidden="true"><b class="y">AI</b><b class="b">RE</b><b class="r">STRA</b></span><span class="lg-n">AI Research <br>Strategy</span></span>`;
-}

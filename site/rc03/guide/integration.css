@@ -1,0 +1,109 @@
+/* Shared guide navigation. Keep search available at compact menu widths. */
+[hidden] { display:none !important }
+html { scroll-padding-top:88px }
+.nav-in .s-search {display:flex; align-items:center; justify-content:center; gap:6px; height:40px; min-width:40px; border-radius:8px}
+.nav-in .s-search:hover {background:var(--line)}
+.nav-in .s-search svg {width:19px; height:19px}
+.nav-in .s-search kbd {font:500 12px var(--mono); padding:1px 5px; border:var(--rule); border-radius:4px}
+.nav-index,.nav-menu,.brand {flex-shrink:0}
+.nav-lib a[aria-current]::after {transform:scaleX(1)}
+@media(max-width:1210px) {
+  .nav-in {gap:13px}
+  .nav-levels {gap:14px}
+  .nav-in .s-search kbd {display:none}
+}
+@media(max-width:1070px) {
+  .nav-in .nav-levels,.nav-in .nav-lib,.nav-in .nav-index {display:none}
+  .nav-in .nav-menu {display:grid;margin-left:0}
+  .nav-in .s-search {margin-left:auto}
+}
+@media(max-width:410px) {
+  .nav-in {gap:5px}
+  .nav-in .brand {gap:7px}
+  .nav-in .brand-t {font-size:11px}
+}
+@media(max-width:345px) { .nav-in .brand-t {display:none} }
+:is(#drawer,#index,#search) {z-index:150}
+#search {--paper:#faf9f5; --rule:#dad8d1; --blue:#2457c8}
+#search .sr {border-radius:18px}
+#search .sr-in > svg {width:22px;flex-shrink:0}
+#search .sr-in input {min-width:0}
+#search input:focus-visible {outline:none}
+#search .sr:focus-within {box-shadow:0 0 0 3px var(--blue)}
+#search .sr-res {overscroll-behavior:contain}
+.task-link {text-decoration:underline;text-underline-offset:.2em}
+.task-link:hover {color:var(--b)}
+.wfs-h small {display:block}
+.wfs .wfs-h {font-size:14px;line-height:1.45}
+.collection-links {display:flex;gap:12px 22px;flex-wrap:wrap;margin-top:20px}
+.collection-links a {font-weight:650;color:var(--b)}
+.collection-links a:hover {text-decoration:underline}
+.ft-in .ft-c a {text-decoration:none}
+.foot .ft-b p {color:inherit}
+#app .pg-h .lede a {text-decoration:underline;text-underline-offset:.18em}
+#main > .crumbs a:not(.button):not(.ref) {color:inherit;text-decoration:none}
+#main > .crumbs a:hover {text-decoration:underline}
+#main:has(> .crumbs) .back-link {display:none}
+#main .profile-body aside {border-color:var(--accent)}
+#main :is(.atlas-head,.lab-intro) {padding-top:clamp(24px,3vw,48px)}
+#main .article-head > .meta:first-of-type {margin-top:0}
+#main :is(.matrix,.profile-body table) {overflow-wrap:anywhere}
+#main .profile-title h1 {overflow-wrap:anywhere}
+#main .profile-title > div {min-width:0}
+#main .prose {line-height:1.65}
+#main .article-head h1 {max-width:22ch}
+#main .profile-head .back-link + .profile-title {padding-top:0}
+.nav-in .s-search {flex-shrink:0}
+#app .task-link:focus-visible {outline-color:currentColor}
+@media print {#nav,.foot,.layer,.site-skip {display:none!important}}
+.site-skip:not(:focus) {position:fixed;top:-100px}
+.site-skip:focus {width:auto;height:auto;clip-path:none;z-index:200}
+
+/* Use the guide's paper and upright typography inside the retained layouts. */
+:is(#app.retained,.drawer.retained,#tray,#hc,#search) {
+  --fd:var(--f); --fb:var(--f); --fm:var(--f);
+  --paper:#faf9f5; --surf:#f0ede6; --ink:#22221f; --ink2:#484943;
+  --mut:#66645d; --rule:#dad8d1; --blue:#2457c8; --red:#dd4333;
+  --yellow:#ffc20e; --pad:var(--gut); font-family:var(--f);
+}
+#app.retained .site {max-width:calc(1260px + var(--gut)*2)}
+#app.retained .pg-h h1,#app.retained .ar-h h1 {font-weight:730;letter-spacing:-.045em}
+#app.retained .pg-h,#app.retained .ar-h {padding-top:26px}
+#app.retained .skill-area {width:100%;margin:24px 0 38px}
+#app.retained .skill-area h3 {margin-bottom:12px}
+#app.retained .shelves {display:block}
+#app.retained .sk-art {overflow:hidden}
+#app.retained .ar-fig .sk-art {height:clamp(200px,30vw,400px)}
+#app.retained .ar-fig .sk-art svg {height:100%;width:auto;margin:auto}
+.retained :is(.rrs,.chips,.toc,.gp-r) .skc.illustrated {display:flex;align-items:center;width:100%;gap:10px;border-radius:12px;background:var(--ct);padding:9px;font:650 15px/1.25 var(--f)}
+.retained :is(.rrs,.chips,.toc,.gp-r) .sk-art {width:80px;flex-shrink:0}
+.retained .skc.illustrated:hover {box-shadow:inset 0 0 0 1px}
+.retained .toc .skc {margin:5px 0}
+.retained .dr-b {overflow-wrap:anywhere}
+.retained .dr-b > :is(.dr-acts,.chips,.rrs,.tchips) {width:100%}
+.retained .dr-acts {flex-wrap:wrap}
+:is(#main,#app.retained) > .crumbs {width:var(--wrap);margin:0 auto;padding-top:26px;flex-wrap:wrap}
+:is(#main,#app.retained) > .crumbs span {overflow-wrap:anywhere}
+:is(#main,#app.retained) + #foot {margin-top:clamp(54px,7vw,108px)}
+body[data-route="permanent"] {--serif:var(--f);--sans:var(--f);--accent:#2457c8;--muted:#555650;--shelf:#f1eee6;--rust:#ba3728}
+#main {font:400 17px/1.58 var(--f);color:var(--ink);overflow-wrap:anywhere}
+#main .wrap {width:var(--wrap)}
+#main :is(h1,h2,h3,h4,dt,button,select,summary) {font-family:var(--f);font-style:normal}
+#main :is(h1,h2,h3) {text-wrap:balance}
+#main h1 {font-size:clamp(38px,5.5vw,82px);font-weight:720;line-height:1.045;letter-spacing:-.05em}
+#main h2 {font-weight:710;line-height:1.15;letter-spacing:-.03em}
+#main h3 {font-weight:700;letter-spacing:-.02em}
+#main :is(.standfirst,.deck,.prose,.lead,.article-head p) {font-family:var(--f);font-style:normal}
+#main :is(.section-intro,.profile-head,.article-head) {padding-top:clamp(24px,3vw,48px)}
+#main a:not(.button):not(.ref) {color:var(--accent);text-decoration:underline;text-underline-offset:.18em}
+#main a:focus-visible,#main button:focus-visible, .retained :focus-visible {outline:3px solid #2457c8;outline-offset:3px}
+#main :is(.button,button,select) {border-radius:8px}
+#main .button {background:var(--ink);color:#fff}
+#main .button:hover {background:var(--accent)}
+#main [id] {scroll-margin-top:12px}
+#main :is(.toc,.profile-body aside) {top:96px}
+@media(max-width:600px) {
+  #main {font-size:16px}
+  #main h1 {font-size:clamp(32px,8.5vw,44px)}
+  .drawer.retained .dr-b {padding-inline:18px}
+}

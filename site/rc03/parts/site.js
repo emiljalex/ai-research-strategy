@@ -32,23 +32,6 @@ const LENSES = [
 ];
 const LENS_OF_DOM = []; LENSES.forEach((l, i) => l.doms.forEach(d => { LENS_OF_DOM[d] = i; }));
 const SHORT_DOM = ['Framing', 'Collecting evidence', 'Making sense', 'Measuring', 'Strategy', 'Evaluating designs', 'AI experiences', 'Knowledge and integrity', 'Communication', 'AI-native infrastructure'];
-const DOM_LINE = [
-  'Turning a request into a decision, and the evidence that could change it.',
-  'Gathering accounts, records and observations, with AI in the loop.',
-  'Coding, synthesis, and the cases that do not fit.',
-  'Surveys, analytics, experiments, and the quality of the numbers.',
-  'Work, services and opportunity spaces, translated into direction.',
-  'Usability, concepts, prototypes and accessibility.',
-  'Trust, delegation, failure and value in AI products.',
-  'Repositories, provenance, confidence and ethics.',
-  'Briefings, workshops and alignment that carry evidence to a decision.',
-  'Context, agents, pipelines, and the tools researchers build.',
-];
-
-/* the library's public home; every skill links to its folder or specification there */
-const GH = LIB.libraryUrl;
-const GH_RELEASE = LIB.releaseUrl;
-
 /* ---------- data helpers ---------- */
 const skill = id => ATLAS_SKILLS.find(s => s[0] === id);
 const lensOf = s => LENSES[LENS_OF_DOM[s[2]]];
@@ -66,13 +49,11 @@ const WF_SKILLS = {
   'research-to-strategy': ['R038', 'R058', 'R068'],
 };
 /* tool support in each workflow step is the step's Tools Atlas task (see ars-tools.js) */
-const HOME_TOOLS = ['dovetail', 'dscout', 'outset', 'marvin', 'maze', 'elicit', 'notebooklm', 'qualtrics', 'lookback', 'user-interviews', 'perplexity', 'condens'];
-
 const DELEGATED_CREAM = 'On a calendar grid, an entry moves to a new day and invitations reach three attendees. A red marker stays on one seat to represent a change an attendee has already made.';
 const PIECES = [
   { id: 'interview-measures', t: 'What does an interview uncover?', k: 'Method note', l: 0, d: 'Compare AI-moderated and human-led interviews on the evidence your study needs.', fig: () => arsFigure('practice', '', '', 'cream') },
   { id: 'software-acts', t: 'When software makes the change', k: 'Product investigation', l: 0, d: 'Follow a scheduling request to see where people can inspect, interrupt and recover from an action.', fig: () => arsFigure('delegated', '', '', 'cream', DELEGATED_CREAM) },
-  { id: 'process-provenance', t: 'Process provenance in AI-enabled research', k: 'Systems proposal', l: 1, d: 'Keep the steps between a source, an interpretation and a decision so the team can revisit its work when evidence changes.', fig: () => atlasFigure('R059', 7) },
+  { id: 'process-provenance', t: 'Process provenance in AI-enabled research', k: 'Systems proposal', l: 1, d: 'Keep the steps between a source, an interpretation and a decision so the team can revisit its work when evidence changes.', fig: () => skillArt('R059') },
   { id: 'brief-changes', t: 'When the brief changes', k: 'Method note', l: 2, d: 'A fictional service redesign shows what teams can learn by measuring the work beyond the interface.', fig: () => arsFigure('service', '', '', 'cream') },
   { id: 'thursday-decision', t: 'The Thursday decision', k: 'Thought experiment', l: 2, d: 'A sound finding arrives after the choice it could have changed.', fig: () => arsFigure('thursday') },
   { id: 'decision-in-summary', t: 'The decision inside the summary', k: 'Illustrative investigation', l: 2, d: 'A fictional library pickup notice shows how one interpretation can steer a product decision.', fig: () => arsFigure('lab') },
@@ -82,149 +63,12 @@ const PIECES = [
   { id: 'label-correction', t: 'What changes when one label moves?', k: 'Bench note', l: 0, d: 'Reclassify one account in a synthetic dataset and trace how the recommended action changes.' },
   { id: 'intervention-lab', t: 'The Intervention Lab', k: 'Interactive example', l: 2, d: 'Change a judgment or evidence link in a fictional employee service study and trace the effect on decision priorities.' },
 ];
-const RULES = [
-  ['Start from the decision.', 'Agree with the decision owner on what evidence could change the choice, before any tool runs.', 'R001'],
-  ['Keep every claim traceable.', 'Follow each consequential claim to its source, and keep observation apart from interpretation.', 'R058'],
-  ['Read the case that disagrees.', 'Fast synthesis favours the majority pattern. Look for the account that does not fit.', 'R016'],
-  ['Label synthetic evidence.', 'Generated participants and invented material are marked wherever they appear, and never counted as findings.', 'R043'],
-  ['Test a tool on your own material.', 'Use the cited documentation to shortlist products. Test the capability on a study you already understand.', null],
-];
-
-/* ---------- chrome ---------- */
-const NAV = [['Craft', 'craft'], ['Systems', 'systems'], ['Influence', 'influence'], ['Skills', 'skills'], ['Tools', 'tools'], ['Perspectives', 'perspectives']];
-const siteHead = (cur = '') => `<header class="s-head">
-  <a class="s-brand" href="#home" aria-label="AI Research Strategy, home">${arsLogo()}</a>
-  <nav class="s-nav" aria-label="Site">${NAV.map(([n, r], i) => `${i === 3 ? '<span class="s-sep" aria-hidden="true"></span>' : ''}<a href="#${r}"${r === cur ? ' aria-current="page"' : ''}>${i < 3 ? `<i class="sw ${LENSES[i].c}"></i>` : ''}${n}</a>`).join('')}</nav>
-  <a class="s-search" href="#" role="button" data-search aria-label="Search the guide">${ICON_SEARCH}<span>Search</span><kbd>/</kbd></a>
-</header>`;
-const FOOT = [
-  ['Lenses', LENSES.map(l => [l.n, `#${l.k}`])],
-  ['Library', [['Skills atlas', '#skills'], ['Tools atlas', '#tools'], ['Perspectives', '#perspectives']]],
-  ['Project', [['About', 'panel:about'], ['GitHub', GH]]],
-];
-const siteFoot = () => `<footer class="s-foot">
-  <div class="f-id">${arsLogo(true)}<p>An independent field guide to UX and product research in the age of AI, by Emil Alex.</p></div>
-  ${FOOT.map(([h, l]) => `<nav class="f-nav" aria-label="${h}"><p class="kick">${h}</p>${l.map(([n, to]) => to.startsWith('panel:') ? pa(to.slice(6), n) : (to.startsWith('http') ? `<a href="${to}" target="_blank" rel="noopener">${n}</a>` : `<a href="${to}">${n}</a>`)).join('')}</nav>`).join('')}
-  <p class="f-note">Updated Q4, 2026</p>
-</footer>`;
 const lensTag = l => `<span class="ltag"><i class="sw ${l.c}"></i>${l.n}</span>`;
-
-/* ---------- shared pieces ---------- */
-const skTile = s => `<a href="#" role="button" class="tile ${lensOf(s).c}" data-panel="skill:${s[0]}" data-sk="${s[0]}" aria-label="${s[0]} ${esc(s[1])}"></a>`;
-const skRead = s => `${DIR_C.art[s[0]] ? atlasFigure(s[0], 7, 'sk-rf') : ''}<p class="kick"><span>${s[0]}</span> · ${SHORT_DOM[s[2]]}</p><h4>${esc(s[1])}</h4><p>${esc(s[4])}</p>`;
-const skRow = s => pa(`skill:${s[0]}`, `<span class="sr-id">${s[0]}</span><span class="sr-t">${esc(s[1])}</span>`, 'skr');
-const skChip = s => pa(`skill:${s[0]}`, `<i class="sw ${lensOf(s).c}"></i><span>${esc(s[1])}<em>${SHORT_DOM[s[2]]}</em></span>`, 'chip');
-const toolSupport = tid => { const t = TT.tById[tid]; return `<div class="wf-ai"><p class="kick">Tool support</p><p><b>${t ? t.n : esc(tid)}</b>${t ? pa(`task:${tid}`, `${docN(t.i)} documented tools ${arrow}`) : ''}</p></div>`; };
-const stepList = id => {
-  const w = wfById(id), c = wfLens(id).c;
-  return `<ol class="wf-steps" style="--k:${w.s.length}">${w.s.map(([t, cap, h], i) => `<li>
-    <p class="wf-st"><span class="n ${c}">${i + 1}</span>${esc(t)}</p>
-    ${toolSupport(cap)}
-    <div class="wf-hu"><p class="kick">Your check</p><p>${esc(h)}</p></div>
-  </li>`).join('')}</ol>`;
-};
-const wfPanelBody = id => {
-  const w = wfById(id);
-  return `<p class="kick">The decision it serves</p>
-    <h3 class="q">${esc(w.d)}</h3>
-    ${stepList(id)}
-    <div class="wf-f"><p class="kick">Skills for this workflow</p><div class="chips">${WF_SKILLS[id].map(skill).map(skChip).join('')}</div>${pa(`wf:${id}`, `Open the workflow ${arrow}`, 'tlink')}</div>`;
-};
 const pieceRow = p => `<li><a href="${articleHref(p)}"><span class="lt-k">${p.k}</span><span class="lt-t"><b>${p.t}</b><em><i class="sw ${LENSES[p.l].c}"></i>${LENSES[p.l].n}</em></span>${arrow}</a></li>`;
-const lensCard = (l, i) => `<a class="lc ${l.c}" href="#${l.k}" data-hover-host>
-  <div class="lc-p"><p class="lc-n"><span>0${i + 1}</span>${l.n}</p>${arsFigure(l.k, 'lc-fig', '22 18 276 207')}</div>
-  <p class="lc-sub">${l.sub}</p>
-  <p class="lc-t">${l.t}</p>
-  <p class="lc-f"><span>${lensSkills(i).length} skills · ${l.wfs.length} workflow${l.wfs.length > 1 ? 's' : ''}</span><span class="tlink">Open ${l.n} ${arrow}</span></p>
-</a>`;
-
-/* ================= pages ================= */
-function viewHome() {
-  const firstWf = LENSES[0].wfs[0];
-  return `<div class="site home">
-  ${siteHead()}
-  <section class="hero" aria-labelledby="h-title">
-    <div class="hero-g">
-      <div class="hero-c">
-        <p class="kick">A field guide to UX and product research</p>
-        <h1 id="h-title">How research is changing <span>with AI.</span></h1>
-        <p class="lede">Read it through three lenses: the craft of doing research well, the systems it now runs on, and the influence it has on decisions. Each comes with the workflows, skills and tools behind it.</p>
-        <div class="acts">${pa('wflist', 'Find a workflow', 'btn')}<a class="tlink" href="#skills">Browse ${ATLAS_SKILLS.length} skills ${arrow}</a><a class="tlink" href="#tools">${N_TOOLS} tools ${arrow}</a></div>
-      </div>
-      <div class="hero-art" data-hover-host>${arsFigure('fronts', 'hero-fig', '22 18 556 358')}</div>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="lens-h">
-    <div class="sec-h"><div><p class="kick">Three lenses</p><h2 id="lens-h">Craft, systems, influence.</h2></div>
-      <p class="lede">Three connected perspectives on how research is conducted, what makes it dependable, and how it informs decisions.</p></div>
-    <div class="lens3">${LENSES.map((l, i) => `<article class="lx ${l.c}">
-      ${lensCard(l, i)}
-      <ul class="shift">${l.shifts.map(([h, p, tag], j) => `<li>${pa(`shift:${i}.${j}`, `<span><b>${h}</b><em>${p}</em></span><i class="tag">${tag}</i>`)}</li>`).join('')}</ul>
-    </article>`).join('')}</div>
-  </section>
-
-  <section class="sec" aria-labelledby="work-h">
-    <div class="sec-h"><div><p class="kick">Workflows</p><h2 id="work-h">Start from your work.</h2></div>
-      <p class="lede">Seven workflows show where AI can help and what the researcher checks at each step.</p></div>
-    <div class="wf">
-      <div class="wf-tabs" role="tablist" aria-label="Workflows">${LENSES.map(l => `<p class="kick">${l.n}</p>${l.wfs.map(id => `<button type="button" role="tab" id="wft-${id}" aria-controls="wf-panel" aria-selected="${id === firstWf}" data-wf="${id}"><i class="sw ${l.c}"></i>${wfById(id).t}</button>`).join('')}`).join('')}</div>
-      <div class="wf-panel" id="wf-panel" role="tabpanel" aria-labelledby="wft-${firstWf}" aria-live="polite">${wfPanelBody(firstWf)}</div>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="lib-h">
-    <div class="sec-h"><div><p class="kick">The library</p><h2 id="lib-h">Skills and tools, in one place.</h2></div>
-      <p class="lede">Research skill specifications and downloadable prototypes, and an independent atlas of the tools, described from their own documentation.</p></div>
-    <div class="lib">
-      <div class="sk">
-        <div class="sk-top"><div><p class="kick">Skills atlas</p><h3>${ATLAS_SKILLS.length} research skills</h3></div>
-          <p>Open a skill to see its inputs, outputs and related workflows. Download a prototype where available.</p></div>
-        <div class="sk-body">
-          <div class="sk-grid">${LENSES.map(l => `<div class="sk-f"><p class="kick"><i class="sw ${l.c}"></i>${l.n}</p>${l.doms.map(di => `<div class="sk-row"><span class="sk-d" title="${esc(ATLAS_DOMAINS[di])}">${SHORT_DOM[di]}</span><span class="tiles">${ATLAS_SKILLS.filter(s => s[2] === di).map(skTile).join('')}</span></div>`).join('')}</div>`).join('')}</div>
-          <div class="sk-read" aria-live="polite">${skRead(skill('R001'))}</div>
-        </div>
-        <a class="tlink" href="#skills">Open the skills atlas ${arrow}</a>
-      </div>
-      <div class="tl">
-        <p class="kick">Tools atlas</p><h3>${N_TOOLS} AI research tools</h3>
-        <p>Browse by research task and compare documented capabilities, requirements and limitations.</p>
-        <div class="tl-wall" aria-hidden="true">${HOME_TOOLS.map(id => mark(TT.pById[id])).join('')}</div>
-        <div class="tl-gs">${TGROUPS.slice(0, 6).map(g => `<a href="#tools/${g.k}"><span>${g.n}</span><b>${g.tools.length}</b></a>`).join('')}</div>
-        <div class="acts"><a class="btn btn-g" href="#tools">See all ${TGROUPS.length} groups</a></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="rules-h">
-    <div class="sec-h"><div><p class="kick">Working rules</p><h2 id="rules-h">Practise it well.</h2></div>
-      <p class="lede">Five habits that keep AI-assisted research honest. Each one opens the skill or reference that puts it into practice.</p></div>
-    <ol class="rules">${RULES.map(([h, p, id], i) => { const s = id && skill(id); return `<li><span class="rn">${i + 1}</span><h3>${h}</h3><p>${p}</p>${s ? pa(`skill:${id}`, `${esc(s[1])} ${arrow}`) : `<a href="#tools">Tools atlas ${arrow}</a>`}</li>`; }).join('')}</ol>
-  </section>
-
-  <section class="sec last" aria-labelledby="latest-h">
-    <div class="latest">
-      <div class="lt-h"><p class="kick">From the guide</p><h2 id="latest-h">Latest.</h2></div>
-      <ul>${[1, 0, 2, 6, 8, 10].map(i => pieceRow(PIECES[i])).join('')}</ul>
-      <a class="tlink" href="#perspectives">All perspectives ${arrow}</a>
-    </div>
-    <div class="about">
-      <p class="kick">About the project</p>
-      <h2>An independent field guide.</h2>
-      <p>For researchers and the people who lead them. Written and maintained by Emil Alex, a researcher with a background in industrial design, design strategy and enterprise product research.</p>
-      <p>The guide identifies fictional examples and cites the research and product documentation behind its claims.</p>
-      ${pa('about', `About the project ${arrow}`, 'tlink')}
-    </div>
-  </section>
-  ${siteFoot()}
-</div>`;
-}
-
-/* ---------- a lens page ---------- */
 function viewLens(i) {
   const l = LENSES[i], list = lensSkills(i), pieces = PIECES.filter(p => p.l === i);
   return `<div class="site lens-page ${l.c}">
-  ${siteHead(l.k)}
+
   <section class="lb ${l.c}" aria-labelledby="lb-h">
     <div class="lb-top" data-hover-host>
       <div class="lb-t"><h1 id="lb-h">${l.n}.</h1><p class="lb-sub">${l.sub}</p></div>
@@ -244,7 +88,7 @@ function viewLens(i) {
 
   <section class="sec" aria-labelledby="lp-ar">
     <div class="sec-h"><div><p class="kick">Skills</p><h2 id="lp-ar">${list.length} skills in ${l.doms.length} areas.</h2></div><p class="lede">${l.k === 'craft' ? 'From gathering evidence to evaluating AI products: the methods, and the judgment they now need.' : l.k === 'systems' ? 'The knowledge, provenance and infrastructure that let a team find, trust and reuse its research.' : 'Framing the decision, translating evidence into direction, and carrying it to the people who choose.'}</p></div>
-    <div class="shelves">${l.doms.map(d => shelf(d, true)).join('')}</div>
+    <div class="shelves">${l.doms.map(d => shelf(d)).join('')}</div>
     ${l.k === 'systems' ? `<a class="sh-tools" href="#tools"><span><p class="kick">Also in Systems</p><b>The tools atlas</b><em>${typeof N_TOOLS !== 'undefined' ? N_TOOLS : ''} AI tools research runs on, by the job they do, with what each costs, needs and depends on.</em></span><span class="tlink">Open the tools atlas ${arrow}</span></a>` : ''}
   </section>
 
@@ -266,104 +110,19 @@ function viewLens(i) {
   </section>
 
   <nav class="lp-next" aria-label="Other lenses">${LENSES.map((o, j) => j === i ? '' : `<a class="nx-w" href="#${o.k}"><span class="nx ${o.c}"><b>${o.n}</b>${arrow}</span><span class="nx-s"><span class="kick">Lens 0${j + 1}</span>${o.sub}</span></a>`).join('')}</nav>
-  ${siteFoot()}
+
 </div>`;
 }
 
-/* ---------- the skills atlas ----------
-   Skills sit on shelves by area. On a lens page each shelf is anchored by one
-   of its skills' plates; on the atlas page by the area's colour and count. */
-const DOM_PLATE = {}; Object.keys(DIR_C.art).forEach(id => { const d = skill(id)[2]; if (!(d in DOM_PLATE)) DOM_PLATE[d] = id; });
-const PACKAGED = id => LIB.skills[id];
-const skCard = s => pa(`skill:${s[0]}`, `<span class="skc-t"><span class="sr-id">${s[0]}</span>${PACKAGED(s[0]) ? `<span class="pkg-label">Downloadable prototype</span>` : '<span class="skc-dev">Specification</span>'}</span><b>${esc(s[1])}</b><em>${esc(s[4])}</em>`, 'skc');
-function shelf(d, plate, list = ATLAS_SKILLS.filter(s => s[2] === d)) {
-  const l = LENSES[LENS_OF_DOM[d]], f = DOM_PLATE[d];
-  return `<section class="shelf ${l.c}">
-    <div class="sh-h">
-      ${plate && f ? pa(`skill:${f}`, `${atlasFigure(f, 7, 'sh-fig')}<span class="sh-cap">${esc(skill(f)[1])}</span>`, 'sh-pl') : ''}
-      ${plate ? `<h3>${SHORT_DOM[d]}</h3><p>${DOM_LINE[d]}</p>` : `<div class="sh-box"><h3>${SHORT_DOM[d]}</h3><p>${DOM_LINE[d]}</p></div>`}
-      <span class="sh-n">${list.length} skill${list.length > 1 ? 's' : ''}${(n => n ? ` · ${n} downloadable` : '')(list.filter(x => PACKAGED(x[0])).length)}</span>
-    </div>
-    <div class="sh-g">${list.map(skCard).join('')}</div>
-  </section>`;
-}
-const SK_STATE = { lens: -1, q: '', avail: 0 };
-const FEATURED = ['R001', 'R046', 'R047', 'R010', 'R016', 'R072'];
-function skList() {
-  const q = SK_STATE.q.trim().toLowerCase();
-  const hit = s => (!SK_STATE.avail || !!PACKAGED(s[0]) === (SK_STATE.avail === 1)) && (!q || `${s[0]} ${s[1]} ${s[4]}`.toLowerCase().includes(q));
-  const lenses = LENSES.map((l, i) => i).filter(i => SK_STATE.lens < 0 || SK_STATE.lens === i);
-  let n = 0;
-  const html = lenses.map(i => {
-    const l = LENSES[i];
-    const shelves = l.doms.map(d => { const list = ATLAS_SKILLS.filter(s => s[2] === d && hit(s)); n += list.length; return list.length ? shelf(d, false, list) : ''; }).join('');
-    return shelves ? `<section class="sk-lens">
-      <a class="sk-lb ${l.c}" href="#${l.k}"><span class="sk-lb-n">${l.n}</span><span class="sk-lb-s">${l.sub}</span><span class="sk-lb-c">${lensSkills(i).length} skills · ${lensSkills(i).filter(s => PACKAGED(s[0])).length} downloadable</span><span class="sk-lb-go">Open the lens ${arrow}</span></a>
-      ${shelves}</section>` : '';
-  }).join('');
-  return { n, html: html || '<p class="sk-none">No skill matches. Try a method, an output or an ID.</p>' };
-}
-function viewSkills() {
-  return `<div class="site">
-  ${siteHead('skills')}
-  <section class="pg-h tl-h">
-    <div><p class="kick">Library · Skills atlas</p><h1>Research Skills Library.</h1></div>
-    <p class="lede">Read specifications for ${ATLAS_SKILLS.length} AI-assisted research methods, from framing a decision to building research systems. ${N_BUILT} also include downloadable prototypes with installation instructions and compatibility details.</p>
-    <p class="pg-a"><a class="uw-gh" href="${GH}" target="_blank" rel="noopener">${ICON_GH} GitHub source</a><a class="uw-gh" href="${GH_RELEASE}" target="_blank" rel="noopener">Release ${LIB.version}</a></p>
-  </section>
-  <section class="ill-s" aria-labelledby="sk-ill">
-    <div class="ill-h"><h2 id="sk-ill">Featured skills</h2><p>Try a prototype on research material you already know.</p></div>
-    <div class="ill">${FEATURED.map(skill).map(s => pa(`skill:${s[0]}`, `${atlasFigure(s[0], 7, 'ill-f')}<span class="ill-n"><i class="sw ${lensOf(s).c}"></i><b>${esc(s[1])}</b></span><span class="ill-d">${esc(s[4])}</span><span class="ill-p"><span class="pkg-label">Downloadable prototype</span></span>`, 'ill-c')).join('')}</div>
-  </section>
-  <section class="wl-bar sk-bar" aria-label="Find a skill">
-    <div class="seg" role="group" aria-label="Lens"><button type="button" data-lens="-1" aria-pressed="true">All lenses</button>${LENSES.map((l, i) => `<button type="button" data-lens="${i}" aria-pressed="false"><i class="sw ${l.c}"></i> ${l.n}</button>`).join('')}</div>
-    <div class="seg" role="group" aria-label="Availability"><button type="button" data-avail="0" aria-pressed="true">All ${ATLAS_SKILLS.length}</button><button type="button" data-avail="1" aria-pressed="false">Downloadable ${N_BUILT}</button><button type="button" data-avail="2" aria-pressed="false">Specifications only ${ATLAS_SKILLS.length - N_BUILT}</button></div>
-    <label class="tb-q sk-q">${ICON_SEARCH}<input type="search" data-skq placeholder="Find a skill by method, output or ID" aria-label="Find a skill" autocomplete="off"></label>
-  </section>
-  <p class="wl-note" data-skn aria-live="polite"></p>
-  <div class="sa-list"></div>
-  ${siteFoot()}
-</div>`;
-}
 /* ================= the side panel ================= */
 const refRow = ([kind, id]) => {
-  if (kind === 'sk') { const s = skill(id); return pa(`skill:${id}`, `<span class="rr-k">Skill</span><span class="rr-t">${esc(s[1])}<em>${SHORT_DOM[s[2]]}</em></span>${arrow}`, 'rr'); }
+  if (kind === 'sk') return relatedTile(id);
   if (kind === 'wf') { const w = wfById(id); return pa(`wf:${id}`, `<span class="rr-k">Workflow</span><span class="rr-t">${w.t}<em>${w.s.length} steps</em></span>${arrow}`, 'rr'); }
   if (kind === 'task') { const t = TT.tById[id]; return pa(`task:${id}`, `<span class="rr-k">Tools</span><span class="rr-t">${t.n}<em>${docN(t.i)} of ${N_TOOLS} tools documented</em></span>${arrow}`, 'rr'); }
   if (kind === 'pc') { const p = PIECES[id]; return `<a class="rr" href="${articleHref(p)}"><span class="rr-k">Reading</span><span class="rr-t">${p.t}<em>${p.k}</em></span>${arrow}</a>`; }
   return '';
 };
 const PANELS = {
-  skill(id) {
-    const s = skill(id), l = lensOf(s), detail = LIB.details[id];
-    const inWf = Object.keys(WF_SKILLS).filter(w => WF_SKILLS[w].includes(id));
-    const when = LIB.when[id], pk = PACKAGED(id);
-    const deps = pk ? pk.deps.map(skill).filter(Boolean) : [];
-    return `<div class="dr-hd">
-        <div><p class="kick">${lensTag(l)} · ${SHORT_DOM[s[2]]} · ${id}</p>
-        <h2 id="dr-h">${esc(s[1])}</h2>
-        <p class="dr-lede">${esc(detail.description)}</p></div>
-        ${DIR_C.art[id] ? `<div class="dr-thumb" data-hover-host>${atlasFigure(id, 7, 'dr-fig')}</div>` : ''}
-      </div>
-      <div class="dr-2"><div><h3>Takes in</h3><ul class="bl">${s[5].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>Produces</h3><ul class="bl">${s[6].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
-      ${when || deps.length ? `<div class="dr-bf"><h3 class="dr-h3">Before you start</h3>${when ? `<p>${esc(when)}</p>` : ''}${deps.length ? `<p class="dr-dep"><b>Works best after</b></p><div class="chips">${deps.map(skChip).join('')}</div>` : ''}</div>` : ''}
-      ${useWith(id)}
-      ${s[7] ? `<div class="dr-ex"><p class="kick">Example</p><p>${esc(s[7])}</p></div>` : ''}
-      ${inWf.length ? `<h3 class="dr-h3">Used in</h3><div class="rrs">${inWf.map(w => refRow(['wf', w])).join('')}</div>` : ''}
-      ${s[8].length ? `<h3 class="dr-h3">Related skills</h3><div class="chips">${s[8].map(skill).filter(Boolean).map(skChip).join('')}</div>` : ''}`;
-  },
-  wf(id) {
-    const w = wfById(id), l = wfLens(id);
-    return `<p class="kick">${lensTag(l)} · Workflow · ${w.s.length} steps</p>
-      <h2 id="dr-h">${w.t}</h2>
-      <p class="kick dr-k">The decision it serves</p><p class="q dr-q">${esc(w.d)}</p>
-      <ol class="dr-steps">${w.s.map(([t, cap, h, inp, out, hand], i) => `<li><p class="wf-st"><span class="n ${l.c}">${i + 1}</span>${esc(t)}</p>
-        ${inp || out ? `<div class="wf-io"><div><p class="kick">Takes in</p><p>${esc(inp)}</p></div><div><p class="kick">Produces</p><p>${esc(out)}</p></div></div>` : ''}
-        ${toolSupport(cap)}
-        <div class="wf-hu"><p class="kick">Your check</p><p>${esc(h)}</p>${hand ? `<p class="wf-hand"><b>Handoff.</b> ${esc(hand)}</p>` : ''}</div></li>`).join('')}</ol>
-      <h3 class="dr-h3">Skills that carry it</h3><div class="chips">${WF_SKILLS[id].map(skill).map(skChip).join('')}</div>
-      <p class="dr-note">Counts reflect documented support for each task.</p>`;
-  },
   shift(key) {
     const [i, j] = key.split('.').map(Number), l = LENSES[i], [h, p, , refs] = l.shifts[j];
     return `<p class="kick">${lensTag(l)} · What is changing</p>
@@ -379,48 +138,20 @@ const PANELS = {
   },
   about() {
     return `<p class="kick">About the project</p><h2 id="dr-h">An independent field guide.</h2>
-      <p class="dr-lede">For researchers and the people who lead them.</p>
+      <p class="dr-lede">For people who conduct research and those who use it to make decisions.</p>
       <p>Written and maintained by Emil Alex, a researcher with a background in industrial design, design strategy and enterprise product research.</p>
       <h3 class="dr-h3">How to use it</h3>
-      <ol class="how-l"><li>Try a workflow on a question from your own work.</li><li>Read a skill specification or try a downloadable prototype on a study you already understand.</li><li>Open the cited sources and check whether their setting resembles yours.</li><li>Use the atlas to compare documented capabilities, then test them on your own material.</li></ol>
+      <ol class="how-l"><li>Try a workflow on a question from your own work.</li><li>Read a skill specification or try a downloadable skill on a study you already understand.</li><li>Open the cited sources and check whether their setting resembles yours.</li><li>Use the atlas to compare documented capabilities, then test them on your own material.</li></ol>
       <p class="dr-note">Updated Q4, 2026</p>`;
   },
 };
-const LAYER = { stack: [], opener: null, sOpener: null };
+const LAYER = { sOpener: null };
 const drawer = () => document.getElementById('drawer');
 const searchBox = () => document.getElementById('search');
-function openPanel(key, opener) {
-  const d = drawer();
-  if (d.hidden) { LAYER.stack = []; LAYER.opener = opener || document.activeElement; }
-  LAYER.stack.push(key);
-  if (d.hidden) { d.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => d.classList.add('open'))); }
-  document.documentElement.classList.add('locked');
-  renderPanel();
-}
-function renderPanel() {
-  const d = drawer(), key = LAYER.stack[LAYER.stack.length - 1], i = key.indexOf(':');
-  const kind = i < 0 ? key : key.slice(0, i), id = i < 0 ? '' : key.slice(i + 1);
-  d.querySelector('.dr-back').hidden = LAYER.stack.length < 2;
-  const body = d.querySelector('.dr-b');
-  body.innerHTML = PANELS[kind](id);
-  d.querySelector('.drawer').scrollTop = 0;
-  Motion.observe(body);
-  d.querySelector('.drawer').focus({ preventScroll: true });
-}
-function closePanel() {
-  const d = drawer(); if (d.hidden) return;
-  d.classList.remove('open');
-  setTimeout(() => { if (!d.classList.contains('open')) d.hidden = true; }, 260);
-  LAYER.stack = [];
-  if (searchBox().hidden) document.documentElement.classList.remove('locked');
-  if (LAYER.opener && LAYER.opener.isConnected) LAYER.opener.focus({ preventScroll: true });
-}
-
-/* ================= the search layer ================= */
 let SEARCH_INDEX;
 let buildIndex = () => [
   ...LENSES.map(l => ({ type: 'Lens', label: l.n, sub: l.sub, go: `#${l.k}`, hay: `${l.t} ${l.shifts.map(s => s[0] + ' ' + s[1]).join(' ')}` })),
-  { type: 'Page', label: 'Skills atlas', sub: `${ATLAS_SKILLS.length} research skills`, go: '#skills', hay: 'skills library atlas' },
+  { type: 'Page', label: 'Skills library', sub: `${ATLAS_SKILLS.length} research skills`, go: '#skills', hay: 'skills library atlas' },
   { type: 'Page', label: 'Tools atlas', sub: `${N_TOOLS} AI tools in ${TGROUPS.length} groups`, go: '#tools', hay: 'tools products catalogue landscape' },
   { type: 'Page', label: 'Compare tools', sub: 'Compare up to four tools by cost, requirements and dependencies', go: '#compare', hay: 'compare comparison versus' },
   ...LENSES.flatMap((l, i) => l.shifts.map(([h, p], j) => ({ type: 'Shift', label: h, sub: `${l.n} · ${p}`, panel: `shift:${i}.${j}`, hay: '' }))),
@@ -449,7 +180,7 @@ function renderSearch() {
 function openSearch() {
   const box = searchBox();
   SEARCH_INDEX = SEARCH_INDEX || buildIndex();
-  if (box.hidden) { LAYER.sOpener = document.activeElement; box.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add('open'))); }
+  if (box.hidden) { LAYER.sOpener = document.activeElement; box.hidden = false; requestAnimationFrame(() => { if (!box.hidden) box.classList.add('open'); }); }
   document.documentElement.classList.add('locked');
   renderSearch();
   box.querySelector('input').focus();
@@ -465,18 +196,16 @@ function closeSearch(restore = true) {
 document.addEventListener('click', e => {
   const sug = e.target.closest('[data-sug]');
   if (sug) { const inp = searchBox().querySelector('input'); inp.value = sug.dataset.sug; renderSearch(); inp.focus(); return; }
-  const t = e.target.closest('[data-panel],[data-search],[data-close],.dr-back');
+  const t = e.target.closest('[data-panel],[data-search],#search [data-close]');
   if (!t) { if (e.target.closest('#search a[href^="#"]')) closeSearch(false); return; }
   e.preventDefault();
-  if (t.classList.contains('dr-back')) { LAYER.stack.pop(); renderPanel(); }
-  else if (t.hasAttribute('data-close')) { if (!searchBox().hidden) closeSearch(); else closePanel(); }
+  if (t.hasAttribute('data-close')) closeSearch();
   else if (t.hasAttribute('data-search')) openSearch();
   else { const inSearch = t.closest('#search'); if (inSearch) closeSearch(false); openPanel(t.dataset.panel, inSearch ? LAYER.sOpener : t); }
 });
 document.addEventListener('keydown', e => {
   const sOpen = !searchBox().hidden;
-  if (e.key === 'Escape') { if (sOpen) closeSearch(); else closePanel(); return; }
-  if (e.key === '/' && !sOpen && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); return; }
+  if (e.key === '/' && !sOpen && !document.querySelector('.layer.open') && !e.ctrlKey && !e.metaKey && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); return; }
   if (sOpen && /ArrowDown|ArrowUp|Enter/.test(e.key) && document.activeElement.matches('#search input')) {
     const opts = [...searchBox().querySelectorAll('[data-opt]')]; if (!opts.length) return;
     let i = opts.findIndex(o => o.classList.contains('act'));
@@ -487,76 +216,11 @@ document.addEventListener('keydown', e => {
   }
 });
 document.addEventListener('input', e => { if (e.target.matches('#search input')) renderSearch(); });
-/* keep focus inside an open layer */
-document.addEventListener('focusin', e => {
-  const s = searchBox(), d = drawer();
-  if (!s.hidden && !s.contains(e.target)) s.querySelector('input').focus();
-  else if (s.hidden && !d.hidden && d.classList.contains('open') && !d.contains(e.target)) d.querySelector('.drawer').focus({ preventScroll: true });
-});
 
-function wireHome(root) {
-  const panel = root.querySelector('#wf-panel'), read = root.querySelector('.sk-read');
-  const tabs = [...root.querySelectorAll('[data-wf]')];
-  const pick = b => {
-    tabs.forEach(t => { const on = t === b; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; });
-    panel.setAttribute('aria-labelledby', b.id);
-    panel.innerHTML = wfPanelBody(b.dataset.wf);
-  };
-  tabs.forEach((b, i) => {
-    b.tabIndex = i ? -1 : 0;
-    b.addEventListener('click', () => pick(b));
-    b.addEventListener('keydown', e => {
-      const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-      if (!d) return; e.preventDefault();
-      const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); pick(n);
-    });
-  });
-  /* hovering or focusing a tile previews it; a click opens the panel */
-  const tiles = [...root.querySelectorAll('[data-sk]')];
-  const show = id => { read.innerHTML = skRead(skill(id)); tiles.forEach(t => t.classList.toggle('cur', t.dataset.sk === id)); };
-  tiles.forEach(t => { const f = () => show(t.dataset.sk); t.addEventListener('mouseenter', f); t.addEventListener('focus', f); });
-  show('R001');
+const skChip = s => relatedTile(s[0]);
+function shelf(domain) {
+  const cards = SK.filter(s => s.dom === domain).map(libraryRow).join('');
+  return `<section class="skill-area c-${CLR_OF_DOM[domain]}"><h3>${esc(AREAS[domain])}</h3><div class="area-cards">${cards}</div></section>`;
 }
-function wireSkills(root) {
-  const list = root.querySelector('.sa-list'), note = root.querySelector('[data-skn]');
-  const sync = () => {
-    root.querySelectorAll('[data-lens]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.lens === SK_STATE.lens));
-    root.querySelectorAll('[data-avail]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.avail === SK_STATE.avail));
-    const r = skList();
-    const label = ['skill', 'downloadable prototype', 'specification'][SK_STATE.avail];
-    const cnt = SK_STATE.q || SK_STATE.avail ? ` <b>${r.n}</b> ${label}${r.n === 1 ? '' : 's'}${SK_STATE.q ? (r.n === 1 ? ' matches' : ' match') : ''}.` : '';
-    note.innerHTML = SK_STATE.lens < 0 ? `Three lenses, ten areas.${cnt || ' Open a lens for its workflows, shifts and tools.'}` : `<b>${LENSES[SK_STATE.lens].n}.</b> ${LENSES[SK_STATE.lens].t}${cnt}`;
-    list.innerHTML = r.html;
-  };
-  root.querySelectorAll('[data-lens]').forEach(b => b.addEventListener('click', () => { SK_STATE.lens = +b.dataset.lens; sync(); }));
-  root.querySelectorAll('[data-avail]').forEach(b => b.addEventListener('click', () => { SK_STATE.avail = +b.dataset.avail; sync(); }));
-  const q = root.querySelector('[data-skq]'); q.value = SK_STATE.q;
-  q.addEventListener('input', () => { SK_STATE.q = q.value; sync(); });
-  sync();
-}
-
-/* ================= routing ================= */
-const VIEWS = {
-  home: viewHome, craft: () => viewLens(0), systems: () => viewLens(1), influence: () => viewLens(2),
-  skills: viewSkills, tools: viewTools,
-};
-const WIRE = { home: wireHome, skills: wireSkills };
-function show(route) {
-  let [v, arg] = route.split(/\/(.*)/s);
-  if (!VIEWS[v]) v = 'home';
-  closeSearch(false); closePanel();
-  const app = document.getElementById('app');
-  app.innerHTML = VIEWS[v](arg);
-  const x = v === 'home' || v === 'study' ? v : 'pages';
-  if (typeof renderTray === 'function') renderTray();
-  document.querySelectorAll('.x-nav a').forEach(a => { if (a.dataset.v === x) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  if (WIRE[v]) WIRE[v](app);
-  Motion.observe(app);
-  /* a new page starts at its top, at once: no animated scroll */
-  scrollTo({ top: 0, left: 0, behavior: 'instant' });
-}
-if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-/* every hash is a page; nothing scrolls to an anchor */
-const route = () => show(location.hash.slice(1) || 'home');
-addEventListener('hashchange', route);
-queueMicrotask(route); /* Run after all page and panel handlers have registered. */
+const VIEWS = {craft: () => viewLens(0), systems: () => viewLens(1), influence: () => viewLens(2)};
+const WIRE = {};

@@ -110,7 +110,7 @@ def synchronize_skills(javascript, manifest_path, *, assets=None):
         record = entries[key]
         rows.append([
             key, record["name"], domain_data.index(record["domain"]),
-            "Downloadable prototype" if record["implemented"] else "Specification",
+            "Downloadable skill" if record["implemented"] else "Specification",
             summary, inputs, outputs, record["example"], record["related"],
         ])
 
@@ -122,15 +122,25 @@ def synchronize_skills(javascript, manifest_path, *, assets=None):
             filename = f"{key}.md"
             copyfile(specifications / filename, destination / filename)
 
+    # The published release uses two filenames for method notes.
+    for key, package in packages.items():
+        folder = manifest_path.parents[1] / "skills" / package["name"] / "references"
+        methods = [p.name for p in folder.glob("method*.md") if p.name in {"method.md", "methodology.md"}]
+        if len(methods) != 1:
+            raise ValueError(f"Missing or ambiguous method notes for {key}")
+        package["method"] = package["example"].replace("assets/example.json", "references/" + methods[0])
+    docs = f"{_REPOSITORY}/blob/{manifest['source_ref']}/research-skills/docs"
     data = {
         "version": manifest["library_version"], "sourceRef": manifest["source_ref"], "digest": digest,
         "libraryUrl": manifest["library_url"], "releaseUrl": manifest["release_url"],
-        "evaluationUrl": (f"{_REPOSITORY}/blob/main/research-skills/"
-                          f"docs/report-{manifest['library_version']}.md"),
+        "evaluationUrl": f"{docs}/report-{manifest['library_version']}.md",
+        "installationUrl": f"{docs}/installation.md",
         "skills": packages,
         "when": {key: row["when_to_use"] for key, row in entries.items()},
         "details": {
-            key: {"description": row["description"], "specification": f"/assets/rc03/skills/{key}.md"}
+            key: {"description": row["description"], "source": row["specification_url"],
+                  "text": (specifications / f"{key}.md").read_text(encoding="utf-8"),
+                  "specification": f"/assets/rc03/skills/{key}.md"}
             for key, row in entries.items()
         },
     }
