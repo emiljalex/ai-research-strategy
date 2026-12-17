@@ -16,7 +16,8 @@ function libraryRow(s){
       <div class="entry-visual">${skillArt(s.id)}</div>
       <h3>${esc(s.n)}</h3>
     </a>
-    ${file?`<a class="skill-download" href="${esc(s.dl)}" data-file="zip" data-id="${s.id}" download="${esc(file.file)}" title="Download skill" aria-label="Download ${esc(s.n)}">${downloadArrow}</a>`:''}
+    ${file?`<button type="button" class="skill-download" data-skill="${s.id}" aria-haspopup="dialog" aria-controls="drawer"
+        title="Download options" aria-label="Download options for ${esc(s.n)}">${downloadArrow}</button>`:''}
   </article>`;
 }
 function relatedTile(id){
@@ -255,7 +256,8 @@ function useSkill(s){
     <div class="setup">${detail}</div>
     <a class="file-action" href="${esc(s.dl)}" data-file="zip" data-id="${s.id}" download="${esc(p.file)}" aria-label="Download skill for ${name}, ${esc(s.n)}">${ICON_DL}Download skill</a>
   </article>`;
-  return `<section class="package" aria-label="Install this skill">
+  return `<section class="package" tabindex="-1" aria-label="Download skill options for ${esc(s.n)}">
+    <div class="package-id">${s.id} · ${esc(s.n)}</div>
     <div class="package-title"><h3>Download skill</h3><span>Version ${p.version}</span></div>
     <p>All three buttons download the same file with instructions, method notes and an example. The full collection includes shared Python tools.</p>
     <div class="platform-grid">

@@ -48,11 +48,12 @@ function connectDiagram(hero){
   alignLayers(scene, links);
   if ('ResizeObserver' in window) {
     layerObserver = new ResizeObserver(() => alignLayers(scene, links));
+    layerObserver.observe(scene);
     links.forEach(link => layerObserver.observe(link));
   }
   links.forEach(link=>{
     const key=link.dataset.layer;
-    const fromText=$('.hero-t [href="/'+key+'/"]',hero);
+    const fromText=key==='ready' ? $('.hero-feat',scene) : $('.hero-t [href="/'+key+'/"]',hero);
     const sources=[link,fromText].filter(Boolean);
     const plate=$('.plate',link);
     const setActive=active=>{
@@ -119,7 +120,7 @@ function setupScenes(root){
     },{threshold:[0,.04,.16]});
   }
   for(const f of figures){
-    const host=f.closest('.directory-entry,.illustrated,.open-model,.skt,.sample')||f;
+    const host=f.closest('.directory-entry,.illustrated,.open-model,.skt,.sample,[data-hover-host]')||f;
     function engage(){
       if(reduce.matches||pausedScenes)return;
       if(f.classList.contains('hot'))return;
@@ -189,7 +190,7 @@ function setupPage(root){
   connectDiagram($('.hero',root));
   setupScenes(root);
   setupLadder(root);
-  $$('.sec-h,.fd,.kit-sk,.kit-tl,.kit-lists,.about,.directory-lead,.fnext,.library-filter',root).forEach(el=>stage(el));
+  $$('.guide-heading,.fd,.kit-sk,.kit-tl,.kit-lists,.about,.directory-lead,.fnext,.library-filter',root).forEach(el=>stage(el));
   $$('.fc',root).forEach((el,i)=>stage(el,i));
   $$('.sample',root).forEach((el,i)=>stage(el,i%4+Math.floor(i/4)));
   $$('.quick-list',root).forEach(list=>$$('.list-item',list).forEach((el,i)=>stage(el,i)));

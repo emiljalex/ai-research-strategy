@@ -126,7 +126,10 @@ function heroScene() {
     return `<a class="layer-link c-${F.c}" data-layer="${k}" href="/${k}/"><span class="object-wrap"><span class="leaf">${plate(k)}</span></span>
       <span class="leader" aria-hidden="true"><i></i></span>
       <span class="caption"><b>${k==='ready'?'Your research data':F.n}${ARROW}</b><span>${CAPTIONS[k]}</span></span></a>`;
-  }).join('');
+  }).join('') + `<a class="hero-feat" href="/ready/">
+        <span class="hf-ic" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span><small>Start here</small><b>Is your research data ready for AI?</b></span>${ARROW}
+      </a>`;
 }
 function navGlyph(k, light) {
   const c = k === 'ready' ? 'stone' : light ? 'paper' : FCOL[k];
