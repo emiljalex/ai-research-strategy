@@ -255,7 +255,7 @@ function wallRows() {
 function focusStrip() {
   if (!TW.focus) return '';
   const B = besides(TW.focus), [f] = goodFor(B.p.i);
-  const set = (k, l) => l.length ? `<div class="fs-s"><p class="kick">${k}</p><div class="tchips">${l.map(toolChip).join('')}</div></div>` : '';
+  const set = (k, l) => l.length ? `<div class="fs-s" style="--chips:${l.length}"><p class="kick">${k}</p><div class="tchips">${l.map(toolChip).join('')}</div></div>` : '';
   return `<div class="fs">
     <div class="fs-me">${pa(`tool:${B.p.id}`, mark(B.p), 'fs-mk')}<div><p class="kick">Starting from</p><h3>${esc(B.p.n)}</h3><p>${f.length ? `Good for ${f.slice(0, 3).join(', ').toLowerCase()}.` : esc(B.p.d)}</p></div><button type="button" class="fs-x" data-wfocus="">Clear</button></div>
     ${set('Overlaps with it', B.over)}${set('Works alongside it', B.comp)}${set('Covers similar tasks', B.sim)}
@@ -311,6 +311,10 @@ function wireToolsHome(root) {
     else if (b.dataset.wopen) { const k = TW.axis + b.dataset.wopen; TW.open.has(k) ? TW.open.delete(k) : TW.open.add(k); }
     else { TW.focus = b.dataset.wfocus || null; q.value = ''; sug.innerHTML = ''; }
     drawWall(root);
+    if (b.dataset.wopen) {
+      const toggle = root.querySelector(`[data-wopen="${CSS.escape(b.dataset.wopen)}"]`);
+      toggle?.focus();
+    } else if (b.hasAttribute('data-wfocus')) q.focus({preventScroll:true});
   });
 }
 /* hover card: on a pointer, pointing at a logo says what the tool is for, in place */
@@ -327,7 +331,8 @@ function hoverCard(p, el) {
   c.hidden = false;
   const r = el.getBoundingClientRect(), w = c.offsetWidth, h = c.offsetHeight;
   const x = Math.max(12, Math.min(innerWidth - w - 12, r.left + r.width / 2 - w / 2));
-  const y = r.bottom + 10 + h < innerHeight ? r.bottom + 10 : r.top - h - 10;
+  const top = document.getElementById('nav').getBoundingClientRect().bottom + 8;
+  const y = Math.max(top, r.bottom + 10 + h < innerHeight ? r.bottom + 10 : r.top - h - 10);
   c.style.transform = `translate(${x}px, ${y}px)`;
 }
 const hideCard = () => { clearTimeout(hcT); const c = document.getElementById('hc'); if (c) c.hidden = true; };

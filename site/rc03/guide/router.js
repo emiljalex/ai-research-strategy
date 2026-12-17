@@ -77,10 +77,12 @@ function trail(name, title, nested) {
   return crumbs(items);
 }
 
+function pageState() {
+  return {...history.state, filters:{...libraryState}, y:scrollY, panels:[...layer.stack],
+    returns:layer.returns, optionsFor:layer.optionsFor, route:activeRoute, selection:[...CMP.ids]};
+}
 function rememberPage() {
-  const state = {...history.state, filters:{...libraryState}, y:scrollY, panels:[...layer.stack],
-    returns:layer.returns, route:activeRoute, selection:[...CMP.ids]};
-  history.replaceState(state,'');
+  history.replaceState(pageState(),'');
 }
 function focusPoint(opener) {
   if (!opener) return null;
@@ -96,6 +98,7 @@ function openPanel(key, opener, record=true) {
   const el = drawer();
   if (el.hidden) {
     layer.stack=[]; layer.returns=[]; layer.opener=opener || document.activeElement;
+    layer.optionsFor=opener?.matches('.skill-download') ? opener.dataset.skill : null;
   }
   if (key === layer.stack.at(-1)) return;
   if (record) rememberPage();
@@ -104,8 +107,7 @@ function openPanel(key, opener, record=true) {
   if (record) {
     const url = new URL(location.href);
     if (activeView==='skills' && /^(skill|reader):/.test(key)) url.hash='/skills/'+key.split(':')[1];
-    history.pushState({...history.state, depth:(history.state?.depth||0)+1},'',url);
-    rememberPage();
+    history.pushState({...pageState(), depth:(history.state?.depth||0)+1},'',url);
   }
   renderPanel();
 }
@@ -134,6 +136,17 @@ function renderPanel(back) {
     filter.dispatchEvent(new Event('input',{bubbles:true}));
   }
   if (back?.details) $$('details',body).forEach((el,index)=>{el.open=!!back.details[index]});
+  // Use the same skill and history entry for either trigger. Returning from a
+  // child panel takes precedence over the initial download shortcut.
+  if (!back && layer.stack.length===1 && kind==='skill' && layer.optionsFor===id) {
+    const section=$('.package',body);
+    if (section) {
+      section.focus({preventScroll:true});
+      const bar=$('.dr-top',d);
+      d.scrollTop+=section.getBoundingClientRect().top-bar.getBoundingClientRect().bottom-10;
+      return;
+    }
+  }
   d.scrollTop=back?.scroll || 0;
   const focus = back && $$('a,button,input,select,summary',d)[back.index];
   (focus || d).focus({preventScroll:true});
@@ -143,7 +156,7 @@ function dismissPanel(restore=true) {
   const el=drawer();
   el.classList.remove('open'); el.hidden=true; forgetScenes(el);
   $('.dr-b',el).replaceChildren();
-  layer.stack=[];layer.returns=[];
+  layer.stack=[];layer.returns=[];layer.optionsFor=null;
   document.documentElement.classList.remove('locked');
   if (activeView==='skills') document.title='Research skills library · AI Research Strategy';
   if (restore && layer.opener?.isConnected) layer.opener.focus({preventScroll:true});
@@ -167,6 +180,12 @@ function restoreLayer(state) {
   if (!state?.panels?.length) { dismissPanel(); return; }
   const back = old>state.panels.length ? layer.returns.at(-1) : null;
   layer.stack=[...state.panels]; layer.returns=[...state.returns];
+  layer.optionsFor=state.optionsFor;
+  if (!layer.opener?.isConnected && layer.stack[0].startsWith('skill:')) {
+    const id=layer.stack[0].split(':')[1];
+    const trigger=layer.optionsFor ? '.skill-download' : '.details-link';
+    layer.opener=$(trigger+'[data-skill="'+CSS.escape(id)+'"]',app);
+  }
   renderPanel(back);
 }
 function renderRoute() {

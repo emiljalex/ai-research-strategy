@@ -44,7 +44,7 @@ function anatomy(big, cls = '') {
 }
 
 const B = {};
-B.lede = b => `<section class="blk lede"><h2 class="rv">${esc(b.h || '')}</h2><p class="rv" style="--i:1">${esc(b.text)}</p></section>`;
+B.lede = b => `<section class="blk guide-intro"><h2 class="rv">${esc(b.h || '')}</h2><p class="rv" style="--i:1">${esc(b.text)}</p></section>`;
 B.pull = b => `<section class="blk pull rv"><p>${esc(b.text)}</p></section>`;
 B.matrix = b => `<section class="blk matrix"><div class="blk-h"><h2 class="rv">${esc(b.h || '')}</h2>${b.intro ? `<p class="rv">${esc(b.intro)}</p>` : ''}</div>
   <div class="mx" role="table">
@@ -130,7 +130,9 @@ function setupLadder(root){
     preview.style.minHeight=Math.ceil(sample.getBoundingClientRect().height)+'px';
     sample.remove();
   }
-  if(window.ResizeObserver)new ResizeObserver(sizePreview).observe(map);
+  // Updating a child changes the map's height. Defer writes until after
+  // observer delivery so narrowing the window cannot cause a resize loop.
+  if(window.ResizeObserver)new ResizeObserver(()=>requestAnimationFrame(sizePreview)).observe(map);
   document.fonts.ready.then(()=>{measured=0;sizePreview()});
   function pick(cell){
     if(!cell||cell===selected)return;
@@ -180,7 +182,7 @@ B.rules = b => `<section class="blk rules"><h2 class="rv">${esc(b.h || '')}</h2>
 B.stages = b => `<section class="blk stages"><div class="blk-h"><h2 class="rv">${esc(b.h || '')}</h2><p class="rv">${esc(b.intro)}</p></div>${fig('rdmBuild', 'wide rv')}
   <ol class="sg">${RDM.stages.map((s, i) => `<li class="rv" style="--i:${i};--k:${i}"><span class="sg-n">Stage ${i + 1}</span><b>${esc(s.n)}</b><p>${esc(s.adds)}</p>${s.next ? `<span class="sg-next"><small>Move on when</small>${esc(s.next)}</span>` : ''}</li>`).join('')}</ol>
   <p class="rv">${xa('/rdm/build/', 'The full path from workbook to system')}</p></section>`;
-B.methods = b => `<section class="blk methods"><div class="blk-h"><h2 class="rv">${esc(b.h || '')}</h2><p class="rv">${esc(b.intro)}</p></div><ol class="me">${RDM.methods.map((m, i) => `<li class="rv" style="--i:${i % 4}"><span class="me-n">${i + 1}</span><b>${esc(m.n)}</b><p>${esc(m.l)}</p><span class="me-ck"><small>Check</small>${esc(m.check)}</span><span class="me-sk">${m.sk.map(skillChip).join('')}</span></li>`).join('')}</ol><p class="rv">${xa('/rdm/methods/', 'Every method with its inputs, steps and outputs')}</p></section>`;
+B.methods = b => `<section class="blk methods"><div class="blk-h"><h2 class="rv">${esc(b.h || '')}</h2><p class="rv">${esc(b.intro)}</p></div><ol class="method-list">${RDM.methods.map((m, i) => `<li class="rv" style="--i:${i % 4}"><span class="me-n">${i + 1}</span><b>${esc(m.n)}</b><p>${esc(m.l)}</p><span class="me-ck"><small>Check</small>${esc(m.check)}</span><span class="me-sk">${m.sk.map(skillChip).join('')}</span></li>`).join('')}</ol><p class="rv">${xa('/rdm/methods/', 'Every method with its inputs, steps and outputs')}</p></section>`;
 B.kit = b => `<section class="blk kitb"><h2 class="rv">${esc(b.h || '')}</h2><div class="kb-grid">
   ${[['/rdm/kit/', 'The starter kit', 'A workbook and templates for nine linked datasets, ready to copy for your own research.', 'rdmKit'], ['/rdm/example/', 'A worked example', 'Prioritize research questions, trace their evidence and see contradictions in a linked, synthetic workbook.', 'rdmHero'], ['/rdm/methods/', 'Methods and skills', 'Eight methods for structuring, assessing, connecting and maintaining research data.', 'rdmMethods']].map(([u, t, d, f2], i) => `<a class="kb rv" style="--i:${i}" href="${u}">${fig(f2)}<b>${esc(t)}</b><em>${esc(d)}</em><span class="rc-go">Open on the site${ARROW}</span></a>`).join('')}
   </div></section>`;
@@ -209,9 +211,9 @@ B.influence = b => `<section class="blk influence"><h2 class="rv">${esc(b.h || '
 /* readiness: the four groups, each with its symptoms and the properties behind them */
 B.groups = b => `<section class="blk groups"><div class="blk-h"><h2 class="rv">${esc(b.h)}</h2><p class="rv">Choose a symptom you recognize or open a property to see what can go wrong and how to address it.</p></div>
   <div class="gp-grid">${DIM_GROUPS.map(([n, s], gi) => `<div class="gp g${gi} rv" style="--i:${gi}">
-    <div class="gp-h"><span class="gp-n">${gi + 1}</span><b>${esc(n)}</b><span>${esc(s)}</span></div>
+    <div class="ready-head"><span class="ready-number">${gi + 1}</span><b>${esc(n)}</b><span>${esc(s)}</span></div>
     <div class="gp-sy"><small>You may have seen</small>${GROUP_SYMPTOMS[gi].map(([t, d]) => `<button type="button" class="gp-s" data-dim="${d}">“${esc(t)}”</button>`).join('')}</div>
-    <div class="gp-p"><small>What it takes</small>${DIMS.map((d, i) => d.g === gi ? `<button type="button" class="gp-d" data-dim="${i}"><span>${esc(d.n)}</span>${ARROW}</button>` : '').join('')}</div>
+    <div class="ready-practice"><small>What it takes</small>${DIMS.map((d, i) => d.g === gi ? `<button type="button" class="gp-d" data-dim="${i}"><span>${esc(d.n)}</span>${ARROW}</button>` : '').join('')}</div>
   </div>`).join('')}</div></section>`;
 B.start = b => `<section class="blk start"><h2 class="rv">${esc(b.h)}</h2><ol class="sx">${READY_START.map(([g, t, sk], i) => `<li class="g${g} rv" style="--i:${i}"><span class="sx-n">${i + 1}</span><span class="sx-g">${esc(DIM_GROUPS[g][0])}</span><p>${esc(t)}</p>${skillChip(sk)}</li>`).join('')}</ol></section>`;
 
@@ -257,7 +259,7 @@ function readingItem(id,full=false){
 }
 function kit(){
   return `<section class="kit" aria-labelledby="kit-title">
-    <header class="sec-h kit-h">
+    <header class="guide-heading kit-h">
       <p class="eyebrow">Put it to work</p>
       <h2 id="kit-title">Behind every question, <strong>something you can use.</strong></h2>
     </header>
@@ -301,15 +303,11 @@ function home() {
       <p class="eyebrow">An independent field guide into research in the age of AI</p>
       <h1>How is AI <span>changing</span> <strong>research?</strong></h1>
       <p class="hero-p">Research teams are gaining <span class="trio"><a class="hw c-y" href="/speed/">speed</a>, <a class="hw c-b" href="/scale/">scale</a> and <a class="hw c-r" href="/reach/">reach</a></span>. When do those gains lead to better decisions?</p>
-      <a class="hero-feat" href="/ready/">
-        <span class="hf-ic" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <span><small>Start here</small><b>Is your research data ready for AI?</b></span>${ARROW}
-      </a>
     </div>
     <nav class="scene" aria-label="Explore the guide">${heroScene()}</nav>
   </section>
   <section class="forces" aria-labelledby="changes">
-    <div class="sec-h"><p class="eyebrow">What is changing</p><h2 id="changes"><strong>Three changes,</strong> and the catch in each</h2></div>
+    <div class="guide-heading"><p class="eyebrow">What is changing</p><h2 id="changes"><strong>Three changes,</strong> and the catch in each</h2></div>
     <div class="fc-grid">${FORCE_ORDER.map(forceCard).join('')}</div>
   </section>
   <section class="found" aria-labelledby="data-heading">
@@ -370,15 +368,15 @@ function force(k) {
     </div>
   </section>
   <section class="shifts c-${F.c}">
-    <div class="sec-h"><p class="eyebrow rv">What has changed</p><h2 class="rv" style="--i:1">Then and <strong>now</strong></h2></div>
+    <div class="guide-heading"><p class="eyebrow rv">What has changed</p><h2 class="rv" style="--i:1">Then and <strong>now</strong></h2></div>
     <ol class="sh-list">${F.shifts.map(([l, t, n], j) => `<li class="sh rv" style="--i:${j}"><span class="sh-l">${esc(l)}</span><span class="sh-then"><small>Then</small>${esc(t)}</span><span class="sh-ar" aria-hidden="true"><i></i></span><span class="sh-now"><small>Now</small>${esc(n)}</span></li>`).join('')}</ol>
   </section>
   <section class="fq c-${F.c}">
-    <div class="sec-h"><p class="eyebrow rv">Questions to work through</p><h2 class="rv" style="--i:1">Start with <strong>one of these</strong></h2></div>
+    <div class="guide-heading"><p class="eyebrow rv">Questions to work through</p><h2 class="rv" style="--i:1">Start with <strong>one of these</strong></h2></div>
     <div class="fq-list n${F.topics.length}">${F.topics.map((id, j) => `<div class="rv" style="--i:${j}">${entrance(id)}</div>`).join('')}</div>
   </section>
   <section class="fput c-${F.c}">
-    <div class="sec-h"><p class="eyebrow rv">Put it to work</p><h2 class="rv" style="--i:1">Skills and tools for <strong>${F.n.toLowerCase()}</strong></h2></div>
+    <div class="guide-heading"><p class="eyebrow rv">Put it to work</p><h2 class="rv" style="--i:1">Skills and tools for <strong>${F.n.toLowerCase()}</strong></h2></div>
     <div class="put-sk">${F.skills.map((id, j) => `<div class="rv" style="--i:${j}">${skillTile(id)}</div>`).join('')}</div>
     <div class="fput-tl rv">${F.tools.map(toolTile).join('')}</div>
     <p class="put-x rv">${libraryLink('All 76 skills')}${repoButton()}${xa('/tools/', 'All 245 tools')}${xa('/tools/compare/', 'Compare two tools')}</p>
@@ -425,11 +423,11 @@ function topic(id) {
     </header>
     <div class="t-body">${blocks}</div>
     <section class="deep">
-      <div class="sec-h"><p class="eyebrow rv">Go deeper</p><h2 class="rv" style="--i:1">More on this question</h2></div>
+      <div class="guide-heading"><p class="eyebrow rv">Go deeper</p><h2 class="rv" style="--i:1">More on this question</h2></div>
       <div class="dp-grid">${t.deep.map((d, i) => `<div class="rv" style="--i:${i}">${deepItem(id, d, i)}</div>`).join('')}</div>
     </section>
     <section class="put">
-      <div class="sec-h"><p class="eyebrow rv">Put it to work</p><h2 class="rv" style="--i:1">Skills and tools for this question</h2></div>
+      <div class="guide-heading"><p class="eyebrow rv">Put it to work</p><h2 class="rv" style="--i:1">Skills and tools for this question</h2></div>
       <div class="put-sk">${t.skills.map((sid, i) => `<div class="rv" style="--i:${i}">${skillTile(sid)}</div>`).join('')}</div>
       <div class="put-x">${libraryLink("All 76 skills")}${repoButton()}</div>
     <div class="put-tl">${t.tools.map(([g, n, ids], i) => `<div class="tgp rv" style="--i:${i}"><div class="tgp-t"><b>${esc(g)}</b><p>${esc(n)}</p></div><div class="tgp-l">${ids.map(toolTile).join('')}</div></div>`).join('')}

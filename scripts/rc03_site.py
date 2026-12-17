@@ -192,6 +192,7 @@ def publish(folder, root, production):
         tree.write(sitemap, encoding="utf-8", xml_declaration=True)
     (assets / "release.json").write_text(json.dumps({
         "website": "V8", "editorial_revision": "2026-12-17",
+        "interface_revision": "v8.1",
         "approved_source_sha256": APPROVED_SOURCE_SHA256,
         "release_manifest_sha256": "5b13dd7944779c14087e4d973eeddad56529f4e2ac5d2dfbf2fa04df9c059a70",
         "skills_manifest_sha256": manifest_hash,

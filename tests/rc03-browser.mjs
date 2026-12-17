@@ -326,6 +326,50 @@ async function navigation() {
   console.log('Guide, history, 11 articles, 11 featured destinations, 7 workflows and 23 task handoffs passed.');
 }
 
+// Drive real controls, including hit testing around the sticky library toolbar.
+// The package URL is an independent manifest expectation, never read from a trigger.
+async function downloadOptions(record, input) {
+  const selector = `.skill-download[data-skill="${record.id}"]`;
+  const before = await browser.evaluate(sel => {
+    const button = document.querySelector(sel);
+    button.scrollIntoView({ block: 'center', behavior:'instant' });
+    const box=button.getBoundingClientRect();
+    const x=box.left+box.width/2, y=box.top+box.height/2;
+    if (!button.contains(document.elementFromPoint(x,y))) throw Error('Obscured '+sel);
+    return {x,y,scrollY,url:location.href};
+  },selector);
+  const start=browser.events.length;
+  if (input==='touch') await touch(selector);
+  else if (input==='keyboard') {
+    await browser.evaluate(sel=>document.querySelector(sel).focus({preventScroll:true}),selector);
+    await key(' ','Space',32);
+  } else {
+    for (const type of ['mousePressed','mouseReleased']) {
+      await browser.command('Input.dispatchMouseEvent',{type,x:before.x,y:before.y,button:'left',clickCount:1});
+    }
+  }
+  await waitFor(id=>document.activeElement.matches('#drawer .package') &&
+    document.querySelector('.package-id')?.textContent.startsWith(id),record.id,'options for '+record.id);
+  const panel=await browser.evaluate(()=>{
+    const section=document.querySelector('.package');
+    const close=document.querySelector('#drawer .dr-x').getBoundingClientRect();
+    const heading=section.querySelector('h3').getBoundingClientRect();
+    return {
+      visible:close.top>=0 && close.bottom<heading.top && section.querySelector('.platform-card').getBoundingClientRect().top<innerHeight,
+      actions:[...section.querySelectorAll('.platform-card a.file-action')].map(a=>[a.href,a.download]),
+      depth:history.state.depth, y:scrollY,
+    };
+  });
+  assert.deepEqual(panel,{visible:true,actions:Array(3).fill([record.download.url,record.download.filename]),depth:1,y:before.scrollY});
+  await key('Escape','Escape',27);
+  await waitFor(sel=>document.querySelector('#drawer').hidden && document.activeElement.matches(sel),selector,'return focus '+record.id);
+  assert.deepEqual(await browser.evaluate(()=>[location.href,scrollY]),[before.url,before.scrollY]);
+  const requests=browser.events.slice(start).filter(({method,params})=>
+    method.endsWith('downloadWillBegin') || (method==='Network.requestWillBeSent' &&
+      (params.type==='Document'||/\.(zip|md)($|\?)/i.test(params.request.url))));
+  assert.equal(requests.length,0,'unexpected file or navigation for '+record.id);
+}
+
 async function skills() {
   await go('/skills/', 'Research Skills Library');
   const report = await browser.evaluate(expected => {
@@ -365,8 +409,11 @@ async function skills() {
       if(!card?.querySelector('.skill-fig svg') || !panel.querySelector('.open-model .skill-fig svg')) failures.push('art '+record.id);
       if(arrow) arrows++;
       const actions=[...panel.querySelectorAll('.platform-card a.file-action')];
-      if(record.download ? arrow?.href!==record.download.url || arrow.download!==record.download.filename ||
-        actions.length!==3 || !actions.every(a=>a.textContent.trim()==='Download skill' && a.href===arrow.href && a.download===arrow.download)
+      if(record.download ? !arrow?.matches('button[type="button"][aria-haspopup="dialog"][aria-controls="drawer"]') ||
+        arrow.matches('[download],[href],[data-file]') || arrow.dataset.skill!==record.id ||
+        arrow.previousElementSibling!==card.querySelector('.details-link') ||
+        arrow.getAttribute('aria-label')!=='Download options for '+record.name ||
+        actions.length!==3 || !actions.every(a=>a.textContent.trim()==='Download skill' && a.href===record.download.url && a.download===record.download.filename)
         : arrow || actions.length) failures.push('download '+record.id);
     }
     return { count:actual.size, filters:document.querySelectorAll('.directory-entry').length, arrows, tiles, readers, failures };
@@ -374,6 +421,15 @@ async function skills() {
   assert.deepEqual(report,{count:76,filters:76,arrows:36,tiles:529,readers:518,failures:[]});
   await click('[data-format="zip"]');
   assert.equal(await browser.evaluate(() => document.querySelectorAll('.directory-entry:not([hidden])').length),36);
+  await browser.command('Browser.setDownloadBehavior',{behavior:'deny',eventsEnabled:true},false);
+  const packages=manifest.skills.filter(record=>record.download);
+  for(const record of packages) await downloadOptions(record,'mouse');
+  const excavator=packages.find(record=>record.id==='R003');
+  await downloadOptions(excavator,'keyboard');
+  await setViewport(390);
+  await downloadOptions(excavator,'touch');
+  await setViewport(1440);
+  console.log('36 options panels, 108 platform links, keyboard, tap and zero unsolicited downloads passed.');
   await fill('.lib-search input','R004');
   await click('.details-link[data-skill="R004"]');
   await click('.open-model');

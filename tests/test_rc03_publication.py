@@ -36,6 +36,7 @@ class Rc03PublicationTest(unittest.TestCase):
             self.assertTrue(data["production"])
             self.assertEqual(data["website"], "V8")
             self.assertEqual(data["editorial_revision"], "2026-12-17")
+            self.assertEqual(data["interface_revision"], "v8.1")
             self.assertNotEqual(data["approved_source_sha256"], data["skills_manifest_sha256"])
             self.assertNotEqual(data["skills_manifest_sha256"], data["release_manifest_sha256"])
             self.assertEqual(data["skills_release"], "research-skills-v0.3.0")

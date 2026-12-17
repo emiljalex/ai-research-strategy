@@ -67,18 +67,42 @@ html { scroll-padding-top:88px }
   --yellow:#ffc20e; --pad:var(--gut); font-family:var(--f);
 }
 #app.retained .site {max-width:calc(1260px + var(--gut)*2)}
-#app.retained .pg-h h1,#app.retained .ar-h h1 {font-weight:730;letter-spacing:-.045em}
+#app.retained .pg-h h1,#app.retained .ar-h h1 {font-weight:730;letter-spacing:-.018em;word-spacing:.025em;text-wrap:balance}
 #app.retained .pg-h,#app.retained .ar-h {padding-top:26px}
+#app.retained .tl-h h1 {margin-bottom:0}
+#app.retained .tl-h .lede {padding-bottom:.3em}
+#app.retained .pg-h:not(.tl-h) > .lede {max-width:42em}
+#app.retained .art-page {border:0;margin-top:22px}
+#app.retained .art-page .ar {border-top:1px dashed var(--rule)}
+#app.retained .toc {top:96px}
+#app.retained .rdm-sks .skc {align-items:stretch;border:0}
+#app.retained .lb-t {min-width:0;container-type:inline-size}
+#app.retained .lb-t h1 {font-size:min(21cqi,128px);letter-spacing:-.024em}
+#app.retained .rdm-lb h1 {font-size:min(15.5cqi,86px);letter-spacing:-.022em}
+@media(max-width:720px){
+  #app.retained .lb-top {padding-inline:clamp(16px,5vw,22px)}
+  #app.retained .lb-t h1 {font-size:min(21cqi,64px)}
+  #app.retained .rdm-lb h1 {font-size:min(15.5cqi,48px)}
+  #app.retained .pg-h h1 {font-size:clamp(36px,11.6vw,52px)}
+}
 #app.retained .skill-area {width:100%;margin:24px 0 38px}
-#app.retained .skill-area h3 {margin-bottom:12px}
+#app.retained .skill-area > h3 {margin-bottom:12px}
 #app.retained .shelves {display:block}
-#app.retained .sk-art {overflow:hidden}
+#app.retained .essay-index .p-c > .sk-art {aspect-ratio:16/10;position:relative}
+#app.retained .essay-index .sk-art .skill-fig,
+#app.retained .ar-fig .sk-art .skill-fig {position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto!important}
+#app.retained .ar-fig .sk-art {position:relative}
+#app.retained .ar-fig .sk-art svg {max-width:100%}
 #app.retained .ar-fig .sk-art {height:clamp(200px,30vw,400px)}
 #app.retained .ar-fig .sk-art svg {height:100%;width:auto;margin:auto}
-.retained :is(.rrs,.chips,.toc,.gp-r) .skc.illustrated {display:flex;align-items:center;width:100%;gap:10px;border-radius:12px;background:var(--ct);padding:9px;font:650 15px/1.25 var(--f)}
-.retained :is(.rrs,.chips,.toc,.gp-r) .sk-art {width:80px;flex-shrink:0}
+.retained :is(.rrs,.chips,.toc,.gp-r) .skc.illustrated {display:flex;flex-direction:row;align-items:center;text-align:left;width:100%;gap:10px;border-radius:12px;background:var(--ct);padding:9px;font:650 15px/1.25 var(--f)}
+.retained :is(.rrs,.chips,.toc,.gp-r) .sk-art {width:min(34%,80px);flex-shrink:0;margin:0;position:relative;aspect-ratio:4/3}
+.retained :is(.rrs,.chips,.toc,.gp-r) .sk-art .skill-fig {position:absolute;inset:0;width:100%;height:100%}
 .retained .skc.illustrated:hover {box-shadow:inset 0 0 0 1px}
-.retained .toc .skc {margin:5px 0}
+.retained .toc .skc {margin:0}
+.retained .rrs .skc.illustrated {margin-top:6px}
+.retained .ar-body .prose > h2:first-child {margin-top:0}
+.retained .ar-body .toc {align-self:start}
 .retained .dr-b {overflow-wrap:anywhere}
 .retained .dr-b > :is(.dr-acts,.chips,.rrs,.tchips) {width:100%}
 .retained .dr-acts {flex-wrap:wrap}
@@ -91,6 +115,7 @@ body[data-route="permanent"] {--serif:var(--f);--sans:var(--f);--accent:#2457c8;
 #main :is(h1,h2,h3,h4,dt,button,select,summary) {font-family:var(--f);font-style:normal}
 #main :is(h1,h2,h3) {text-wrap:balance}
 #main h1 {font-size:clamp(38px,5.5vw,82px);font-weight:720;line-height:1.045;letter-spacing:-.05em}
+#main .atlas-head h1 > span {color:inherit}
 #main h2 {font-weight:710;line-height:1.15;letter-spacing:-.03em}
 #main h3 {font-weight:700;letter-spacing:-.02em}
 #main :is(.standfirst,.deck,.prose,.lead,.article-head p) {font-family:var(--f);font-style:normal}
@@ -101,7 +126,7 @@ body[data-route="permanent"] {--serif:var(--f);--sans:var(--f);--accent:#2457c8;
 #main .button {background:var(--ink);color:#fff}
 #main .button:hover {background:var(--accent)}
 #main [id] {scroll-margin-top:12px}
-#main :is(.toc,.profile-body aside) {top:96px}
+#main :is(.toc,.contents,.interpretation,.profile-body aside) {top:96px}
 @media(max-width:600px) {
   #main {font-size:16px}
   #main h1 {font-size:clamp(32px,8.5vw,44px)}
