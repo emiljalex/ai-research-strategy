@@ -171,7 +171,7 @@ def run(origin, chrome):
         expect(card).to_be_focused()
         page.emulate_media(reduced_motion='reduce')
         expect(find('.scene-control')).to_be_hidden()
-        assert 'static' in target.get_attribute('class')
+        expect(target).to_have_class(re.compile(r'\bstatic\b'))
         visit('/#/skills/R004')
         page.reload()
         expect(find('.pn-skill')).to_contain_text('R004')
