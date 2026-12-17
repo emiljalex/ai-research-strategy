@@ -1,4 +1,4 @@
-"""Publish the approved RC03 sources alongside the permanent public archive."""
+"""Build the V8 guide and shared navigation alongside the permanent public archive."""
 
 import base64
 import binascii
@@ -14,11 +14,23 @@ from rc03_skills import synchronize_skills
 DOMAIN = "https://airesearchstrategy.com"
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ROUTES = {
-    "/": ("home", "AI Research Strategy", "A field guide to UX and product research in the age of AI."),
+    "/": ("home", "AI Research Strategy · How is AI changing research?",
+          "How AI is changing research: speed, scale and reach, and whether your research data is ready. An independent guide by Emil Alex."),
+    "/speed/": ("speed", "Speed", "Research can now keep pace with decisions."),
+    "/scale/": ("scale", "Scale", "Research teams can hear from more people and draw on more of their past work."),
+    "/reach/": ("reach", "Reach", "Research can reach more teams and shape strategy."),
+    "/speed/delegate/": ("speed/delegate", "Which parts of research can you safely hand to AI?", "Which parts of research can you safely hand to AI? Explore the method, skills and tools behind this question."),
+    "/speed/timing/": ("speed/timing", "Does your research arrive before the decision, or after it?", "Does your research arrive before the decision, or after it? Explore the method, skills and tools behind this question."),
+    "/scale/evidence/": ("scale/evidence", "Is AI making your evidence better, or only bigger?", "Is AI making your evidence better, or only bigger? Explore the method, skills and tools behind this question."),
+    "/scale/findable/": ("scale/findable", "Can your organization find what it already knows?", "Can your organization find what it already knows? Explore the method, skills and tools behind this question."),
+    "/reach/provenance/": ("reach/provenance", "Can you trace a claim back to what a customer actually said?", "Can you trace a claim back to what a customer actually said? Explore the method, skills and tools behind this question."),
+    "/reach/strategy/": ("reach/strategy", "Which of your strategic bets rests on the thinnest evidence?", "Which of your strategic bets rests on the thinnest evidence? Explore the method, skills and tools behind this question."),
+    "/reach/impact/": ("reach/impact", "How would you know if research changed anything?", "How would you know if research changed anything? Explore the method, skills and tools behind this question."),
+    "/ready/": ("ready", "Is your research data ready for AI?", "Is your research data ready for AI? Explore the method, skills and tools behind this question."),
     "/craft/": ("craft", "Craft", "Research methods and practices for investigating how AI changes work."),
     "/systems/": ("systems", "Systems", "The infrastructure, evidence and workflows research depends on."),
     "/influence/": ("influence", "Influence", "How research changes organizational decisions."),
-    "/skills/": ("skills", "Research Skills Library", "Browse 76 research skill specifications and download 36 prototypes."),
+    "/skills/": ("skills", "Research Skills Library", "Browse 76 research skill specifications and download 36 skills."),
     "/tools/": ("tools", "Research Tools Intelligence", "Browse 245 research tools by task, capability and evidence."),
     "/perspectives/": ("perspectives", "Perspectives", "Research investigations, worksheets and examples on Craft, Systems and Influence."),
     "/rdm/": ("rdm", "Research Data Management", "Organize objectives, evidence, interpretation and decisions as linked records."),
@@ -31,9 +43,7 @@ IMAGE = re.compile(r"data:image/(webp|png|jpeg);base64,([A-Za-z0-9+/=]+)")
 WORKBOOK = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
 PREVIEW_MARKERS = ("Concept only · the live site is unchanged", "aria-label=\"Versions\"", "function viewStudy()",
                    "function rdmStudy()", "github.com/emiljalex/ai-research-skills", "data:application/zip;base64,")
-# Kept in the adopted source to identify the exact approved standalone used for the source recovery.
-APPROVED_PACKAGE_SHA256 = "c4648f70ab4062a4bb580b19e626e136a936c6a9a10bfcaf0154149ce45bce52"
-APPROVED_SOURCE_SHA256 = "7d1b234c8f8b4f7113a162ac68cb7c64856895c508b3e6affdba0147e8e300f6"
+APPROVED_SOURCE_SHA256 = "e38759034f9a8e17e1a632938153bd298bc6a381bc213a7977218f4b1cbfd688"
 
 
 def replace(source, old, new):
@@ -42,16 +52,26 @@ def replace(source, old, new):
     return source.replace(old, new, 1)
 
 
-def prepare_application(source):
-    source = replace(source, """const route = () => show(location.hash.slice(1) || 'home');""",
-                     """const route = () => show(location.hash.slice(1) || document.body.dataset.route || 'home');""")
-    source = replace(source, "  const x = v === 'home' || v === 'study' ? v : 'pages';\n", "")
-    source = re.sub(r"^  document\.querySelectorAll\('\.x-nav a'\).*\n", "", source, count=1, flags=re.M)
-    source += "\n" + """document.querySelector('.site-skip').addEventListener('click', event => {
-  event.preventDefault();
-  document.getElementById('app').focus();
-});""" + "\n"
-    return source
+def guide_data(source, script, root):
+    guide = source / "guide"
+    figures = json.loads((guide / "figures.json").read_text())
+    ids = {f"R{i:03d}" for i in range(1, 77)}
+    scenes = {key: value for key, value in figures.items() if re.fullmatch(r"R\d+", key)}
+    if scenes.keys() != ids or len(set(scenes.values())) != 76 or not all(
+            "skill-fig" in scene and "<svg" in scene for scene in scenes.values()):
+        raise ValueError("Expected 76 distinct illustrated skills")
+    selected = json.loads((guide / "tools.json").read_text())
+    tools = json.loads(re.search(r"^const TD = (.+);$", script, re.M)[1])
+    products = {row[0] for row in tools["p"]}
+    if (len(selected) != len(set(selected)) or len(selected) != 67 or not set(selected) <= products
+            or len(products) != 245 or products != {p.stem for p in (root / "content/atlas/products").glob("*.json")}):
+        raise ValueError("Guide tools must resolve to the complete public catalogue")
+    workflows = json.loads(re.search(r"^const WORKFLOWS = (.+);$", script, re.M)[1])
+    tasks = {row[0] for row in tools["tasks"]}
+    steps = [step for workflow in workflows for step in workflow["s"]]
+    if len(workflows) != 7 or len(steps) != 23 or any(len(s) != 6 or s[1] not in tasks for s in steps):
+        raise ValueError("Missing workflow task or handoff")
+    return f"const FIG = {js(figures)};\nconst FEATURED_TOOLS = {js(selected)};\n"
 
 
 def unpack_media(source, assets):
@@ -105,12 +125,10 @@ def page(shell, path, route, title, description, production):
         head += '<meta name="robots" content="noindex, nofollow">'
     shell = replace(shell, '<meta name="robots" content="noindex, nofollow">\n<title>AI Research Strategy</title>', head)
     shell = replace(shell, "<body>", f'<body data-route="{escape(route, quote=True)}">')
-    shell = re.sub(r'<main id="app"><noscript>[\s\S]*?</noscript>',
-                   '<a class="site-skip" href="#app">Skip to content</a>'
-                   '<main id="app" tabindex="-1"><noscript>'
-                   f'<div class="nojs"><h1>{escape(title)}</h1><p>{escape(description)}</p>'
-                   '<p>Enable JavaScript for interactive views or visit the <a href="/about/">about page</a>.</p>'
-                   '</div></noscript>', shell, count=1)
+    shell = replace(shell, "<!-- CONTENT -->",
+                    f'<noscript><div class="nojs"><h1>{escape(title)}</h1><p>{escape(description)}</p>'
+                    '<p>Enable JavaScript for interactive views or visit the <a href="/about/">about page</a>.</p>'
+                    '</div></noscript>')
     shell = replace(shell, "<!-- RC03_CSS -->", '<link rel="stylesheet" href="/assets/rc03/site.css">')
     return replace(shell, "<!-- RC03_JS -->", '<script defer src="/assets/rc03/site.js"></script>')
 
@@ -125,18 +143,34 @@ def publish(folder, root, production):
     assets = folder / "assets" / "rc03"
     assets.mkdir()
     script = synchronize_skills(script, snapshot, assets=assets)
-    script = prepare_application(script)
+    script = replace(script, '"use strict";\n', '"use strict";\n' + guide_data(source, script, root))
     script = unpack_media(script, assets)
     if any(marker in shell + script for marker in PREVIEW_MARKERS):
         raise ValueError("Unexpected preview or archived package data in production")
     (assets / "site.js").write_text(script, encoding="utf-8")
-    css = (source / "site.css").read_text(encoding="utf-8")
-    css += (
-        "\n.site-skip{position:fixed;top:.5rem;left:.5rem;z-index:100;padding:.65rem 1rem;"
-        "background:#fff;color:#151515;transform:translateY(-180%)}"
-        ".site-skip:focus{transform:none;outline:3px solid #1f5be0}\n"
-    )
+    guide = source / "guide"
+    css = (guide / "guide.css").read_text(encoding="utf-8")
+    # RC03 components retain their layout rules within their own regions.
+    scoped = (source / "site.css").read_text(encoding="utf-8").replace(":root {", ":scope {")
+    css += "\n@scope (.retained, #tray, #hc, #search) to (.sk-art, .directory-entry) {\n" + scoped + "\n}\n"
+    css += (guide / "integration.css").read_text(encoding="utf-8")
     (assets / "site.css").write_text(css, encoding="utf-8")
+    # Reuse the same header, layers, CSP and navigation for permanent documents.
+    # Keep the publisher's main landmark, IDs, metadata and page-specific scripts.
+    template = page(shell, "/", "permanent", "", "", production)
+    header = template.split('<body data-route="permanent">')[1].split("<main ")[0].replace('href="#app"', 'href="#main"')
+    tail = template.split("</main>", 1)[1].split("</body>")[0]
+    csp = re.search(r'<meta http-equiv="Content-Security-Policy"[^>]+>', template)[0]
+    for file in folder.rglob("*.html"):
+        route = "/" + file.relative_to(folder).as_posix().removesuffix("index.html")
+        if route in ROUTES:
+            continue
+        doc = file.read_text(encoding="utf-8")
+        head, body = doc.split("<body>", 1)
+        main = body[body.index('<main id="main"'):body.index("</main>") + 7]
+        head = replace(head, '<meta charset="utf-8">', '<meta charset="utf-8">' + csp)
+        head = head.replace("</head>", '<link rel="stylesheet" href="/assets/rc03/site.css"></head>')
+        file.write_text(head + '<body data-route="permanent">' + header + main + tail + '</body></html>', encoding="utf-8")
     for path, (route, title, description) in ROUTES.items():
         destination = folder / path.lstrip("/") / "index.html"
         destination.parent.mkdir(parents=True, exist_ok=True)
@@ -157,8 +191,8 @@ def publish(folder, root, production):
         ET.register_namespace("", SITEMAP_NS)
         tree.write(sitemap, encoding="utf-8", xml_declaration=True)
     (assets / "release.json").write_text(json.dumps({
-        "website": "RC03", "approved_source_sha256": APPROVED_SOURCE_SHA256,
-        "approved_package_sha256": APPROVED_PACKAGE_SHA256,
+        "website": "V8", "approved_source_sha256": APPROVED_SOURCE_SHA256,
+        "release_manifest_sha256": "5b13dd7944779c14087e4d973eeddad56529f4e2ac5d2dfbf2fa04df9c059a70",
         "skills_manifest_sha256": manifest_hash,
         "skills_release": json.loads(snapshot.read_text(encoding="utf-8"))["source_ref"],
         "production": production,

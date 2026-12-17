@@ -22,7 +22,7 @@ class Rc03PublicationTest(unittest.TestCase):
     def test_production_receipt_and_preserved_routes(self):
         with TemporaryDirectory() as directory:
             dist = Path(directory)
-            self.assertEqual(render(dist, ROOT, production=True), 276)
+            self.assertEqual(render(dist, ROOT, production=True), 287)
             site = (dist / "index.html").read_text()
             self.assertIn('content="https://airesearchstrategy.com/"', site)
             self.assertNotIn("noindex", site)
@@ -34,9 +34,24 @@ class Rc03PublicationTest(unittest.TestCase):
             self.assertEqual(data["approved_source_sha256"], APPROVED_SOURCE_SHA256)
             self.assertEqual(data["skills_manifest_sha256"], sha256(manifest.read_bytes()).hexdigest())
             self.assertTrue(data["production"])
+            self.assertEqual(data["website"], "V8")
+            self.assertNotEqual(data["approved_source_sha256"], data["skills_manifest_sha256"])
+            self.assertNotEqual(data["skills_manifest_sha256"], data["release_manifest_sha256"])
+            self.assertEqual(data["skills_release"], "research-skills-v0.3.0")
+            self.assertNotIn("approved_package_sha256", data)
+            self.assertTrue((dist / "assets/fonts/dm-sans.woff").read_bytes().startswith(b"wOFF"))
+            for file in dist.rglob("*.html"):
+                html = file.read_text()
+                self.assertEqual(html.count('id="nav"'), 1, file)
+                self.assertEqual(html.count('id="foot"'), 1, file)
+                self.assertEqual(html.count('src="/assets/rc03/site.js"'), 1, file)
+                self.assertLess(html.index('Content-Security-Policy'), html.index('<script'))
+                self.assertLess(html.index('Content-Security-Policy'), html.index('<link rel="stylesheet"'))
+                self.assertNotRegex(html, r'<(?:title|meta)\b[^>]*>[^<]*[Dd]ownloadable prototype')
 
             sitemap = ET.parse(dist / "sitemap.xml")
             indexed = {record.text for record in sitemap.iter(f"{{{SITEMAP_NS}}}loc")}
+            self.assertEqual(len(indexed), 286)
             for path, (route, _, _) in ROUTES.items():
                 text = (dist / path.lstrip("/") / "index.html").read_text()
                 self.assertIn(f'data-route="{route}"', text)
@@ -47,6 +62,23 @@ class Rc03PublicationTest(unittest.TestCase):
             for workbook in ("worked-example.xlsx", "research-data-starter-kit.xlsx"):
                 with ZipFile(dist / "assets/rc03" / workbook) as package:
                     self.assertIsNone(package.testzip())
+
+    def test_branch_build_is_non_indexable(self):
+        with TemporaryDirectory() as folder:
+            dist = Path(folder)
+            render(dist, ROOT)
+            self.assertFalse((dist / "sitemap.xml").exists())
+            self.assertIn("Disallow: /", (dist / "robots.txt").read_text())
+            self.assertIn("X-Robots-Tag: noindex", (dist / "_headers").read_text())
+            self.assertFalse(json.loads((dist / "assets/rc03/release.json").read_text())["production"])
+            for file in dist.rglob("*.html"):
+                page = file.read_text()
+                self.assertIn("noindex, nofollow", page)
+                self.assertNotIn('rel="canonical"', page)
+            script = (dist / "assets/rc03/site.js").read_text()
+            for stale in ("function saveAsset", "data:application/zip", "function atlasFigure", "downloadable prototype",
+                          "https://airesearchstrategy.com", "/tools/compare/#compare/", "function viewSkills"):
+                self.assertNotIn(stale, script)
 
     def test_public_copy_audit_checks_assembled_surfaces(self):
         with TemporaryDirectory() as directory:

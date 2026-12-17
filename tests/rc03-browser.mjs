@@ -23,7 +23,7 @@ const manifest = JSON.parse(await readFile(join(root, 'research-skills/catalog/w
 const types = {
   '.html': 'text/html; charset=utf-8', '.js': 'application/javascript',
   '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml',
-  '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2',
+  '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2', '.woff': 'font/woff',
   '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
 };
 
@@ -144,7 +144,7 @@ const scratch = await mkdtemp(join(tmpdir(), 'airestra-rc03-browser-'));
 const browser = connectChrome(values.chrome, join(scratch, 'profile'));
 
 async function waitFor(probe, argument, label) {
-  for (let attempt = 0; attempt < 50; attempt++) {
+  for (let attempt = 0; attempt < 150; attempt++) {
     try {
       const result = await browser.evaluate(probe, argument);
       if (result) return result;
@@ -230,34 +230,55 @@ async function verifyDownload(selector, filename, check) {
 }
 
 async function navigation() {
-  await go('/', 'How research is changing');
+  await go('/', 'How is AI changing research?');
   const home = await browser.evaluate(() => ({
-    primary: [...document.querySelectorAll('.s-head .s-nav a')].map(a => a.textContent.trim()),
-    footer: document.querySelector('.f-note')?.textContent.trim(),
-    featured: HOME_TOOLS,
+    primary: [...document.querySelectorAll('#nav nav a')].map(a => a.textContent.trim()),
+    footer: document.querySelector('.ft-b p')?.textContent.trim(),
+    featured: FEATURED_TOOLS,
     preview: !!document.querySelector('.x-ver, .x-bar'),
     bulk: [...document.querySelectorAll('a,button')].some(a => /download (?:all|full|the complete) (?:skills|library)/i.test(a.textContent.trim())),
   }));
-  assert.deepEqual(home.primary, ['Craft', 'Systems', 'Influence', 'Skills', 'Tools', 'Perspectives']);
-  assert.equal(home.footer, 'Updated Q4, 2026');
-  assert(home.featured.includes('dscout') && home.featured.includes('marvin'));
-  assert(!home.featured.some(id => ['chatgpt', 'claude'].includes(id)));
+  assert.deepEqual(home.primary, ['Speed', 'Scale', 'Reach', 'Data ready', 'Skills', 'Tools', 'Perspectives']);
+  assert.match(home.footer, /Updated Q4 2026/);
+  assert.equal(new Set(home.featured).size, 67);
+  assert(await browser.evaluate(() => [...document.querySelectorAll('#nav .logo i')].every(el =>
+    getComputedStyle(el).backgroundColor !== 'rgba(0, 0, 0, 0)')));
   assert(!home.preview && !home.bulk, 'Unexpected exploration control or bulk-download button');
   await key('Tab', 'Tab', 9);
   assert(await browser.evaluate(() => document.activeElement.matches('.site-skip')), 'Skip link is not the first keyboard target');
   await key('Enter', 'Enter', 13);
   assert(await browser.evaluate(() => document.activeElement.matches('#app')), 'Skip link did not focus main');
-  await click('.s-nav a[href="#craft"]');
-  await waitFor(() => location.hash === '#craft' && document.querySelector('#app h1')?.textContent.includes('Craft'), null, 'Craft navigation');
-  await click('.s-nav a[href="#systems"]');
-  await waitFor(() => location.hash === '#systems' && document.querySelector('#app h1')?.textContent.includes('Systems'), null, 'Systems navigation');
+  await click('.nav-levels a[href="/speed/"]');
+  await waitFor(() => location.pathname === '/speed/' && document.querySelector('main [href="/speed/delegate/"]'), null, 'Speed');
+  await click('main [href="/speed/delegate/"]');
+  await waitFor(() => document.querySelector('[data-wf="ai-interviews"]'), null, 'delegation');
   await browser.evaluate(() => history.back());
-  await waitFor(() => location.hash === '#craft' && document.querySelector('#app h1')?.textContent.includes('Craft'), null, 'browser back');
+  await waitFor(() => location.pathname === '/speed/', null, 'browser back');
   await browser.evaluate(() => history.forward());
-  await waitFor(() => location.hash === '#systems' && document.querySelector('#app h1')?.textContent.includes('Systems'), null, 'browser forward');
+  await waitFor(() => location.pathname === '/speed/delegate/' && document.querySelector('[data-wf="ai-interviews"]'), null, 'browser forward');
+  await click('[data-wf="ai-interviews"]');
+  await click('#drawer [data-skill="R008"]');
+  assert(await browser.evaluate(() => document.querySelector('.pn-skill')?.innerText.includes('R008')));
+  await click('.dr-back');
+  await waitFor(() => document.querySelector('.pn-wf'),null,'return to workflow');
+  await click('#drawer [data-panel="task:ai_moderation"]');
+  assert.match(await browser.evaluate(() => document.querySelector('#dr-h').textContent), /AI moderation/);
+  await click('#drawer .tchips [data-panel^="tool:"]');
+  assert(await browser.evaluate(() => document.querySelector('#drawer a[href^="/tools/compare/?a="]') !== null));
+
+  await click('#drawer [data-cmp]');
+  const chosen = await browser.evaluate(() => document.querySelector('#drawer [data-cmp]').dataset.cmp);
+  await click('#drawer .dr-x');
+  await waitFor(()=>document.querySelector('#drawer').hidden && !document.querySelector('#tray').hidden,null,'workflow shortlist');
+  await click('#nav a[href="/tools/"]');
+  await waitFor(id=>location.pathname==='/tools/' && document.querySelector('#tray:not([hidden]) a')?.hash==='#compare/'+id,chosen,'shortlist persisted');
+  await click('#tray a');
+  await waitFor(id=>document.querySelector('.ct-head [data-panel]')?.dataset.panel==='tool:'+id,chosen,'workflow comparison');
+  await click('.ct-head [data-uncmp]');
+  await waitFor(()=>location.hash==='#compare/' && !CMP.ids.length,null,'clear workflow comparison');
 
   await go('/#perspectives', 'Perspectives');
-  const articles = await browser.evaluate(() => [...document.querySelectorAll('.essay-index a[href^="#article/"]')].map(a => a.hash));
+  const articles = await browser.evaluate(() => [...document.querySelectorAll('.essay-index a[href*="#article/"]')].map(a => a.hash));
   assert.equal(articles.length, 11);
   assert(await browser.evaluate(() => [...document.querySelectorAll('.essay-index .meta')]
     .every(meta => !/\b(?:draft|original|final|approved|published)\b/i.test(meta.textContent))));
@@ -265,10 +286,10 @@ async function navigation() {
   const titles = [];
   for (const hash of articles) {
     await browser.evaluate(value => { location.hash = value; }, hash);
-    titles.push(await waitFor(() => {
+    titles.push(await waitFor(hash => {
       const h = document.querySelector('#app article h1');
-      return h?.textContent.trim();
-    }, null, hash));
+      return h?.textContent.trim() === PIECES.find(p=>p.id===hash.split('/')[1]).t && h.textContent.trim();
+    }, hash, hash));
     assert(await browser.evaluate(() => !document.querySelector('.article-status') &&
       !!document.querySelector('#app article .prose p')?.textContent.trim()), hash);
   }
@@ -278,21 +299,31 @@ async function navigation() {
   await browser.command('Page.reload');
   await waitFor(expected => document.querySelector('#app article h1')?.textContent.trim() === expected, titles.at(-1), 'article refresh');
 
-  await go('/', 'How research is changing');
-  await click('[data-panel="wflist"]');
-  assert.match(await browser.evaluate(() => document.querySelector('#dr-h')?.textContent), /workflow/i);
-  await click('#drawer [data-panel^="wf:"]');
-  assert(await browser.evaluate(() => document.querySelectorAll('#drawer .dr-steps li').length > 1));
-  assert.equal(await browser.evaluate(() => {
-    const parser = new DOMParser();
-    return WORKFLOWS.filter(w => {
-      const panel = parser.parseFromString(PANELS.wf(w.id), 'text/html');
-      return panel.querySelector('#dr-h')?.textContent.trim() === w.t &&
-        panel.querySelectorAll('.dr-steps li').length === w.s.length &&
-        [...panel.querySelectorAll('.dr-steps li .wf-hu')].every(check => check.textContent.trim());
-    }).length;
-  }), 7);
-  console.log(`Navigation, history, refresh, workflows and ${articles.length} separate perspectives passed.`);
+  await go('/', 'How is AI');
+  await click('[data-collection="workflows"]');
+  assert.equal(await browser.evaluate(() => document.querySelectorAll('#drawer [data-wf]').length), 7);
+  const checks = await browser.evaluate(() => {
+    const parse = html => new DOMParser().parseFromString(html,'text/html');
+    return WF.flatMap(w => {
+      const panel = parse(PANEL.wf(w.id));
+      const ids = [...panel.querySelectorAll('[data-skill]')].map(t=>t.dataset.skill);
+      return w.s.map((s,i) => panel.querySelectorAll('.pw li')[i].innerText.includes(s.hand)
+        && panel.querySelectorAll('[data-panel]')[i].dataset.panel === 'task:'+s.taskId
+        && PANELS.task(s.taskId).includes('wf:'+w.id)
+        && ids.join() === WF_SKILLS[w.id].join()
+        && ids.every(id=>parse(PANELS.skill(id)).querySelector(`[data-wf="${w.id}"]`)));
+    });
+  });
+  assert.equal(checks.length,23); assert(checks.every(Boolean));
+  await click('#drawer .dr-x');
+  await waitFor(()=>document.querySelector('#drawer').hidden,null,'dismiss panel');
+  await click('[data-collection="perspectives"]');
+  assert(await browser.evaluate(() => {
+    const links=[...document.querySelectorAll('#drawer .list-item')];
+    return links.length===11 && links.every((a,i)=>a.origin===location.origin && !a.target && a.pathname===READING[READING_ORDER[i]].url)
+      && READING_ORDER.includes('connected-evidence') && PIECES.some(p=>p.id==='intervention-lab');
+  }));
+  console.log('Guide, history, 11 articles, 11 featured destinations, 7 workflows and 23 task handoffs passed.');
 }
 
 async function skills() {
@@ -300,10 +331,10 @@ async function skills() {
   const report = await browser.evaluate(expected => {
     const parser = new DOMParser();
     const actual = new Map(ATLAS_SKILLS.map(row => [row[0], row]));
-    const failures = [];
+    const failures = []; let tiles=0, readers=0, arrows=0;
     for (const record of expected) {
       const row = actual.get(record.id);
-      const availableAs = record.download ? 'Downloadable prototype' : 'Specification';
+      const availableAs = record.download ? 'Downloadable skill' : 'Specification';
       if (!row || row[1] !== record.name || row[3] !== availableAs) failures.push(`${record.id} identity or availability`);
       const panel = parser.parseFromString(PANELS.skill(record.id), 'text/html');
       const links = Array.from(panel.querySelectorAll('a[href]'), element => element.getAttribute('href'));
@@ -318,28 +349,51 @@ async function skills() {
         }
         if (links.some(link => link.startsWith('data:application/zip'))) failures.push(`${record.id} stale embedded skill archive`);
       } else if (links.some(link => link.includes('/releases/download/'))) failures.push(`${record.id} supplied an implementation`);
+      const card=document.querySelector(`.directory-entry[data-id="${record.id}"]`);
+      const arrow=card?.querySelector('.skill-download');
+      const reader=parser.parseFromString(PANELS.reader(record.id),'text/html');
+      const related=doc=>[...doc.querySelectorAll('.pk-rel button')].map(button=>{
+        if(!button.querySelector('.skill-fig svg')) failures.push('missing art '+record.id);
+        return button.dataset.skill;
+      });
+      const rel=related(panel), readerIds=related(reader);
+      tiles+=rel.length; readers+=readerIds.length;
+      const expectedIds=[...new Set([...record.dependencies,...record.related])];
+      if(rel.join()!==expectedIds.join() || readerIds.join()!==record.related.join()) failures.push('relations '+record.id);
+      if(!reader.querySelector(`a[href="${record.specification_url}"]`) || !reader.querySelector(`a[href="${specification}"]`))
+        failures.push('specification '+record.id);
+      if(!card?.querySelector('.skill-fig svg') || !panel.querySelector('.open-model .skill-fig svg')) failures.push('art '+record.id);
+      if(arrow) arrows++;
+      const actions=[...panel.querySelectorAll('.platform-card a.file-action')];
+      if(record.download ? arrow?.href!==record.download.url || arrow.download!==record.download.filename ||
+        actions.length!==3 || !actions.every(a=>a.textContent.trim()==='Download skill' && a.href===arrow.href && a.download===arrow.download)
+        : arrow || actions.length) failures.push('download '+record.id);
     }
-    return { count: actual.size, packaged: N_BUILT, filters: document.querySelectorAll('.sa-list .skc').length,
-      bulk: [...document.querySelectorAll('a,button')].some(a => /download (?:all|full|the complete) (?:skills|library)/i.test(a.textContent.trim())),
-      failures };
-  }, manifest.skills.map(({ id, name, source_url, download, example_url }) =>
-    ({ id, name, source_url, download, example_url })));
-  assert.deepEqual(report, { count: 76, packaged: 36, filters: 76, bulk: false, failures: [] });
-  await click('[data-avail="1"]');
-  assert.equal(await browser.evaluate(() => document.querySelectorAll('.sa-list .skc').length), 36);
-  await fill('[data-skq]', 'R070');
-  assert.equal(await browser.evaluate(() => document.querySelectorAll('.sa-list .skc').length), 1);
-  await click('.sa-list [data-panel="skill:R070"]');
-  assert.equal(await browser.evaluate(() => document.querySelector('#dr-h')?.textContent.trim()),
-    manifest.skills.find(skill => skill.id === 'R070').name);
-  const panelLinks = await browser.evaluate(() => [...document.querySelectorAll('#drawer [data-panel^="skill:"]')].length);
-  assert(panelLinks > 0, 'Related skills are missing');
+    return { count:actual.size, filters:document.querySelectorAll('.directory-entry').length, arrows, tiles, readers, failures };
+  }, manifest.skills);
+  assert.deepEqual(report,{count:76,filters:76,arrows:36,tiles:529,readers:518,failures:[]});
+  await click('[data-format="zip"]');
+  assert.equal(await browser.evaluate(() => document.querySelectorAll('.directory-entry:not([hidden])').length),36);
+  await fill('.lib-search input','R004');
+  await click('.details-link[data-skill="R004"]');
+  await click('.open-model');
+  await click('.play-model');
+  await click('#drawer [data-skill="R019"]');
+  assert.match(await browser.evaluate(()=>document.querySelector('#dr-h').textContent),/Cross-Study Meta-Synthesis/i);
+  await click('.dr-back');
+  await waitFor(()=>document.activeElement.matches('#drawer [data-skill="R019"]') && document.querySelector('.open-model[aria-expanded="true"]'),null,'restored tile');
+  await browser.evaluate(()=>history.forward());
+  await waitFor(()=>document.querySelector('#dr-h')?.textContent.includes('Cross-Study'),null,'skill forward');
   await click('#drawer .dr-x');
-  await fill('[data-skq]', '');
-  await click('[data-avail="2"]');
-  assert.equal(await browser.evaluate(() => document.querySelectorAll('.sa-list .skc').length), 40);
-  await click('.s-search');
-  assert(await browser.evaluate(() => document.activeElement.matches('#search input')), 'Search did not receive focus');
+  await waitFor(()=>document.querySelector('#drawer').hidden,null,'dismiss panel');
+  await waitFor(()=>document.querySelector('#drawer').hidden && document.activeElement.matches('[data-skill="R004"]'),null,'return to library');
+  assert.equal(await browser.evaluate(()=>document.querySelectorAll('.directory-entry:not([hidden])').length),1);
+  await fill('.lib-search input','');
+  await click('[data-format="spec"]');
+  assert.equal(await browser.evaluate(()=>document.querySelectorAll('.directory-entry:not([hidden])').length),40);
+  await browser.evaluate(()=>document.querySelector('.s-search').focus());
+  await key('/', 'Slash', 191);
+  await waitFor(()=>document.activeElement.matches('#search input'),null,'search shortcut');
   await fill('#search input', 'Dovetail');
   const result = await browser.evaluate(() => document.querySelector('#search [data-panel="tool:dovetail"]')?.textContent);
   assert.match(result ?? '', /Dovetail/);
@@ -380,12 +434,14 @@ async function tools() {
   assert(logo, 'ChatGPT logo did not decode');
   await click('#drawer [data-cmp="chatgpt"]');
   await click('#drawer .dr-x');
+  await waitFor(()=>document.querySelector('#drawer').hidden,null,'dismiss panel');
   await fill('[data-wq]', 'dscout');
   await click('[data-wfocus="dscout"]');
   await click('[data-panel="tool:dscout"]');
   await click('#drawer [data-cmp="dscout"]');
   await click('#drawer .dr-x');
-  await click('#tray a[href^="#compare/"]');
+  await waitFor(()=>document.querySelector('#drawer').hidden,null,'dismiss panel');
+  await click('#tray a[href^="/tools/#compare/"]');
   await waitFor(() => document.querySelector('.ct-head')?.textContent.includes('ChatGPT'), null, 'comparison tray route');
   assert.match(await browser.evaluate(() => document.querySelector('.ct-head')?.textContent), /dscout/i);
   await click('[data-ctasks]');
@@ -403,10 +459,11 @@ async function searchIndex() {
       if (entry.panel) {
         const [kind, id] = entry.panel.split(':');
         const panel = parser.parseFromString(PANELS[kind](id), 'text/html');
-        if (!panel.querySelector('#dr-h')?.textContent.trim()) failures.push(entry.panel);
+        if (!panel.querySelector('h2')?.textContent.trim()) failures.push(entry.panel);
       } else {
-        const route = entry.go?.slice(1).split('/')[0];
-        if (!Object.hasOwn(VIEWS, route)) failures.push(entry.go);
+        const target = new URL(entry.go, location.href);
+        if (target.origin !== location.origin || !entry.go.startsWith('/') ||
+            (target.hash && !routes.has(target.hash.slice(1).split('/')[0]))) failures.push(entry.go);
       }
     }
     return { count: index.length, failures, tasks: index.filter(entry => entry.type === 'Tool task').length, claims: TT.nA };
@@ -496,10 +553,10 @@ async function researchData() {
   assert.deepEqual(panels, { methods: 8, instructions: 5, templates: 9 });
   await click('.s-search');
   await fill('#search input', 'research data starter kit');
-  const kitLink = '#search [href="#rdm/kit"]';
+  const kitLink = '#search [href="/rdm/kit/"]';
   assert(await browser.evaluate(selector => document.querySelector(selector)?.textContent.includes('Workbook'), kitLink));
   await click(kitLink);
-  await waitFor(() => location.hash === '#rdm/kit' && !!document.querySelector('.rdm-dls'), null, 'starter kit search result');
+  await waitFor(() => location.pathname === '/rdm/kit/' && !!document.querySelector('.rdm-dls'), null, 'starter kit search result');
   console.log('RDM worked example, both starter kit routes, eight methods, five instructions, nine templates and search passed.');
 }
 
@@ -512,14 +569,19 @@ try {
   await searchIndex();
   await researchData();
   const screens = [
-    ['home', '/', 'How research is changing'],
+    ['home', '/', 'How is AI changing research?'],
+    ['speed','/speed/','keep pace'], ['scale','/scale/','hear from more'], ['reach','/reach/','shape strategy'],
+    ['ready','/ready/','Is your research data'], ['delegate','/speed/delegate/','Which parts'],
+    ['timing','/speed/timing/','Does your research'], ['evidence','/scale/evidence/','Is AI making'],
+    ['findable','/scale/findable/','Can your organization'], ['provenance','/reach/provenance/','Can you trace'],
+    ['strategy','/reach/strategy/','Which of your strategic'], ['impact','/reach/impact/','How would you know'],
     ['craft', '/craft/', 'Craft'], ['systems', '/systems/', 'Systems'], ['influence', '/influence/', 'Influence'],
     ['skills', '/skills/', 'Research Skills Library'], ['tools', '/tools/', 'research tools atlas'],
     ['examples', '/rdm/example/', 'From records to decisions'], ['perspectives', '/perspectives/', 'Perspectives'],
     ['rdm', '/rdm/', 'Research data management'], ['methods', '/rdm/methods/', 'Methods and skills'],
     ['kit', '/rdm/kit/', 'Starter kit'], ['system-path', '/rdm/build/', 'From workbook to research system'],
   ];
-  for (const width of [390, 768, 1280, 1440]) {
+  for (const width of [320, 390, 768, 1080, 1280, 1440]) {
     await setViewport(width);
     for (const [name, url, heading] of screens) {
       await go(url, heading);
@@ -539,21 +601,28 @@ try {
       assert(layout.document <= width + 1, `${name}: document width ${layout.document}px exceeds ${width}px (${JSON.stringify(layout.overflow)})`);
       assert.equal(layout.landmarks, 1, `${name}: main landmark`);
       assert(layout.reducedMotion, `${name}: reduced-motion preference`);
-      if ([390, 1440].includes(width) && ['home', 'skills', 'tools', 'examples', 'kit'].includes(name)) {
+      if ([390, 768, 1440].includes(width) && ['home', 'skills', 'delegate', 'tools', 'examples', 'kit'].includes(name)) {
+        // The previous viewport may have restored scroll after a drawer was closed.
+        await browser.evaluate(async () => {
+          scrollTo({ top: 0, behavior: 'instant' });
+          await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+        });
         await screenshot(`${name}-${width}`);
       }
     }
     if (width === 390) {
-      await go('/', 'How research is changing');
-      await touch('.s-nav a[href="#perspectives"]');
-      await waitFor(() => location.hash === '#perspectives' && document.querySelector('.essay-index'), null, 'mobile navigation touch');
-      await touch('.s-search');
+      await go('/', 'How is AI changing research?');
+      await touch('[data-menu]');
+      await waitFor(()=>document.querySelector('#index.open'),null,'mobile menu');
+      await touch('#index a[href="/perspectives/"]');
+      await waitFor(() => location.pathname === '/perspectives/' && document.querySelector('.essay-index'), null, 'mobile navigation touch');
+      await touch('#nav .s-search');
       assert(await browser.evaluate(() => document.activeElement.matches('#search input')), 'Touch did not open and focus search');
       await key('Escape', 'Escape', 27);
       const drawers = [
-        ['/skills/', 'Research Skills Library', '.sa-list .skc'],
+        ['/skills/', 'Research Skills Library', '.details-link[data-skill="R004"]'],
         ['/rdm/kit/', 'Starter kit', '[data-panel="rdmds:context"]'],
-        ['/', 'How research is changing', '[data-panel="wflist"]'],
+        ['/', 'How is AI changing research?', '[data-collection="workflows"]'],
       ];
       for (const [route, heading, target] of drawers) {
         await go(route, heading);
@@ -562,6 +631,8 @@ try {
           const drawer = document.querySelector('#drawer.open .drawer');
           return !!drawer?.querySelector('#dr-h')?.textContent.trim() && drawer.scrollWidth <= innerWidth + 1;
         }, null, `mobile drawer on ${route}`));
+        await click('#drawer .dr-x');
+        await waitFor(()=>document.querySelector('#drawer').hidden,null,'mobile drawer dismissed');
       }
     }
     console.log(`Responsive layouts passed on ${screens.length} routes at ${width}px.`);

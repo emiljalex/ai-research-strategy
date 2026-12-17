@@ -142,7 +142,7 @@ const rdmJoins = doms => doms.length === 5 ? 'All five' : [...doms].sort().map(d
 /* ================= pages ================= */
 function rdmHome() {
   return `<div class="site rdm">
-  ${siteHead('systems')}
+
   ${rdmBc()}
   <section class="lb b rdm-lb" aria-labelledby="rdm-h">
     <div class="lb-top" data-hover-host>
@@ -184,7 +184,7 @@ function rdmHome() {
     <a class="nx-w" href="#systems"><span class="nx b"><b>Systems</b>${arrow}</span><span class="nx-s"><span class="kick">The lens it sits in</span>${LENSES[1].sub}</span></a>
     <a class="nx-w" href="#influence"><span class="nx r"><b>Influence</b>${arrow}</span><span class="nx-s"><span class="kick">Where the records lead</span>${LENSES[2].sub}</span></a>
   </nav>
-  ${siteFoot()}
+
 </div>`;
 }
 const rdmDoor = (href, fig, h, p, go) => `<a class="rdm-door" href="${href}" data-hover-host>${fig}<span class="rdm-dt"><b>${h}</b><em>${p}</em><span class="tlink sm">${go} ${arrow}</span></span></a>`;
@@ -192,7 +192,7 @@ const rdmDoor = (href, fig, h, p, go) => `<a class="rdm-door" href="${href}" dat
 /* ---------- methods and skills ---------- */
 function rdmMethodsPage() {
   return `<div class="site rdm">
-  ${siteHead('systems')}
+
   <section class="pg-h rdm-ph">
     <div>${rdmBc('Methods and skills')}<h1>Methods and skills.</h1>
       <p class="lede">${RDM_METHODS.length} methods for turning source materials into records a team can use to make decisions. Each includes its inputs, outputs and a quality check.</p></div>
@@ -219,14 +219,14 @@ function rdmMethodsPage() {
     </div>
   </section>
   ${rdmNext('methods')}
-  ${siteFoot()}
+
 </div>`;
 }
 
 /* ---------- the starter kit ---------- */
 function rdmKitPage() {
   return `<div class="site rdm">
-  ${siteHead('systems')}
+
   <section class="pg-h rdm-ph">
     <div>${rdmBc('Starter kit')}<h1>The starter kit.</h1>
       <p class="lede">An Excel workbook and templates for ${RDM_DS.length} linked datasets. Use the CSV templates to work in another tool.</p></div>
@@ -249,14 +249,14 @@ function rdmKitPage() {
     <ol class="rules rdm-rules">${RDM_RULES.map(([h, p], i) => `<li><span class="rn">${i + 1}</span><h3>${h}</h3><p>${p}</p></li>`).join('')}</ol>
   </section>
   ${rdmNext('kit')}
-  ${siteFoot()}
+
 </div>`;
 }
 
 /* ---------- the build path ---------- */
 function rdmBuildPage() {
   return `<div class="site rdm">
-  ${siteHead('systems')}
+
   <section class="pg-h rdm-bh">
     ${rdmBc('From workbook to system')}<h1>From workbook to research system.</h1>
     <p class="lede">Start with a working dataset. Use the stages below to decide when you need shared records, retrieval or automation.</p>
@@ -272,7 +272,7 @@ function rdmBuildPage() {
     </ul>
   </section>
   ${rdmNext('build')}
-  ${siteFoot()}
+
 </div>`;
 }
 const RDM_PAGES = [['methods', 'Methods and skills'], ['kit', 'The starter kit'], ['build', 'From workbook to system']];

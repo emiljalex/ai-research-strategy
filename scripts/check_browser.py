@@ -163,9 +163,11 @@ def verify(origin, browser_path=None, shots=None):
         assert page.locator('#app').evaluate('el=>el===document.activeElement')
         page.set_viewport_size({'width':320,'height':700})
         open_page('/methods/')
-        page.locator('.mobile-menu > summary').focus()
+        page.locator('[data-menu]').focus()
         page.keyboard.press('Enter')
-        assert page.get_by_role('navigation',name='Mobile navigation').get_by_role('link',name='Tools',exact=True).is_visible()
+        assert page.locator('#index .ix-lib a[href="/tools/"]').is_visible()
+        page.keyboard.press('Escape')
+        expect(page.locator('[data-menu]')).to_be_focused()
         assert not failed,failed
         print('All 30 comparisons and CSVs, both Labs, evidence revision, keyboard and reduced-motion checks passed.', flush=True)
         browser.close()

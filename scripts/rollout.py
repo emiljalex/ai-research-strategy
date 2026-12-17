@@ -9,7 +9,7 @@ def instrument(full=False):
 <option value="day">Day rehearsals only</option><option value="late">Add a late night reply</option><option value="timely">Add an in-time night reply</option></select>''' if full else ''
     owner = '''<div class="signoff"><div><span class="slip-label">Product owner</span><p data-owner>Awaiting the research check.</p></div>
 <button type="button" data-sign data-control hidden disabled>Authorize this pilot</button></div>''' if full else ''
-    link = f'<a class="instrument-link" href="{NOTE}">Read the experiment record <span aria-hidden="true">↗</span></a>' if full else f'<a class="instrument-link" href="{ROUTE}">Open the full rehearsal <span aria-hidden="true">↗</span></a>'
+    link = f'<a class="instrument-link" href="{NOTE}">Read the experiment record <span aria-hidden="true">→</span></a>' if full else f'<a class="instrument-link" href="{ROUTE}">Open the full rehearsal <span aria-hidden="true">→</span></a>'
     return f'''<section class="instrument" data-rollout aria-label="Interactive shift-swap rehearsal">
 <div class="instrument-top"><span class="instrument-label">Decision rehearsal</span><span class="fixture-indicator">Synthetic</span></div>
 <h2>Who gets the pilot?</h2><p class="instrument-intro">A shift swap expires after 20 minutes. Both day rehearsals finished in time. Which crews can the team include?</p>

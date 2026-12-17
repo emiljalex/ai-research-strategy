@@ -11,9 +11,18 @@
   "parts/site-illustrations.js",
   "parts/site.js",
   "parts/tools.js",
-  "parts/skills.js",
   "parts/rdm-illustrations.js",
   "parts/rdm.js",
   "parts/editorial.js",
-  "parts/rc03.js"
+  "parts/rc03.js",
+  "guide/content.js",
+  "guide/diagrams.js",
+  "guide/catalog.js",
+  "guide/components.js",
+  "parts/skills.js",
+  "guide/views.js",
+  "guide/panels.js",
+  "guide/navigation.js",
+  "guide/motion.js",
+  "guide/router.js"
 ]

@@ -108,7 +108,7 @@ VIEWS.article = routeId => {
   const sectionTitles = entry.sections.map(([heading]) => `<p>${esc(heading)}</p>`).join('');
   const sections = entry.sections.map(([heading, copy]) => `<h2>${esc(heading)}</h2><p>${esc(copy)}</p>`).join('');
   return `<div class="site art-page">
-    ${siteHead('perspectives')}
+
     <article class="ar">
       <header class="ar-h">
         <p class="kick"><a href="#perspectives">Perspectives</a> · ${lensTag(LENSES[piece.l])} · ${esc(piece.k)}${entry.minutes ? ` · ${entry.minutes} min read` : ''}</p>
@@ -123,28 +123,29 @@ VIEWS.article = routeId => {
         </aside>
         <div class="prose">
           ${entry.intro ? `<p>${esc(entry.intro)}</p>` : ''}${sections}
+          ${entry.link?.[0] !== READING[id].url ? `<p><a class="tlink" href="${READING[id].url}">${esc(READING[id].t)} ${arrow}</a></p>` : ''}
           ${entry.link ? `<p><a href="${entry.link[0]}" class="tlink">${esc(entry.link[1])} ${arrow}</a></p>` : ''}
           ${entry.panelLinks ? '' : `<div class="ar-page-nav"><a class="tlink" href="#perspectives">All perspectives ${arrow}</a></div>`}
         </div>
       </div>
     </article>
-    ${siteFoot()}
+
   </div>`;
 };
 
 VIEWS.perspectives = () => `<div class="site">
-  ${siteHead('perspectives')}
+
   <section class="pg-h">
     <p class="kick">The guide</p>
     <h1>Perspectives.</h1>
-    <p class="lede">Investigations, methods and worksheets on Craft, Systems and Influence.</p>
+    <p class="lede">Investigations, methods and worksheets on <a href="/craft/">Craft</a>, <a href="/systems/">Systems</a> and <a href="/influence/">Influence</a>.</p><p class="collection-links"><a href="/methods/">Methods</a><a href="/field-notes/">Field notes</a><a href="/methods/connected-evidence/">Onboarding exercise</a><a href="/lab/">Intervention Lab</a></p>
   </section>
   <section class="blk p-grid essay-index">${PIECES.map((p, i) => `<a class="p-c" href="${articleHref(p)}" data-hover-host>
     ${p.fig ? p.fig() : `<span class="note-cover" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>`}
     <p class="meta"><i class="sw ${LENSES[p.l].c}"></i>${LENSES[p.l].n} · ${esc(p.k)}</p>
     <h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
   </a>`).join('')}</section>
-  ${siteFoot()}
+
 </div>`;
 
 /* Connect the synthetic workbook’s requirements, evidence, assessments and decisions. */
@@ -161,7 +162,7 @@ function demoHTML(){const r=getR('Requirements',reqId,demoState.id),id=r[reqId],
  <section class="demo-evidence"><p class="kick">03 / Source-linked evidence</p><h3>Inspect the records behind ${id}</h3><div class="demo-scroll"><table class="demo-table"><thead><tr><th>Include</th><th>Evidence & source</th><th>Relation</th><th>Review</th></tr></thead><tbody>${linked(id).map(({l,e,s,key,eligible})=>`<tr><td><input type="checkbox" data-exclude="${key}" aria-label="Include ${e[evId]}" ${eligible&&!demoState.excluded.has(key)?'checked':''} ${!eligible?'disabled':''}></td><td><details><summary>${e[evId]} · ${esc(e['Observation (not inference)'])}</summary><p><b>${s[srcId]} · ${esc(s.Origin)} · ${esc(s.Method)}</b><br>${esc(s.Description)}; ${esc(e.Location)}.<br>Scope: ${esc(s['Scope / denominator'])}.<br>Limit: ${esc(e.Limitation)}<br>Link rationale: ${esc(l.Rationale)}</p></details></td><td>${esc(l.Relation)}</td><td>${eligible?(demoState.excluded.has(key)?'Excluded for exploration':'Reviewed'):'Awaiting review · excluded'}</td></tr>`).join('')}</tbody></table></div><p class="release-note" style="margin-top:10px">Exclude a reviewed link to see how the tally changes. The exercise counts reviewed links only. Changes apply in this session. Download the workbook to get the starting records.</p></section>
  <section class="demo-callout"><p class="kick">04 / Decision & follow-up · ${dec['Decision ID']} · ${esc(dec.Status)}</p><h3>${esc(dec['Proposed action'])}</h3><p><b>Owner:</b> ${esc(dec['Decision owner'])}. <b>Condition:</b> ${esc(dec['Dependency / condition'])}</p><p style="margin-top:8px"><b>Outcome / follow-up:</b> ${esc(dec['Outcome / follow-up'])}</p><p style="margin-top:10px">Revisit the proposed action if the priority or evidence changes. The decision owner records any approval or outcome separately.</p></section>`;
 }
-function demoPage(){return `<div class="site rdm">${siteHead('systems')}<section class="pg-h rdm-bh">${rdmBc('Worked example')}<h1>From records to decisions.</h1><p class="lede">Trace evidence, priorities and decision dependencies in a fictional employee service project.</p><p class="rdm-syn-l"><span class="rdm-syn">Synthetic example</span> ${DR.Context.length} context records · ${DR.Requirements.length} requirements · ${DR.Sources.length} sources · ${DR.Evidence.length} observations · ${DR.Links.length} links · ${DR.Decisions.length} proposed decisions.</p></section><section class="rdm-demo"><div class="rdm-demo-top"><div><p class="kick">Linked workbook · interactive</p><h2>Read across the datasets.</h2></div><p class="lede">Each row belongs to a dataset. Stable IDs connect the question to its context, reviewed evidence, assessments and proposed decision.</p></div><div data-demo aria-live="polite">${demoHTML()}</div><div class="demo-action"><button data-demo-reset type="button">Reset example</button><a class="uw-dl" href="${RDM_FILLED_WORKBOOK}" download="Research_Data_Management_Worked_Example.xlsx">${ICON_DL} Download the worked workbook</a><a class="tlink" href="#rdm/kit">Blank starter kit ${arrow}</a></div></section>${rdmNext('example')}${siteFoot()}</div>`;}
+function demoPage(){return `<div class="site rdm"><section class="pg-h rdm-bh">${rdmBc('Worked example')}<h1>From records to decisions.</h1><p class="lede">Trace evidence, priorities and decision dependencies in a fictional employee service project.</p><p class="rdm-syn-l"><span class="rdm-syn">Synthetic example</span> ${DR.Context.length} context records · ${DR.Requirements.length} requirements · ${DR.Sources.length} sources · ${DR.Evidence.length} observations · ${DR.Links.length} links · ${DR.Decisions.length} proposed decisions.</p></section><section class="rdm-demo"><div class="rdm-demo-top"><div><p class="kick">Linked workbook · interactive</p><h2>Read across the datasets.</h2></div><p class="lede">Each row belongs to a dataset. Stable IDs connect the question to its context, reviewed evidence, assessments and proposed decision.</p></div><div data-demo aria-live="polite">${demoHTML()}</div><div class="demo-action"><button data-demo-reset type="button">Reset example</button><a class="uw-dl" href="${RDM_FILLED_WORKBOOK}" download="Research_Data_Management_Worked_Example.xlsx">${ICON_DL} Download the worked workbook</a><a class="tlink" href="#rdm/kit">Blank starter kit ${arrow}</a></div></section>${rdmNext('example')}</div>`;}
 const rdmView0=VIEWS.rdm;VIEWS.rdm=arg=>arg==='example'?demoPage():rdmView0(arg);
 const rdmWire0=WIRE.rdm;WIRE.rdm=root=>{rdmWire0(root);const el=root.querySelector('[data-demo]');if(!el)return;const draw=(selector)=>{el.innerHTML=demoHTML();if(selector)el.querySelector(selector)?.focus({preventScroll:true});};el.addEventListener('click',e=>{const b=e.target.closest('[data-rq]');if(b){demoState.id=b.dataset.rq;draw(`[data-rq="${demoState.id}"]`);}});el.addEventListener('change',e=>{if(e.target.matches('[data-rating]')){const i=+e.target.dataset.rating,arr=rating(demoState.id).slice();arr[i]=+e.target.value;demoState.ratings[demoState.id]=arr;draw(`[data-rating="${i}"]`);}else if(e.target.matches('[data-exclude]')){const key=e.target.dataset.exclude;if(e.target.checked)demoState.excluded.delete(key);else demoState.excluded.add(key);draw(`[data-exclude="${key}"]`);}});root.querySelector('[data-demo-reset]').addEventListener('click',()=>{demoState.id='R01';demoState.ratings={};demoState.excluded.clear();draw();});};
 RDM_PAGES.unshift(['example','Worked example']);

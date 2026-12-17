@@ -120,7 +120,7 @@ def audit(folder):
     for path in folder.rglob("*.html"):
         index = PageIndex()
         index.feed(path.read_text(encoding="utf-8"))
-        if index.h1 != 1 or "main" not in index.ids:
+        if index.h1 != 1 or not {"main", "app"}.intersection(index.ids):
             raise ValueError(f"{path.name} needs one h1 and a main landmark")
         indexes[path.resolve()] = index
     for source, index in indexes.items():
@@ -173,6 +173,7 @@ def render(folder, root, review_dir=None, production=False):
     if review_dir is None and (root / "site" / "rc03" / "scripts.json").is_file():
         from rc03_site import publish
         count = publish(folder, root, production)
+        audit(folder)
         audit_public_copy(folder)
         return len(pages) + count
     return len(pages)
