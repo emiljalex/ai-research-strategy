@@ -9,7 +9,7 @@ function openIndex() {
     <p class="eyebrow">All questions</p>
     <h2>Everything this guide works through</h2>
     <div class="ix-lib"><span>The library</span>${libraryLink('76 skills','xl')}${repoButton()}${xa('/tools/', '245 tools')}${xa('/perspectives/', 'Perspectives')}${xa('/rdm/', 'Research data management')}${xa('/about/', 'About')}</div>
-    <div class="ix-cols">${col('/ready/', 'ready', READY, 'Underneath all three', ['readiness'])}${FORCE_ORDER.map(k => col('/' + k + '/', k, FORCES[k], FORCES[k].gain, FORCES[k].topics)).join('')}</div>`;
+    <div class="ix-cols">${col('/ready/', 'ready', READY, 'What makes evidence reliable and reusable?', ['readiness'])}${FORCE_ORDER.map(k => col('/' + k + '/', k, FORCES[k], FORCES[k].gain, FORCES[k].topics)).join('')}</div>`;
   el.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => {if(!el.hidden) el.classList.add('open')}));
   document.documentElement.classList.add('locked');
   $('.ix', el).scrollTop=0;

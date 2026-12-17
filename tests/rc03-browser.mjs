@@ -570,7 +570,7 @@ try {
   await researchData();
   const screens = [
     ['home', '/', 'How is AI changing research?'],
-    ['speed','/speed/','keep pace'], ['scale','/scale/','hear from more'], ['reach','/reach/','shape strategy'],
+    ['speed','/speed/','Research teams can explore more questions in the same amount of time.'], ['scale','/scale/','A single question can draw on a much larger body of evidence.'], ['reach','/reach/','Research can shape the direction of an organization.'],
     ['ready','/ready/','Is your research data'], ['delegate','/speed/delegate/','Which parts'],
     ['timing','/speed/timing/','Does your research'], ['evidence','/scale/evidence/','Is AI making'],
     ['findable','/scale/findable/','Can your organization'], ['provenance','/reach/provenance/','Can you trace'],

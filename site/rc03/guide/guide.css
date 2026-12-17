@@ -1816,14 +1816,14 @@ body{-moz-osx-font-smoothing:grayscale}
 /* A fixed label column and four planes on common verticals. */
 .scene{
  --pitch:clamp(120px,min(11.7vw,17.2vh),176px);
- --art:min(39%,calc(var(--pitch) * 1.52));
- --lead:clamp(46px,5.9vw,94px);
+ --art:min(36%,calc(var(--pitch) * 1.52));
+ --lead:clamp(40px,4.3vw,68px);
  --rail:calc(var(--art) * .082);
  grid-auto-rows:minmax(var(--pitch),auto);
  isolation:isolate;
 }
 .scene::before{inset:-3% auto -3% -12%;width:calc(var(--art) + 24%);background:radial-gradient(#766c542e .7px,transparent .94px) center / 14px 14px;opacity:.85;mask-image:radial-gradient(ellipse at center,#000 37%,transparent 73%)}
-.scene::after{content:"";position:absolute;pointer-events:none;z-index:-1;top:12.5%;bottom:12.5%;left:var(--rail);width:calc(var(--art) - var(--rail) * 2);background:linear-gradient(#aea993 45%,transparent 45%) left top/1px 4px repeat-y,linear-gradient(#aea993 45%,transparent 45%) right top/1px 4px repeat-y;opacity:.65}
+.scene::after{content:"";position:absolute;pointer-events:none;z-index:-1;top:var(--rail-top,12.5%);bottom:var(--rail-bottom,12.5%);left:var(--rail);width:calc(var(--art) - var(--rail) * 2);background:linear-gradient(#aea993 45%,transparent 45%) left top/1px 4px repeat-y,linear-gradient(#aea993 45%,transparent 45%) right top/1px 4px repeat-y;opacity:.65}
 .object-wrap::before,.object-wrap::after{content:none}
 .layer-link{grid-template-columns:var(--art) var(--lead) minmax(0,1fr);padding-block:0;min-height:0;isolation:auto;border-radius:8px}
 .object-wrap{isolation:auto;transition:none}
@@ -1835,7 +1835,7 @@ body{-moz-osx-font-smoothing:grayscale}
 .caption{padding-block:10px}
 .caption b,.layer-link.c-k .caption b{font-size:clamp(19px,1.62vw,25px);font-weight:700;letter-spacing:-.029em;gap:10px}
 .caption .guide-arrow{width:17px;height:17px}
-.caption>span{font-size:clamp(14.5px,1.12vw,17px);max-width:18.5em;line-height:1.48;margin-top:6px;letter-spacing:-.005em;text-wrap:pretty}
+.caption>span{font-size:clamp(14.5px,1.12vw,17px);max-width:24em;line-height:1.44;margin-top:6px;letter-spacing:-.005em;text-wrap:pretty}
 .layer-link:is(:hover,:focus-visible) .caption b{text-decoration:none}
 .layer-link:is(:hover,:focus-visible) .object-wrap{transform:none}
 @media(min-width:981px) and (max-width:1310px){
@@ -1844,7 +1844,7 @@ body{-moz-osx-font-smoothing:grayscale}
  .hero-feat{padding:10px 14px 10px 10px;gap:11px}
  .hero-feat .guide-arrow{margin-left:2px}
  .caption>span{font-size:clamp(14px,1.21vw,15.5px)}
- .scene{--lead:5.25vw}
+ .scene{--lead:4vw}
  .nav-in{height:70px}
 }
 @media(min-width:981px) and (max-width:1090px){
@@ -1887,7 +1887,7 @@ body{-moz-osx-font-smoothing:grayscale}
  .scene{--pitch:clamp(95px,20vw,131px);--art:33%;--lead:11%;max-width:none}
  .scene::after{opacity:.5}
  .caption b,.layer-link.c-k .caption b{font-size:clamp(17.5px,4.6vw,21px);gap:7px}
- .caption>span{font-size:clamp(14px,3.6vw,16px);line-height:1.4;margin-top:4px}
+ .caption>span{font-size:clamp(14px,3.6vw,16px);line-height:1.4;margin-top:4px;text-wrap:balance}
  .caption{padding:8px 0}
  .caption .guide-arrow{width:14px;height:14px}
  .leader{margin-left:1px;margin-right:12px}
@@ -1895,9 +1895,8 @@ body{-moz-osx-font-smoothing:grayscale}
 }
 @media(max-width:369px){
  .caption b,.layer-link.c-k .caption b{font-size:16px;gap:4px}
- .caption>span{font-size:13.5px}
+ .caption>span{font-size:14px}
  .hero-p{font-size:16px}
- .scene{--lead:9%}
  .leader{margin-right:8px}
  .hero-feat b{font-size:14px}
  .hero-feat{gap:9px}
@@ -2038,7 +2037,7 @@ body{-moz-osx-font-smoothing:grayscale}
  .hero-feat{padding:10px;gap:10px;margin-top:20px}
  .hero-feat .hf-ic{width:36px;height:38px}
  .hero-feat .guide-arrow{margin-left:0}
- .scene{--pitch:116px;--lead:12%;--art:36%}
+ .scene{--pitch:122px;--lead:10%;--art:33%}
  .caption b,.layer-link.c-k .caption b{font-size:18px;gap:7px}
  .caption>span{font-size:14px;line-height:1.4;margin-top:5px}
 }
@@ -2123,7 +2122,7 @@ body{-moz-osx-font-smoothing:grayscale}
 }
 @media(max-width:680px){
  .hero-p{text-wrap:balance}
- .scene{--art:min(33%,calc(var(--pitch) * 1.6))}
+ .scene{--art:min(31%,calc(var(--pitch) * 1.6));--lead:8%}
 }
 @media(min-width:981px) and (max-width:1149px){
  .hero-p{text-wrap:pretty;max-width:20em}
@@ -2162,7 +2161,7 @@ body{-moz-osx-font-smoothing:grayscale}
 .reel:has(:focus-visible) .mq-in{animation-play-state:paused}
 #app{transition:opacity .14s ease}
 @keyframes separate{
- from{transform:translateY(calc(var(--stack-offset) * var(--pitch))) scale(.955)}
+ from{transform:translateY(var(--travel,calc(var(--stack-offset) * var(--pitch)))) scale(.955)}
  to{transform:translateY(0) scale(1)}
 }
 @keyframes extend{from{transform:scaleY(.26);opacity:.18}}
@@ -2176,7 +2175,7 @@ body{-moz-osx-font-smoothing:grayscale}
 @keyframes edge{from{opacity:.2;transform:scaleX(.075)}}
 @keyframes tick{from{opacity:.45;transform:translateY(4px)}}
 @media(prefers-reduced-motion:no-preference){
- .scene:not(.in) .leaf{transform:translateY(calc(var(--stack-offset) * var(--pitch))) scale(.955)}
+ .scene:not(.in) .leaf{transform:translateY(var(--travel,calc(var(--stack-offset) * var(--pitch)))) scale(.955)}
  .scene.in .leaf{animation:separate 1250ms cubic-bezier(.46,0,.14,1) 85ms backwards}
  .scene.in::after{animation:extend 1250ms cubic-bezier(.46,0,.14,1) 85ms backwards}
  .scene:not(.in) .leader i{opacity:.2}

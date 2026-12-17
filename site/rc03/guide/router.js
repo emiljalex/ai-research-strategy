@@ -34,10 +34,14 @@ function normalizeLinks(root) {
 const legacyIndex = buildIndex;
 buildIndex = () => [
   ...legacyIndex().map(row => row.go ? {...row, go:guideLink(row.go)} : row),
-  ...FORCE_ORDER.map(k => ({type:'Guide', label:FORCES[k].n, sub:FORCES[k].gain, go:'/'+k+'/', hay:FORCES[k].catch})),
+  ...FORCE_ORDER.map(k => {
+    const chapter=FORCES[k];
+    return {type:'Guide', label:chapter.n, sub:chapter.gain, go:'/'+k+'/',
+      hay:[chapter.cap,chapter.home,chapter.catch,...chapter.shifts.flat()].join(' ')};
+  }),
   ...[...TOPIC_ORDER,'readiness'].map(k => {
     const t=TOPICS[k];
-    return {type:'Question', label:t.q, sub:FOF(k).n, go:topicHref(k), hay:[t.short,t.take,...t.sub].join(' ')};
+    return {type:'Question', label:t.q, sub:FOF(k).n, go:topicHref(k), hay:[t.short,t.take,t.hook,...t.sub].join(' ')};
   }),
   ...DIMS.map((d,i) => ({type:'Data ready', label:d.n, sub:d.line, hay:d.start, panel:'dim:'+i})),
   ...Object.values(READING).map(r => ({type:r.k, label:r.t, sub:r.d, go:r.url, hay:r.f})),
@@ -188,7 +192,7 @@ function renderRoute() {
   activeView=v;
   activeRoute=v==='skills'?'skills':requested;
   closeSearch(false); closeIndex(); dismissPanel(false);
-  io?.disconnect(); forgetScenes(app);
+  io?.disconnect(); layerObserver?.disconnect(); forgetScenes(app);
   const retained=Object.hasOwn(VIEWS,v);
   app.classList.toggle('retained',retained);
   const question=v==='ready'?'readiness':Object.hasOwn(TOPICS,arg)&&TOPICS[arg].f===v?arg:null;

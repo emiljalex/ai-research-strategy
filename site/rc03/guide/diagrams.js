@@ -58,9 +58,7 @@ const ISO = (() => {
 /* Four permanent, linked labels. The same objects mark the three chapters. */
 const FCOL = { speed: 'y', scale: 'b', reach: 'r', ready: 'k' };
 const CAPTIONS = {
-  speed: 'An interview can inform a decision the same day.',
-  scale: 'Teams can compare hundreds of interviews across studies.',
-  reach: 'A finding can shape plans beyond the team that ran the study.',
+  ...Object.fromEntries(FORCE_ORDER.map(k => [k, FORCES[k].cap])),
   ready: 'AI relies on what your records preserve.'
 };
 

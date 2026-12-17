@@ -26,11 +26,31 @@ function drawPlate(plate, start = 0) {
   cue('.record',[{opacity:1,transform:'translateX(0)'},{opacity:.24,transform:'translateX(-7px)',offset:.32},{opacity:1,transform:'translateX(0)'}],600,112);
   activeDrawings.set(plate,motions);
 }
+// At narrow widths the captions determine the row heights. Anchor the rails
+// and the initial stack to the actual plate centers as the type reflows.
+let layerObserver;
+function alignLayers(scene, links) {
+  const bounds = scene.getBoundingClientRect();
+  const centers = links.map(link => {
+    const box = link.getBoundingClientRect();
+    return box.top + box.height / 2 - bounds.top;
+  });
+  scene.style.setProperty('--rail-top', centers[0] + 'px');
+  scene.style.setProperty('--rail-bottom', (bounds.height - centers.at(-1)) + 'px');
+  const middle = (centers[0] + centers.at(-1)) / 2;
+  // The approved opening stack spans 26% of the expanded diagram.
+  links.forEach((link,i) => link.style.setProperty('--travel', (middle - centers[i]) * .74 + 'px'));
+}
 function connectDiagram(hero){
   if(!hero)return;
   const scene=$('.scene',hero);
   const links=$$('.layer-link',scene);
-  links.forEach((link,index)=>{
+  alignLayers(scene, links);
+  if ('ResizeObserver' in window) {
+    layerObserver = new ResizeObserver(() => alignLayers(scene, links));
+    links.forEach(link => layerObserver.observe(link));
+  }
+  links.forEach(link=>{
     const key=link.dataset.layer;
     const fromText=$('.hero-t [href="/'+key+'/"]',hero);
     const sources=[link,fromText].filter(Boolean);

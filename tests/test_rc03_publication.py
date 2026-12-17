@@ -35,6 +35,7 @@ class Rc03PublicationTest(unittest.TestCase):
             self.assertEqual(data["skills_manifest_sha256"], sha256(manifest.read_bytes()).hexdigest())
             self.assertTrue(data["production"])
             self.assertEqual(data["website"], "V8")
+            self.assertEqual(data["editorial_revision"], "2026-12-17")
             self.assertNotEqual(data["approved_source_sha256"], data["skills_manifest_sha256"])
             self.assertNotEqual(data["skills_manifest_sha256"], data["release_manifest_sha256"])
             self.assertEqual(data["skills_release"], "research-skills-v0.3.0")
@@ -62,6 +63,27 @@ class Rc03PublicationTest(unittest.TestCase):
             for workbook in ("worked-example.xlsx", "research-data-starter-kit.xlsx"):
                 with ZipFile(dist / "assets/rc03" / workbook) as package:
                     self.assertIsNone(package.testzip())
+
+    def test_guide_and_social_copy(self):
+        with TemporaryDirectory() as folder:
+            dist = Path(folder)
+            render(dist, ROOT, production=True)
+            copy = json.loads((ROOT / "tests/guide-copy.json").read_text())
+            script = (dist / "assets/rc03/site.js").read_text()
+            for key, chapter in copy.items():
+                for field in ("cap", "gain", "home", "catch"):
+                    self.assertIn(chapter[field], script, f"{key} {field}")
+                self.assertIn(chapter["emphasis"], chapter["gain"])
+            descriptions = set()
+            for path, (_, _, description) in ROUTES.items():
+                document = (dist / path.lstrip("/") / "index.html").read_text()
+                self.assertIn(f'<meta name="description" content="{description}">', document)
+                self.assertIn(f'<meta property="og:description" content="{description}">', document)
+                self.assertNotIn(description, descriptions)
+                descriptions.add(description)
+            for key, phrase in (("speed", "competing explanations"),
+                                ("scale", "business results"), ("reach", "competitive strategy")):
+                self.assertIn(phrase, ROUTES[f"/{key}/"][2])
 
     def test_branch_build_is_non_indexable(self):
         with TemporaryDirectory() as folder:

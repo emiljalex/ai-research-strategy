@@ -1,0 +1,23 @@
+{
+  "speed": {
+    "cap": "Research cycles are getting shorter, allowing teams to explore more questions, pursue parallel investigations and iterate faster.",
+    "home": "Teams can investigate competing explanations at the same time, follow emerging leads and test more ideas within a single research cycle.",
+    "catch": "If every efficiency gain becomes a shorter deadline, researchers lose the opportunity to investigate what they might have missed.",
+    "gain": "Research teams can explore more questions in the same amount of time.",
+    "emphasis": "explore more questions"
+  },
+  "scale": {
+    "cap": "Research can draw on unprecedented volumes of information, connecting customer behavior, market shifts and business performance.",
+    "home": "A single research question can draw on years of studies, product usage, customer feedback, market intelligence and commercial data.",
+    "catch": "Different sources can reflect the same underlying event, carry different biases or contradict one another. More information can create a misleading sense of certainty.",
+    "gain": "A single question can draw on a much larger body of evidence.",
+    "emphasis": "a much larger body of evidence."
+  },
+  "reach": {
+    "cap": "Research can shape what an organization builds, where it invests and how it competes.",
+    "home": "Research can inform decisions about which customers to serve, which markets to enter and where an organization should concentrate its resources.",
+    "catch": "As findings travel further from their original context, their limitations can disappear. A narrow observation can become the basis for a major strategic commitment.",
+    "gain": "Research can shape the direction of an organization.",
+    "emphasis": "the direction of an organization."
+  }
+}

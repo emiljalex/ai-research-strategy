@@ -41,7 +41,7 @@ def make_pages(root, review_dir=None):
         Page("/", SITE, "How AI changes research methods, intelligent products, and the decisions organizations make.", home(entries, bool(review_dir), atlas.samples(products))),
         Page("/lab/", "The Intervention Lab", "Change one label in a synthetic research workflow and trace its effect on a recommendation.", lab()),
         Page(ROUTE, "The rollout rehearsal", "Inspect how evidence coverage, scope and human authority change a pilot decision.", rehearsal()),
-        Page("/about/", "About", "About this independent field guide for UX and product researchers.", about()),
+        Page("/about/", "About", "An independent field guide to research in the age of AI and its implications for product direction, investment and strategy.", about()),
     ]
     pages.extend([
         Page("/sources/", "Sources and scope", "How to read the evidence and the catalogue.", editorial.source_notes()),

@@ -317,7 +317,7 @@ function home() {
       <div class="fd-t">
         <p class="kick">Underneath all three</p>
         <h2 class="fd-q" id="data-heading"><a href="/ready/">Is your <strong>research data</strong> ready for AI?</a></h2>
-        <p class="fd-d">AI answers about your customers are only as good as the records they draw on. Four things determine whether those records are ready.</p>
+        <p class="fd-d">A finding can guide a new decision only if people can trace it to its sources, understand its limits and know when they can reuse it. Check your records in four areas.</p>
         <div class="fd-g">${DIM_GROUPS.map(([n],i)=>`<span class="g${i}"><i></i>${esc(n)}</span>`).join('')}</div>
         <a class="fd-go btn" href="/ready/">Read the quick start ${ARROW}</a>
       </div>
@@ -337,9 +337,9 @@ function home() {
    ============================================================ */
 /* Upright display typography. Keep emphasis attached to the meaning of each question. */
 const emphases = new Map([
- [FORCES.speed.gain,'keep pace with decisions.'],
- [FORCES.scale.gain,'more people'],
- [FORCES.reach.gain,'shape strategy.'],
+ [FORCES.speed.gain,'explore more questions'],
+ [FORCES.scale.gain,'a much larger body of evidence.'],
+ [FORCES.reach.gain,'the direction of an organization.'],
  [TOPICS.delegate.q,'safely hand to AI?'],
  [TOPICS.timing.q,'before the decision,'],
  [TOPICS.evidence.q,'better,'],

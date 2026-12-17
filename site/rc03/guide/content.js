@@ -8,15 +8,15 @@ const RDM={"model":[{"k":"direction","n":"Direction","q":"Why the research exist
 const FORCES = {
   speed: {
     k: 'speed', n: 'Speed', c: 'y', word: 'SPEED',
-    gain: 'Research can now keep pace with decisions.',
-    catch: 'It’s easy to skip a check when the first draft looks finished. A fast study can still miss the decision.',
-    home: 'Teams can go from interviews to an initial set of themes in days instead of weeks.',
-    cap: 'research can now arrive before the decision closes.',
+    gain: 'Research teams can explore more questions in the same amount of time.',
+    catch: 'If every efficiency gain becomes a shorter deadline, researchers lose the opportunity to investigate what they might have missed.',
+    home: 'Teams can investigate competing explanations at the same time, follow emerging leads and test more ideas within a single research cycle.',
+    cap: 'Research cycles are getting shorter, allowing teams to explore more questions, pursue parallel investigations and iterate faster.',
     shifts: [
-      ['Fieldwork', 'A team could hold a handful of conversations a week.', 'AI moderation runs many at once. The limit moves from running sessions to reading them.'],
-      ['Analysis', 'Coding was slow, and done by people who had read every transcript.', 'A first pass takes minutes. The risk is a theme nobody has checked against the sessions.'],
-      ['Desk research', 'Literature and market reviews were slow and selective.', 'Search and screening are fast and broad. Every citation still has to say what it is claimed to say.'],
-      ['Timing', 'Studies took weeks, so they often missed the decision.', 'Fieldwork is faster. Planning to the decision’s timetable is now the constraint.']
+      ['Parallel inquiry', 'A team investigated a drop in sign-ups one explanation at a time.', 'While AI checks past studies for signs of a pricing problem, the team can test whether setup is getting harder.'],
+      ['Follow-up', 'A surprise in the final report meant planning another study.', 'An early read can reveal a gap while there is still time to change the next round of questions.'],
+      ['Analysis', 'Organizing the evidence could take most of the time left before a decision.', 'AI can group related observations for a first pass. Researchers can spend more time testing the pattern against exceptions.'],
+      ['Capacity', 'A promising lead often had to wait for the next research cycle.', 'A question once too costly to pursue can move up the list if its answer would change a decision.']
     ],
     topics: ['delegate', 'timing'],
     skills: ['R046', 'R047', 'R001', 'R013'],
@@ -24,15 +24,15 @@ const FORCES = {
   },
   scale: {
     k: 'scale', n: 'Scale', c: 'b', word: 'SCALE',
-    gain: 'Research teams can hear from more people and draw on more of their past work.',
-    catch: 'A large sample can still leave out an entire group of customers. Synthetic responses can hide the gap.',
-    home: 'One answer can draw on hundreds of interviews, past studies and support tickets.',
-    cap: 'research can now hear from more people and reuse more of what it has.',
+    gain: 'A single question can draw on a much larger body of evidence.',
+    catch: 'Different sources can reflect the same underlying event, carry different biases or contradict one another. More information can create a misleading sense of certainty.',
+    home: 'A single research question can draw on years of studies, product usage, customer feedback, market intelligence and commercial data.',
+    cap: 'Research can draw on unprecedented volumes of information, connecting customer behavior, market shifts and business performance.',
     shifts: [
-      ['Sessions', 'The size of a study was a rough signal of the care behind it.', 'A team can run hundreds of interviews in a week. Size no longer says anything about rigour.'],
-      ['Respondents', 'Every answer came from a real person.', 'Synthetic respondents produce plausible answers in seconds. They have to be labelled and kept apart.'],
-      ['Sources', 'The research repository held research.', 'Feedback, support, telemetry and research meet in one assistant, with very different standards of evidence.'],
-      ['Finding things', 'Finding past work meant knowing whom to ask.', 'Anyone can ask. Whether the answer is right depends on structure, links and permissions.']
+      ['Volume', 'A review often started with the few studies a team remembered.', 'A team can search years of studies for a pattern and see whether it held across product releases.'],
+      ['Sources', 'Customer accounts, usage logs and service records sat in separate systems.', 'Researchers can trace a failed setup from the first error to a support call and a cancellation.'],
+      ['Markets', 'A drop in renewals was often examined one product at a time.', 'Teams can compare customer behavior across products and markets alongside price changes and renewal revenue.'],
+      ['Comparability', 'Each study described its own sample and measures.', 'Before combining results, check who is missing, whether definitions changed and which records describe the same event.']
     ],
     topics: ['evidence', 'findable'],
     skills: ['R016', 'R058', 'R061', 'R009'],
@@ -40,15 +40,15 @@ const FORCES = {
   },
   reach: {
     k: 'reach', n: 'Reach', c: 'r', word: 'REACH',
-    gain: 'Research can reach more teams and shape strategy.',
-    catch: 'A finding about a few people can turn into a claim about all customers as it moves from a report to a roadmap.',
-    home: 'Teams can bring customer evidence into a product plan without waiting for a research readout.',
-    cap: 'research can now travel further into the decisions that matter.',
+    gain: 'Research can shape the direction of an organization.',
+    catch: 'As findings travel further from their original context, their limitations can disappear. A narrow observation can become the basis for a major strategic commitment.',
+    home: 'Research can inform decisions about which customers to serve, which markets to enter and where an organization should concentrate its resources.',
+    cap: 'Research can shape what an organization builds, where it invests and how it competes.',
     shifts: [
-      ['The reader', 'Research was written for people who could ask the author.', 'It is increasingly read by systems, and by leaders, who cannot.'],
-      ['Access', 'Leaders heard research through a researcher.', 'Leaders can query customer knowledge directly, with or without its caveats.'],
-      ['Ageing', 'Old reports aged quietly in folders.', 'Old findings are retrieved beside new ones, unless someone has marked what changed.'],
-      ['Accountability', 'Research impact was a matter of stories.', 'Linked records make it possible to trace what research changed, and what happened next.']
+      ['Access', 'Teams relied on a briefing from the people who ran the study.', 'People across the organization can question a finding and inspect its sources, scope and limits.'],
+      ['Product direction', 'A team used research to refine a feature already on the roadmap.', 'Evidence about an unmet need can move a different product or customer group to the top of the list.'],
+      ['Investment', 'A plan to enter a market might rest on a few customer requests.', 'Before committing funds, leaders can weigh demand against competing offers and the cost of serving that market.'],
+      ['Accountability', 'The research record often ended with a recommendation.', 'Link the evidence to the decision, its owner and the outcome so the organization can revisit the choice.']
     ],
     topics: ['provenance', 'strategy', 'impact'],
     skills: ['R059', 'R003', 'R068', 'R064'],
@@ -258,9 +258,9 @@ const TOPICS = {
   /* ======== SCALE ======== */
   evidence: {
     f: 'scale', q: 'Is AI making your evidence better, or only bigger?',
-    short: 'AI makes it cheap to collect more. It does not make each account deeper, and it can make thin evidence look complete. Judge an AI-assisted study by what it can support, not by how much it produced.',
+    short: 'A support ticket, a failed payment and a cancellation may all describe one customer’s experience. Before treating them as three signals, check how the records connect, who they represent and what each can establish.',
     take: 'Five questions that tell you what an AI-assisted study can support, whatever its size.',
-    hook: 'AI moderation, synthetic respondents and automated synthesis change what a study can claim.',
+    hook: 'Check whether the sources are independent, who is missing and how far the evidence can take you.',
     fig: 'practice',
     sub: ['Should an AI moderator follow the guide, or the participant?', 'When are synthetic respondents useful, and when do they mislead?', 'How many people actually stand behind a theme?'],
     sig: { type: 'scale', h: 'What grows with AI, and what does not',
@@ -299,9 +299,9 @@ const TOPICS = {
 
   findable: {
     f: 'scale', q: 'Can your organization find what it already knows?',
-    short: 'A repository answers “where is the report?”. A knowledge system answers “what do we know about this, how sure are we, and who may see it?”. The difference is structure, not search.',
+    short: 'Ask what changed for a customer group after a product release. A useful answer connects studies with behavior over time, shows where sources disagree and respects who may see the records.',
     take: 'The difference between finding documents and getting answers, and five tests to run before trusting either.',
-    hook: 'Repositories store reports. A knowledge system returns the finding, its scope and who may see it.',
+    hook: 'Look for an answer that connects evidence across studies and products, with its limits and permissions intact.',
     fig: 'systems',
     sub: ['What should a repository return: a report, a highlight or a finding?', 'Should support tickets and interviews sit in the same index?', 'How do you test retrieval before trusting it?'],
     sig: { type: 'retrieval', h: 'Three ways to ask the same question' },
@@ -342,9 +342,9 @@ const TOPICS = {
   /* ======== REACH ======== */
   provenance: {
     f: 'reach', q: 'Can you trace a claim back to what a customer actually said?',
-    short: 'Every research claim rests on a chain: a source, an observation, an interpretation, a recommendation. AI adds links to that chain faster than anyone records them. Provenance keeps the chain intact.',
-    take: 'What to keep at each step between a customer’s words and a slide, so any claim can be checked later.',
-    hook: 'Between a transcript and a slide, a claim can lose who said it, how many, and what was seen.',
+    short: 'A recommendation to invest in a product can start with a single customer’s difficulty. Keep the original observation, the interpretation and the limits of the evidence together so a decision maker can check each step.',
+    take: 'What to preserve as a customer’s words become a finding, a recommendation and a decision.',
+    hook: 'Trace a recommendation back to the people, observations and judgments behind it.',
     fig: 'R059',
     sub: ['Which conclusions need revisiting when a source changes?', 'How do qualifiers disappear between a transcript and a slide?'],
     sig: { type: 'drift', h: 'How a claim drifts on its way to a decision',
@@ -465,9 +465,9 @@ const TOPICS = {
   /* ======== THE FOUNDATION ======== */
   readiness: {
     f: 'ready', flagship: true, q: 'Is your research data ready for AI?',
-    short: 'An AI answer about your customers is only as good as the records it reads. Most research records were written for a colleague who already knew why the study was run, who took part and what was decided.',
+    short: 'Could another team tell whether a finding from one market applies in another? To reuse it reliably, people and AI systems need to know where the evidence came from, how it was gathered and what limits its use.',
     take: 'Four requirements for data readiness, how to spot gaps and three places to start.',
-    hook: 'Four things decide whether AI answers about customers can be trusted. Each has a symptom you may have seen.',
+    hook: 'Check whether another team can trace a finding to its sources, understand its context and reuse it responsibly.',
     fig: 'anatomy',
     sub: ['Why does the AI give different answers to the same question?', 'What does every study need to record before it is filed?', 'How do you keep consent attached to a recording?', 'Do we need a platform, or better records?'],
     sig: { type: 'groups', h: 'Four things data readiness requires' },

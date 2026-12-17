@@ -138,7 +138,7 @@ const PANELS = {
   },
   about() {
     return `<p class="kick">About the project</p><h2 id="dr-h">An independent field guide.</h2>
-      <p class="dr-lede">For researchers and the people who lead them.</p>
+      <p class="dr-lede">For people who conduct research and those who use it to make decisions.</p>
       <p>Written and maintained by Emil Alex, a researcher with a background in industrial design, design strategy and enterprise product research.</p>
       <h3 class="dr-h3">How to use it</h3>
       <ol class="how-l"><li>Try a workflow on a question from your own work.</li><li>Read a skill specification or try a downloadable skill on a study you already understand.</li><li>Open the cited sources and check whether their setting resembles yours.</li><li>Use the atlas to compare documented capabilities, then test them on your own material.</li></ol>
