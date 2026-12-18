@@ -7,6 +7,7 @@ import re
 
 from playwright.sync_api import expect, sync_playwright
 from check_browser import local_site, ROOT
+from check_home import check_sizes
 
 WIDTHS = (320, 390, 565, 680, 721, 768, 821, 980, 981, 1001, 1280, 1512, 1920)
 LENSES = ('/craft/', '/systems/', '/influence/')
@@ -71,7 +72,12 @@ MEASURE = """async () => {
       .reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
   }
   let minRatio=100;
-  for(const item of all('.gp-h :is(h1,p,dt,dd,a,.ltag)')){
+  const textSelectors=[
+    '.gp-h :is(h1,p,dt,dd,a,.ltag)',
+    '.home-opening :is(.eyebrow,h1,h2,h3,.q-p,.qf-caption,.qf-label,.rs-band p,.rs-button)',
+    '.home-opening :is(.fc-gain,.fc-catch,.fc-catch small,.fc-go)'
+  ];
+  for(const item of all(textSelectors.join(','))){
     let node=item, bg, opacity=1;
     for(;node;node=node.parentElement) {
       const s=getComputedStyle(node);opacity*=Number(s.opacity);
@@ -81,17 +87,14 @@ MEASURE = """async () => {
     const fg=color(getComputedStyle(item).color);
     const a=lum(fg.map((v,i)=>v*opacity+bg[i]*(1-opacity))), b=lum(bg);
     const ratio=(Math.max(a,b)+.05)/(Math.min(a,b)+.05);
-    minRatio=Math.min(minRatio,ratio);
+    if(item.closest('.gp-h'))minRatio=Math.min(minRatio,ratio);
     check(ratio>=4.5 && box(item).height>0,'contrast '+item.innerText+' '+ratio);
   }
-  const start=document.querySelector('.hero-feat');
-  if(start) {
-    const scene=document.querySelector('.scene'), label=scene.querySelector('[data-layer="ready"] .caption');
-    check(all('.hero-feat').length===1 && all('.layer-link').length===4 && start.pathname==='/ready/' &&
-      start.previousElementSibling===label.parentElement && !start.parentElement.closest('a'),'card order');
-    const x=innerWidth<=680?box(scene).left:box(label).left;
-    const gap=box(start).top-box(label.lastElementChild).bottom;
-    check(Math.abs(box(start).left-x)<2 && box(start).right<=box(scene).right+1 && gap>=6 && gap<=32,'card placement '+gap);
+  if(document.querySelector('.q-hero')){
+    const start=document.querySelector('.rs-band');
+    check(start?.pathname==='/ready/' && all('.rs-band').length===1 &&
+      !start.parentElement.closest('a') && !start.querySelector('a,button'),'single paper link');
+    check(box(start).left>=gutter.left-1 && box(start).right<=gutter.right+1,'paper gutters');
   }
   return {errors, ledes:paras.length, minRatio};
 }"""
@@ -112,6 +115,9 @@ def layouts(page, origin):
     errors, counts, ratios = [], {}, []
     for path in ['/', '/skills/', '/ready/', *PAGES, *articles, *groups]:
         visit(page, origin + path)
+        if path == '/':
+            expect(page.locator('.q-hero')).to_have_count(1)
+            check_sizes(page)
         if path in groups:
             expect(page.locator('.gp-h dd')).to_have_count(3)
         if path in articles:
@@ -199,9 +205,10 @@ def options(browser, origin, files=False):
         assert len(page.context.pages)==1
 
     visit(page, origin+'/')
-    find('.hero-feat').focus()
-    expect(find('[data-layer=ready]')).to_have_class(re.compile('tracing'))
-    find('.hero-feat').tap()
+    find('.rs-band').focus()
+    expect(find('.rs-band')).to_be_focused()
+    expect(find('.rs-band')).to_have_accessible_name(re.compile('Is your research data ready for AI.*Start here'))
+    find('.rs-band').tap()
     expect(page).to_have_url(origin+'/ready/')
     visit(page, origin+'/skills/')
     find('[data-format=zip]').tap()

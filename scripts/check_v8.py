@@ -5,12 +5,7 @@ import re
 import json
 from playwright.sync_api import expect, sync_playwright
 from check_browser import local_site, ROOT
-
-
-# Exercise the same four permanent links while the illustration separates,
-# with motion suppressed, and in the chapter and search views.
-VIEWPORTS = [(320,640), (375,812), (390,844), (430,932), (768,1024),
-             (1024,768), (1280,800), (1440,900), (1920,1080)]
+from check_home import check_motion
 
 
 def check_guide(browser, origin, errors):
@@ -20,68 +15,29 @@ def check_guide(browser, origin, errors):
     page.set_default_timeout(10000)
     assert page.goto(origin+'/').ok
     find = page.locator
-    captions = [c['cap'] for c in chapters.values()] + ['AI relies on what your records preserve.']
-    expect(find('.layer-link .caption > span')).to_have_text(captions)
+    expect(find('.q-top .eyebrow')).to_have_text('An independent field guide into product research in the age of AI')
+    expect(find('main h1')).to_have_text('How is AI changing research?')
+    expect(find('.q-p')).to_have_text('Research teams are gaining speed, scale and reach.')
+    expect(find('.qf-caption')).to_have_text([c['cap'] for c in chapters.values()])
+    expect(find('.qf-caption strong')).to_have_text(['getting shorter', 'unprecedented volumes of information',
+                                                  'shape what an organization builds'])
+    expect(find('.rs-band h2')).to_have_text('Is your research data ready for AI?')
+    expect(find('.rs-band p')).to_have_text('AI relies on what your records preserve.')
+    expect(find('.rs-band')).to_have_attribute('href','/ready/')
+    expect(find('.rs-button')).to_have_text('Start here')
+    expect(find('#changes')).to_have_text('Understanding each change')
+    expect(find('#changes strong')).to_have_text('each change')
     expect(find('.fc-gain')).to_have_text([c['home'] for c in chapters.values()])
     expect(find('.fc-catch')).to_have_text(['The catch'+c['catch'] for c in chapters.values()])
-    assert find('.fc-q a').count() == 7
-    assert page.evaluate('document.fonts.ready.then(() => document.fonts.check(\'600 18px "DM Sans"\'))')
-    for width,height in VIEWPORTS:
-        page.set_viewport_size({'width':width, 'height':height})
-        for preference in ('no-preference', 'reduce'):
-            page.emulate_media(reduced_motion=preference)
-            # Restart just the scene entrance to sample identical frames at every width.
-            result = page.evaluate("""async () => {
-              const scene=document.querySelector('.scene');
-              const rows=[...scene.querySelectorAll('.layer-link')];
-              const rect=el=>el.getBoundingClientRect(), mid=box=>box.top+box.height/2;
-              const frame=()=>new Promise(resolve=>requestAnimationFrame(resolve));
-              await frame(); await frame();
-              scene.classList.remove('in');
-              void scene.offsetWidth;
-              scene.classList.add('in');
-              const moves=scene.getAnimations({subtree:true}).filter(a=>a.animationName==='separate');
-              moves.forEach(m=>m.pause());
-              const labels=rows.map(row=>row.querySelector('.caption'));
-              const initial=labels.map(el=>rect(el).top);
-              const problems=[];
-              for(const ms of [0,350,750,1100,1400]){
-                moves.forEach(m=>{m.currentTime=ms});
-                let end=-Infinity;
-                rows.forEach((row,i)=>{
-                  const label=labels[i], text=label.lastElementChild, box=rect(label);
-                  const art=rect(row.querySelector('.plate')), leader=rect(row.querySelector('.leader'));
-                  const visible=el=>getComputedStyle(el).visibility==='visible' && +getComputedStyle(el).opacity===1;
-                  if(![row,label,text].every(visible) || !box.width || !box.height ||
-                     box.left<=art.right || box.right>innerWidth+1 || box.top<end-1 ||
-                     Math.abs(initial[i]-box.top)>1 || label.scrollWidth>label.clientWidth+1 ||
-                     text.scrollHeight>text.clientHeight+1 || parseFloat(getComputedStyle(text).fontSize)<14 ||
-                     Math.abs(mid(leader)-mid(box))>1 || Math.abs(art.width/art.height-310/172)>.01)
-                    problems.push([ms,i,'caption or plate']);
-                  if(ms===1400 && Math.abs(mid(art)-mid(box))>1) problems.push([i,'center']);
-                  end=box.bottom;
-                });
-              }
-              const rail=getComputedStyle(scene,'::after');
-              if(Math.abs(rect(scene).top+parseFloat(rail.top)-mid(rect(labels[0])))>1 ||
-                 Math.abs(rect(scene).bottom-parseFloat(rail.bottom)-mid(rect(labels.at(-1))))>1)
-                 problems.push('rail');
-              moves.forEach(m=>m.finish());
-              return [moves.length,problems];
-            }""")
-            assert result == [0 if preference=='reduce' else 4, []], (width,preference,result)
-    page.emulate_media(reduced_motion='no-preference')
-    for key in [*chapters, 'ready']:
-        link=find(f'.layer-link[data-layer="{key}"]')
-        link.hover()
-        expect(link).to_have_class(re.compile('tracing'))
-        expect(link).to_have_attribute('href', '/'+key+'/')
-    start=find('.scene .hero-feat')
-    start.hover()
-    expect(find('.layer-link[data-layer=ready]')).to_have_class(re.compile('tracing'))
-    page.mouse.move(1,1)
+    assert not find('.fc ul,.fc-q').count()
+    for selector in ('.qf-i', '.q-p a', '.fc-top a', '.fc-go'):
+        assert find(selector).evaluate_all('a=>a.map(n=>n.pathname)') == ['/'+k+'/' for k in chapters]
+    check_motion(page,origin)
     page.emulate_media(reduced_motion='reduce')
+    paths = ['/speed/delegate/','/speed/timing/','/scale/evidence/','/scale/findable/',
+             '/reach/provenance/','/reach/strategy/','/reach/impact/']
     find('#nav [data-index]').click()
+    assert find('#index .ix-c:not(:first-child) .ix-t > a').evaluate_all('a=>a.map(n=>n.pathname)') == paths
     for key,entry in chapters.items():
         expect(find(f'.ix-a[href="/{key}/"] em')).to_have_text(entry['gain'])
     page.keyboard.press('Escape')
@@ -94,10 +50,11 @@ def check_guide(browser, origin, errors):
         expect(find('.ahero h1')).to_have_text(chapters[key]['gain'])
         expect(find('.ahero h1 strong')).to_have_text(chapters[key]['emphasis'])
         expect(find('.sh-list .sh')).to_have_count(4)
+        assert find('.fq-list a.qe').evaluate_all('a=>a.map(n=>n.pathname)') == [u for u in paths if u.startswith('/'+key+'/')]
         assert find('.ahero h1 strong').evaluate('el=>+getComputedStyle(el).fontWeight>+getComputedStyle(el.parentNode).fontWeight')
         assert find('.fn-t em').first.inner_text() in [c['gain'] for c in chapters.values()]
     page.close()
-    print('Exact captions and cards, nine widths, five animation frames, reduced motion, hover, chapter emphasis and search passed.',flush=True)
+    print('Exact homepage copy, chapter emphasis, seven question links in both locations and search passed.',flush=True)
 
 
 def run(origin, chrome):
@@ -123,10 +80,10 @@ def run(origin, chrome):
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), path
 
         visit('/')
-        find('.layer-link[data-layer="speed"]').tap()
+        find('.qf-i[href="/speed/"]').tap()
         expect(find('.ahero h1 strong')).to_have_text('explore more questions')
         page.go_back()
-        expect(find('.scene')).to_be_visible()
+        expect(find('.qf-row')).to_be_visible()
         visit('/skills/')
         expect(find('.skill-area')).to_have_count(10)
         find('[data-format="zip"]').tap()
@@ -180,7 +137,7 @@ def run(origin, chrome):
         page.keyboard.press('Escape')
         expect(panel).to_be_hidden()
         assert page.url == origin + '/skills/'
-        for path, selector in [('/#home','.hero'),('/#skills','.directory'),('/#craft','.lens-page'),
+        for path, selector in [('/#home','.q-hero'),('/#skills','.directory'),('/#craft','.lens-page'),
                                ('/#systems','.lens-page'),('/#influence','.lens-page'),
                                ('/#tools/interviews','.gp-t'),('/#compare/outset,maze','.ct-head'),
                                ('/#perspectives','.essay-index'),('/#article/intervention-lab','.ar .prose'),

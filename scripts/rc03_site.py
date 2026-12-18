@@ -150,6 +150,7 @@ def publish(folder, root, production):
     (assets / "site.js").write_text(script, encoding="utf-8")
     guide = source / "guide"
     css = (guide / "guide.css").read_text(encoding="utf-8")
+    css += (guide / "home.css").read_text(encoding="utf-8")
     # RC03 components retain their layout rules within their own regions.
     scoped = (source / "site.css").read_text(encoding="utf-8").replace(":root {", ":scope {")
     css += "\n@scope (.retained, #tray, #hc, #search) to (.sk-art, .directory-entry) {\n" + scoped + "\n}\n"
@@ -193,6 +194,8 @@ def publish(folder, root, production):
     (assets / "release.json").write_text(json.dumps({
         "website": "V8", "editorial_revision": "2026-12-17",
         "interface_revision": "v8.1",
+        "homepage_revision": "V4",
+        "homepage_source_sha256": "05dfec881e19e389089cd59e71920b9f9aea7a4a643c0287d5d0c7b518626b2a",
         "approved_source_sha256": APPROVED_SOURCE_SHA256,
         "release_manifest_sha256": "5b13dd7944779c14087e4d973eeddad56529f4e2ac5d2dfbf2fa04df9c059a70",
         "skills_manifest_sha256": manifest_hash,

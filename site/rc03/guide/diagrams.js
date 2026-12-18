@@ -55,14 +55,14 @@ const ISO = (() => {
 })();
 
 
-/* Four permanent, linked labels. The same objects mark the three chapters. */
+/* Reuse the same captions and artwork on the homepage and chapter pages. */
 const FCOL = { speed: 'y', scale: 'b', reach: 'r', ready: 'k' };
 const CAPTIONS = {
   ...Object.fromEntries(FORCE_ORDER.map(k => [k, FORCES[k].cap])),
   ready: 'AI relies on what your records preserve.'
 };
 
-function plate(k) {
+function plate(k, opening = false) {
   // Build each layer in its own ground plane. All labels stay in the HTML.
   const flat = (x,y,size,depth,r,top,left,right,outline='none') => {
     const half=size/2, corner=half-(1-Math.SQRT1_2)*r;
@@ -93,7 +93,9 @@ function plate(k) {
   } else {
     art+=flat(0,0,142,9,12,...colors[k]);
     if(k==='speed'){
-      art+='<g transform="matrix(1 -.46 1 .46 0 -5)">';
+      // Inset the full animated stack in its local plane, before projection.
+      const inset=opening?' translate(-11.6 5.4) scale(.93)':'';
+      art+='<g transform="matrix(1 -.46 1 .46 0 -5)'+inset+'">';
       for(let i=0;i<3;i++) {
         const x=-51+i*34;
         const arrow='M0 -34 Q-1 -37 3 -37 H17 Q20 -37 22 -34 L44 -3 Q46 0 44 3 L22 34 Q20 37 17 37 H3 Q-1 37 0 34 L22 0Z';
@@ -120,17 +122,20 @@ function plate(k) {
   }
   return `<svg class="plate plate-${k}" viewBox="-155 -75 310 172" aria-hidden="true" focusable="false"><g class="object">${art}</g></svg>`;
 }
-function heroScene() {
-  return FORCE_ORDER.concat('ready').map(k => {
-    const F=k==='ready'? READY : FORCES[k];
-    return `<a class="layer-link c-${F.c}" data-layer="${k}" href="/${k}/"><span class="object-wrap"><span class="leaf">${plate(k)}</span></span>
-      <span class="leader" aria-hidden="true"><i></i></span>
-      <span class="caption"><b>${k==='ready'?'Your research data':F.n}${ARROW}</b><span>${CAPTIONS[k]}</span></span></a>`;
-  }).join('') + `<a class="hero-feat" href="/ready/">
-        <span class="hf-ic" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <span><small>Start here</small><b>Is your research data ready for AI?</b></span>${ARROW}
-      </a>`;
+function rsSlips(){
+  const {slab,shadow}=ISO;
+  const paper=['#FFFFFC','#EAE8E2','#D5D3CC'];
+  const marks=['#FFC728','#2863EB','#F44835'];
+  let a=shadow(-52,-44,0,104,88,7,.10);
+  for(let i=0;i<3;i++) a+=slab(-52,-44,i*7,104,88,5,paper,7);
+  a+='<g transform="matrix(.866 .5 -.866 .5 0 -20)">';
+  a+='<rect x="-37" y="-32" width="48" height="7" rx="2" fill="#a3a5a4"/>';
+  marks.forEach((color,i)=>{
+    a+=`<g class="rs-entry" style="--i:${i}"><rect x="-37" y="${i*18-15}" width="11" height="11" rx="2" fill="${color}"/><rect x="-18" y="${i*18-12}" width="${i===2?36:55}" height="5" rx="2" fill="#d6d7d3"/></g>`;
+  });
+  return `<svg class="rs-slip" aria-hidden="true" viewBox="-93 -76 186 140">${a}</g></svg>`;
 }
+
 function navGlyph(k, light) {
   const c = k === 'ready' ? 'stone' : light ? 'paper' : FCOL[k];
   return `<svg viewBox="-90 -34 180 138" aria-hidden="true">${ISO.slab(0, 0, 0, 100, 100, 30, c, 16)}</svg>`;

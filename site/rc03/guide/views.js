@@ -226,13 +226,17 @@ const READING_ORDER = ['thursday-decision','interview-measures','process-provena
 function forceCard(k) {
   const F = FORCES[k];
   return `<article class="fc c-${F.c}">
-    <h3><a href="/${k}/">${F.n}${ARROW}</a></h3>
-    <p class="fc-gain">${esc(F.home)}</p>
-    <p class="fc-catch"><small>The catch</small>${esc(F.catch)}</p>
-    <ul class="fc-q">${F.topics.map(id=>`<li><a href="${topicHref(id)}"><span>${q(TOPICS[id].q)}</span>${ARROW}</a></li>`).join('')}</ul>
-    <a class="fc-go" href="/${k}/">More on ${F.n.toLowerCase()} ${ARROW}</a>
+    <div class="fc-top">
+      <h3><a href="/${k}/">${F.n}</a></h3>
+      <p class="fc-gain">${esc(F.home)}</p>
+    </div>
+    <div class="fc-base">
+      <p class="fc-catch"><small>The catch</small>${esc(F.catch)}</p>
+      <a class="fc-go" href="/${k}/">More on ${F.n.toLowerCase()} ${ARROW}</a>
+    </div>
   </article>`;
 }
+
 function skillSample(id) {
   const s=SKM[id];
   return `<button type="button" class="sample" data-skill="${id}" aria-haspopup="dialog">${skillArt(id)}<span>${esc(s.n)}</span></button>`;
@@ -296,20 +300,42 @@ function kit(){
     </div>
   </section>`;
 }
+function captionWithEmphasis(k){
+  const phrase={speed:'getting shorter',scale:'unprecedented volumes of information',reach:'shape what an organization builds'}[k];
+  const line=esc(CAPTIONS[k]);
+  return line.replace(phrase, '<strong>'+phrase+'</strong>');
+}
+
 function home() {
+  const row = FORCE_ORDER.map((k,i) => `<a class="qf-i c-${FORCES[k].c}" href="/${k}/">
+       <span class="rs-stage" aria-hidden="true">${plate(k,true)}</span>
+       <span class="qf-description rv" style="--i:${i+3}"><span class="qf-label">${esc(FORCES[k].n)}</span>
+       <span class="qf-caption">${captionWithEmphasis(k)}</span></span>
+    </a>`).join('');
   return `
-  <section class="hero">
-    <div class="hero-t">
-      <p class="eyebrow">An independent field guide into research in the age of AI</p>
-      <h1>How is AI <span>changing</span> <strong>research?</strong></h1>
-      <p class="hero-p">Research teams are gaining <span class="trio"><a class="hw c-y" href="/speed/">speed</a>, <a class="hw c-b" href="/scale/">scale</a> and <a class="hw c-r" href="/reach/">reach</a></span>. When do those gains lead to better decisions?</p>
-    </div>
-    <nav class="scene" aria-label="Explore the guide">${heroScene()}</nav>
-  </section>
-  <section class="forces" aria-labelledby="changes">
-    <div class="guide-heading"><p class="eyebrow">What is changing</p><h2 id="changes"><strong>Three changes,</strong> and the catch in each</h2></div>
-    <div class="fc-grid">${FORCE_ORDER.map(forceCard).join('')}</div>
-  </section>
+  <div class="home-opening">
+    <section class="q-hero" aria-labelledby="home-heading">
+      <div class="q-top"><p class="eyebrow rv">An independent field guide into product research in the age of AI</p>
+        <button type="button" class="q-motion" aria-label="Pause animations" title="Pause animations" hidden>
+          <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path class="q-pause" d="M5 3.5h3.5v13H5zm6.5 0H15v13h-3.5z"/><path class="q-play" d="M5 2.5l12 7.5-12 7.5z"/></svg>
+        </button></div>
+      <h1 id="home-heading" class="rv" style="--i:1">How is <strong class="q-ai">AI</strong> <strong>changing research?</strong></h1>
+      <p class="q-p rv" style="--i:2">Research teams are gaining <span class="trio"><a class="hw c-y" href="/speed/">speed</a>, <a class="hw c-b" href="/scale/">scale</a> and <a class="hw c-r" href="/reach/">reach</a></span>.</p>
+      <nav class="qf-row" aria-label="Explore the guide">${row}</nav>
+      <section class="rs-foundation rv" aria-label="Your research data" style="--i:6">
+         <div class="rs-join" aria-hidden="true"><b></b><b></b><b></b></div>
+         <a class="rs-band" href="/ready/">
+           ${rsSlips()}
+           <div><h2>Is your research data ready for AI?</h2><p>${esc(CAPTIONS.ready)}</p></div>
+           <span class="rs-button">Start here</span>
+         </a>
+      </section>
+    </section>
+    <section class="forces hc-forces" aria-labelledby="changes">
+      <div class="guide-heading"><p class="eyebrow">What is changing</p><h2 id="changes">Understanding <strong>each change</strong></h2></div>
+      <div class="fc-grid">${FORCE_ORDER.map(forceCard).join('')}</div>
+    </section>
+  </div>
   <section class="found" aria-labelledby="data-heading">
     <div class="fd">
       <div class="fd-t">
