@@ -47,11 +47,18 @@ class Rc03PublicationTest(unittest.TestCase):
             self.assertEqual(data["skills_release"], "research-skills-v0.3.0")
             self.assertNotIn("approved_package_sha256", data)
             self.assertTrue((dist / "assets/fonts/dm-sans.woff").read_bytes().startswith(b"wOFF"))
+            bundles = {
+                f"/assets/rc03/site.{kind}": sha256((dist / f"assets/rc03/site.{kind}").read_bytes()).hexdigest()[:16]
+                for kind in ("js", "css")
+            }
             for file in dist.rglob("*.html"):
                 html = file.read_text()
                 self.assertEqual(html.count('id="nav"'), 1, file)
                 self.assertEqual(html.count('id="foot"'), 1, file)
-                self.assertEqual(html.count('src="/assets/rc03/site.js"'), 1, file)
+                for path, digest in bundles.items():
+                    attr = "src" if path.endswith(".js") else "href"
+                    self.assertEqual(html.count(path), 1, file)
+                    self.assertEqual(html.count(f'{attr}="{path}?v={digest}"'), 1, file)
                 self.assertLess(html.index('Content-Security-Policy'), html.index('<script'))
                 self.assertLess(html.index('Content-Security-Policy'), html.index('<link rel="stylesheet"'))
                 self.assertNotRegex(html, r'<(?:title|meta)\b[^>]*>[^<]*[Dd]ownloadable prototype')
