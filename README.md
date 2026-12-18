@@ -1,6 +1,6 @@
 # AI Research Strategy
 
-The source for [airesearchstrategy.com](https://airesearchstrategy.com/), an independent field guide to how AI changes research. The V8 guide explores Speed, Scale and Reach, with Data ready as a foundation. [Integration, verification and recovery](docs/v8.md)
+The source for [airesearchstrategy.com](https://airesearchstrategy.com/), an independent field guide to how AI changes research. The V8 guide opens with the V4 homepage and explores Speed, Scale and Reach, with Data ready as a foundation. [Integration, verification and recovery](docs/v8.md)
 
 ## Local build and checks
 

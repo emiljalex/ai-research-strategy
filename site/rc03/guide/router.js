@@ -211,7 +211,7 @@ function renderRoute() {
   activeView=v;
   activeRoute=v==='skills'?'skills':requested;
   closeSearch(false); closeIndex(); dismissPanel(false);
-  io?.disconnect(); layerObserver?.disconnect(); forgetScenes(app);
+  io?.disconnect(); releaseOpening?.(); forgetScenes(app);
   const retained=Object.hasOwn(VIEWS,v);
   app.classList.toggle('retained',retained);
   const question=v==='ready'?'readiness':Object.hasOwn(TOPICS,arg)&&TOPICS[arg].f===v?arg:null;
