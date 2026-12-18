@@ -129,8 +129,7 @@ def page(shell, path, route, title, description, production):
                     f'<noscript><div class="nojs"><h1>{escape(title)}</h1><p>{escape(description)}</p>'
                     '<p>Enable JavaScript for interactive views or visit the <a href="/about/">about page</a>.</p>'
                     '</div></noscript>')
-    shell = replace(shell, "<!-- RC03_CSS -->", '<link rel="stylesheet" href="/assets/rc03/site.css">')
-    return replace(shell, "<!-- RC03_JS -->", '<script defer src="/assets/rc03/site.js"></script>')
+    return shell
 
 
 def publish(folder, root, production):
@@ -156,6 +155,16 @@ def publish(folder, root, production):
     css += "\n@scope (.retained, #tray, #hc, #search) to (.sk-art, .directory-entry) {\n" + scoped + "\n}\n"
     css += (guide / "integration.css").read_text(encoding="utf-8")
     (assets / "site.css").write_text(css, encoding="utf-8")
+    # Pages caches these stable paths in browsers. Give each new payload its
+    # own cache key, including on permanent pages that share the navigation.
+    def asset_url(name):
+        digest = sha256((assets / name).read_bytes()).hexdigest()
+        return f"/assets/rc03/{name}?v={digest[:16]}"
+
+    stylesheet = f'<link rel="stylesheet" href="{asset_url("site.css")}">'
+    application = f'<script defer src="{asset_url("site.js")}"></script>'
+    shell = replace(shell, "<!-- RC03_CSS -->", stylesheet)
+    shell = replace(shell, "<!-- RC03_JS -->", application)
     # Reuse the same header, layers, CSP and navigation for permanent documents.
     # Keep the publisher's main landmark, IDs, metadata and page-specific scripts.
     template = page(shell, "/", "permanent", "", "", production)
@@ -170,7 +179,7 @@ def publish(folder, root, production):
         head, body = doc.split("<body>", 1)
         main = body[body.index('<main id="main"'):body.index("</main>") + 7]
         head = replace(head, '<meta charset="utf-8">', '<meta charset="utf-8">' + csp)
-        head = head.replace("</head>", '<link rel="stylesheet" href="/assets/rc03/site.css"></head>')
+        head = head.replace("</head>", stylesheet + "</head>")
         file.write_text(head + '<body data-route="permanent">' + header + main + tail + '</body></html>', encoding="utf-8")
     for path, (route, title, description) in ROUTES.items():
         destination = folder / path.lstrip("/") / "index.html"
